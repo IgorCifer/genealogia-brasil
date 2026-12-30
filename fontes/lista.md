@@ -28,6 +28,7 @@ Endereços vistos em 26/12/2026. Alguns sites recusam programa e abrem normal pa
 | [Hemeroteca Digital](https://memoria.bn.gov.br/hdb/uf.aspx) | Jornais. Só da Bahia contamos 367 títulos | pesquisado |
 | [Acervo do Tribunal de Justiça da Bahia](https://acervo.tjba.jus.br/ConsultaWeb) | Diário Oficial de 1915 a 2007, Diário da Justiça e Boletim Eleitoral, com busca por frase | pesquisado |
 | [Arquivo.pt](https://arquivo.pt/) | Cópias de páginas que saíram do ar, inclusive de jornais brasileiros. [Como recuperar um aviso](#quando-o-jornal-tirou-a-página-do-ar) | consulta gratuita testada em 27/12/2026 |
+| Fontes da Lituânia e da antiga gubérnia de Suwałki (LitvakSIG, JewishGen, LVIA, ePaveldas, Routes to Roots) | Ver a ficha própria em [lituania.md](lituania.md): nomes históricos de cidade e acesso por navegador | conferido |
 | [Internet Archive](https://archive.org) | Livros, almanaques, relatórios, índices | pesquisado |
 | [Memória Estatística do Brasil](https://archive.org/details/memoriaestatisticadobrasil), no Internet Archive | Relatórios de presidentes de província, ministérios, censos | pesquisado |
 | [Google Livros](https://books.google.com.br) | Livro livre inteiro; livro novo só em trechos | pesquisado |
