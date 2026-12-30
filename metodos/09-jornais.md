@@ -101,13 +101,13 @@ Enquanto o site soma, a tabela das décadas aparece com **0** em todas as linhas
 
 **Quando engana:** o zero de verdade também existe. Alguns títulos mostram a frase "Sem ocorrências", e outros deixam só a tabela zerada, que é exatamente o que aparece enquanto carrega. Com a tabela zerada e sem a frase, o controle negativo não separa uma coisa da outra: a frase inventada dá zero nos dois casos. O positivo mostra que a soma funciona, mas não que a busca do seu nome terminou. Espere e repita a busca do nome antes de anotar o zero. Correção de [pjfpl-prog](https://github.com/pjfpl-prog), no [PR 648](https://github.com/jotage0410/genealogia-brasil/pull/648).
 
-### A página também existe em PDF, por endereço
+### A edição também existe em PDF, por endereço
 
-Cada página digitalizada tem um PDF em `hemeroteca-pdf.bn.gov.br/CODIGO/perCODIGO_ANO_EDICAO.pdf`, com o texto lido por máquina dentro. Buscadores indexam esses arquivos, então procurar a frase com `site:hemeroteca-pdf.bn.gov.br` às vezes mostra o trecho do texto automático e leva direto à edição.
+Há edições em PDF em `hemeroteca-pdf.bn.gov.br/CODIGO/perCODIGO_ANO_EDICAO.pdf`, com o texto lido por máquina dentro. Cada arquivo traz a edição toda, e não uma página. É um recurso oficial: o [guia da Biblioteca](https://www.gov.br/bn/pt-br/atuacao/colecoes-e-servicos-aos-leitores/publicacoes-seriadas/tutorial-basico_hdb_v5.pdf), nas páginas 5 e 6, ensina a chegar ao PDF pelo ícone de calendário do menu da esquerda, diz que dá para procurar palavras nele com Ctrl+F e avisa que jornal com restrição de direitos autorais não tem PDF. Buscadores indexam esses arquivos, então procurar a frase com `site:hemeroteca-pdf.bn.gov.br` às vezes mostra o trecho do texto automático e leva direto à edição.
 
 **Exemplo inventado:** `"Jatobá Curió" site:hemeroteca-pdf.bn.gov.br` devolve `hemeroteca-pdf.bn.gov.br/128066/per128066_1901_00252.pdf`, e no resumo aparece uma linha de processo com o nome. É a edição 252 de 1901.
 
-**O que testamos:** em 23 e 29/12/2026, a busca por buscador devolveu endereços nesse formato, com trecho de texto automático citando um sobrenome e um município na mesma página. **Baixar o PDF não funcionou**: as tentativas caíram antes de o arquivo chegar, e não sabemos se a causa é o servidor ou a rede de quem tentou. Abrir no navegador, não testamos.
+**O que testamos:** em 23 e 29/12/2026, a busca por buscador devolveu endereços nesse formato, com trecho de texto automático citando um sobrenome e um município na mesma página. **Baixar o PDF não funcionou**: as tentativas caíram antes de o arquivo chegar, e não sabemos se a causa é o servidor ou a rede de quem tentou. No navegador, em 29/12/2026, no Chrome, abriram uma edição de 1875 da *Gazeta de Noticias*, pelo calendário, e a 193 de 1921, pelo endereço direto, com seis páginas. No endereço, o código foi sem o final da década: `103730`, e não `103730_05`.
 
 **Quando engana:** o resumo do buscador junta linhas distantes da mesma página, então o nome e o lugar podem não ter relação nenhuma; e o índice do buscador cobre só parte do acervo. Dica de [gabrielfirminus-cmd](https://github.com/gabrielfirminus-cmd), no [PR 294](https://github.com/jotage0410/genealogia-brasil/pull/294).
 
