@@ -1767,7 +1767,7 @@ Procure também em *Germany, Births and Baptisms*, *Germany, Marriages* e *Germa
 
 **Exemplo inventado:** o casamento de Bento Curiomann, no Brasil, diz que ele era filho de Pedro Curiomann e Rita Jatobach. A busca por `Bento Curiomann` dá zero. A busca só com os pais, `Peter Curiomann` e `Rita Jatobach`, traz `Benedictus Curioman`, de Vogelheim, e seis irmãos.
 
-*Engana* de quatro jeitos. É índice: anote como provável até ver a imagem. Quem indexou às vezes troca o homem pela mulher no casamento, corta o sobrenome ou põe só "Rhineland" no lugar da aldeia. Aldeia pequena tem casais quase iguais: compare os dois nomes, o lugar e a data. E faltam livros e anos: não achar não prova nada. Para saber se o erro é da busca, procure do mesmo jeito um casal que você já achou.
+*Engana* de quatro jeitos. É índice: sozinho, é pista. Só sobe para provável quando outro papel bate, como o dia do nascimento ou o mesmo casal num documento do Brasil. Provado, só com a imagem lida. Quem indexou às vezes troca o homem pela mulher no casamento, corta o sobrenome ou põe só "Rhineland" no lugar da aldeia. Aldeia pequena tem casais quase iguais: compare os dois nomes, o lugar e a data. E faltam livros e anos: não achar não prova nada. Para saber se o erro é da busca, procure do mesmo jeito um casal que você já achou.
 
 Testado em 31/12/2026, com 14 grupos de casais conhecidos por papéis do Brasil: em nove apareceu pelo menos um registro que batia. Em dois batismos, o dia era o mesmo do aviso de morte publicado no Brasil. Um batismo que não vinha pelo nome veio pelo nome dos pais. Nos três registros em que tentamos, a imagem não abriu em casa.
 
