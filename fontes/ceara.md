@@ -258,6 +258,23 @@ Exemplo inventado: Bento Jatobá casou em 1910 na capela do Junco. O termo está
 
 *Engana* porque a leitura automática erra muito nesses dois livros: zero não prova nada. E o título não cobre todos os anos que estão dentro: há termos de 1907 no livro de 1902 a 1905, e de 1902 no de 1909 a 1917. Testado em 30/12/2026: mais de 20 páginas de casamento abertas pela transcrição, com termos de 1902 a 1916. O casamento procurado não apareceu, e não se sabe se todos os anos estão completos. Do cartório de Caririaçu, um registro foi lido na imagem. Dica de [stormofsteel](https://github.com/stormofsteel), na issue [864](https://github.com/jotage0410/genealogia-brasil/issues/864).
 
+## Trairi e Mundaú: livros da igreja que abrem de casa
+Os livros da paróquia de Nossa Senhora do Livramento, de Trairi, têm busca por palavra no FamilySearch, e as imagens abrem em casa. Servem para achar gente da praia de Mundaú e quem veio de outra praia para lá. O casamento dos anos 1940 diz onde cada noivo nasceu e foi batizado.
+
+| Filme | O que tem |
+|---|---|
+| 004682976 | Batismos de 1920 a 1930, casamentos de 1872 a 1891, de 1906 a 1922 e de 1931 a 1955, óbitos de 1942 a 1957, e um livro só da vila de Mundaú, de 1948 a 1953 |
+| 004682975 e 004682974 | Outros livros da mesma paróquia. O 004682974 traz também casamentos de Pentecoste, de 1900 a 1914 e de 1945 a 1955 |
+
+1. Entre na conta grátis e abra a [busca presa no filme 004682976](https://www.familysearch.org/pt/search/full-text/results?q.text=%2BLima&q.groupName=004682976&count=100).
+2. No endereço, troque `Lima` pelo sobrenome. O `%2B` é o sinal de mais, que obriga a palavra a aparecer.
+3. Para outro filme, troque o número depois de `q.groupName=`. Serve para qualquer filme do FamilySearch que tenha texto.
+4. Olhe os anos no título de cada resultado e abra a imagem antes de aceitar.
+
+Exemplo inventado: Bento Curió casou em Trairi em 1936, e o termo diz "natural de Itapipoca". O batismo dele está nos livros de lá, e não nos de Trairi.
+
+*Engana* porque a transcrição erra muito nome. Faltam os casamentos de novembro de 1922 a novembro de 1931. Nos óbitos, o sobrenome do vigário aparece em toda página: veja se o nome achado é do morto ou só a assinatura. Nos livros mais novos há gente que pode estar viva: use só para quem já morreu. Testado em 31/12/2026, com conta grátis, em casa: um sobrenome comum trouxe 1.027 resultados no primeiro filme, e páginas de casamento e o livro de óbitos de Mundaú foram abertos na imagem.
+
 ## Cuidados daqui
 
 - **O nome da cidade sai torto no índice.** Já vimos "Acaracu", "Acara - u" e até "Nicara - ú" para Acaraú. Deu zero com o lugar? Tire o lugar, ou procure por um pedaço do nome. O zero pode ser falso: em 12/2026, um prenome raro buscado com o lugar "Acaraú" deu zero, e a pessoa estava em dois nascimentos de lá, como mãe. Ela só apareceu na busca pelo marido, sem lugar.
