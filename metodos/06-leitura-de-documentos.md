@@ -103,6 +103,18 @@ O primeiro diz se o antepassado comum já está na árvore. Se não está, mostr
 
 **Exemplo inventado.** No casamento de Bento Jatobá e Rita Curió, de 1875: "dispensados no segundo gráo de consanguinidade". São primos-irmãos, então o pai ou a mãe dele era irmão do pai ou da mãe dela. O pai de Bento é Manoel Jatobá, e a mãe de Rita é Anna Jathobá. O casamento de Anna diz que ela é filha de Simão Jatobá e Thereza Sabiá, os pais de Manoel. Pronto: são os avós dos dois, e Rita ganhou uma geração.
 
+**Pai incógnito: o grau aponta a família dele.** Quando o filho de pai incógnito casava com parente do pai, também precisava de licença. O processo pode calar o nome do pai e mesmo assim dizer o grau, com palavras como "consanguinidade illicita". Serve quando batismo, casamento e óbito não dizem quem era o pai.
+
+1. Procure a dispensa de cada irmão, filho da mesma mãe, e não só a do seu antepassado.
+2. Leia o pedido inteiro. Confirme que o parentesco é de sangue e que vem pelo lado do pai: suba também a família da mãe, para ver se o grau não sai dela.
+3. Suba a árvore do outro noivo até a geração que o grau indica. No segundo grau igual, o casal em comum são os avós dos dois. No terceiro, os bisavós. No quarto, os trisavós.
+4. O pai procurado está uma geração mais perto do casal do que o noivo: no segundo grau, ele é filho daquele casal; no terceiro, neto; no quarto, bisneto. Liste os homens da família que cabem aí, com idade e lugar.
+5. Junte outra prova para escolher um deles: óbito dos filhos, tutor, padrinho, dívida ou herança.
+
+Exemplo inventado: Bento Jatobá, filho de Clara Jatobá e de pai incógnito, pede licença para casar com Rita Curió, "em terceiro gráo por consanguinidade illicita". Simão e Thereza Sabiá são bisavós de Rita. Um neto deles, Joaquim Sabiá, morava perto de Clara, e o óbito de um irmão de Bento diz "filho de Joaquim Sabiá". Joaquim passa a ser o pai provável.
+
+*Engana* porque o grau aponta a família, não o homem: qualquer irmão do suspeito, e muitos primos, dão a mesma conta. O parentesco também pode vir de outro ramo do noivo ou da noiva, e o padre podia errar o grau. Sozinho, é pista. Testado em 31/12/2026, em um processo paulista do século 19, lido na imagem: o terceiro grau fechou com a árvore da noiva, e o óbito de dois irmãos dava o nome do mesmo homem.
+
 **Nem toda dispensa é de sangue**, e as outras também abrem caminho:
 
 | No papel | Quer dizer | Onde procurar |
