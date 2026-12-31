@@ -127,6 +127,26 @@ A cúria de Salvador guarda também os processos de ordenação, no [Laboratóri
 - **Rio de Contas, Arquivo Público Municipal:** inventários, testamentos, cartas de alforria e livros de notas da antiga Minas do Rio de Contas, do século 18 ao 20. Fica no Largo do Rosário, CEP 46170-000, e o e-mail está na [ficha do CONARQ](https://www.gov.br/conarq/pt-br/servicos-1/consulta-as-entidades-custodiadoras-de-acervos-arquivisticos-cadastradas/entidades-custodiadoras-no-estado-da-bahia). Peça por caixa, maço e documento. Exemplo inventado: "caixa 10, maço 20, documento 30, inventário de Bento Jatobá, 1790". Esses números estão no Catálogo Seletivo de Fontes (IPAC, 2016), que em 27/12/2026 pedia autorização para abrir. Olhe antes o geneaSOBA e o catálogo da UNEB, que já trazem parte. Não testamos o pedido. Dica de [moreiralud](https://github.com/moreiralud), na issue [454](https://github.com/jotage0410/genealogia-brasil/issues/454).
 - **Tucano, casamentos da igreja de 1819 a 1897:** quatro livros em foto no Internet Archive, grátis e sem conta, sem busca por nome: [1819 a 1848](https://archive.org/details/2019-11-04-15-52-29-053), [1850 a 1864](https://archive.org/details/2019-11-05-09-18-35-046), [1864 a 1880](https://archive.org/details/2019-11-04-17-24-45-017) e [1882 a 1897](https://archive.org/details/2019-11-05-11-51-26-033). Trazem a data, os pais dos noivos e as testemunhas. Folheie pela margem, onde estão os nomes. Exemplo inventado: procure "Bento Jatobá com Rita Curió" nos anos perto do nascimento do primeiro filho. *Engana:* antes de 1833 a tinta vazou e quase não se lê. Testado em 29/12/2026: três casamentos de data conhecida estavam lá. Dica de [felipefjo](https://github.com/felipefjo), na issue [530](https://github.com/jotage0410/genealogia-brasil/issues/530).
 
+## O cartório do distrito fechou: com quem ficaram os livros
+Em 2018 o Tribunal de Justiça fechou cartórios de distrito que estavam sem titular. A [lista dele](https://www.tjba.jus.br/extrajudicial/desativacao/) tem 299. Pela [regra](https://www.tjba.jus.br/extrajudicial/provimento-conjunto-no-cgj-cci-07-2018/), de 29/06/2018, os livros vão para a sede do município, e podem se separar: nascimento, casamento e óbito para o registro civil, escritura e procuração para o tabelionato. Serve para saber a quem pedir antes de pagar por uma certidão.
+
+1. Na [lista de cartórios fechados](https://www.tjba.jus.br/extrajudicial/desativacao/), ache o distrito e anote o código (CNS), como `00.876-3`.
+2. Tire o ponto, o traço e os zeros do começo: `00.876-3` vira `8763`.
+3. Abra a [relação de cartórios de 30/03/2026](https://www.tjba.jus.br/extrajudicial/wp-content/uploads/2026/04/Lista-de-vacancia-DJE-30mar2026.pdf) (PDF) e procure com Ctrl+F o número, um espaço e um traço: `8763 -`. Ele está na coluna "Acervos Recebidos". O cartório daquela linha é o que recebeu.
+4. **Vá até o último resultado.** O mesmo código costuma aparecer em mais de um cartório. Para nascimento, casamento e óbito, fique com o que diz "Registro Civil das Pessoas Naturais" ou "Ofício Único". Para escritura, com o que diz "Tabelionato" ou "Ofício Único".
+5. Pergunte a esse cartório se ele tem o livro e o ano, antes de pagar.
+
+O distrito de Ibó, em Abaré, mostra como é: o `8763` aparece no tabelionato e também no Ofício Único de Abaré. Para um óbito, o caminho é o Ofício Único.
+
+**Exemplo inventado:** Bento Jatobá morreu em 1930 no distrito de Lagoa Verde, e o cartório de lá fechou. O código aparece em dois cartórios da sede. O óbito se pede ao registro civil. A escritura do sítio, ao tabelionato.
+
+**Quando engana:**
+- A relação diz quem deveria ter recebido. Não prova que um livro chegou, nem que anos ele cobre.
+- 32 dos 299 códigos não aparecem na coluna. Nesse caso, pergunte ao registro civil da sede do município.
+- A relação muda. Se o cartório que recebeu também fechou, procure o código dele do mesmo jeito, ou uma relação mais nova no menu "Lista de Vacância" do site.
+
+Conferido em 31/12/2026: os três endereços abriram sem conta. Cruzamos os 299 códigos com a relação, e 267 apareceram. Nenhum cartório foi consultado. Dica de [twkryan](https://github.com/twkryan), na [issue 1001](https://github.com/jotage0410/genealogia-brasil/issues/1001).
+
 ## Cuidados daqui
 - No interior, o escrivão errava muito. Refaça os zeros com letra trocada e sobrenome no lugar do nome.
 - Freguesia com o mesmo santo existe em várias vilas. Leia o assento até o fim.
