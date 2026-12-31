@@ -100,6 +100,25 @@ Exemplo inventado: Bento Jatobá nasceu em 1905 num sítio de Ubaúna, em Corea�
 ### BrasilisGen: 76 cidades do Ceará
 O acervo aberto do BrasilisGen tem índices do Arquivo Público, inventários fotografados, registros de terras, livros de igreja e de cartório. Veja [a lista por cidade, com os anos e o modo de usar](brasilisgen.md#ceará).
 
+### Aracati no BrasilisGen: casamentos pela margem, e o buraco nos óbitos
+Os livros da matriz de Aracati estão fotografados no BrasilisGen, grátis e sem login. Não há índice, mas nos casamentos o nome dos noivos está escrito na margem. Serve para achar um casamento lendo só essa coluna, sem ler o texto.
+
+| O que procurar | Pastas | O que saber |
+|---|---|---|
+| Casamentos de 1909 a 1930 | [1909 a 1916](https://drive.google.com/drive/folders/1rcTOfCK1eA8q-sCUIqh4TDTCNkInK8Qt), [1916 a 1918](https://drive.google.com/drive/folders/1hRznDAMgFOwJS-eL-VmMI2k7PxQEsyhk), [1918 a 1920](https://drive.google.com/drive/folders/1hanvwubcf8pYuLrRkk6QMyH5pLeCMC2P) e [1920 a 1924](https://drive.google.com/drive/folders/1hR57NvS9LohZuOgiGzIE-IcXP05VUeuE). Mais três, até 1930, na [pasta da cidade](https://drive.google.com/drive/folders/1jBjlIv7ANuzIjnWBG3MVDRl4gNEtx0L_) | Margens lidas de fins de 1913 a 1930 |
+| Casamentos de 1930 a 1938 | Não há | Falta o livro |
+| Casamentos de 1938 a 1954 | [1938 a 1945](https://drive.google.com/drive/folders/1ceaZT-vFtDHga8HKbU_J2laO-W8NAUoi), e mais duas na pasta da cidade | Só duas páginas vistas. Há noivos que podem estar vivos: use só para quem já morreu |
+| Óbitos de 1909 a 1942 | [Uma pasta só](https://drive.google.com/drive/folders/1qNquYNvIDLptoxX_DhABrM0V3DUr1guZ) | O nome engana: **pula de 1919 para 1930** |
+
+1. Abra a pasta do ano e entre na primeira foto.
+2. Olhe só a margem de cada página e passe com a seta. O mês e o ano estão no texto do termo.
+3. Achou o nome? Aí sim leia o termo: ele costuma dizer idade, lugar e pais dos noivos.
+4. Anote o número da foto, para voltar nela.
+
+Exemplo inventado: Bento Curió casou por volta de 1919. Leia as margens de 1917 a 1921. A mulher dele morreu em 1927? Esse óbito não está na pasta, mesmo com o nome dizendo 1909 a 1942.
+
+*Engana* porque quem morava em Areias ou Icapuí casava na paróquia de lá e não aparece na matriz. Alguns nomes estão cobertos por fita colada: nesses, leia o texto. E há fotos repetidas da mesma página. Testado em 31/12/2026: as margens de fins de 1913 a 1930 foram lidas na imagem, e outros noivos com o prenome procurado apareceram.
+
 ### Habilitações de casamento do Arquivo Público
 Parte desses papéis já está no FamilySearch, fora da busca por nome. Servem quando o casamento na igreja não diz quem eram os pais, o que é comum com noivo viúvo.
 
