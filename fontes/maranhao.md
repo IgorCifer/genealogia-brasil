@@ -26,6 +26,13 @@ Exemplo inventado: Rita Curió nasceu em 1911, ano sem livro no site. O irmão, 
 ## Cuidados daqui
 - **Muitos termos com `+` no texto completo dão erro.** Comece com um nome raro só, e junte o segundo depois.
 - Os testamentos do século 19 citam pessoas escravizadas, às vezes pelo nome. Anote: para outra família, pode ser o único papel. Veja [escravidão](../metodos/10-escravidao.md).
+- **Os óbitos "de Pedreiras" de 1939 a 1947 não são daqui.** Os dois livros que o FamilySearch põe em Pedreiras, filmes 107753419 e 107753420, são de [Joinville, em Santa Catarina](santa-catarina.md#joinville-óbitos-do-distrito-de-pedreira-guardados-como-maranhão-e-ceará). Na lista de Pedreiras, vista em 31/12/2026, não há outro livro de óbito: peça ao cartório.
+- **Esperantinópolis: o primeiro livro de óbitos está em São Bernardo.** O lugar era a Boa Esperança, [distrito de Barra do Corda](https://cidades.ibge.gov.br/brasil/ma/esperantinopolis/historico). O FamilySearch guardou o livro como "Boa Esperança, São Bernardo", e ele não sai na lista de Esperantinópolis.
+  1. Abra o [filme 109097128](https://www.familysearch.org/pt/records/images/search-results?imageGroupNumbers=109097128), com 49 imagens. O site diz 1946 a 1967, e os termos que li vão de 1951 a 1969.
+  2. Para procurar um nome, use a [busca presa no filme](https://www.familysearch.org/pt/search/full-text/results?q.text=%2BLima&q.groupName=109097128&count=20) e troque `Lima` pelo sobrenome no endereço.
+  3. Leia também a folha seguinte. O termo pode continuar nela.
+
+  Exemplo inventado: Rita Curió morreu em Boa Esperança em 1962. Na lista de Esperantinópolis, o livro não está. Pelo número do filme, o termo dela aparece, com o nome dos pais. *Engana:* a morte pode ser de anos antes do registro. Testado em 31/12/2026, com conta grátis: li a transcrição das imagens 3 a 48 e duas folhas na imagem.
 
 ## Não serviu
 - Nascimentos de Viana nos anos fora da tabela: não achamos livro on-line. Não quer dizer que o cartório não tenha.
