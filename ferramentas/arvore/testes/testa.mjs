@@ -37,6 +37,9 @@ if (!paginas.length) {
   const muda = (a, f) => { const q = path.join(dados, a), d = JSON.parse(fs.readFileSync(q, 'utf8')); f(d); fs.writeFileSync(q, JSON.stringify(d)); };
   muda('lugares.json', d => d.lugares.push({ slug: 'salvador', nome: 'Salvador', regiao: 'Bahia', lat: -12.9714, lon: -38.5014, nota: null }));
   muda('pessoas.json', d => (d.pessoas.find(p => p.pos === 8).fatos ||= []).push({ ano: 1936, data: '02/05/1936', texto: 'Mora em Salvador.', lugar: 'salvador', docs: [] }));
+  // e um país de fora no mesmo caso: tem bandeira no mapa, mesmo sem ninguém que nasceu lá
+  muda('lugares.json', d => d.lugares.push({ slug: 'praga', nome: 'Praga', regiao: 'República Tcheca', lat: 50.0755, lon: 14.4378, nota: null }));
+  muda('pessoas.json', d => d.pessoas.find(p => p.pos === 8).fatos.push({ ano: 1937, data: '03/06/1937', texto: 'Passa por Praga.', lugar: 'praga', docs: [] }));
   // um meio-irmão com o outro lado dele, que abre a escolha "Família de...", e, da posição 1, o que só pode aparecer com --com-vivos
   muda('pessoas.json', d => {
     const um = d.pessoas.find(p => p.pos === 1), mae = d.pessoas.find(p => p.pos === 3), outro_lado = [{ pos: 2, nome: 'Hugo Cedro', sexo: 'M', vivo: true }, { pos: 4, nome: 'Abel Cedro', sexo: 'M', anos: '1925 a 1990', nota: 'Era ferreiro.' }, { pos: 5, nome: 'Rute Peroba', sexo: 'F', anos: '1930 a 2001' }];
@@ -382,14 +385,16 @@ async function testa(b, arq, [tela, width, height]) {
     }); ok(!inteira.length, `com-vivos: ${inteira}`);
   }
   // o país escrito em "nasc" manda no lugar: a Pomerânia, hoje, é na Polônia
-  const pais = await p.evaluate(() => { const x = [...GENTE.values()].find(x => x.pos > 3 && !x.vivo && !x.mesmo && x.nivel !== 'pista' && !x.origem && !(PES.get(x.pos).fatos || []).some(f => /^(?:Nasce|É batizad)/.test(f.texto))), era = x.nasc, d = n => { x.nasc = n; document.dispatchEvent(new Event('gente')); return origemDe(x.id)?.codigo; }, r = [d({ texto: '1844, em Trento, Itália' }), d({ texto: '1830, em Pomerânia', pais: 'Polônia' }), d({ texto: '1830, no Recife', pais: 'Portugal' })]; x.nasc = era; document.dispatchEvent(new Event('gente')); return r.join(); });
-  ok(pais === 'IT,PL,PT', `país de nascimento: ${pais}`);
+  const pais = await p.evaluate(() => { const x = [...GENTE.values()].find(x => x.pos > 3 && !x.vivo && !x.mesmo && x.nivel !== 'pista' && !x.origem && !(PES.get(x.pos).fatos || []).some(f => /^(?:Nasce|É batizad)/.test(f.texto))), era = x.nasc, d = n => { x.nasc = n; document.dispatchEvent(new Event('gente')); return origemDe(x.id)?.codigo; }, r = [d({ texto: '1844, em Trento, Itália' }), d({ texto: '1830, em Pomerânia', pais: 'Polônia' }), d({ texto: '1830, no Recife', pais: 'Portugal' }), d({ texto: '1850, em Estocolmo, Suécia' }), d({ texto: '1850, em Praga, República Tcheca' })]; x.nasc = era; document.dispatchEvent(new Event('gente')); return r.join(); });
+  ok(pais === 'IT,PL,PT,SUE,CZ', `país de nascimento: ${pais}`);
+  const neutras = await p.evaluate(() => ['SUE', 'CZ'].filter(c => /bd-neutro/.test(bandeira(c)))); ok(!neutras.length, `país sem bandeira desenhada: ${neutras}`);
 
   // Mapa: a bandeira traz o mesmo número do Resumo, os estados e os países de fora aparecem ao abrir, e trocar a bandeira não tira o Brasil da tela
   if (n.lugares.length) {
     const map = await p.evaluate(async () => {
       const r = [], espera = ms => new Promise(f => setTimeout(f, ms)), s = resumoOrigens(), M = mapa.vista; modo('leque'); modo('mapa'); mapa.vista.tocado = false; mapa.cabe(0); await espera(500);
       for (const x of [...s.estados, ...s.paises]) { const b = $(`#palcoMapa .mLins [data-vai="${CSS.escape(x.nome)}"] em`); if (b && b.textContent !== String(x.total)) r.push(`${x.nome} tem ${b.textContent} no Mapa e ${x.total} no Resumo`); }
+      const tcheca = $('#palcoMapa .mLins [data-vai="República Tcheca"]'); if (tcheca && !$('.bandeira', tcheca)) r.push('país só de papéis sem bandeira na lista');
       const L = areaLivre(innerWidth, innerHeight), rodas = $$('#palcoMapa .mRoda').filter(e => s.estados.some(x => x.nome === e.dataset.r)).map(e => [e.dataset.r, e.getBoundingClientRect()]); if (s.estados.some(x => x.codigo !== 'BR') && !rodas.length) r.push('nenhum estado no mapa'); for (const [q, b] of rodas) if (b.width && (b.left < L.l - 2 || b.right > L.r + 2 || b.top < L.t - 2 || b.bottom > L.b + 2)) r.push(`${q} fica fora da tela ao abrir`);
       for (const x of s.paises) { const e = $(`#palcoMapa .mBe[data-r="${CSS.escape(x.nome)}"]`); if (e && (e.inert || !e.offsetWidth)) r.push(`${x.nome} não aparece na beira do mapa`); }
       const antes = [M.x, M.y], era = estado.origem; estado.origem = 'bolinha'; refaz(); await espera(250); if (Math.hypot(M.x - antes[0], M.y - antes[1]) > 40) r.push('trocar a bandeira tirou o mapa do lugar'); estado.origem = era; refaz();
