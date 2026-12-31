@@ -64,6 +64,16 @@ Serve para achar o dia da morte de quem morreu há pouco tempo e pedir a segunda
 
 **Quando engana:** não tem imagem, o pai quase nunca aparece e o nome da mãe vem com erro. Às vezes falta o dia da morte, ou o sexo vem trocado. Muita gente não está nela. A ficha pode citar gente viva: use só para quem já morreu. Testado em 30/12/2026, com cinco pessoas: uma data bateu com outro papel oficial, e outra ficou dois dias antes.
 
+**A cidade do óbito pode estar errada.** Ela vem do cadastro do cartório, e o cadastro pode estar trocado. Não descarte um parente só porque a cidade não bate, nem conclua que a família era de lá.
+
+1. Copie o CNPJ da anotação e veja a cidade dele na [consulta da Receita Federal](https://solucoes.receita.fazenda.gov.br/servicos/cnpjreva/cnpjreva_solicitacao.asp).
+2. Abra outros óbitos com o mesmo CNPJ e ponha os termos em ordem de data. O número diminui com o passar dos anos? Pode haver mais de um cartório misturado.
+3. Desconfia de um cartório? Abra um óbito dele do mesmo ano: livro e termo têm de ficar perto.
+
+**Exemplo inventado:** a ficha de Rita Jatobá diz uma cidade de Minas, e a família diz que ela morreu em São Paulo. O CNPJ é de um cartório paulista: a cidade da ficha não serve para descartar.
+
+**Quando engana:** o CNPJ também não prova a cidade, porque pode haver cartórios misturados. Quem resolve é a certidão. Testado em 31/12/2026: três óbitos de "Onça de Pitangui, Minas Gerais" traziam o CNPJ 50.717.529/0001-07, que no cadastro é do cartório de Santa Rosa de Viterbo, SP, e os termos não seguiam a ordem dos anos. Não sei quantas cidades têm o problema.
+
 ### Diário de Justiça Eletrônico Nacional: o falecido que foi servidor ou parte em processo
 As publicações dos tribunais do país têm busca pelo nome da parte, no [site do CNJ](https://comunica.pje.jus.br). Ação coletiva de servidores lista os autores pelo nome completo, e o texto costuma dizer o cargo e a época. Também aparecem inventário e habilitação de herdeiros.
 
