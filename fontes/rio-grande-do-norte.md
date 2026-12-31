@@ -83,6 +83,37 @@ Os livros de igreja mais antigos do Seridó não aparecem quando se procura pela
 
 Testado em 30/12/2026: um casamento de 1791 e um batismo de 1803, achados assim e lidos na imagem.
 
+### Mossoró: casamentos da matriz desde 1843, guardados como registro civil
+Os casamentos da igreja de Santa Luzia, de Mossoró, abrem de casa no FamilySearch, mas em lugar inesperado. A coleção é "Brasil, Rio Grande do Norte, **Registro Civil**, 1803-2021", e o lugar é "**Vila de Santa Luzia de Mossoró**". Quem procura na coleção da igreja, ou só por "Mossoró", pode concluir que os livros não existem.
+
+Serve para subir uma geração: os cinco casamentos que li, de 1849 a 1867, dizem os pais dos dois noivos. Um deles diz também que os noivos eram parentes.
+
+| Livro | Anos no catálogo | Grupo de imagens |
+|---|---|---|
+| 1 | 1843 a 1856 | 106066908 |
+| 2 | 1857 a 1871 | 106066909 |
+| 3 | 1871 a 1875 | 106066910 |
+| 4 | 1875 a 1884 | 106066911 |
+| 5 | 1884 a 1894 | 106066667 |
+| 6 | 1894 a 1906 | 106066668 |
+
+Há livros mais novos na [lista do lugar](https://www.familysearch.org/pt/records/images/search-results?place=3052298). Ela também traz livros da igreja do Assu.
+
+1. Entre na conta grátis.
+2. Abra `https://www.familysearch.org/pt/search/record/results?q.filmNumber=106066909&q.surname=SOBRENOME&count=100`, com o seu sobrenome no lugar de SOBRENOME. Não ponha cidade nem ano.
+3. Repita com o número de cada livro. Tente também o sobrenome da mãe e outras grafias.
+4. Abra o registro e clique em "Ver o documento original". Leia no papel o ano, os nomes e os pais.
+
+**Exemplo inventado:** a busca por Bento Jatobá em Mossoró traz zero. Com o número do livro 2, aparece um "Bente Jatubá", casado em 1866 com "Reta". Na imagem o ano é 1855, a noiva é Rita Curió, e os quatro pais estão lá.
+
+**Quando engana:**
+- O índice foi feito por computador. Nos cinco casamentos que li, errou um ano por onze anos, pôs um pai com nome de mulher e escreveu nomes que não existem. Só vale depois de abrir a imagem.
+- O ano do catálogo não limita o livro: o livro 1 tem casamento de 1857, e o livro 2 tem de 1852. Procure nos vizinhos também.
+- A busca de texto completo, nos livros 1 e 2, deu zero ou erro do site. Use a busca de registros.
+- Não vi óbitos da igreja de Mossoró do século XIX nessa lista.
+
+Testado em 31/12/2026, de casa, com conta grátis: busquei nos livros 1, 2, 4, 5 e 6, e li cinco casamentos na imagem, nos livros 1 e 2. O livro 3 eu só vi na lista.
+
 ### Seridó: livros de famílias que copiam os assentos
 [Velhas Famílias do Seridó](https://archive.org/details/velhas-familias-do-serido), de Olavo de Medeiros Filho, 1981, no Internet Archive, grátis. Traz doze famílias do Rio Grande do Norte e da Paraíba, de 1700 a cerca de 1850, com cópia de batismos, casamentos, óbitos e trechos de inventários. Serve para subir de um casamento de 1820 ou 1830 até quem povoou a região, e para conferir assento difícil de ler.
 
