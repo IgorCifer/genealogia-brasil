@@ -57,7 +57,7 @@ Exemplo inventado: falta o batismo de Rita Curió. No resumo do inventário de S
 | Guaramiranga | livros e textos sobre o lugar |
 | Ibaretama | outros documentos |
 | Ibiapina | inventários (índice, relação ou livro), casamentos |
-| Icapuí | óbitos (1877 a 1907) |
+| Icapuí | óbitos (1877 a 1916; a pasta diz 1907, veja a nota no fim do Ceará) |
 | Icó | inventários (índice, relação ou livro) (1824 a 1899), processos de inventário ou testamento (1798 a 1872), terras (1854), batismos (1728 a 1775), Guarda Nacional (1886), outros documentos (1760 a 1899) |
 | Iguatu | inventários (índice, relação ou livro) (1767 a 1939), processos de inventário ou testamento (1906 a 1930), terras (1856), nascimentos (1917 a 1926), casamentos (1890 a 1892), eleitores e censo (1897), livros e textos sobre o lugar |
 | Independência | inventários (índice, relação ou livro), eleitores e censo (1898) |
@@ -103,6 +103,16 @@ Exemplo inventado: falta o batismo de Rita Curió. No resumo do inventário de S
 | Uruburetama | terras (1855) |
 | Várzea Alegre | inventários (índice, relação ou livro), processos de inventário ou testamento (1881), nascimentos (1800 a 1939), casamentos (1918 a 1998) |
 | Viçosa do Ceará | casamentos (1918 a 1938) |
+
+**Icapuí: o livro de óbitos vai até 1916, e não 1907.** A [pasta](https://drive.google.com/embeddedfolderview?id=1UczLJzRedl3XrCOpePJ-1CH_01YUWoXx#list) se chama "Óbitos (1877 a 1907)", mas as 204 fotos vão de janeiro de 1877 a agosto de 1916. É a paróquia de Areias, hoje Ibicuitaba. O óbito de criança diz os pais, e o de adulto casado diz o cônjuge.
+
+1. Abra a pasta e entre na foto. Cada uma mostra duas páginas.
+2. Leia o nome do morto na margem, e os pais ou o cônjuge no texto.
+3. As fotos estão em ordem de data. De 1908 em diante, vá para as últimas cinquenta.
+
+Exemplo inventado: Rita Curió morreu em 1912. Pelo nome da pasta, você desistiria. O óbito está entre as últimas trinta fotos.
+
+*Engana* porque a tinta está fraca em 1877 a 1880 e em 1894 a 1896, e muito apagada de 1886 a 1892. Nesses anos muito adulto tem só o primeiro nome, e não achar ali vale pouco. Há umas dez fotos repetidas. Testado em 31/12/2026, sem login: as 204 fotos foram vistas na tela.
 
 ## Outros estados
 "Do estado" é a pasta de documentos gerais. Depois vêm as cidades.
