@@ -68,6 +68,16 @@ class Planilha(unittest.TestCase):
         self.assertEqual(planilha.data_ged("1597 ou 15/05/1904"), ("15 MAY 1904", False))
         self.assertEqual(planilha.data_ged("1880 ou 22/02/1905"), ("1880", False))
 
+    def test_faixa_de_anos_continua_faixa(self):
+        for texto in ("entre 1910 e 1920", "1910-1920", "1910 - 1920", "1910 \u2013 1920", "1910 a 1920", "De 1910 até 1920", "1910/1920", "1910 ou 1920", "1920-1910"):
+            self.assertEqual(planilha.data_ged(texto), ("BET 1910 AND 1920", True), texto)
+        self.assertEqual(planilha.data_ged("12/03/1910"), ("12 MAR 1910", True))
+        self.tabela.write_text("nome;sexo;nascimento;lugar de nascimento;pai\nRita Curió;F;entre 1910 e 1920;Vila do Ipê;Bento Jatobá\nBento Jatobá;M;1880-1885;Vila do Ipê;\n", "utf-8")
+        s = self.roda("ver", self.tabela)
+        self.assertIn("Rita Curió (pode estar viva", s, "com 1920, Rita tem menos de 110 anos em 2026")
+        self.assertIn("pai: Bento Jatobá (nasceu entre 1880 e 1885)", s)
+        self.assertNotIn("não entendi", s)
+
     def test_duas_avos_com_o_mesmo_nome_avisa(self):
         self.tabela.write_text("nome;sexo;nascimento;morte;pai;mãe\nBento Jatobá;M;1850;1900;Simão Jatobá;Maria de Jesus\nRita Curió;F;1855;1910;Lucas Curió;Maria de Jesus\n", "utf-8")
         self.assertIn("São duas?", self.roda("ver", self.tabela, "--raiz", "Bento Jatobá"))
