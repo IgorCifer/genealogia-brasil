@@ -140,7 +140,13 @@ Exemplo inventado: falta o batismo de Rita Curió. No resumo do inventário de S
 - **Feira de Santana:** inventários (índice, relação ou livro)
 - **Ilhéus:** livros e textos sobre o lugar
 - **Itajuípe:** livros e textos sobre o lugar
-- **Jacobina:** batismos (1814 a 1920), casamentos (1814 a 1930), óbitos (1814 a 1870)
+- **Jacobina:** 20 livros da matriz de Santo Antônio, em fotos, sem transcrição nem índice. Os anos **não** são seguidos:
+  - Batismos: 1814 a 1818, 1818 a 1836, 1834 a 1841, 1872 a janeiro de 1875, 1884 a 1886, agosto de 1886 a novembro de 1888, 1917 a 1920. Não há de 1842 a 1871, de 1875 a 1883, de 1889 a 1916, nem depois de 1920.
+  - Casamentos: 1814 a 1825, 1825 a 1842, 1841 a 1859, 1872 a 1877, 1877 a 1883, 1883 a 1889, 1889 a 1892, 1896 a 1915, 1915 a 1925, 1926 a maio de 1930. Não há de 1860 a 1871.
+  - Óbitos: 1814 a 1826, 1826 a 1858, 1870.
+  - O livro de casamentos "1889 a 1896" só foi fotografado até a folha 39v, de fevereiro de 1892. O "1916 a 1925" começa em 1915.
+  - Folhas sem foto: batismos de 1872, 23v a 24 e 29v a 30; casamentos de 1872, 41v a 42; de 1896, 148v a 149 (julho de 1911); de 1926, 52v a 53 (outubro a dezembro de 1928). No de batismos de 1917, as folhas 198 a 206 estão rasgadas.
+  - Um dos livros tem carimbo da Cúria de Bonfim: para o que falta, pergunte lá e na paróquia. Testado em 31/12/2026: os livros de 1872 em diante foram lidos página a página, menos o de batismos de 1884, ainda em leitura. Os de antes de 1860 e os de óbitos não foram abertos, e os anos deles são os do nome da pasta.
 - **Santo Amaro:** inventários (índice, relação ou livro), livros e textos sobre o lugar
 - **Serrinha:** livros e textos sobre o lugar
 
