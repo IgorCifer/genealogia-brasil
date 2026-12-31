@@ -19,12 +19,12 @@ Os caminhos de 72 em diante estão na ordem em que chegaram. Esta tabela junta t
 | Dois com **o mesmo nome** | 29, 38, 39, 59, 85, 86, 87, 110, 135 |
 | **Nome escrito errado** ou trocado | 5, 43, 54, 82, 85, 116, 133, 144, 148, 153, 161, 165 |
 | **Data ou idade** que não bate | 32, 57, 66, 91, 104, 129, 146 |
-| De que **cidade** ele era | 45, 48, 80, 100, 103, 107, 114, 132, 136, 142, 159, 162 |
+| De que **cidade** ele era | 45, 48, 80, 100, 103, 107, 114, 132, 136, 142, 159, 162, 169 |
 | A **busca deu zero** no FamilySearch | 15, 16, 80, 81, 82, 83, 111, 126, 137, 153, 154, 161, 163 |
 | Livro **sem índice**, fora de ordem ou com ano errado | 17, 74, 90, 119, 122, 128, 130, 143, 144, 150, 157, 163, 166 |
 | Livro **fechado** ou imagem que não abre | 46, 75, 96, 99, 101, 126, 138 |
 | Anos **sem livro** nenhum | 2, 72, 90, 130, 136 |
-| **Imigrante**, qualquer país | 95, 114, 116, 117, 137, 152, 155, 156, 158, 159, 162, 167 |
+| **Imigrante**, qualquer país | 95, 114, 116, 117, 137, 152, 155, 156, 158, 159, 162, 167, 169 |
 | Veio de **Portugal**, Açores ou Madeira | 76, 96, 97, 98, 105 |
 | Veio da **Itália** | 121, 151, 164, 168 |
 | Veio da **Espanha** | 106, 123 |
@@ -233,5 +233,6 @@ Tem uma ideia nova? Leia antes os caminhos da linha dela: o mesmo pode estar esc
 167. **Hungria: carta com a árvore, guardada no papel de quem recebeu.** Muita gente mandou a árvore da família por carta a um padre ou professor. A carta fica no arquivo do destinatário, e não no do remetente. No [catálogo da biblioteca da abadia de Pannonhalma](https://corvina.monguz.hu/WebPac.phfkdb/CorvinaWeb), que tem versão em inglês, procure o nome do destinatário em *Tárgyszó* (assunto) e abra o que estiver como *Levelek* (cartas). Anote o titular e a cota, que na visão MARC estão nos campos 700 e 949, e peça a cópia à biblioteca. Exemplo inventado: Rita Curió escreveu ao professor Bento Jatobá; procure por Bento. *Engana:* o catálogo mostra que há cartas, e não o que vem dentro delas. Testado em 30/12/2026: a busca achou uma coleção de cartas; se a árvore está junto, só a biblioteca confirma.
 
 168. O casamento italiano diz que o noivo era *figlio di ignoti* ou *esposto*? Não procure os pais pelo sobrenome, que foi dado pelo hospital. Abra o maço de anexos do casamento (*Matrimoni, allegati*) e leia todos os papéis: a certidão do hospital dos expostos traz a matrícula e o dia certo do nascimento, e o pedido de proclama mostra a vila onde ele morou antes, quase sempre a da família de criação. Com a matrícula, peça a ficha ao arquivo da província. Exemplo inventado: a árvore dava 1868 para Bento Jatobá, e a certidão do hospital diz 5 de abril de 1866. Passo a passo em [imigrantes](11-imigrantes.md#itália-o-noivo-era-exposto-e-a-certidão-do-hospital-está-nos-anexos-do-casamento). Testado em 30/12/2026, num casamento de 1890 da província de Rovigo.
+169. A matrícula da Hospedaria de São Paulo é de muito depois da chegada e não tem vapor? Não é a chegada ao país: é gente que já morava aqui e passou de novo pela Hospedaria. Ler no fim da ficha onde morava e há quanto tempo, e começar a busca no cartório e na paróquia daquele lugar, a partir daquele ano. Passo a passo em [São Paulo](../fontes/sao-paulo.md#hospedaria-a-família-inteira-na-ficha). Testado em 31/12/2026, só no índice. Dica de [Medawarjv](https://github.com/Medawarjv).
 
 Descobriu outro? Entra aqui, com o próximo número. Ponha o número também na tabela [Achar pelo assunto](#achar-pelo-assunto).

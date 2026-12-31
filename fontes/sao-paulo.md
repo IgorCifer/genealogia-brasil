@@ -76,6 +76,15 @@ Exemplo inventado: "Jatob" traz 400 nomes, e "Rita" com "Jatob" dá zero. Com o 
 
 Exemplo inventado: a ficha de Bento Jatobá, filho, não diz nada. A do chefe diz agricultor, filho de Simão. *Engana* quando o livro também não dizia. Testado em 30/12/2026, em duas famílias. Dica de [krustbr](https://github.com/krustbr), na [issue 940](https://github.com/jotage0410/genealogia-brasil/issues/940).
 
+**Entrou sem vapor e muito depois da chegada? Leia onde morava e há quanto tempo.** Quem já vivia no Brasil também passava pela Hospedaria: doente que saiu do hospital, colono que trocava de fazenda. Essa matrícula não é a chegada ao país, mas diz onde a pessoa morava.
+1. Busque o sobrenome sem filtrar por ano e abra **Ver Mais** também de quem entrou muito depois da época em que a família diz que ele chegou.
+2. Leia os campos do fim da ficha: **Res_Local** (onde morava), **Res_Tempo** (há quanto tempo), **Fazendeiro**, **Destino** e **PQEntraram** (por que entrou).
+3. O vapor está vazio e **Res_Tempo** está preenchido? A pessoa já estava aqui. Use o lugar e o tempo para escolher o cartório, a paróquia e o ano em que começar a busca. Antes, veja de que município aquele lugar era distrito na época.
+
+Exemplo inventado: Simão Jatobello, italiano, 58 anos, entra em 1913, sozinho e sem vapor. A ficha diz que morava havia 10 anos em um distrito do interior e voltava para a fazenda de Bento Curió. A busca do casamento dos filhos passa a ser no cartório daquele distrito, de 1903 em diante.
+
+*Engana* porque a idade e o tempo de residência são o que a pessoa disse no balcão, a ficha não diz a vila de origem, e dois homônimos podem ter passado pela Hospedaria em anos diferentes. Testado em 31/12/2026 em uma ficha de 1913, lida só no índice do site; a imagem do livro não foi aberta. Dica de [Medawarjv](https://github.com/Medawarjv).
+
 **O botão "Visualizar" deu erro 404?** O problema é do site, e não seu. No livro 09A, as páginas testadas até a 30 abriram, e as da 35 em diante, não. Tente de novo outro dia. Enquanto isso, leia a ficha do chefe e peça a cópia da página ao museu, em `pesquisa@museudaimigracao.org.br`. Testado em 30/12/2026. Dica de [krustbr](https://github.com/krustbr), na [issue 941](https://github.com/jotage0410/genealogia-brasil/issues/941).
 
 ### Navio para Santos: a lista tem a família, a cidade e a fazenda
