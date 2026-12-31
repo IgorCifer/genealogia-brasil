@@ -21,7 +21,7 @@ import unicodedata
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from grafias import expressao  # noqa: E402
+from grafias import LETRAS, expressao  # noqa: E402
 
 
 EXTENSOES = (".txt", ".md", ".tsv", ".csv")
@@ -46,7 +46,7 @@ def limpar(texto):
     # letras separadas por um espaço só; dois espaços continuam separando palavras
     texto = re.sub(r"(?<!\w)(?:\w ){3,}\w(?!\w)", lambda m: m.group().replace(" ", ""), texto)
     if not texto.isascii():
-        texto = "".join(c for c in unicodedata.normalize("NFD", texto) if not unicodedata.combining(c))
+        texto = "".join(c for c in unicodedata.normalize("NFD", texto.translate(LETRAS)) if not unicodedata.combining(c))
     return re.sub(r"\s+", " ", texto).lower()
 
 
@@ -66,7 +66,7 @@ def limpar_regex(padrao):
             saida.append(padrao[i: i + 2])
             i += 2
             continue
-        decomp = unicodedata.normalize("NFD", padrao[i])
+        decomp = unicodedata.normalize("NFD", padrao[i].translate(LETRAS))
         sem = "".join(c for c in decomp if not unicodedata.combining(c))
         saida.append(sem.lower())
         i += 1

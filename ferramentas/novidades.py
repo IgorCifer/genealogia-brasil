@@ -185,7 +185,7 @@ def _tokens_com_linha(texto: str) -> list[tuple[str, int]]:
     for num, ln in juntadas:
         sem = "".join(
             c
-            for c in nomes.unicodedata.normalize("NFD", ln)
+            for c in nomes.unicodedata.normalize("NFD", ln.translate(grafias.LETRAS))
             if not nomes.unicodedata.combining(c)
         )
         sem = re.sub(r"\b([dD])'(?=\w)", r"\1 ", sem)

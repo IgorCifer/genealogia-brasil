@@ -35,7 +35,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from buscar_texto import ler_texto, paginas  # noqa: E402
-from grafias import VOGAIS, curingas, expressao, pedacos, variantes  # noqa: E402
+from grafias import LETRAS, VOGAIS, curingas, expressao, pedacos, variantes  # noqa: E402
 import tabela_csv  # noqa: E402
 
 LISTA = Path(__file__).resolve().parent.parent / "minha-familia" / "nomes.csv"
@@ -213,7 +213,7 @@ def sem_acento(texto):
     """Tira acento e junta o que o papel separou. Guarda maiúsculas e pontuação."""
     texto = re.sub(r"(\w)-\s*\n\s*(\w)", r"\1\2", texto)  # palavra partida no fim da linha
     texto = re.sub(r"(?<!\w)(?:\w ){3,}\w(?!\w)", lambda m: m.group().replace(" ", ""), texto)  # M A R I A
-    texto = texto.replace("º", "o").replace("ª", "a").replace("°", "o").replace("’", "'").replace("ʼ", "'")
+    texto = texto.replace("º", "o").replace("ª", "a").replace("°", "o").replace("’", "'").replace("ʼ", "'").translate(LETRAS)
     texto = "".join(c for c in unicodedata.normalize("NFD", texto) if not unicodedata.combining(c))
     texto = re.sub(r"\b([dD])'(?=\w)", r"\1 ", texto)  # d'Almeida
     texto = re.sub(r"\b([Ss])ant[ao]?[ ']+[Aa]nn?a\b", r"\1antana", texto)  # Sant'Anna, Santa Anna

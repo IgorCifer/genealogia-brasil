@@ -10,6 +10,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ / "ferramentas"))
 import arquivos  # noqa: E402
+import buscar_texto  # noqa: E402
 import nomes  # noqa: E402
 
 DADOS = RAIZ / "exemplo" / "arvore" / "dados"
@@ -259,6 +260,26 @@ class Lista(Base):
         self.assertIn("PODEM SER A MESMA PESSOA: 1", s)
         self.assertIn("combina: nascimento", s)
         self.assertEqual(self.lista.read_bytes(), antes, "só mostra, não muda a lista")
+
+
+class Letras(unittest.TestCase):
+    def test_letra_que_nao_e_acento_nao_parte_a_palavra(self):
+        for escrito, chave in (("Bento Weiß", ["bento", "weiss"]), ("Łucja Jatobał", ["lucja", "jatobal"]), ("Stanisław Curió", ["stanislaw", "curio"]), ("Søren Ipê", ["soren", "ipe"]), ("Bento Weiſs", ["bento", "weiss"])):
+            self.assertEqual(nomes.palavras(escrito), chave, escrito)
+
+    def test_toda_letra_da_tabela_vira_letra_simples(self):
+        for letra in map(chr, nomes.LETRAS):
+            self.assertRegex(nomes.sem_acento(letra), r"^[A-Za-z]{1,2}$", letra)
+
+    def test_busca_em_livro_acha_as_duas_escritas(self):
+        for busca, livro in (("Weiss", "Bento Weiß, colono"), ("Weiß", "Bento Weiss, colono"), ("Lucja", "Łucja Jatobá"), ("Søren", "Soren Curió")):
+            texto = buscar_texto.limpar(livro)
+            self.assertRegex(texto, nomes.expressao(busca), busca)
+            self.assertRegex(texto, buscar_texto.limpar_regex(busca), busca)
+
+    def test_o_que_ja_funcionava_continua(self):
+        for escrito, chave in (("Rita Müller", ["rita", "muller"]), ("Tomé Jatobá", ["tome", "jatoba"]), ("Simão d'Ipê", ["simao", "ipe"])):
+            self.assertEqual(nomes.palavras(escrito), chave, escrito)
 
 
 class LivroGrande(unittest.TestCase):

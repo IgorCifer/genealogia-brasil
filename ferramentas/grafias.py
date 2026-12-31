@@ -67,10 +67,14 @@ VOGAIS = tuple(
 )  # antes delas o escrivão às vezes põe um H que não existe
 
 
+# Letras que não são "letra com acento": a normalização não mexe nelas, e a palavra se partia ali (Spieß virava "spie").
+LETRAS = str.maketrans({"ß": "ss", "ẞ": "SS", "ł": "l", "Ł": "L", "ø": "o", "Ø": "O", "đ": "d", "Đ": "D", "ð": "d", "Ð": "D", "þ": "th", "Þ": "Th", "æ": "ae", "Æ": "Ae", "œ": "oe", "Œ": "Oe", "ı": "i", "ſ": "s"})
+
+
 def limpo(texto: str) -> str:
     """Minúsculas e sem acento, mas guarda o ç para saber que tem som de s."""
     fora = []
-    for letra in texto.lower():
+    for letra in texto.translate(LETRAS).lower():
         if letra == "ç":
             fora.append("ç")
             continue
