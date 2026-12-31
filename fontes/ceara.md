@@ -246,6 +246,24 @@ Serve para saber, antes de começar, se vale procurar on-line ou se é melhor pe
 Exemplo inventado: Bento Jatobá Curió batizou filhos por volta de 1910. Com o sobrenome Curió vêm dois batismos. Com Jatobá, no lugar Imperatriz, vem mais um, num livro de Itapajé. Já uma filha casada em 1970 não está nos filmes: peça a certidão em inteiro teor.
 
 *Engana* porque a transcrição erra muito nome, e zero não prova ausência. O padre também trocava o sobrenome da mãe de um filho para outro. Não testamos os batismos de 1928 a 1937, de junho a dezembro de 1942, de 1944 a 1945 e de 1946 a 1950. Nos livros mais novos há gente viva: use só para quem já morreu. Testado em 29 e 30/12/2026, com conta grátis, em casa. Como controle, dois batismos já conhecidos voltaram na mesma busca. Dica de [gabeldev](https://github.com/gabeldev).
+## Mundaú (Trairi) e Areias (Icapuí): ler a lista inteira do cartório
+Os cartórios de duas vilas de praia estão no índice do FamilySearch: Mundaú, em Trairi, e Areias, hoje Ibicuitaba, em Icapuí. A imagem só abre em centro do FamilySearch ou biblioteca afiliada. Serve para ler o nome de todos os mortos de uma vila pequena, em vez de procurar um nome que pode estar escrito errado.
+
+| Vila | Grupo de imagens | O que vimos no índice |
+|---|---|---|
+| Mundaú | 008162365 | Casamentos de 1943 no item 14, óbitos de 1947 no 16 e de 1976 no 17 |
+| Areias | 008158410 | Casamentos civis de cerca de 1913 a 1921 no item 11 |
+
+1. Entre na conta grátis e abra os [óbitos de Mundaú, de 1938 a 2017](https://www.familysearch.org/pt/search/record/results?q.surname=*&q.deathLikePlace=Mundau%2C%20Trairi%2C%20Cear%C3%A1%2C%20Brasil&q.deathLikePlace.exact=on&q.deathLikeDate.from=1938&q.deathLikeDate.to=2017&q.deathLikeDate.exact=on&count=100). O `*` no sobrenome traz todo mundo, e o `exact=on` prende na vila e nos anos. São 249 nomes.
+2. Para as páginas seguintes, acrescente ao endereço `&offset=100` e depois `&offset=200`.
+3. Leia também os pais de cada um. Quem você procura pode aparecer só como pai ou mãe.
+4. Achou? Na ficha, abra "Informações do documento" e anote grupo, item e imagem.
+5. Leve esses números a um [centro do FamilySearch](https://www.familysearch.org/pt/centers/locator), que é grátis, ou peça a certidão ao cartório.
+
+Exemplo inventado: não há óbito de Bento Curió em Mundaú. Mas uma Rita Curió, sobrenome raro na vila, aparece como mãe num óbito de 1962. Vale ver se é parente dele.
+
+*Engana* porque o lugar precisa estar escrito como o site escreve: "Mundau, Trairi, Ceará, Brasil", sem acento em Mundau. O índice também troca Areias por "Areias, Quixadá". Só aparece o que foi indexado: não achar não prova que a pessoa não morreu ali. Os óbitos mais novos citam filhos e viúvos que podem estar vivos: não copie dado deles. Testado em 31/12/2026, com conta grátis, em casa: os 249 nomes foram lidos no índice, e as imagens que tentamos só abrem em centro.
+
 ## Várzea Alegre: casamentos de 1902 a 1917 em livro de batismo
 Serve para quem procura um casamento em Várzea Alegre, ou no antigo povoado do Junco, e acha que o livro não existe. Os livros com título de casamento vistos na busca vão de 1882 a 1902 e recomeçam em 1917. Muitos casamentos desse intervalo estão em dois livros que o FamilySearch chama de "Registros de Batismo": 1902 a 1905 e 1909 a 1917.
 
