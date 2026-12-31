@@ -428,6 +428,19 @@ O catálogo (`/search/catalog`, campo Lugar) e a busca de Imagens (`/records/ima
 
 **Quando engana:** livro listado no catálogo pode estar sem imagem on-line, ou só abrir num centro do FamilySearch. E nenhum dos dois mostra o que a paróquia ou o cartório nunca deixou filmar. Dica de [araujogbs](https://github.com/araujogbs), no [PR 245](https://github.com/jotage0410/genealogia-brasil/pull/245).
 
+### Na lista de Imagens, o botão de abrir pode levar a outro livro
+Na lista de resultados da busca de Imagens, o botão "Abrir imagens" de uma linha às vezes abre outro grupo da lista, em geral o primeiro. Quem não olha o título lê o livro errado achando que é o certo.
+
+1. Na lista, anote o número do grupo de imagens (DGS) do livro que você quer.
+2. Em vez de clicar no botão da linha, abra `https://www.familysearch.org/search/film/NÚMERO`.
+3. Dê dois cliques na miniatura para ver a imagem grande.
+4. Antes de ler, confira o título no alto da tela: tipo de registro e anos.
+5. O grupo abre todo com cadeado pelo endereço? Entre por um registro do índice daquele livro e ande pelas imagens a partir dele.
+
+**Exemplo inventado:** a lista de uma cidade mostra "Registros de óbito, out. 1936 - mar. 1938". O botão dessa linha abre "Registros de casamento, mar. 1938 - jan. 1940", o primeiro da lista. Pelo endereço com o número do grupo dos óbitos, abre o livro certo.
+
+**Quando engana:** não acontece sempre, e o mesmo botão pode funcionar numa outra hora. Testado em 31/12/2026, com conta grátis, em casa, em duas cidades diferentes: o erro apareceu três vezes, e nas três o endereço com o número abriu o livro certo.
+
 ### O catálogo dá zero até para cidade grande? Pergunte direto
 Às vezes a página do Catálogo mostra "Resultados da pesquisa (0)" para qualquer lugar, até para cidade que com certeza tem livro. É a página que falhou, e não o acervo. Dá para fazer a mesma pergunta pelo endereço que ela usa por trás.
 
