@@ -491,6 +491,24 @@ Antes de acreditar num zero, procure uma palavra que **tem** de existir ali. Em 
 
 **Quando engana:** ano com conta baixa pode ser livro pela metade, e não o fim do índice: teste mais dois ou três anos. E o índice e o texto completo são bases separadas. Num livro de óbitos, o texto deu zero para todos os sobrenomes de uma família, e o índice do mesmo livro tinha dez registros dela. Faça o teste nos dois. Dica de [viniciusdsandrade](https://github.com/viniciusdsandrade), no [PR 303](https://github.com/jotage0410/genealogia-brasil/pull/303).
 
+### Ler o índice inteiro de um livro, período por período
+O sobrenome pode ter saído errado no índice. Em vez de adivinhar a forma, leia todos os noivos, bebês ou mortos de um período do livro. A conta de cada período ainda mostra se aquele livro tem índice mesmo, ou se o zero dele não quer dizer nada.
+
+1. Entre na conta grátis e abra este endereço, trocando GRUPO pelo número do livro: `https://www.familysearch.org/pt/search/record/results?q.filmNumber=GRUPO&q.surname=*&q.marriageLikeDate.from=1916&q.marriageLikeDate.to=1917&q.marriageLikeDate.exact=on&count=100`. Para nascimento, troque `marriageLikeDate` por `birthLikeDate` nos três lugares. Para óbito, por `deathLikeDate`.
+2. Não tire o `.exact=on`: sem ele, o site mistura outros anos.
+3. Espere a lista aparecer, uns 15 segundos. Anote quantos vieram e leia todos os nomes. Para a página seguinte, junte `&offset=100` no fim.
+4. Faça o mesmo com os outros períodos, de dois em dois ou de cinco em cinco anos, e anote a conta de cada um.
+5. Compare. Um período com 200 registros ao lado de um com 6 quer dizer que o segundo quase não tem índice. O zero dali não vale.
+6. Procure o número do filme no catálogo e veja se existe livro daqueles anos. Existe, e o índice está vazio? É livro para folhear.
+
+Apareceu "Faça sua busca novamente"? É recusa, não é zero. Junte o lugar, com `q.marriageLikePlace=`, e refaça.
+
+**Exemplo inventado:** Bento Jatobá não aparece nos casamentos da vila. De 1870 a 1882 há 260 registros no índice; de 1884 a 1899, só 6. O catálogo mostra um livro de 1883 a 1918. Bento casou em 1891, e o livro dele nunca foi indexado.
+
+**O que voltou no teste, em 31/12/2026:** num cartório do litoral do Ceará, vieram 204 registros de casamento de 1910 a 1915 e 244 de 1918 a 1922, lidos quase todos. Na igreja da mesma vila, vieram 266 de 1870 a 1882 e 6 de 1884 a 1899. O catálogo tinha o livro desses anos.
+
+**Quando engana:** registro com a data errada no índice cai em outro ano, e o que está sem data não aparece. Por isso, faça também a busca pelo sobrenome [sem o ano](#deu-zero-ainda-não-acabou). A conta é de registros no índice, e não de páginas do livro.
+
 ### A imagem para num ano, o índice vai muito além
 Para uma cidade, "o que o FamilySearch tem" são **duas coisas**, e elas não cobrem os mesmos anos:
 
