@@ -70,8 +70,9 @@ Achou a folha? Ponha `?view=fullText` no fim do endereço da imagem: a transcri�
   1. Ache no livro uma página que você sabe que tem o sobrenome e abra a transcrição dela. Veja como a máquina escreveu.
   2. Busque a forma errada, junto de um nome comum e presa ao filme: `+Berra +Silva`, com o número do filme no campo de grupo de imagens. Bessa vira Berra, e Lessa vira Lerra.
   3. Para pegar outras leituras tortas de uma vez, troque as duas letras por curinga: `+Be??a +Silva`.
-  4. Já sabe quem é o casal? Busque os dois primeiros nomes no mesmo filme, sem o sobrenome: `+Rita +Bento`. Acha a folha em que o sobrenome virou outra coisa.
-  5. Abra a imagem de cada resultado e leia o nome nela.
+  4. Para outras letras que se parecem, `python3 ferramentas/grafias.py SOBRENOME --mal-lido` dá a lista pronta: em Curió, `ri` pode ter virado `n`, e sai "Cuno".
+  5. Já sabe quem é o casal? Busque os dois primeiros nomes no mesmo filme, sem o sobrenome: `+Rita +Bento`. Acha a folha em que o sobrenome virou outra coisa.
+  6. Abra a imagem de cada resultado e leia o nome nela.
 
   Exemplo inventado: `+Bessa +Silva` não mostra Bento Bessa. `+Berra +Silva` mostra uma folha em que ele é padrinho, em 1861. *Engana:* a forma com "rr" pode ser um sobrenome de verdade, e o curinga traz outros nomes e palavras. A troca muda com a letra de cada padre: num livro da mesma cidade, de outros padres, a forma com "rr" deu zero. Testado em 30/12/2026, num filme com batismos da Paraíba dos anos 1860. Pelo casal veio mais um filho, com o sobrenome lido como outro. A forma certa deu 7 páginas, a forma com "rr" deu 18, com quatro conferidas na imagem, e o curinga deu 55. Mais da metade das 55 era outra palavra, mas uma folha, conferida na imagem, não vinha nas outras duas buscas.
 - **Texto completo:** uma frase entre aspas e **uma** palavra, as duas com `+`: `+"Bento da Silva" +Rita`. Sem o `+` na frase, ela não é obrigatória e vem de tudo: numa busca de 27/12/2026, um `+` só trouxe 1,5 milhão de resultados, e os dois trouxeram um punhado. Com três obrigatórias quase sempre dá erro.

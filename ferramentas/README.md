@@ -4,7 +4,7 @@ Python 3.9 ou mais novo, sem instalar nada. No Windows, troque `python3` por `py
 
 | Script | Para quê |
 |---|---|
-| `grafias.py` | Lista as grafias antigas de um sobrenome, buscas com curinga e a expressão para achar todas |
+| `grafias.py` | Lista as grafias antigas de um sobrenome, buscas com curinga e a expressão para achar todas. Com `--mal-lido`, o que a **máquina pode ter lido errado**: Curió vira "Cuno", Sabiá vira "Labia" |
 | `caminhos.py` | Procura nos guias com as suas palavras: "morte sem data" acha o que está escrito como "óbito". Mostra o caminho, o arquivo e a linha. Serve também para ver se uma ideia nova já está aqui |
 | `pdf_texto.py` | Tira o texto de um PDF (todo ou com `--de`/`--ate`) ou de uma foto avulsa. Com `--ocr`, lê PDF que é foto (e `--sem-cortar` evita partir páginas largas ao meio) |
 | `abreviaturas.py` | Escreve por extenso as abreviaturas do escrivão: "M.el f.o leg.mo" vira "M[anu]el f[ilh]o leg[íti]mo", com o completado entre colchetes |
