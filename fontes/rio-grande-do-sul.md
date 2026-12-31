@@ -283,6 +283,28 @@ Livros do cartório que abriram com conta grátis, em **Imagens**, no FamilySear
 
 *Engana* porque, em 1994, as folhas não seguem o dia da morte: avance algumas semanas além da data. No item 6 desse grupo, uma das últimas imagens é restrita. Livro recente cita gente viva: esses dados não se usam. Testado em 28/12/2026: folheando o livro de 1913 a 1920 voltou um óbito esperado, que a busca por nome não tinha mostrado. No grupo de 1992 a 1995 só li o fim do item 6. Dica de [math251](https://github.com/math251), no [PR 113](https://github.com/jotage0410/genealogia-brasil/pull/113).
 
+### Santo Cristo: livros do cartório de 1924 a 2005, e o nascimento dos pais dos noivos
+Serve para família do Noroeste. Diz qual livro abrir. E, nos casamentos do começo dos anos 1940, o cartório costuma dizer o dia em que nasceram os pais dos noivos. Com o dia certo, fica mais fácil achar o batismo deles, que pode dizer os avós.
+
+Os livros estão no FamilySearch, com conta grátis. Abra o grupo em **Imagens** e vá ao item:
+
+| O que é | Grupo 004205376 | Grupo 004205503 | Grupo 004205377 |
+|---|---|---|---|
+| Nascimentos | itens 4 a 8: 1924 a 1931 | | |
+| Casamentos | itens 9 a 14: 1924 a 1946 | itens 1 a 4: 1945 a 1953 | |
+| Óbitos | | itens 5 a 12: 1924 a 1967 | itens 1 a 5: 1967 a 2005 |
+
+Os casamentos de 1945 e 1946 e os óbitos de 1967 podem estar em um grupo ou no outro: olhe os dois.
+
+1. Ache o casamento de quem você já conhece. A busca por nome mostra parte destes livros. Veio zero? Folheie: os registros estão em ordem de data.
+2. Leia o registro até o fim. Ele pode continuar na folha seguinte, e no fim às vezes vêm os filhos que o casal já tinha.
+3. Leia a anotação ao lado do registro. O cartório punha ali a morte dos noivos, com data, livro, folha e número (caminho 115 de [caminhos](../metodos/01-caminhos.md)).
+4. O papel é de antes de março de 1924? O lugar ainda não era distrito: procure em Santo Ângelo. Santa Rosa virou município em 1931 e, em 1933, Santo Cristo já era distrito dela: para 1931 e 1932, procure nas duas. Virou município em 1955.
+
+Exemplo inventado: o casamento de Bento Jatobá, de 1941, diz que o pai nasceu em Santa Cruz do Sul em 3 de maio de 1870. Você vai direto a esse mês nos [batismos de lá](#santa-cruz-do-sul-batismos-que-dizem-os-quatro-avós).
+
+*Engana* de quatro jeitos. O casamento no cartório pode vir vinte anos depois do primeiro filho (caminho 140): não achou perto do nascimento, siga em frente no livro. A nota de morte pode ser de outro cartório, sem dizer qual. O [catálogo](https://www.familysearch.org/pt/search/catalog/koha:1285878) não mostra livro de igreja: batismo e casamento religioso, peça à paróquia ou à diocese. E os livros recentes citam gente viva: esses dados não se usam. Lido na imagem em 30 e 31/12/2026: quatro casamentos, de 1940 e 1942, e quatro óbitos, de 1950 a 1999. Três casamentos dizem o nascimento de pais dos dois lados; no outro, os pais da noiva têm "datas ignoradas". De pai já morto, pode vir só o dia da morte, ou nem isso. Os anos de cada item vêm do catálogo; não folheei todos.
+
 ### Ivoti: óbitos de 1868 a 1942, pela lista de nomes de cada página
 Serve quando a busca por nome não acha uma morte na antiga Bom Jardim, hoje Ivoti, porque a máquina leu o sobrenome errado. É o livro católico de São Pedro Apóstolo, com 93 imagens. Grátis, com conta.
 
