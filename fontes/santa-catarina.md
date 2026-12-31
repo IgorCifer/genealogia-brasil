@@ -61,6 +61,36 @@ Exemplo inventado: o casamento de Rita Curió, de Antônio Carlos, está fechado
 
 Testado em 29/12/2026, com conta grátis, de casa: lida na imagem pelo menos uma página de cada livro. Dica de [patrickbatista42](https://github.com/patrickbatista42).
 
+### Desterro (Florianópolis) e vizinhas: livros de 1714 a 1781, para família açoriana
+Serve para quem tem casal das ilhas no Rio Grande do Sul e não acha de onde veio. Muitos pararam antes em Santa Catarina. O batismo de um filho ali diz a freguesia dos pais e, às vezes, os quatro avós. O número é o do grupo de imagens, e os anos são os do catálogo.
+
+| Lugar | Livro | Grupo e item |
+|---|---|---|
+| Desterro | Batismos de maio de 1751 a junho de 1753 | 004531052, item 1 |
+| Desterro | Batismos de junho de 1753 a 1759 | 004531052, item 2 |
+| Desterro | Batismos de 1759 a 1764, de 1764 a 1767 e de 1767 a 1781 | 004531052, itens 3, 4 e 5 |
+| Desterro | Casamentos de 1714 a 1775 | 004531065, item 2 |
+| Lagoa da Conceição | Batismos de 1751 a 1769. Os casamentos só começam em 1800 | 004531082, item 2 |
+| Enseada de Brito | Casamentos de 1751 a 1843. Os batismos só começam em 1778 | 004531131, item 2 |
+
+São José começa em 1784 e São Miguel, em 1794.
+
+1. Veja onde nasceu o filho mais velho do casal. Foi em Santa Catarina, ou ninguém sabe? Comece por aqui.
+2. Entre na conta, que é grátis, e procure no índice com o número do grupo e só o prenome, na grafia antiga: "Catharina", "Joze".
+3. Deu zero? Abra o livro pelo [catálogo](https://www.familysearch.org/pt/search/catalog/koha:201060). Os dois primeiros não tinham transcrição automática, mas o nome da criança costuma estar na margem: dá para correr a página só por ela.
+4. Leia também a Lagoa. O catálogo avisa que parte dos registros de Desterro está lá.
+
+Exemplo inventado: Bento Jatobá e Rita Curió viveram em Viamão, e ninguém sabe onde casaram. A filha mais velha nasceu em Desterro, em 1757. O batismo dela pode dar a freguesia dos pais, na ilha Terceira, e os avós.
+
+*Engana* porque não achar não prova que não está lá:
+- **Imagens fechadas:** no item 1, da 1 à 6, a 32, a 83 e a 84. No item 2, a 1, a 2, a 16, a 22 e a 24.
+- **Falha:** não vi batismos entre 11/07/1756 e 11/02/1757.
+- **Páginas estragadas:** há folhas apagadas, manchadas e com os cantos queimados. Na Enseada, alguns casamentos de 1755 a 1758 quase sumiram.
+- **Listas de crisma no meio dos batismos:** também trazem nome de criança e de pais, e não são batismo.
+- **Avós:** em 1751 e 1752, quase sempre só há os pais e a freguesia.
+
+Testado em 31/12/2026, com conta grátis: li pelo nome na margem os batismos de Desterro de maio de 1751 a outubro de 1758, e as páginas de 1753 a 1760 dos casamentos. Li também os batismos da Lagoa de janeiro de 1757 a junho de 1759 e os casamentos da Enseada de 1751 a 1759, que dão os pais dos noivos. Os itens 3, 4 e 5 não foram lidos. Dica de [bruschu](https://github.com/bruschu).
+
 ### Índice de imigrantes do Arquivo Público: duas leituras
 **O texto copiado troca as linhas.** Ache o sobrenome com Ctrl+F e leia a linha na própria página. Se usar programa, extraia em modo de tabela (`pdftotext -table`), e não com `-layout`, e confira duas linhas na página. Exemplo inventado: com `-layout`, Rita Curió saiu com destino Vila do Cedro, 1895; na página, ela foi para Jatobá, em 1891. Testado em 29/12/2026, em dois volumes: o `-layout` misturou destino, ano e idade de sete pessoas, e o modo de tabela bateu com a página. *Engana* porque o texto sai limpo e parece certo.
 
