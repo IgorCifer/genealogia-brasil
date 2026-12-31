@@ -389,6 +389,20 @@ Exemplo inventado: para Jacinto, filho de Bento Jatobá, batizado em 1885, leia 
 
 *Testado em 30/12/2026:* na letra J, um batismo já lido no livro apareceu com o pai e o ano certos. *Engana:* o índice tem falhas, e um batismo de 1884 que está na busca do FamilySearch não apareceu nele. O caderno do F começa em 1894. Muitas imagens têm cadeado. No catálogo, os casamentos de Luz vão só de 1902 a 1919.
 
+### Ouro Preto: a lista alfabética dos batizados, de 1851 a 1951
+Dois cadernos escritos à mão, com os batizados de Ouro Preto separados pela letra do primeiro nome. O catálogo diz 1851 a 1951. Cada linha traz a criança, os pais, o ano, o livro e a folha. Serve para achar o batismo e o nome dos pais sem folhear livro por livro, também no século 20.
+
+1. Com a conta grátis aberta, abra o [filme 004004970](https://www.familysearch.org/pt/records/images/search-results?page=1&imageGroupNumbers=004004970) em Imagens e escolha o item 5 ou o 6. Os dois se chamam "Lista alfabetica do batizados". O 5 começa no A. No 6, o L aparece na imagem 89 e o M na 110.
+2. Vá até a letra do primeiro nome. Dentro dela, as linhas seguem o ano do batismo.
+3. Procure pelo nome dos pais: a criança aparece só com o primeiro nome.
+4. Anote o livro e a folha, para abrir ou pedir o assento.
+
+**Exemplo inventado:** você procura um Bento que nasceu perto de 1912. Na letra B, nas linhas desse ano, está "Bento, filho de Gaspar Jatobá e Rita Curió, livro X, folha 12".
+
+**Quando engana:** Ouro Preto tem mais de uma matriz, e a lista não disse de qual é. Não achar ali não prova que a criança não foi batizada na cidade. Algumas imagens têm cadeado.
+
+Testado em 31/12/2026 por [gustoleao](https://github.com/gustoleao): abriu os dois itens em casa e leu na imagem uma letra, nos anos 1920 e 1930. Os batizados daqueles anos estavam lá, com os pais. A pessoa procurada não apareceu. Falta uma busca por alguém que se sabe que está no livro.
+
 ## Cuidados daqui
 
 - **Mudanças de nome de vilas e distritos:** muitas cidades mineiras tinham nomes coloniais diferentes (Vila Rica virou Ouro Preto; São José del-Rei virou Tiradentes; Vila do Príncipe virou Serro; Tamanduá virou Itapecerica; Santo Antônio do Monte, Curvelo, Baependi e Campanha originaram dezenas de municípios). Confira sempre a formação administrativa antes de aceitar zero ([toponímia e desmembramentos](../metodos/19-toponimia-e-desmembramentos.md)).
