@@ -87,7 +87,7 @@ Exemplo inventado: falta o batismo de Rita Curió. No resumo do inventário de S
 | Potengi | óbitos (1975 a 1996) |
 | Quixadá | inventários (índice, relação ou livro) (1877 a 1917), casamentos (1877 a 1917), livros e textos sobre o lugar |
 | Quixeramobim | inventários (índice, relação ou livro) (1722 a 1949), processos de inventário ou testamento (1844 a 1858), terras (1855 a 1857) |
-| Redenção | inventários (índice, relação ou livro), outros documentos |
+| Redenção | inventários (índice, relação ou livro), outros documentos (1863 a 1940), casamentos (1890 a 1939). [A lista de noivos fica escondida](#redenção-a-lista-de-noivos-escondida-nos-autos-do-cartório) |
 | Reriutaba | inventários (índice, relação ou livro) |
 | Russas | inventários (índice, relação ou livro) (1719 a 1970), terras (1855), batismos (1730 a 1951), casamentos (1742 a 1955), óbitos (1737 a 1973), Guarda Nacional (1851 a 1891), outros documentos (1761 a 1764), livros e textos sobre o lugar |
 | Saboeiro | inventários (índice, relação ou livro) (1772 a 1943), processos de inventário ou testamento (1912), nascimentos (1889 a 1937), eleitores e censo (1897), livros e textos sobre o lugar |
@@ -103,6 +103,20 @@ Exemplo inventado: falta o batismo de Rita Curió. No resumo do inventário de S
 | Uruburetama | terras (1855) |
 | Várzea Alegre | inventários (índice, relação ou livro), processos de inventário ou testamento (1881), nascimentos (1800 a 1939), casamentos (1918 a 1998) |
 | Viçosa do Ceará | casamentos (1918 a 1938) |
+
+### Redenção: a lista de noivos escondida nos autos do cartório
+
+Serve para saber se um casal casou no civil em Redenção, e em que ano, antes de pedir o processo no Arquivo Público do Ceará. A habilitação costuma dar os pais dos noivos.
+
+O arquivo se chama [APEC - Autos do cartório do registro civil de Redenção - Diversos](https://drive.google.com/file/d/1adPCGumvpq2oJkYNm41hcxBO1wW5OBof). O nome não avisa que há casamentos. São 49 páginas datilografadas: as primeiras listam processos de crime, inventários e petições de 1863 a 1940, e as últimas 20 são a relação das habilitações de casamento do Cartório Cassiano, de 1890 a 1939, com o nome dos dois noivos.
+
+1. Vá direto à página 30 do PDF.
+2. A lista segue o ano, não o nome. Leia os anos em volta do nascimento do primeiro filho.
+3. Anote o ano e o número. São eles que identificam o processo no pedido ao arquivo.
+
+Exemplo inventado: o primeiro filho de Bento Jatobá e Rita Curió nasceu em 1913. Na lista, os dois aparecem no ano de 1912, com o número 9.
+
+Testado em 31/12/2026: as 49 páginas lidas na imagem. Não pedimos nenhum processo. *Engana:* a busca por palavra falha, porque a letra está torta e apagada na margem. Faltam os anos de 1908, 1915, 1919, 1928 e 1930. Quem casou só na igreja não entra.
 
 ## Outros estados
 "Do estado" é a pasta de documentos gerais. Depois vêm as cidades.
