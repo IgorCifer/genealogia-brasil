@@ -173,6 +173,16 @@ button:active>.pap{transform:scale(.975);transition-duration:.1s}
 .tpR [aria-current] em{visibility:visible;color:var(--tinta);font-weight:600}
 .tpR output{position:absolute;right:calc(100% + 4px);transform:translateY(-50%);padding:7px 13px;border-radius:999px;background:var(--tinta);color:var(--fundo);font-size:15px;font-weight:600;line-height:1.2;font-variant-numeric:tabular-nums;pointer-events:none}
 @media (hover:hover) and (pointer:fine){.tpR button:hover:not(:disabled){background:var(--toque)}.tpR button:hover em{visibility:visible}}
+/* Ache a sua data: dia e mês numa linha, e a resposta embaixo */
+.sd{margin-bottom:34px;padding:22px 0;border-block:1px solid var(--fio)}
+.sdC{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 40px}.sdC>div:first-child{flex:1 1 300px;max-width:35em}
+.sd h3{font-size:25px}.sd .tpO{margin-top:5px;line-height:1.45;text-wrap:pretty}
+.sdE{display:flex;gap:10px}.sdE select{min-height:44px;font-size:16px;background-color:var(--folha2)}
+.sdR{max-width:660px}.sdR:not(:empty){margin-top:26px}.sdR h4{font-size:23px}.sdR h5{margin-top:22px;font:600 18px/1.3 var(--nome)}
+.sdR li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--fio)}
+.sdA{font:600 20px/1.3 var(--nome);font-variant-numeric:lining-nums tabular-nums}.sdQ{display:flex;flex-wrap:wrap;gap:2px 24px;margin:6px 0 4px}.sdR .bt{margin-top:18px}
+@media (max-width:759px){.sd{margin-bottom:24px}.sdE{flex:1 1 100%}.sdE label{flex:1}.sdE select{width:100%}.sdQ .pgP{min-height:44px;padding:8px 0 0}}
+@media print{.sd{display:none}}
 
 /* ==================== Dúvidas ==================== */
 .dvL>li{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:48px;padding:36px 0 34px;border-top:1px solid var(--fio);scroll-margin-top:8px}
