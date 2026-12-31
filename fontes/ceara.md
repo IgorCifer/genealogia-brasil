@@ -70,6 +70,19 @@ Exemplo inventado: procurando um tio-bisavô que morreu em 1901, o volume de 190
 
 *Engana* porque não há busca única dentro do site para todos os anos de uma vez (a busca por palavra depende de buscador externo ou de abrir os volumes do período), a camada de texto automático dos tomos mais antigos troca muitas letras, e resenhas ou memórias acadêmicas são fontes secundárias até conferir o documento original citado. Testado em 30/12/2026: abrimos e lemos na imagem fascículos de 1902 (11 páginas inteiras) e de 1961, localizando uma resenha contemporânea de biografia impressa no interior e um ofício camarário de 1837 transcrito da APEC.
 
+### Datas de Sesmarias do Ceará: os 14 volumes com texto
+Sesmaria era a terra que o governo da colônia dava a quem pedia. O estado publicou as cartas do Ceará em livro a partir dos anos 1920, e os volumes estão no Internet Archive. Cada carta costuma dizer onde a pessoa morava, por que queria a terra, os vizinhos e se tinha gado. Serve para pôr o antepassado num lugar e numa data, nos anos 1600 e 1700, quando faltam livros de igreja.
+
+1. Abra a coleção [Sesmarias do Ceará, com leitura melhorada](https://archive.org/details/sesmarias-do-ceara-vol-11-ocred). O endereço fala do volume 11, mas ela junta os outros.
+2. Em *Download Options*, clique em **SHOW ALL** e abra os arquivos que terminam em `_djvu.txt`.
+3. Procure com Ctrl+F um pedaço do sobrenome e as grafias da época: Mathias, Joseph, "pra." por Pereira, Acaracu, Curuayu.
+4. Achou? Leia a carta inteira e confira no PDF do mesmo volume, porque o texto troca letras.
+5. Compare lugar, ano e vizinhos com o que você já sabe, antes de dizer que é a mesma pessoa.
+
+Exemplo inventado: Simão Jatobá pede em 1730 duas léguas num riacho, "morador na ribeira do Acaracu", porque tem gado e não tem terra. O casamento da filha dele, em 1741, foi no mesmo sítio.
+
+*Engana* porque há muito nome igual, e pai e filho pediam terra com o mesmo nome. A carta quase nunca diz os pais. Quem comprou ou herdou a terra pode não ter carta nenhuma. O texto automático erra nomes, então busca vazia não prova nada. Testado em 31/12/2026: procuramos treze pessoas que constam em livros da região e achamos cartas de dois, de 1727 a 1743. Foram lidas no texto automático, sem abrir a imagem nem o manuscrito.
+
 ## Contatos dos cartórios do Ceará
 
 O [Tribunal de Justiça do Ceará (TJCE)](https://www.tjce.jus.br/corregedoria/extrajudicial/whatsapp-business-serventias-extrajudiciais/) publica uma planilha com o WhatsApp e o horário de atendimento dos cartórios do estado. A consulta é gratuita e abriu sem cadastro ou código. Ela ajuda a escolher o cartório certo quando há vários ofícios na mesma cidade.
