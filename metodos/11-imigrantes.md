@@ -1704,7 +1704,7 @@ A [página da WGfF Trier](https://www.wgff.de/trier/ABC-Liste.php) tem 179 índi
 
 **Exemplo inventado:** o óbito de Rita Jatobach, no Brasil, diz 73 anos, e a lista de emigrantes daria cinco a menos. O índice de Vogelheim traz `JATOBACH Rita *1812 Finkenbach 1840 CURIOMANN Peter`. Agora há o ano do casamento e uma segunda aldeia para procurar.
 
-*Engana* de quatro jeitos. É índice de um livro, não o registro: anote como provável e procure a imagem. Ele não diz quem são os pais, e a mesma aldeia tem várias pessoas com nome igual e idade próxima: compare o casal inteiro, e veja se não há outro casal parecido. Cada livro tem anos de começo e de fim, escritos no alto. E zero não prova nada: a maioria das aldeias não tem índice ali. Os PDFs têm dono: use para a sua pesquisa e dê o link, sem republicar a lista.
+*Engana* de quatro jeitos. É índice de um livro, não o registro: sozinho, é pista. Só sobe para provável quando outro papel bate, como o mesmo casal num documento do Brasil. Procure a imagem. Ele não diz quem são os pais, e a mesma aldeia tem várias pessoas com nome igual e idade próxima: compare o casal inteiro, e veja se não há outro casal parecido. Cada livro tem anos de começo e de fim, escritos no alto. E zero não prova nada: a maioria das aldeias não tem índice ali. Os PDFs têm dono: use para a sua pesquisa e dê o link, sem republicar a lista.
 
 Testado em 31/12/2026: abrimos 13 índices. Em dois, casais que já conhecíamos por registros do Brasil estavam lá, com o ano e a aldeia batendo. Em um deles, dois irmãos tinham o ano trocado em relação à lista de emigrantes, e um óbito no Brasil dava razão ao índice. Nos outros 11, os nossos casais não apareceram. Não vimos nenhum livro completo.
 
