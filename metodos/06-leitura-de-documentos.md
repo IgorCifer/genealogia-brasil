@@ -150,6 +150,45 @@ Exemplo inventado: o batismo de Bento Jatobá está numa imagem coberta de azul,
 
 *Engana* porque não abre imagem com cadeado, e não se deve tentar: imagem fechada é no [centro FamilySearch](03-familysearch-buscar.md#porta-fechada). O endereço é interno do site e pode mudar sem aviso; se parar de funcionar, volte ao visor e tente ler aproximando a imagem. Testado em 30/12/2026, numa imagem aberta de um livro de batismos de 1925 da Diocese de Registro (SP): no visor o realce cobria os três assentos da página, e pela foto sozinha os três ficaram legíveis.
 
+## Tinta apagada: divida a foto pelo fundo dela
+Serve para página amarelada ou de tinta fraca, quando aumentar o contraste deixa tudo cinza. A conta compara cada ponto com o papel em volta dele: o papel fica branco, com mancha ou sem, e o traço escurece.
+
+1. Abra a foto no navegador, no maior tamanho que o site der.
+2. Peça ao Claude para rodar a conta abaixo na foto aberta. Ela trabalha em uma cópia, só na tela: o original não muda e nada é baixado.
+3. Comece com força 3. Tinta muito fraca: 4.
+4. Achou um nome? Volte à foto original e confira a letra antes de anotar.
+
+```js
+function clarear(foto, forca = 3) {
+  const novo = () => Object.assign(document.createElement('canvas'),
+    { width: foto.naturalWidth, height: foto.naturalHeight });
+  const quadro = novo(), fundo = novo();
+  const q = quadro.getContext('2d'), f = fundo.getContext('2d');
+  q.drawImage(foto, 0, 0);
+  f.filter = `blur(${Math.round(quadro.width / 60)}px)`; // borrada, a foto vira só papel
+  f.drawImage(foto, 0, 0);
+  const letra = q.getImageData(0, 0, quadro.width, quadro.height);
+  const papel = f.getImageData(0, 0, quadro.width, quadro.height).data;
+  const d = letra.data;
+  for (let i = 0; i < d.length; i += 4) {
+    const parte = Math.min(1, d[i] / Math.max(60, papel[i]));
+    d[i] = d[i + 1] = d[i + 2] = 255 * parte ** forca;
+  }
+  q.putImageData(letra, 0, 0);
+  return quadro; // ponha na página com document.body.append(...)
+}
+```
+
+Exemplo inventado: numa página de 1888 só se vê uma mancha clara. Depois da conta, lê-se "Bento Jatobá, casado com Rita Curió".
+
+*Engana* de quatro jeitos:
+- Não traz de volta a tinta que sumiu.
+- Mancha pequena e letra do verso também escurecem e parecem traço.
+- Junto da borda escura do livro, a letra some. Leia esse pedaço na foto original.
+- Só funciona se o site deixar o programa ler a foto. Não deixou? Não force.
+
+Testado em 31/12/2026, no navegador do aplicativo do Claude, em fotos do [BrasilisGen](../fontes/brasilisgen.md): num livro de óbitos de 204 fotos, as páginas fracas ficaram cinza com o contraste comum, e a maior parte voltou a dar leitura com a conta. Não testado no FamilySearch.
+
 ## Varrer um livro inteiro pela coluna da margem
 
 Serve quando você precisa achar um sobrenome num livro de dezenas ou centenas de imagens, e esse livro não tem índice, não tem transcrição e não entra na busca por texto.
