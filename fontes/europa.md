@@ -36,7 +36,7 @@ Testou um deles com um nome? Conte em uma issue o que voltou. É o que mais falt
 | [Censo de 1918, Universidade de Graz](https://albanischevolkszaehlung.uni-graz.at/de/quellen-und-daten/) | Explicação e dados do mesmo censo | abriu |
 
 ## Alemanha
-Passo a passo: [Renânia do Norte-Vestfália](../metodos/11-imigrantes.md#alemanha-renânia-do-norte-vestfália), [Hesse Renano](../metodos/11-imigrantes.md#alemanha-hesse-renano-da-aldeia-ao-livro-da-igreja), [Mosela e Sarre](../metodos/11-imigrantes.md#alemanha-mosela-e-sarre-listas-de-quem-emigrou) e [o resto do país](../metodos/11-imigrantes.md#alemanha-o-resto-do-país).
+Passo a passo: [Renânia do Norte-Vestfália](../metodos/11-imigrantes.md#alemanha-renânia-do-norte-vestfália), [Hesse Renano](../metodos/11-imigrantes.md#alemanha-hesse-renano-da-aldeia-ao-livro-da-igreja), [Mosela e Sarre](../metodos/11-imigrantes.md#alemanha-mosela-e-sarre-listas-de-quem-emigrou), [livros de famílias da região de Trier](../metodos/11-imigrantes.md#alemanha-região-de-trier-os-índices-dos-livros-de-famílias-das-aldeias) e [o resto do país](../metodos/11-imigrantes.md#alemanha-o-resto-do-país).
 
 | Fonte | O que tem | 30/12/2026 |
 |---|---|---|

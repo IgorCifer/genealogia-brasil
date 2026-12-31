@@ -231,7 +231,7 @@ O seu país não está na tabela, ou você quer mais sites? Veja [Europa: onde p
 | Espanha | Registro civil da vila, de 1871 em diante, e o arquivo da diocese. [Passo a passo](#espanha-por-onde-começar). [E se a diocese não está no FamilySearch?](#espanha-a-diocese-não-está-no-familysearch) |
 | Argentina | [Buenos Aires](#argentina-italianos-que-passaram-por-buenos-aires-antes-de-são-paulo): italianos que passaram por lá antes de São Paulo. Chegou entre 1882 e 1960? [Buscador do CEMLA](#argentina-o-buscador-do-cemla-de-1882-a-1960) |
 | Uruguai | [Fronteira com o Rio Grande do Sul](../fontes/rio-grande-do-sul.md#fronteira-com-o-uruguai-o-que-o-índice-não-cobre): o que o índice cobre e o que não cobre. Século 20: [certidão, edital e aviso fúnebre](#uruguai-parente-do-século-20-que-o-índice-não-tem) |
-| Alemanha | [Renânia do Norte-Vestfália](#alemanha-renânia-do-norte-vestfália), registro civil com foto. [Hesse Renano](#alemanha-hesse-renano-da-aldeia-ao-livro-da-igreja), lista de imigrantes e livros de igreja. Mosela e Sarre: [listas de quem emigrou](#alemanha-mosela-e-sarre-listas-de-quem-emigrou). Para o resto, [comece pela religião da família](#alemanha-o-resto-do-país). Já estava no Brasil? [Matrícula no consulado](#alemanha-ele-se-inscreveu-no-consulado) |
+| Alemanha | [Renânia do Norte-Vestfália](#alemanha-renânia-do-norte-vestfália), registro civil com foto. [Hesse Renano](#alemanha-hesse-renano-da-aldeia-ao-livro-da-igreja), lista de imigrantes e livros de igreja. Mosela e Sarre: [listas de quem emigrou](#alemanha-mosela-e-sarre-listas-de-quem-emigrou). Região de Trier: [índices dos livros de famílias](#alemanha-região-de-trier-os-índices-dos-livros-de-famílias-das-aldeias). Para o resto, [comece pela religião da família](#alemanha-o-resto-do-país). Já estava no Brasil? [Matrícula no consulado](#alemanha-ele-se-inscreveu-no-consulado) |
 | Holanda | [Open Archives](#holanda-quem-morreu-no-porto-antes-de-embarcar): óbito de emigrante que morreu no porto. [Alemães anotados na fronteira](#holanda-alemães-anotados-na-fronteira-de-1823-a-1828), de 1823 a 1828 |
 | França | [FranceArchives](#frança-uma-busca-só-em-muitos-arquivos), uma busca por nome em muitos arquivos |
 | Polônia | [Geneteka e GenBaza](#polônia-do-índice-ao-livro), índices e livros da Mazóvia. Outras regiões: [três impérios, três arquivos](#polônia-e-ucrânia-que-império-era) |
@@ -1689,6 +1689,24 @@ Exemplo inventado: um pedido de 1860 diz "Bento Jatobá, 41 anos, e a esposa Rit
 *Engana:* são resumos feitos por outra pessoa, não o papel. Pedir licença não prova que embarcou. Nos pedidos que lemos a mulher vinha com o nome de solteira, mas um casal aparece com o mesmo sobrenome e ficou a dúvida.
 
 Testado em 28/12/2026: famílias que já conhecíamos por registros do Brasil apareceram nas duas listas, com nomes e datas que batiam. Não vimos os papéis em Koblenz. Dica de [math251](https://github.com/math251), no [PR 217](https://github.com/jotage0410/genealogia-brasil/pull/217).
+
+### Alemanha: região de Trier, os índices dos livros de famílias das aldeias
+Serve quando você já sabe a aldeia, ou a região, e quer o ano do casamento na Alemanha, a aldeia da mulher ou a idade certa. Voluntários leram os livros de igreja e de cartório de cada aldeia e montaram as famílias, uma a uma, num livro (*Familienbuch*). O livro inteiro raramente está na internet. O índice de nomes, sim.
+
+A [página da WGfF Trier](https://www.wgff.de/trier/ABC-Liste.php) tem 179 índices em PDF, grátis e sem conta. A maioria é de livros de famílias; alguns são de listas de impostos, crônicas e moradores da cidade de Trier. São lugares da região de Trier, da Eifel e do Mosela, alguns do Hunsrück e do Sarre, e poucos mais longe, no Reno e em Luxemburgo. A associação falava em cerca de 1,4 milhão de pessoas em 2019.
+
+1. Abra a página e desça até *Einzelne Ortschaften*, a lista de lugares. Clique na aldeia. Não está? Tente a aldeia vizinha: um livro cobre várias, e o fim do PDF costuma trazer os lugares citados (*Ortschaften*).
+2. No PDF, use Ctrl+F com o sobrenome em maiúsculas. Tente outras grafias: `ß`, `ä` e `ae` mudam o resultado.
+3. Leia a linha: `CURIOMANN Peter *1809 Vogelheim 1840 JATOBACH Rita` quer dizer nascido em 1809, em Vogelheim, casado em 1840 com Rita. `I.` e `II.` são o primeiro e o segundo casamento.
+4. Os sinais, pela página: `e` é data calculada, `v` é suposição (*vermutlich*), `+` é morte e `NN` é nome desconhecido. Colados no ano há mais dois, que ela não explica: pelo uso, `u1809` parece ser "por volta de 1809" e `<1809`, "antes de 1809".
+5. Procure também o cônjuge. A linha dele diz onde nasceu, e pode ser outra aldeia: é lá que deve estar o batismo dele, e às vezes o dos filhos.
+6. Anote o nome do livro e do autor, no alto da primeira página. O livro completo deve trazer pais, filhos e datas. A lista de [livros de famílias](https://www.wgff.de/trier/pub-Familienbuecher.php) marca os que estão na loja da associação e os que se leem na biblioteca digital dela. *Selbstverlag* se pede ao próprio autor, e outros só existem em biblioteca.
+
+**Exemplo inventado:** o óbito de Rita Jatobach, no Brasil, diz 73 anos, e a lista de emigrantes daria cinco a menos. O índice de Vogelheim traz `JATOBACH Rita *1812 Finkenbach 1840 CURIOMANN Peter`. Agora há o ano do casamento e uma segunda aldeia para procurar.
+
+*Engana* de quatro jeitos. É índice de um livro, não o registro: anote como provável e procure a imagem. Ele não diz quem são os pais, e a mesma aldeia tem várias pessoas com nome igual e idade próxima: compare o casal inteiro, e veja se não há outro casal parecido. Cada livro tem anos de começo e de fim, escritos no alto. E zero não prova nada: a maioria das aldeias não tem índice ali. Os PDFs têm dono: use para a sua pesquisa e dê o link, sem republicar a lista.
+
+Testado em 31/12/2026: abrimos 13 índices. Em dois, casais que já conhecíamos por registros do Brasil estavam lá, com o ano e a aldeia batendo. Em um deles, dois irmãos tinham o ano trocado em relação à lista de emigrantes, e um óbito no Brasil dava razão ao índice. Nos outros 11, os nossos casais não apareceram. Não vimos nenhum livro completo.
 
 ### Alemanha: Reno, Mosela e Sarre, cinco listas só de quem foi para o Brasil
 Serve quando a família veio do Hunsrück, do Mosela, da região de Trier ou do Sarre, e falta a aldeia. São duas fontes em alemão, grátis e sem conta, da associação de genealogia WGfF.
