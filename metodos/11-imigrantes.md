@@ -1139,6 +1139,18 @@ Exemplo inventado: o papel de São Paulo diz "filho de Bento Jatobá e Rita Curi
 
 Testado em 29/12/2026, nas coleções "Tribunale" da província de Agrigento, de 1866 a 1910: um casal foi achado assim, com dois papéis lidos na imagem, e um ano estava cerca de 160 imagens antes do lugar dele. Dica de [anagrecco](https://github.com/anagrecco), na issue [706](https://github.com/jotage0410/genealogia-brasil/issues/706).
 
+**Também dá pela busca de registros, só com os pais.** Em Pesquisar > Registros, ponha o sobrenome, o primeiro nome do pai e o primeiro nome da mãe, e no lugar a região ("Calabria, Italia"). Não ponha o nome do imigrante. Vêm os casamentos e os óbitos dos irmãos que ficaram e, às vezes, um primeiro casamento do próprio imigrante, antes da viagem.
+
+1. Leia o *nato in* do ato. A vila de nascimento pode não ser a do casamento, nem ficar na mesma província: a família pode ter mudado.
+2. A vila pode ser uma aldeia de outro comune. No Antenati, procure o livro pelo nome da aldeia como está no ato, sem escolher o tipo: `search-registry/?localita=ALDEIA&anno=ANO`.
+3. O índice do casamento dos pais, nas coleções "Archivio di Stato" de 1809 a 1865, diz os avós mesmo com a imagem fechada. A imagem costuma estar aberta no Antenati.
+
+Exemplo inventado: o papel de Ribeirão Preto diz "filho de Bento Jatobá e Rita Curió", sem lugar. A busca por Jatobá, pai Bento, mãe Rita, traz o casamento de um irmão em 1875, numa vila do litoral: *nato in* uma aldeia da serra, em outra província. Traz também o próprio imigrante casando na mesma vila em 1889, cinco anos antes do casamento no Brasil.
+
+*Engana* o homônimo: na mesma vila pode haver dois homens com o nome do pai procurado, então confira a mãe. O índice troca sobrenome de mãe; vale a imagem. E um primeiro casamento na Itália só é do imigrante se baterem os pais, a idade e o ofício.
+
+Testado em 31/12/2026, na Calábria: dois casamentos de irmãos lidos na imagem numa coleção "Tribunale" da província de Cosenza deram a aldeia de nascimento, na província de Catanzaro; a busca pelo nome da aldeia no Antenati listou 60 livros. Não testei outras regiões. Dica de [Medawarjv](https://github.com/Medawarjv).
+
 ### Itália: achar a vila pelos sobrenomes dos compadres
 Serve quando nenhum papel diz de onde a família veio. Muita gente da mesma vila vinha para o mesmo lugar e se chamava para padrinho. O [Italy Heritage](https://www.italyheritage.com/genealogy/surnames/regions/) lista os sobrenomes de cada município, com o número de assinantes da lista telefônica de meados dos anos 1990.
 
