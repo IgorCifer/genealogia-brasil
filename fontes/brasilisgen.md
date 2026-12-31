@@ -37,14 +37,14 @@ Exemplo inventado: falta o batismo de Rita Curió. No resumo do inventário de S
 | Aurora | nascimentos (1910 a 1925), casamentos (1905 a 1911) |
 | Barbalha | inventários (índice, relação ou livro) (1828 a 1960), terras (1856 a 1857), nascimentos (1889 a 1933), casamentos (1889 a 1908) |
 | Barreira | óbitos (1945 a 1997) |
-| Baturité | inventários (índice, relação ou livro) (1771 a 1940), terras (1856), nascimentos (1933 a 1937), casamentos (1902 a 1914), óbitos (1907), eleitores e censo (1902), outros documentos (1897), livros e textos sobre o lugar |
+| Baturité | inventários (índice, relação ou livro) (1771 a 1940), terras (1856 e 1857), nascimentos (1888 a 1939, muitos registrados já adultos), casamentos (1902 a 1914), óbitos (1907), eleitores e censo (1902), outros documentos (1897), livros e textos sobre o lugar. [O que há dentro](#dentro-dos-índices-de-baturité-e-capistrano) |
 | Boa Viagem | inventários (índice, relação ou livro) (1833 a 1921), notas e escrituras (1859 a 1904) |
 | Brejo Santo | livros e textos sobre o lugar |
 | Camocim | inventários (índice, relação ou livro) (1834 a 1922), livros e textos sobre o lugar |
 | Campo Grande | inventários (índice, relação ou livro), casamentos (1925 a 1927) |
 | Campos Sales | nascimentos (1876 a 1934), casamentos (1889 a 1939), óbitos (1876 a 1940) |
 | Canindé | terras (1855) |
-| Capistrano | casamentos (1907 a 1941), outros documentos (1926 a 1940) |
+| Capistrano | casamentos (1907 a 1941), outros documentos (1926 a 1940). [O que há dentro](#dentro-dos-índices-de-baturité-e-capistrano) |
 | Caririaçu | inventários (índice, relação ou livro) (1904 a 1939), outros documentos (1904 a 1941), livros e textos sobre o lugar |
 | Cascavel | livros e textos sobre o lugar |
 | Cedro | processos de inventário ou testamento (1939) |
@@ -103,6 +103,25 @@ Exemplo inventado: falta o batismo de Rita Curió. No resumo do inventário de S
 | Uruburetama | terras (1855) |
 | Várzea Alegre | inventários (índice, relação ou livro), processos de inventário ou testamento (1881), nascimentos (1800 a 1939), casamentos (1918 a 1998) |
 | Viçosa do Ceará | casamentos (1918 a 1938) |
+
+### Dentro dos índices de Baturité e Capistrano
+
+Serve para achar o pai de um adulto e o número do papel antes de pedir ao cartório ou ao Arquivo Público do Ceará. O nome do arquivo diz menos do que há nele.
+
+- **Nascimentos de Baturité:** são dois PDFs, "Liv. 10 (1933)" e "Liv. 14 e 15 (1937)", com 131 páginas. O primeiro junta vários livros, do 3 ao 17, e um de Nova Floresta. Traz ano e mês do nascimento, nome, pai, mãe, registro e folha. Os registros são de 1932 a 1939, mas há adultos nascidos desde 1888.
+- **Eleitores de Baturité, 1902:** 729 nomes, com idade, pai, estado civil, profissão e lugar.
+- **Inventários de Baturité, 1771 a 1940:** ano, pacote e processo. Há um índice suplementar nas últimas páginas.
+- **Terras de Baturité, 1856 e 1857:** índice e transcrição do volume 2.
+- **Casamentos de Capistrano, 1907 a 1941:** duas listas dos mesmos processos.
+
+1. Nos nascimentos e nos eleitores, leia todas as páginas: a ordem é a do livro, não a do alfabeto.
+2. Procure também pelo nome do pai e da mãe. Irmãos costumam estar em registros seguidos.
+3. Achou? Anote livro, registro e folha, e peça a certidão em inteiro teor ao cartório. O índice não diz os avós.
+4. Nas terras, ache o nome no índice e procure o número do registro na transcrição.
+
+Exemplo inventado: Rita Curió nasceu em 1909 e não tem batismo na internet. O índice de 1933 a mostra registrada aos 24 anos, com o pai, Simão Curió, a mãe, o registro e a folha.
+
+Testado em 31/12/2026: nascimentos e eleitores lidos inteiros na imagem; os outros procurados por palavra, no texto lido por máquina, com três páginas conferidas na imagem. *Engana:* no livro 3 de nascimentos, quase tudo do registro 118 ao 157 está como "ilegível". Os eleitores não trazem Aracoiaba, que já era município, nem quem não sabia ler. A transcrição das terras pula os registros 1092 a 1146. Numa habilitação de Capistrano, as duas listas dão noivas diferentes. E há registros de crianças dos anos 1930, que podem estar vivas: não copie.
 
 ## Outros estados
 "Do estado" é a pasta de documentos gerais. Depois vêm as cidades.
