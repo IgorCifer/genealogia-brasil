@@ -480,6 +480,7 @@ Antes de acreditar num zero, procure uma palavra que **tem** de existir ali. Em 
 
 **No texto completo, para um livro só.** Busque `Maria` dentro do filme, com `q.text=Maria&q.groupName=000000000`.
 
+- **Espere uns 6 segundos antes de ler o número.** A página mostra "Results (0)" e só depois troca pelo certo. Em 31/12/2026, o mesmo livro mostrou 0 em 1 segundo e 400 em 3 segundos. Dica de [armand1m](https://github.com/armand1m).
 - Vieram dezenas? A máquina leu o livro, e o zero do seu sobrenome passa a dizer alguma coisa.
 - Veio zero, mesmo depois de recarregar? A máquina não leu. Nenhum zero dali vale: só folheando.
 
@@ -847,6 +848,15 @@ Exemplo inventado: o livro de enterros de 1912 a 1923 dá "Imagem com restriçã
 
 Imagem realmente fechada ou com aviso de acesso limitado se vê num [centro FamilySearch](https://www.familysearch.org/pt/centers/locator), de graça. Anote filme, item e número da imagem, junte várias e ligue antes de ir. Não tente adivinhar o texto testando palavras na busca.
 
+**Veja de casa se a imagem fechada deve abrir no centro.** Evita viagem perdida.
+1. Ache a pessoa, ou um vizinho de página, na busca por nome, e abra a ficha do índice (o endereço tem `1:1:`).
+2. No lugar da imagem aparece "Check Image Availability"? Clique. Se a janela disser "Access the site at a FamilySearch center", o caminho é o centro.
+3. Aparece "Image Unavailable", sem botão? O site não promete que abre lá. Pergunte ao centro antes de ir.
+
+Exemplo inventado: a ficha de Bento Jatobá traz o botão, e a de Rita Curió, de outro livro, diz "Image Unavailable". A visita vale para o Bento; para a Rita, peça a certidão.
+
+Testado em 31/12/2026, com o site em inglês, em fichas de três cidades da Bahia (com botão) e duas do Espírito Santo (sem botão). *Engana:* a tela do livro mostra o mesmo cadeado nos dois casos. Não conferimos dentro de um centro. Dica de [armand1m](https://github.com/armand1m).
+
 **Achar o centro mais perto.** A [lista de centros do Brasil](https://locations.familysearch.org/en/br) está em inglês. Abra o estado e depois a cidade: vem o endereço e, às vezes, o telefone. Use a lista, e não a busca por texto: em 28/12/2026 a busca deu zero numa cidade que tem cinco centros na lista. Antes de ir, ligue e pergunte o horário e se aquele filme abre ali, porque nem todo centro abre todo filme. Testamos a lista, não a visita. Dica de [rckmath](https://github.com/rckmath). O endereço veio deste [apanhado de Dan Munz](https://gist.github.com/danmunz/85b7725536aed8730d5b7f25018d78c2), que cita anihakutin/genealogy-research-skill.
 
 O índice aberto da mesma página pode ser usado, marcado como "só índice".
@@ -887,5 +897,14 @@ Um livro pode abrir só em parte, e a busca não avisa. O zero dele vale só par
 Exemplo: a lista oferece 90 imagens e o visor diz 360. A parte livre acaba em 1950. O casamento de Rita Curió, de 1955, pode estar no resto.
 
 Engana porque um filme pode juntar vários livros: a diferença nem sempre é cadeado. Abra uma imagem de fora da lista para ver o aviso.
+
+**Nascimentos dos anos 1940 e 1950: o cadeado pode ser página por página.** Serve para achar os avós de quem nasceu antes de 1926 e só foi registrado adulto.
+1. Abra o livro pelo Catálogo e escolha a visão em grade.
+2. Role até o fim. Quase todas as miniaturas ficam fechadas. Abra as poucas que aparecem.
+3. Nos dois lugares testados, eram adultos registrados tarde, com pais, avós dos dois lados e lugar de nascimento.
+
+Exemplo inventado: Serafina Imbuia, nascida em 1919, aparece registrada em janeiro de 1950, com os quatro avós.
+
+Testado em 31/12/2026, em Poções e Boa Nova, na Bahia: num livro de 1949 e 1950, abriram 18 de 193 páginas, todas de nascidos até 1925. Que a regra seja "mais de 100 anos" é dedução nossa, não aviso do site. *Engana:* o zero ali não diz nada de quem nasceu depois. Dica de [armand1m](https://github.com/armand1m).
 
 **A lista diz que o livro tem uma imagem só?** Não descarte. Abra e veja o total ao lado de "Imagem", no visor. Confira se o número do grupo e as datas são os mesmos e guarde a referência: mesmo com cadeado, o livro pode abrir num [centro FamilySearch](#porta-fechada). Exemplo inventado: a lista mostra uma imagem no livro do casamento de Bento Jatobá e Rita Curió, e o visor mostra 400. Visto em 29/12/2026, num grupo de casamentos de Pernambuco: uma imagem na lista, "Imagem 1 de 602" no visor e cadeados na grade. O total não diz quantas estão liberadas. Dica de [mellki1](https://github.com/mellki1), na issue [222](https://github.com/jotage0410/genealogia-brasil/issues/222).

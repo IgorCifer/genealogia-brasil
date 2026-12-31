@@ -33,6 +33,17 @@ Testado em 30/12/2026: uma busca montada sobre 2.738 jornais de um estado respon
 
 **Meça a cobertura antes de acreditar num zero.** No mesmo acervo, procure o nome do **município** onde a pessoa viveu, na mesma época, e confira se as ocorrências falam daquele lugar. Muitas ocorrências dizem que o acervo cobre a região, e aí o zero do nome pesa mais. Mesmo assim ele pode esconder uma edição que falta ou um nome mal lido pela máquina. Pouco ou nada quer dizer que o zero do nome pesa bem pouco.
 
+**Espere o "carregando" sumir antes de anotar um zero.** Na busca por local, a lista de jornais aparece na tela com 0 em todos enquanto o site ainda procura. O número certo entra depois. Serve para não registrar zero falso, principalmente quando quem lê a tela é um programa.
+1. Fez a busca? Espere o aviso de carregando desaparecer. No código da página, é o elemento `div.updateprogressdiv`. Num teste levou de 3 a 80 segundos.
+2. Só então olhe o total, no alto. Há ocorrências? Aparece o número ("Matchs", com o site em inglês). Não há? Esse campo nem aparece.
+3. Repita uma palavra que você sabe que existe ali, como o nome de uma cidade. Ela tem de voltar com o mesmo número de antes.
+4. Dentro de um jornal, o zero de verdade abre uma janela: "Sem ocorrências", ou "No match" se o site estiver em inglês.
+5. Faça uma busca por vez. Com várias ao mesmo tempo, o site ficou lento e deu erro 500.
+
+**Exemplo inventado:** "Bento Jatobá" mostra 0 em todos os jornais do estado logo que a lista abre. Dez segundos depois o aviso some, e o jornal *Gazeta de Curió* passa a marcar 2.
+
+**O que foi testado** (31/12/2026, 367 jornais da Bahia e 99 do Espírito Santo): três nomes anotados como zero viraram 1 ou 2 depois de esperar, e o nome de uma cidade foi de 0 para 1.478. Nos mesmos testes, a busca entre aspas ignorou "de" e "do" e deu o mesmo resultado para "Sant'Ana" e "Santana", mas "Sant'Anna" deu outro. **Quando engana:** as palavras podem estar em colunas vizinhas, e não no mesmo nome: abra a página antes de anotar um achado. E a lista montada expira: a mensagem "This temporary list is no longer on the server" pede para refazer a busca no formulário, e não é zero. Dica de [armand1m](https://github.com/armand1m).
+
 **Teste a grafia de época do nome da pessoa, não só a do lugar.** Jornal do século XIX e começo do XX escrevia Ignacio, Jeronymo, Anna, Luiz, Thereza. A troca muda o resultado de verdade: numa varredura de 29/12/2026, um nome de batismo com *I* voltou 2 ocorrências, e o mesmo nome com *Ig*, no mesmo acervo e na mesma hora, voltou 7.
 
 **Cortar o sobrenome alarga, e às vezes é a diferença entre zero e achado.** Na mesma varredura, um nome completo de quatro palavras deu zero, e as duas primeiras palavras dele deram cinco ocorrências em cinco jornais. Vale sempre que o primeiro nome for raro. Em compensação traz homônimo: confira a cidade do jornal antes de comemorar, porque uma folha do outro lado do estado quase sempre é outra pessoa.
