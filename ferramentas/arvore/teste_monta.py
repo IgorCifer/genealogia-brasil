@@ -72,6 +72,16 @@ class OutraArvore(Base):
         self.assertEqual(self.link(None), (None, []))
 
 
+class ParenteSemNivel(Base):
+    def test_longe_nao_vira_certeza_da_familia(self):
+        self.grava(pessoas=[{'pos': 1, 'nome': 'Rita Curió'}] + [
+            {'pos': pos, 'nome': nome, 'morte': {'ano': ano}, 'irmaos': [{'nome': irmao, 'morte': {'ano': ano}}]}
+            for pos, nome, ano, irmao in ((4, 'Bento Curió', 1990, 'Simão Curió'), (32, 'Tomé Curió', 1890, 'Anselmo Curió'))])
+        _, d, _, _ = self.monta()
+        niveis = {p['pos']: p['irmaos'][0]['nivel'] for p in d['pessoas'] if p.get('irmaos')}
+        self.assertEqual(niveis, {4: 'certo', 32: 'familia'})
+
+
 class MeioIrmao(Base):
     """O outro lado de um meio-irmão vai na ficha dele, em `outro_lado`. A página usa isso para mostrar a família dele."""
     def setUp(self):

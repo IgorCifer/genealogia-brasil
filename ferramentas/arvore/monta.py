@@ -885,7 +885,7 @@ class Gente:
             for j, n in enumerate(nomes):
                 self.conta['nomes'] += 1
                 y = {'nome': n, 'sexo': x.get('sexo') or (None if varios else 'F' if re.match(r'filha|irma(?!o)|meia', rel) else 'M'), 'nota': nota or None, 'relacao': x.get('relacao'), 'vivo': x.get('vivo'),
-                     'nivel': x['nivel'] if x.get('nivel') in NIVEIS else 'familia' if 'segundo a familia' in rel else 'provavel' if DUVIDA.search(rel) or re.match('(?:muito )?provavel', dobra(nota).lower()) else 'certo'}
+                     'nivel': x['nivel'] if x.get('nivel') in NIVEIS else 'familia' if 'segundo a familia' in rel else 'provavel' if DUVIDA.search(rel) or re.match('(?:muito )?provavel', dobra(nota).lower()) else nivel_sem_dizer(pos)}
                 y['anos'] = x.get('anos') or (None if varios else anos_da_nota(nota))
                 if 'sem nome' in rel or SEM_NOME.match(dobra(n)):
                     self.fora(pos, x, y, 'não diz o nome de ninguém')
@@ -1270,6 +1270,12 @@ def outras_pessoas(nomes, vivos, avisos):
     return r
 
 
+def nivel_sem_dizer(pos):
+    """O nível de um parente que não diz o dele. "certo" é quem a família conhece: até os irmãos dos avós.
+    Mais para trás, ninguém o conheceu, e sem nível escrito ele fica como memória da família."""
+    return 'certo' if ger(pos) <= 3 else 'familia'
+
+
 # ---------- a montagem ----------
 
 def quem_vive(dados, hoje=None):
@@ -1434,7 +1440,7 @@ def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=Fa
             p[k] = [parente(x, ger(pos) - (k in ('filhos', 'irmaos_e_filhos')), hoje, tratados, nomes_vivos, com_vivos) for x in ok]
             for x in p[k]:
                 if k != 'irmaos_e_filhos':
-                    nivel_certo(x, f'{pos}: nível desconhecido em "{k}"', 'familia' if k == 'pares' else 'certo')
+                    nivel_certo(x, f'{pos}: nível desconhecido em "{k}"', 'familia' if k == 'pares' else nivel_sem_dizer(pos))
                 if k == 'pares' and p['vivo'] and not com_vivos:
                     x.pop('casamento', None)
                 anota(x)

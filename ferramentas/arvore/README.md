@@ -160,6 +160,8 @@ Cada pessoa tem uma posição. A pessoa de onde a árvore parte é a 1. O pai de
 | `familia` | a família conta, e ainda falta registro |
 | `pista` | é só uma possibilidade, e não conta como antepassado |
 
+Parente de lado sem `nivel` entra como `certo` até a altura dos avós. Mais para trás, entra como `familia`.
+
 ## Os arquivos
 
 ### pessoas.json
