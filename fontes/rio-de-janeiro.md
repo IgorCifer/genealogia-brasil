@@ -170,7 +170,7 @@ Serve para não gastar tempo procurando no site um batismo de antes de 1889 que 
 3. Na busca de registros, ponha o sobrenome do pai ou da mãe e o número do filme: `https://www.familysearch.org/pt/search/record/results?q.surname=SOBRENOME&q.filmNumber=004005389`.
 4. Não apareceu? Pergunte à paróquia de Sant'Ana, em Piraí, e à cúria da [Diocese de Barra do Piraí-Volta Redonda](https://www.diocesevr.com.br/) onde estão os livros.
 
-Exemplo inventado: um casamento em São Paulo diz que Bento Jatobá, nascido em 1877, era "natural de Barra do Pirahy". A igreja de São Benedito ainda não existia: o pedido vai para Piraí.
+Exemplo inventado: um casamento de fora do Estado diz que Bento Jatobá, nascido em 1868, era "natural de Barra do Pirahy". A igreja de São Benedito ainda não existia: o pedido vai para Piraí.
 
 *Engana* em dois pontos. A busca de texto completo dá zero nos filmes 004005389 e 004005394 até para sobrenome que o índice mostra: esse zero não vale. E no filme de Vassouras, na busca que fiz, o índice só mostrou batismos de 1889 em diante, embora o catálogo liste de 1873 a 1888: esses anos, folheie. Visto em 31/12/2026. Não testei o pedido à paróquia nem à cúria. Dica de [LeAlencar](https://github.com/LeAlencar).
 
