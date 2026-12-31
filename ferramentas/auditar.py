@@ -30,6 +30,10 @@ import nomes  # noqa: E402
 # Documento que o passo cita e que foi lido só em resumo ou índice (campo "lido" da ficha do documento).
 LIDO_FRACO = {"resumo", "índice", "indice", "não lido", "nao lido"}
 POS_MORTE_OK = re.compile(r"(morr|falec|óbito|obito|enterr|sepult|invent[áa]ri|testament|heran[çc]a|vi[úu]v|missa|exequi|já falec)", re.I)
+# O registro do neto traz os avós mesmo já mortos, e nem sempre o papel avisa. Só o parentesco puro passa:
+# "avó materna e madrinha" ou "avó, testemunha" diz que ela estava lá, e aí a data é contradição.
+SO_AVO = re.compile(r"(?:[oa]s?\s+)?(?:bis|tris|tatar|tetr|pent|hex|hept|oct|non)?av[ôóo]s?(?:\s+(?:patern|matern)[oa]s?)?(?:\s+d[aeo]s?\s+(?:batiz(?:ad|and)|registr(?:ad|and)|noiv|crian[çc])\w+)?", re.I)
+CITA_AVOS = ("nascimento", "batismo", "certidão", "certidao", "casamento")
 TITULAR_NASC = re.compile(r"^(?:[oa]\s+)?(?:registrad|batizad|nascid|rec[ée]m|beb[êe]|crian[çc]a)", re.I)
 TITULAR_OBITO = re.compile(r"^(?:[oa]\s+)?(?:falecid|defunt|mort|enterrad|sepultad)", re.I)
 APROX = re.compile(r"(cerca|por volta|aprox|prov[áa]vel|antes de|depois de|entre|\?)", re.I)
@@ -318,7 +322,7 @@ def auditar(pasta_dados, hoje=None):
             folga_m = 0 if ma_ap else 1
             if n_min is not None and da < n_min - folga_n:
                 erros.append(f"pos {pos} ({nome}): citado em {slug} ({da}) antes de nascer ({na})")
-            if m_max is not None and da > m_max + folga_m and tipo not in ("óbito", "obito", "inventário", "inventario", "testamento") and not POS_MORTE_OK.search(papel):
+            if m_max is not None and da > m_max + folga_m and tipo not in ("óbito", "obito", "inventário", "inventario", "testamento") and not POS_MORTE_OK.search(papel) and not (tipo in CITA_AVOS and SO_AVO.fullmatch(papel.strip())):
                 avisos.append(f"pos {pos} ({nome}): citado em {slug} ({da}) como '{papel}' depois da morte ({ma})")
 
     # 4b. Passo marcado provado ou certo, mas apoiado só em documento lido de resumo ou índice
