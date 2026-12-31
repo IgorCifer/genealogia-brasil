@@ -213,6 +213,26 @@ Exemplo inventado: Rita Curió nasceu em Sobral por volta de junho de 1860. No f
 
 *Engana* porque há assento copiado meses ou anos depois: não achou no mês, siga em frente. A máquina erra muito nome, então confira na imagem. E a busca por texto só com o número do filme deu zero no 005190620 para um prenome que está escrito na página. Páginas abertas em 29/12/2026; as datas vieram da transcrição automática, quase sempre de uma página só em cada trecho. Dica de [tsirlucas](https://github.com/tsirlucas), no [PR 572](https://github.com/jotage0410/genealogia-brasil/pull/572).
 
+## Vale do Acaraú: livros de igreja já transcritos, no Internet Archive
+
+Diego Carneiro pôs no Internet Archive a leitura automática dos livros de paróquias do vale do Acaraú. Cada livro é um arquivo com texto, e cada página traz o link da imagem no FamilySearch. Serve para procurar um nome em dezenas de livros antigos que nem sempre têm índice, e chegar à folha certa.
+
+| Coleção | Livros | O que tem |
+|---|---|---|
+| [Sobral](https://archive.org/details/s-049-batismos-de-sobral-1889-1900) | 81 | Batismos de 1725 a 1900, casamentos de 1762 a 1906, óbitos de 1752 a 1902, inventários de 1820 a 1917 |
+| [Santana do Acaraú](https://archive.org/details/s-11-batismos-de-santana-do-acarau-1884-1892) | 48 | Batismos de 1839 a 1949, casamentos de 1839 a 1960, óbitos de 1852 a 1874 |
+| [Acaraú](https://archive.org/details/l-018-batismos-de-acarau-1897-1902) | 52 | Batismos de 1843 a 1952, casamentos de 1843 a 1954, óbitos de 1854 a 1884 |
+| [Amontada e Uruburetama](https://archive.org/details/am-1-20-batismos-de-amontada-1897-1906) | 53 | Batismos de 1760 a 1927, casamentos de 1812 a 1954, óbitos de 1781 a 1813 |
+
+1. Abra a coleção. O endereço fala de um livro só, mas dentro há dezenas: clique em **SHOW ALL**, em *Download Options*, para ver a lista.
+2. Escolha o livro pelo tipo e pelos anos e abra o arquivo que termina em `_djvu.txt`.
+3. Procure com Ctrl+F um pedaço do nome, de várias formas. Não achou o filho? Procure o pai ou a mãe.
+4. Achou? Siga o link da página e leia a imagem no FamilySearch, com conta grátis.
+
+Exemplo inventado: Rita Curió, filha de Reginaldo Jatobá, não aparece com esse nome. Procurando só "jatob" e depois "reginal", surge um batismo com o pai escrito "Riginaldo Jatobá". A imagem mostra que é ela.
+
+*Engana* porque a máquina erra muito nome, junta palavras e corta linhas: não achar ali não prova que o registro não exista. Os anos são os do nome do arquivo e podem ter buracos ou estar errados. Há folha fotografada duas vezes, com leituras diferentes: compare. Os livros mais novos podem citar gente viva, e esses dados não se copiam. Testado em 31/12/2026: um batismo dos anos 1850 que já tínhamos lido na imagem estava no texto. Anos e quantidades vêm dos nomes dos arquivos; os livros não foram abertos um a um.
+
 ## Livros da igreja de Itapipoca
 
 Na coleção de [registros da Igreja no Ceará](https://www.familysearch.org/search/collection/2175764), do FamilySearch, Itapipoca tem batismos de 1779 a 1952, casamentos de 1762 a 1954 e óbitos de 1870 a 1959, com lacunas. O site também chama a paróquia de Imperatriz, nome antigo da cidade. Servem para subir famílias dali: o casamento dos anos 1940 diz os pais dos dois noivos.
