@@ -75,6 +75,21 @@ As publicações dos tribunais do país têm busca pelo nome da parte, no [site 
 
 **Quando engana:** há homônimo, e o diário não diz se a pessoa morreu. A lista traz muita gente viva: não anote os outros nomes. Na busca que fiz, a publicação mais antiga era de 2025, mas de processos bem mais velhos. Testado em 30/12/2026 pelo segundo endereço, sem login. A página, não testei.
 
+### Pensionistas do governo federal: o servidor, a viúva e o mês em que a pensão parou
+Serve para quem teve parente servidor civil federal, como professor de universidade, fiscal ou funcionário de ministério. O governo publica todo mês a [lista de quem recebe a pensão](https://portaldatransparencia.gov.br/download-de-dados/servidores), grátis e sem login. Ela traz o nome da pensionista, o nome, o cargo e o órgão do servidor morto, o dia em que ele entrou no órgão e o **dia em que a pensão começou**, que costuma ser o da morte dele. Em 31/12/2026, ia de janeiro de 2020 a novembro de 2026.
+
+1. Na página, escolha a origem "Pensionistas_SIAPE", o ano de 2020 e o mês de janeiro, e baixe.
+2. Abra o arquivo que termina em "Cadastro". São uns 300 mil nomes: peça ao Claude para procurar só o da sua família.
+3. Procure o servidor na coluna `NOME_INSTITUIDOR_PENSAO`, em maiúsculas e sem acento. Confira o órgão e a data.
+4. Baixe o mês mais novo. A viúva sumiu? Baixe um mês do meio e vá dividindo, até achar o último em que ela aparece. Bastam uns nove arquivos.
+5. Peça a certidão de óbito dela por volta desse mês.
+
+**Exemplo inventado:** Bento Jatobá, professor de uma universidade federal, morreu em 2012. A lista de janeiro de 2020 mostra Rita Curió, viúva dele, com pensão desde o dia da morte. Ela aparece até agosto de 2021. O óbito dela se procura a partir de julho de 2021.
+
+**Quando engana:** a pensão também para por falta de prova de vida, e o aviso da morte pode demorar. Então o mês é pista, e só a certidão prova. Há servidor com o mesmo nome em outro órgão: vi um caso. Não vale para INSS, estado nem prefeitura. Quem parou de receber antes de 2020 não aparece. Militares e Banco Central têm listas próprias, que não testei. **A lista tem muita gente viva:** procure só quem já morreu, não copie os outros nomes nem os valores, e apague os arquivos no fim.
+
+Testado em 31/12/2026, com um casal: o começo da pensão bateu no dia com um índice de óbito, e com dez arquivos apareceu o último mês da viúva. A certidão dela ainda não veio.
+
 ## Arquivos e bibliotecas
 
 | Fonte | Para quê | Situação |
