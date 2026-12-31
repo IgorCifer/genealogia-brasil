@@ -803,6 +803,15 @@ Exemplo inventado: você procura os filhos de Ana Jatobá e vem 429. Isso não d
 
 Vimos uma vez, em 28/12/2026, depois de algumas dezenas de buscas. Dica de [virgiliojr94](https://github.com/virgiliojr94), no [PR 190](https://github.com/jotage0410/genealogia-brasil/pull/190).
 
+**A tela pode não mostrar o número 429.** Às vezes só aparece a frase "We couldn't complete your search right now". Serve para não anotar zero nem insistir à toa.
+1. Apareceu essa frase? Anote "bloqueado", com a hora, e não "não achei".
+2. Pare as buscas nesse site e siga em outra fonte, com a espera da tabela abaixo.
+3. Quer ter certeza? No navegador, abra as ferramentas do desenvolvedor, aba **Rede**, e veja o código da resposta da busca.
+
+Exemplo inventado: a busca por Rita Curió mostra a frase. A mesma busca, horas depois, traz três resultados.
+
+*Engana:* pode ser também uma falha passageira. Em 31/12/2026, numa busca de catálogo com essa frase, a aba Rede mostrou 429. Na busca de texto vimos a mesma frase, mas não conferimos o código.
+
 **Quanto esperar.** O site não diz o limite nem o prazo. O que anotamos, de 24 a 26/12/2026:
 
 | O que foi feito | O que veio |
