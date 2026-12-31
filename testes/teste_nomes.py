@@ -1,6 +1,7 @@
 import contextlib
 import io
 import json
+import re
 import subprocess
 import sys
 import tempfile
@@ -11,6 +12,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ / "ferramentas"))
 import arquivos  # noqa: E402
 import buscar_texto  # noqa: E402
+import grafias  # noqa: E402
 import nomes  # noqa: E402
 
 DADOS = RAIZ / "exemplo" / "arvore" / "dados"
@@ -276,6 +278,16 @@ class Letras(unittest.TestCase):
             texto = buscar_texto.limpar(livro)
             self.assertRegex(texto, nomes.expressao(busca), busca)
             self.assertRegex(texto, buscar_texto.limpar_regex(busca), busca)
+
+    def test_letra_com_acento_em_cima_tambem_vale(self):
+        for escrito in ("H\u01ffst", "Ho\u0338\u0301st", "H\u00f8\u0301st"):  # a mesma letra, escrita de três jeitos no arquivo
+            self.assertEqual(nomes.palavras(escrito), ["host"], ascii(escrito))
+            self.assertEqual(buscar_texto.limpar(escrito), "host", ascii(escrito))
+            self.assertEqual(grafias.limpo(escrito), "host", ascii(escrito))
+
+    def test_expressao_regular_guarda_a_estrutura(self):
+        for busca, texto, acha in ((r"\bWei[ßs]\b", "Bento Weiß", True), (r"\bWei[ßs]\b", "Bento Weis", True), (r"\bWeiß?\b", "Bento Wei", True), (r"\bWeiß?\b", "Bento Weis", False), (r"\bWei[^ß]\b", "Bento Weit", True), (r"[]ß]x", "ßx", True), (r"\bJatob[áã]\b", "Bento Jatobá", True), (r"\[ß\]", "[ß]", True)):
+            self.assertEqual(bool(re.search(buscar_texto.limpar_regex(busca), buscar_texto.limpar(texto))), acha, (busca, texto))
 
     def test_o_que_ja_funcionava_continua(self):
         for escrito, chave in (("Rita Müller", ["rita", "muller"]), ("Tomé Jatobá", ["tome", "jatoba"]), ("Simão d'Ipê", ["simao", "ipe"])):

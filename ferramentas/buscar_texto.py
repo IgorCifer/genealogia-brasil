@@ -46,7 +46,7 @@ def limpar(texto):
     # letras separadas por um espaço só; dois espaços continuam separando palavras
     texto = re.sub(r"(?<!\w)(?:\w ){3,}\w(?!\w)", lambda m: m.group().replace(" ", ""), texto)
     if not texto.isascii():
-        texto = "".join(c for c in unicodedata.normalize("NFD", texto.translate(LETRAS)) if not unicodedata.combining(c))
+        texto = "".join(c for c in unicodedata.normalize("NFD", texto) if not unicodedata.combining(c)).translate(LETRAS)
     return re.sub(r"\s+", " ", texto).lower()
 
 
@@ -58,17 +58,41 @@ def paginas(texto):
     return list(enumerate(texto.split("\f"), 1))
 
 
+def sem_marca(texto):
+    return "".join(c for c in unicodedata.normalize("NFD", texto) if not unicodedata.combining(c)).lower()
+
+
 def limpar_regex(padrao):
     """Remove acentos e deixa minúscula preservando escapes como \\s, \\d e \\w."""
     saida, i = [], 0
+    classe, longas = None, []  # dentro de [...]: onde ela começou, e as letras que valem duas (ß vale ss)
     while i < len(padrao):
         if padrao[i] == "\\" and i + 1 < len(padrao):
             saida.append(padrao[i: i + 2])
             i += 2
             continue
-        decomp = unicodedata.normalize("NFD", padrao[i].translate(LETRAS))
-        sem = "".join(c for c in decomp if not unicodedata.combining(c))
-        saida.append(sem.lower())
+        letra = sem_marca(padrao[i])
+        nova = letra.translate(LETRAS)
+        if classe is None:
+            saida.append(nova if len(nova) < 2 else f"(?:{nova})")  # em grupo, para "ß?" valer pelas duas letras
+            if letra == "[":
+                classe, longas = len(saida) - 1, []
+                if padrao[i + 1: i + 2] == "^":
+                    saida.append("^")
+                    i += 1
+                if padrao[i + 1: i + 2] == "]":  # o "]" logo no começo é letra, não o fim
+                    saida.append("]")
+                    i += 1
+        elif letra == "]":
+            saida.append(letra)
+            if longas and saida[classe + 1] != "^":
+                saida[classe:] = [f"(?:{'|'.join(longas)}|{''.join(saida[classe:])})"]
+            classe = None
+        elif len(nova) > 1:
+            longas.append(nova)
+            saida.append(letra)  # fica na classe só para ela não se esvaziar: o texto limpo não tem mais essa letra
+        else:
+            saida.append(nova)
         i += 1
     return "".join(saida)
 

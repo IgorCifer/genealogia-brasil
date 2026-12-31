@@ -74,7 +74,7 @@ LETRAS = str.maketrans({"ß": "ss", "ẞ": "SS", "ł": "l", "Ł": "L", "ø": "o"
 def limpo(texto: str) -> str:
     """Minúsculas e sem acento, mas guarda o ç para saber que tem som de s."""
     fora = []
-    for letra in texto.translate(LETRAS).lower():
+    for letra in texto.lower():
         if letra == "ç":
             fora.append("ç")
             continue
@@ -83,7 +83,7 @@ def limpo(texto: str) -> str:
             for c in unicodedata.normalize("NFD", letra)
             if not unicodedata.combining(c)
         ]
-    return "".join(fora)
+    return "".join(fora).translate(LETRAS)
 
 
 def pedacos(nome: str) -> list[tuple[str, list[str]]]:
