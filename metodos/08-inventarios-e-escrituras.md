@@ -86,6 +86,18 @@ Exemplo inventado: Bento Jatobá casou com Rita Curió, órfã de mãe, e pede a
 
 *Engana* porque a transcrição troca letras e datas, e o título traz um ano só. "Inclua o sobrenome" não é zero: tente com menos palavras. Testado em 29/12/2026, em Minas: a certidão estava em dois inventários, e um casamento que o índice dizia de 1900 era de 1907. Dica de [gustoleao](https://github.com/gustoleao), na issue [627](https://github.com/jotage0410/genealogia-brasil/issues/627).
 
+### A margem da lista de filhos: quem morreu ou casou depois
+Um filho está no inventário do pai e some no da mãe, anos depois? A resposta pode estar na margem da primeira lista. O escrivão voltava ao papel e anotava ali o que tinha mudado.
+
+1. Abra a lista de herdeiros, logo no começo do inventário, e amplie a margem ao lado de cada nome.
+2. Procure letra ou tinta diferente. "Falid." ou "fal." quer dizer falecido, e "caz." quer dizer casado.
+3. Compare com a lista do inventário do outro cônjuge.
+4. Anote um intervalo, e não uma data: ele morreu depois da primeira lista e antes da segunda.
+
+Exemplo inventado: em 1812, a lista de Simão Jatobá traz nove filhos. Em 1829, a da viúva traz oito. Na margem da primeira, ao lado de Bento, está escrito "falid.". Ele morreu entre 1812 e 1829.
+
+*Engana* porque a nota não tem data e pode ter sido escrita bem depois. Margem vazia não prova que o filho estava vivo. E quem some sem nota pode só ter recebido a parte dele antes. Testado em 31/12/2026, em dois inventários de um mesmo casal, do século 18, na Bahia: as notas explicaram os nomes que faltavam no segundo.
+
 ### O tio que morreu solteiro
 Sem filhos e sem pais vivos, os herdeiros costumam ser os irmãos e os **sobrinhos**. O inventário lista cada um, diz de quem é filho e às vezes dá a idade, o lugar onde mora e com quem casou. Serve quando o registro do seu antepassado não diz os pais.
 
