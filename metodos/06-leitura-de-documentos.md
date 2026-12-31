@@ -129,7 +129,7 @@ O primeiro diz se o antepassado comum já está na árvore. Se não está, mostr
 4. Transcreva com a grafia do papel. O que falta vai entre colchetes: `[...]`.
 5. Mancha no meio do sobrenome: anote só o que se vê. Só depois compare com outros papéis.
 6. Leia até as assinaturas. As correções vêm no fim.
-7. Confira o ano pelos vizinhos da folha. O padre também erra.
+7. Confira o ano pelos vizinhos da folha e pela virada de ano na imagem. O número da página no visualizador não diz o ano, e o padre também erra. Guarde a captura da folha onde o ano muda quando a data decidir uma ligação.
 8. Passe a data para número. `python3 ferramentas/datas.py ler "a cinco do corrente" --do-papel 20/05/1880` resolve data por extenso, mês abreviado, festa da igreja e idade ("de dois mezes").
 
 A máquina troca "sessenta" por "setenta". Toda data que pesa numa conclusão se lê na foto.
@@ -222,6 +222,22 @@ Exemplo inventado: em um casamento de 1815, o padre escreve `filia legitima defu
 *Engana:* há padres que omitem a mãe ou usam o singular por descuido, e nem todo contraente ou padrinho sabia assinar. Trate a concordância como pista forte e confirme pelo óbito quando houver dúvida.
 
 Testado em 29/12/2026: em assentos latinos de casamento e batismo de 1806 a 1816 lidos na imagem, a assinatura original no pé da página reunificou uma variante de sobrenome tratada antes como homônimo distinto, e a fórmula no singular apontou corretamente a mãe viva. Dica de [joaoschlickmann](https://github.com/joaoschlickmann), no [PR 409](https://github.com/jotage0410/genealogia-brasil/pull/409).
+
+### Nome da casa, `b.` (*Bauerschaft*), aspas de repetição e recasamento
+Serve ao ler livros paroquiais tabulares do Brasil (fim do século 19) e registros rurais europeus (séculos 18 e 19, especialmente Alemanha e Luxemburgo). Resolve falsas fusões de casais, falsos sobrenomes de solteira e datas copiadas da linha errada.
+
+1. **Aspas de repetição (`"`) em livros tabulares:** em batismos em tabela, colunas como capela, data e celebrante repetem o valor de cima com aspas. Nunca transcreva uma linha isolada; leia para cima até o assento-cabeçalho que define a data e o lugar.
+2. **Nomes de casa (`nat.`, `gnt.`, `modò`, `sive`):** no noroeste da Europa rural, o homem que casava com a herdeira de um sítio passava a usar o nome da propriedade. Anote as duas formas (`nat.` = nascido, `gnt.`/`genannt` = chamado, `modò`/`sive` = agora ou também) e só funda as identidades quando um assento trouxer as duas juntas, como no batismo do primeiro filho. Se na mesma paróquia e década surgirem grafias quase iguais (uma letra a mais no início, um `i` com ou sem ponto), trate como famílias separadas até prova em contrário.
+3. **`b.` (*Bauerschaft*) não é sobrenome de solteira:** em livros alemães, um `b.` isolado diante de um topônimo na coluna de moradia costuma abreviar o distrito rural (*Bauerschaft*), e não *geb.*/*geborene*. Confira sempre o cabeçalho da coluna antes de atribuir sobrenome de solteira.
+4. **Cópia não é segunda prova:** o livro paroquial original e a cópia enviada à autoridade são **o mesmo ato**, não duas provas independentes; as divergências entre eles só indicam qual letra conferir na imagem.
+5. **Data-limite de óbito por recasamento:** se o livro de óbitos do ano estimado faltar no arquivo, leia os casamentos dos 2 a 4 anos seguintes. A menção `vidua de [nome]` no recasamento da viúva prova que o marido já havia morrido antes daquela data.
+6. **Controle de ~2 meses entre batismos:** em varreduras rápidas de paróquias grandes, nunca atribua ao mesmo casal dois batismos com apenas cerca de dois meses de intervalo sem conferir os nomes de ambos os pais nas duas imagens.
+
+**Exemplo inventado:** em 1779, o batismo do primeiro filho escreve `Bento Jatobá sive Ipê` e `Rita Curió sive Sabiá`, ligando os sobrenomes alternados entre o casamento anterior e a geração seguinte. Em 1822, `b. Pedreira` na coluna de moradia indica o distrito rural da família, e não sobrenome de solteira de Rita.
+
+*Engana* porque dois casais com sobrenomes quase iguais na mesma aldeia podem dar origem a falsas fusões se não houver um assento com as duas formas juntas, e o `b.` só indica *Bauerschaft* quando está na coluna de lugar (confira sempre o título da coluna). No Brasil, batismos de crianças com mais de um ano (ou em atraso) podem encurtar o intervalo entre assentos de irmãos sem erro do padre.
+
+Testado em 30 e 31/12/2026: aplicado em livros paroquiais alemães, luxemburgueses e do sul do Brasil lidos na imagem, evitando atribuição incorreta de sobrenome de solteira (`b.`), separando famílias de grafia próxima na mesma freguesia, unificando um casal via cláusula `sive` e fixando uma data-limite de óbito pela menção `vidua de`.
 
 ## Lista de Crisma indexada como batismo
 Em paróquias antigas, cadernos de **Crisma** celebrados durante visita pastoral do bispo foram às vezes encadernados ou indexados como se fossem livros de **Batismo**. Aceitar aquela data como nascimento faz errar a idade da pessoa em até dez ou doze anos e faz irmãos nascidos em anos diferentes parecerem gêmeos.
