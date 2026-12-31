@@ -147,6 +147,25 @@ Exemplo inventado: ninguém acha o óbito de Bento Jatobá. No arrolamento de 19
 
 *Engana* porque a leitura automática erra nomes e o título diz só Tauá, mesmo com processo de outra vila. O filtro de lugar também deixa passar outros livros. Testado em 30/12/2026: a busca por um sobrenome trouxe seis folhas do grupo. Quatro foram lidas na transcrição, todas do mesmo processo. O grupo não foi folheado inteiro.
 
+## Óbitos de Fortaleza: que anos estão on-line
+Serve para saber em um minuto se vale folhear ou se é caso de pedir a certidão ao cartório. A lista de imagens do FamilySearch tem 214 grupos de óbitos de Fortaleza:
+
+| Livros | Anos |
+|---|---|
+| Igreja | Até 1959 |
+| Cartório Jaime Araripe | A partir de maio de 1968 |
+| Cartório Norões Milfont | Em volume, a partir de 1973 |
+| Sem livro na lista | De 1960 a abril de 1968, e 1971 |
+
+1. Entre na conta grátis e abra os [óbitos de Fortaleza](https://www.familysearch.org/pt/records/images/search-results?place=3056391&lifeEvent=102899).
+2. Para ver só um período, acrescente ao endereço `&startDate=1975-01-01&endDate=1975-12-31`, com as suas datas.
+3. Quer outro tipo de livro? Troque o número depois de `lifeEvent=`: `102899` é falecimento, `102860` é casamento e `102243` é nascimento.
+4. Não veio livro do ano? Peça a certidão em inteiro teor ao cartório.
+
+Exemplo inventado: Rita Curió morreu em Fortaleza em 1962. O filtro não traz livro de óbito desse ano. A família pede a certidão ao cartório, e não perde a tarde folheando.
+
+*Engana* porque a data vem do catálogo e pode estar errada. Quem filtra 1963 recebe um grupo marcado "1905—1980", mas o título dele diz óbitos de abril a julho de 1981. E caixa de documentos diversos pode ter outros anos. Nos livros novos há dado de gente viva, como filhos e quem declarou a morte: não copie. Testado em 31/12/2026: a lista inteira foi lida, e um óbito dos anos 1980 do Norões Milfont abriu.
+
 ## Secretarias paroquiais da Arquidiocese de Fortaleza
 A [lista oficial por região episcopal](https://www.arquidiocesedefortaleza.org.br/arquidiocese/regioes/) (capital, região metropolitana, litoral e serra) traz endereço, telefone, WhatsApp e e-mail das secretarias das paróquias. Serve para pedir certidão ou conferência direta nos livros físicos de batismo, casamento e óbito que continuam guardados na matriz quando o microfilme do FamilySearch tem lacuna, folha apagada ou imagem fechada. Conferido em 28/12/2026: abrimos a ficha de uma matriz do século 19 na região serrana, com telefone e WhatsApp da secretaria; não enviamos pedido. Dica de [davimaciel1](https://github.com/davimaciel1), no [PR 180](https://github.com/jotage0410/genealogia-brasil/pull/180).
 
