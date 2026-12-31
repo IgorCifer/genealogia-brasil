@@ -1183,6 +1183,9 @@ class DadosRuins(Base):
         monta.sys.platform = 'win32'
         monta.shutil.which = lambda nome: f'C:\\{nome}.exe' if nome in ('convert', 'ffmpeg') else None
         self.assertEqual(monta.redimensionador(), 'ffmpeg')
+        # Sem instalar nada, sobra o PowerShell do próprio Windows
+        monta.shutil.which = lambda nome: f'C:\\{nome}.exe' if nome in ('convert', 'powershell') else None
+        self.assertEqual(monta.redimensionador(), 'powershell')
 
     def pesada(self, embute, teto, n=4):
         """Uma página com n fotos de tamanhos diferentes. embute(nome, lado) dá quantas letras a foto ocupa."""

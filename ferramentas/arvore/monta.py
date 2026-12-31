@@ -10,7 +10,7 @@ saida = arvore.html, também ao lado da pasta dos dados. Com --sem-vivos, a saí
 Não altera os dados. O que vier fora do formato é pulado e avisado na tela.
 De quem está vivo, só o nome, o sexo e o lugar na família entram na página. Com --sem-vivos, nem o nome.
 """
-import argparse, base64, datetime, hashlib, html, json, pathlib, re, shutil, struct, subprocess, sys, tempfile, unicodedata, zlib
+import argparse, base64, datetime, hashlib, html, json, os, pathlib, re, shutil, struct, subprocess, sys, tempfile, unicodedata, zlib
 
 AQUI = pathlib.Path(__file__).resolve().parent
 TETO = 15 * 1024 * 1024  # tamanho máximo do arquivo, antes de encolher as fotos
@@ -1278,7 +1278,7 @@ def quem_vive(dados, hoje=None):
     return monta(dados, '.', hoje=hoje, so_nomes=True)
 
 
-def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=False):
+def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=False, fotos_max=None):
     """Lê a pasta dos dados e devolve (html, avisos, conta). so_nomes: para antes, e devolve quem_vive()."""
     dados, fotos = pathlib.Path(dados), pathlib.Path(fotos)
     hoje = hoje or datetime.date.today().year
@@ -1729,9 +1729,9 @@ def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=Fa
             h = a + v + b
         return h
 
-    imagens = embute(arqs)
+    imagens = embute(arqs, fotos_max, 70)  # com fotos_max, quem pediu escolheu o tamanho: o teto não encolhe mais nada
     pagina = junta(imagens)
-    if len(pagina.encode()) > TETO:
+    if not fotos_max and len(pagina.encode()) > TETO:
         antes, prog = len(pagina.encode()), redimensionador() if arqs else None
         mb = lambda n: f'{n / 1048576:.1f}'.replace('.', ',') + ' MB'
         quantas = 0
@@ -1743,7 +1743,7 @@ def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=Fa
             avisos.append(f'as {quantas} fotos mais pesadas, de {len(arqs)}, foram encolhidas para a página caber em {limite} MB. Eram {mb(antes)}, ficaram {mb(agora)}. Os seus arquivos continuam como estavam')
         else:
             maiores = [f'{k} ({mb(len(imagens[k]) * 3 // 4)})' for k in sorted(imagens, key=lambda k: -len(imagens[k]))[:3]]
-            avisos.append(f'o arquivo ficou com {mb(agora)}, acima de {limite}. ' + ('As fotos já foram encolhidas o que dava. ' if quantas else f'O {prog} não conseguiu diminuir as fotos. ' if prog else 'Nenhum programa para encolher fotos foi encontrado (sips no macOS, ImageMagick ou ffmpeg). ' if arqs else '')
+            avisos.append(f'o arquivo ficou com {mb(agora)}, acima de {limite}. ' + ('As fotos já foram encolhidas o que dava. ' if quantas else f'O {prog} não conseguiu diminuir as fotos. ' if prog else 'Nenhum programa para encolher fotos foi encontrado (sips no macOS, PowerShell no Windows, ImageMagick ou ffmpeg). ' if arqs else '')
                           + (f'As maiores são {", ".join(maiores)}. Troque por fotos menores ou tire alguma' if maiores else 'Não é por causa das fotos: são os textos'))
 
     if esc:  # última conferência, no arquivo já pronto. Se sobrou algum nome, nada é gravado.
@@ -2032,13 +2032,44 @@ def sem_rastro(b):
 
 
 def redimensionador():
-    """Primeiro programa disponível para reduzir fotos: sips (Mac), magick/convert (ImageMagick) ou ffmpeg."""
+    """Primeiro programa disponível para reduzir fotos: sips (Mac), magick/convert (ImageMagick), ffmpeg ou o PowerShell, que já vem no Windows."""
     # No Windows, "convert" no PATH costuma ser o utilitário de disco System32\convert.exe.
-    candidatos = ('sips', 'magick', 'ffmpeg') if sys.platform == 'win32' else ('sips', 'magick', 'convert', 'ffmpeg')
+    candidatos = ('sips', 'magick', 'ffmpeg', 'powershell') if sys.platform == 'win32' else ('sips', 'magick', 'convert', 'ffmpeg')
     for nome in candidatos:
         if shutil.which(nome):
             return nome
     return None
+
+
+# O Windows encolhe sem instalar nada. Vai a lista inteira de uma vez, porque abrir o PowerShell para cada foto demora.
+# A foto de celular guarda "vire de lado" num campo à parte (274), que se perde ao gravar: por isso ela é virada aqui.
+PS_ENCOLHE = r"""
+$ErrorActionPreference = 'Stop'; Add-Type -AssemblyName System.Drawing
+$jpeg = [Drawing.Imaging.ImageCodecInfo]::GetImageEncoders() | Where-Object { $_.MimeType -eq 'image/jpeg' }
+$com = New-Object Drawing.Imaging.EncoderParameters 1
+$com.Param[0] = New-Object Drawing.Imaging.EncoderParameter ([Drawing.Imaging.Encoder]::Quality), ([long]$env:FOTOS_Q)
+$giro = @{ 2 = 'RotateNoneFlipX'; 3 = 'Rotate180FlipNone'; 4 = 'Rotate180FlipX'; 5 = 'Rotate90FlipX'; 6 = 'Rotate90FlipNone'; 7 = 'Rotate270FlipX'; 8 = 'Rotate270FlipNone' }
+foreach ($l in [IO.File]::ReadAllLines($env:FOTOS_LISTA)) {
+  $de, $para = $l.Split("`t"); $i = $n = $g = $null
+  try {
+    $i = [Drawing.Image]::FromFile($de)
+    if ($i.PropertyIdList -contains 274) { $o = [int]$i.GetPropertyItem(274).Value[0]; if ($giro[$o]) { $i.RotateFlip($giro[$o]) } }
+    $e = [Math]::Min(1.0, [double]$env:FOTOS_LADO / [Math]::Max($i.Width, $i.Height))
+    $w = [Math]::Max(1, [int]($i.Width * $e)); $h = [Math]::Max(1, [int]($i.Height * $e))
+    $n = New-Object Drawing.Bitmap $w, $h; $g = [Drawing.Graphics]::FromImage($n)
+    $g.Clear([Drawing.Color]::White); $g.InterpolationMode = 'HighQualityBicubic'; $g.PixelOffsetMode = 'HighQuality'
+    $g.DrawImage($i, 0, 0, $w, $h); $n.Save($para, $jpeg, $com)
+  } catch { } finally { foreach ($x in $g, $n, $i) { if ($x) { $x.Dispose() } } }
+}
+"""
+
+
+def encolhe_no_windows(pares, lado, q, pasta):
+    """pares: (foto, onde gravar). A foto que ele não souber ler fica sem arquivo novo, e segue como era."""
+    lista = pathlib.Path(pasta) / 'lista.txt'
+    lista.write_text('\n'.join(f'{f.resolve()}\t{s}' for f, s in pares), 'utf-8')
+    subprocess.run(['powershell', '-NoProfile', '-NonInteractive', '-Command', PS_ENCOLHE], capture_output=True,
+                   env={**os.environ, 'FOTOS_LISTA': str(lista), 'FOTOS_LADO': str(lado), 'FOTOS_Q': str(q)})
 
 
 def embute(arqs, lado=None, q=None, programa=None):
@@ -2046,19 +2077,23 @@ def embute(arqs, lado=None, q=None, programa=None):
     out = {}
     prog = programa or (redimensionador() if lado else None)
     with tempfile.TemporaryDirectory() as t:
+        if lado and prog == 'powershell':
+            encolhe_no_windows([(f, pathlib.Path(t) / f'{i}.jpg') for i, (_, f) in enumerate(sorted(arqs.items()))], lado, q, t)
         for i, (nome, f) in enumerate(sorted(arqs.items())):
             b = f.read_bytes()
             if lado and prog:
                 s = pathlib.Path(t) / f'{i}.jpg'
-                if prog == 'sips':
+                if prog == 'powershell':
+                    cmd = None  # já encolheu todas, logo acima
+                elif prog == 'sips':
                     cmd = ['sips', '-Z', str(lado), '-s', 'format', 'jpeg', '-s', 'formatOptions', str(q), str(f), '--out', str(s)]
                 elif prog in ('magick', 'convert'):
                     cmd = [prog, str(f), '-resize', f'{lado}x{lado}>', '-quality', str(q), str(s)]
                 else:
                     qv = str(max(2, round((100 - q) / 3)))
                     cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-i', str(f), '-vf', f"scale='min({lado},iw)':'min({lado},ih)':force_original_aspect_ratio=decrease", '-q:v', qv, str(s)]
-                r = subprocess.run(cmd, capture_output=True)
-                if r.returncode == 0 and s.is_file() and s.stat().st_size < len(b):
+                certo = not cmd or subprocess.run(cmd, capture_output=True).returncode == 0
+                if certo and s.is_file() and s.stat().st_size < len(b):
                     b = s.read_bytes()
             b = sem_rastro(b)
             out[nome] = f'data:{mime(b)};base64,' + base64.b64encode(b).decode()
@@ -2079,10 +2114,12 @@ def encolhe(arqs, imagens, sobra, prog):
         if falta <= 0:
             break
         maximo = corte([len(v) for v in novas.values()], falta)
-        for k in sorted((k for k in novas if len(novas[k]) > maximo), key=lambda k: -len(novas[k])):
+        pesadas = sorted((k for k in novas if len(novas[k]) > maximo), key=lambda k: -len(novas[k]))
+        juntas = embute({k: arqs[k] for k in pesadas}, lado, q, prog) if prog == 'powershell' else {}
+        for k in pesadas:
             if falta <= 0:
                 break
-            menor = embute({k: arqs[k]}, lado, q, prog)[k]
+            menor = juntas.get(k) or embute({k: arqs[k]}, lado, q, prog)[k]
             if len(menor) < len(novas[k]):
                 falta -= len(novas[k]) - len(menor)
                 novas[k] = menor
