@@ -64,6 +64,16 @@ Serve para achar o dia da morte de quem morreu há pouco tempo e pedir a segunda
 
 **Quando engana:** não tem imagem, o pai quase nunca aparece e o nome da mãe vem com erro. Às vezes falta o dia da morte, ou o sexo vem trocado. Muita gente não está nela. A ficha pode citar gente viva: use só para quem já morreu. Testado em 30/12/2026, com cinco pessoas: uma data bateu com outro papel oficial, e outra ficou dois dias antes.
 
+**O lugar na busca e o cartório podem divergir.** Comparar os dois campos ajuda a localizar o cartório antes de pagar por uma segunda via.
+
+1. Copie o lugar exibido na busca. Abra a ficha e leia a anotação do cartório.
+2. Guarde em separado o município e a UF da anotação, com livro, folha e termo. Se houver apenas a UF, procure uma anotação de óbito à margem do casamento.
+3. Repita a busca sem o município, usando o nome da mãe e o ano de nascimento. Confirme com o cartório se ele guarda o termo.
+
+**Exemplo inventado.** A busca mostra Vila das Pedras e a anotação cita o cartório de Vila do Cedro. Consulte o cartório de Vila do Cedro e deixe o lugar da morte em aberto até ler a certidão.
+
+O registro pode ter sido feito em outra cidade. A divergência, por si só, não identifica um erro nem prova onde ocorreu a morte. Em 31/12/2026, conferi três fichas. Uma trazia municípios diferentes, outra mostrava uma diocese na busca e um município na anotação, e a terceira informava só a UF na anotação.
+
 ### Diário de Justiça Eletrônico Nacional: o falecido que foi servidor ou parte em processo
 As publicações dos tribunais do país têm busca pelo nome da parte, no [site do CNJ](https://comunica.pje.jus.br). Ação coletiva de servidores lista os autores pelo nome completo, e o texto costuma dizer o cargo e a época. Também aparecem inventário e habilitação de herdeiros.
 
