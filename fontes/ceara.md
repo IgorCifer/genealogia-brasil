@@ -150,6 +150,37 @@ Exemplo inventado: ninguém acha o óbito de Bento Jatobá. No arrolamento de 19
 ## Secretarias paroquiais da Arquidiocese de Fortaleza
 A [lista oficial por região episcopal](https://www.arquidiocesedefortaleza.org.br/arquidiocese/regioes/) (capital, região metropolitana, litoral e serra) traz endereço, telefone, WhatsApp e e-mail das secretarias das paróquias. Serve para pedir certidão ou conferência direta nos livros físicos de batismo, casamento e óbito que continuam guardados na matriz quando o microfilme do FamilySearch tem lacuna, folha apagada ou imagem fechada. Conferido em 28/12/2026: abrimos a ficha de uma matriz do século 19 na região serrana, com telefone e WhatsApp da secretaria; não enviamos pedido. Dica de [davimaciel1](https://github.com/davimaciel1), no [PR 180](https://github.com/jotage0410/genealogia-brasil/pull/180).
 
+### Licenças para primo casar com primo, da Arquidiocese de Fortaleza
+Parente só casava na igreja com licença do bispo, a dispensa. Os livros dessas licenças, de 1862 a 1948, com falhas, estão no FamilySearch. São listas curtas: o dia, a freguesia, os dois noivos, o grau de parentesco e o valor pago. Servem quando o casamento não diz os pais, não tem índice ou só abre em um centro do FamilySearch. O grau mostra em que geração estão os avós em comum.
+
+| Anos | Número do filme | Item |
+|---|---|---|
+| 1880 | 004815773 | 15 |
+| 1882 | 004815773 | 16, por data |
+| 1884 a 1886 | 004815772 | 17 |
+| 1887 a 1889 | 004815772 | 18, com o pé das páginas comido pela água |
+| 1890 a 1892 | 004815773 | 11 |
+| 1893 e 1894 | 004815774 | 7 |
+| 1898 a 1901 | 004815772 e 004815773 | 19 do primeiro, com o começo do alfabeto; 1 do segundo, onde vimos Cachoeira |
+| 1902 a 1906 | 004815774 | 8 |
+| 1907 a 1910 | 004815774 | 10 |
+| 1910 a 1914 | 004815774 | 11, rasgado e com folhas fotografadas duas vezes |
+| 1909 a 1921 | 004815774 | 9, só licenças dadas em visita do bispo |
+
+Para ver os anos dos outros livros, abra a [coleção da Igreja no Ceará](https://www.familysearch.org/pt/search/collection/2175764), clique em **Ver todas as imagens**, depois em **Fortaleza** e em **Arquidiocese de Fortaleza**. Use essa lista só para os anos: abrindo o livro por ela, a primeira imagem costuma dar "Image Restricted", e dali não se vê o resto.
+
+1. Entre com a conta grátis e abra [Explorar imagens](https://www.familysearch.org/pt/records/images/). Em **Visualizar a pesquisa avançada**, escreva o número do filme em **Número do grupo de imagens** e clique em **Atualizar**.
+2. Clique no item da tabela. Ele abre em quadrinhos, com um cadeado em cada página fechada. O cadeado é por página, não do livro. Abra só as livres.
+3. Ache a freguesia, escrita no alto da página. Quase todos os livros seguem o alfabeto, mas só pela primeira letra: Aracati pode vir antes de Acaraú. Para pular, escreva o número no campo **Imagem** e aperte Enter.
+4. Leia a freguesia inteira na imagem. Comece antes da data do casamento no cartório, porque o da igreja pode ter sido anos antes.
+5. Veja o que o grau quer dizer em [Parentesco na dispensa de casamento](../metodos/06-leitura-de-documentos.md#parentesco-na-dispensa-de-casamento).
+
+Exemplo inventado: Bento Jatobá e Rita Curió casaram em 1880, e o livro não diz os pais. A licença traz "2º grau igual da linha lateral", então eram primos-irmãos. Se os pais dele já são conhecidos, um deles é irmão do pai ou da mãe de Rita.
+
+*Engana* porque só pede licença quem é parente ou tem outro impedimento: não achar não prova que não houve casamento. O livro não diz os pais de ninguém. A busca por texto falha: não trouxe uma licença de 1893 que está escrita na página. A continuação de uma freguesia pode estar em página vaga de outra letra: vimos Missão Velha no meio do A. O item 12 do filme 004815773, de 1893 a 1901, não é de parentesco: são licenças de lugar, por data. E a lista não traz livro comum de 1915 a 1921.
+
+Testado em 31/12/2026, de casa, com conta grátis: lemos na imagem a mesma freguesia em nove livros, de 1880 a 1914, e vieram quatro casais procurados. Um quinto, de perto de 1915, não apareceu. Dos livros antes de 1880 e depois de 1921, só vimos o nome na lista.
+
 ## Paróquias da Diocese de Sobral
 
 A [Diocese de Sobral](https://diocesedesobral.com.br/regioes-episcopais/araras/) informa a data de criação, o endereço e os canais de contato das paróquias. A consulta é gratuita e abriu sem cadastro ou código. A data de criação ajuda a descobrir qual paróquia atendia uma localidade na época de um batismo ou casamento.
