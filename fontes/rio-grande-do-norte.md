@@ -60,12 +60,23 @@ Veja aqui antes de abrir o livro ou de concluir que a pessoa não casou ali. Tud
 | Goianinha, óbitos de adultos de 1907 a 1911 | No fim do livro de óbitos de pessoas escravizadas e libertas: filme 008162722, imagens 1160 a 1163 na contagem do filme inteiro |
 | São José de Mipibu, casamentos de 1892 a 1900 | Filme 008163614, item 11. Pula do número 4, de 17 de janeiro de 1892, para o 38, de março |
 | Natal, casamentos da igreja | Filme 008162693: 1883 a 1891 no item 8, e 1891 a 1899 no item 9. Outubro de 1891 tem imagens fechadas. Muitos casamentos de novembro e dezembro de 1895 não dizem os pais |
-| Santo Antônio, óbitos | No [catálogo](https://www.familysearch.org/pt/search/catalog/koha:1049682), nada antes de 1941. Para antes, peça ao cartório |
+| Santo Antônio, óbitos | No [catálogo](https://www.familysearch.org/pt/search/catalog/koha:1049682), nada antes de 1941. Para antes, peça ao cartório. De 1949 a 2014, os livros do cartório estão online, mas só aparecem na busca de Imagens: veja abaixo |
 | Brejinho | Era atendido por Goianinha. Em 1928 os casamentos já estão no livro da paróquia de Santo Antônio. Virou município em 1963 ([IBGE](https://cidades.ibge.gov.br/brasil/rn/brejinho/historico)) |
 
 Exemplo inventado: Rita Curió foi batizada em Brejinho em 1892. Quem procura nos livros de Goianinha não acha. Ela está no filme que o site chama de "Natal".
 
 *Engana* o vigário com o mesmo sobrenome da família: ele assina todas as páginas e enche a busca. Visto em 28/12/2026. No livro chamado "Natal" foram abertas três páginas, e o óbito em Santo Antônio foi visto só no catálogo.
+
+### Santo Antônio: livros do cartório só na busca de Imagens
+O catálogo não mostra os livros do cartório de Santo Antônio, e parece que não há nada online. Há: óbitos de 1949 a 2014 (livros C-08 a C-15, sem 1998 a 2004), casamentos de 1949 a 1954 e alguns nascimentos. Serve para quem viveu em Santo Antônio e arredores, como Lagoa d'Anta, que foi do município até 1962. Conta grátis.
+
+1. Vá em **Pesquisa**, **Imagens**. No lugar, escolha "Santo Antônio, Rio Grande do Norte, Brasil (Município, 1948 - Atual)" e clique em **Pesquisar**. A lista mostra cada livro com os anos.
+2. Os livros não têm índice: abra o dos anos certos e folheie.
+3. Para os batismos da paróquia, abra um livro do filme 008162723, troque "Ver somente o item" por "Ver grupo de imagens" e escolha o item pelos anos.
+
+Exemplo inventado: Bento Jatobá morreu em Santo Antônio em 1975. O catálogo não mostra livro de óbito. Na busca de Imagens aparece o livro C-11, de 1973 a 1983, e o óbito está lá.
+
+*Engana* o lugar "Santo Antônio (1890 a 1943)": traz só três livros de casamento. Não há livro de 2015 em diante. Os batismos de dezembro de 1941 a maio de 1944 (itens 8 e 9 do filme) têm cadeado. Visto em 30/12/2026: a lista tinha 23 grupos de imagens; nenhum óbito do cartório foi lido, só os anos que cada livro diz cobrir.
 
 ### Caicó: os livros antigos estão em "Diocese de Caicó"
 Os livros de igreja mais antigos do Seridó não aparecem quando se procura pela cidade. Serve para ler na imagem casamentos e batismos de antes de 1850. No FamilySearch, [Imagens, Diocese de Caicó](https://www.familysearch.org/pt/records/images/search-results?place=10307492), havia 123 volumes da paróquia de Sant'Ana. Entre eles, casamentos de 1788 a 1809 e batismos de 1803 a 1805.
