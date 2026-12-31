@@ -212,6 +212,17 @@ O Acervo Minas Justiça só mostra parte dos processos. O índice do arquivo per
 
 **O que testei:** a busca, a pasta e as quatro comarcas que faltam, em 29/12/2026. Não testei o pedido de digitalização. Dica de [olucasfarias](https://github.com/olucasfarias), no [PR 616](https://github.com/jotage0410/genealogia-brasil/pull/616).
 
+### Patos de Minas: os inventários estavam no fórum
+A comarca de Patos de Minas não aparece no Acervo Minas Justiça, no Raízes de Minas nem na pasta do Tribunal. O zero ali não quer dizer que não houve inventário. Um [estudo de 2018](https://revistas.unipam.edu.br/index.php/revistaalpha/article/download/4906/2633/15655) usou inventários e processos do século 19 guardados no Arquivo do Fórum Olímpio Borges, na cidade.
+
+1. Procure antes nas comarcas vizinhas, que estão no índice: Carmo do Paranaíba e Patrocínio.
+2. Não achou? Escreva ao Fórum Olímpio Borges, em Patos de Minas, e pergunte se o arquivo ainda está lá.
+3. Peça o inventário pelo nome do morto e pelo ano.
+
+**Exemplo inventado:** Bento Jatobá morreu em Patos em 1880. O nome dá zero no índice, e o inventário pode estar no arquivo do fórum.
+
+*Engana:* o estudo é de 2018, e os papéis podem ter mudado de lugar. Em 31/12/2026, "Patos de Minas" deu zero no acervo, e a comarca não estava entre as 142 do Raízes de Minas nem entre as 146 planilhas da pasta. Não fiz pedido ao fórum.
+
 ### Jornal Minas Gerais: tire a letra acentuada
 Nas edições antigas, a leitura automática muitas vezes **apaga** a letra com acento: "Viçosa" virou "Viosa". Quem procura a palavra certa perde a maior parte.
 
