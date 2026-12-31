@@ -134,6 +134,18 @@ Exemplo inventado: Bento Jatobá, de 11 anos, não aparece como chefe de famíli
 
 *Engana:* muita folha está sem idade e sem país. Os nomes foram aportuguesados: Paul virou Paulo, e Georg, Jorge. O dia é o do registro na colônia, não o da saída da Europa. Não vi índice por nome, e as outras imagens não foram lidas. Testado em 28/12/2026: os nomes de uma carta de passageiros de janeiro de 1826 voltaram nas folhas do dia 15. Dica de [bruschu](https://github.com/bruschu), no [PR 179](https://github.com/jotage0410/genealogia-brasil/pull/179).
 
+### 1825: o traslado do Rio de Janeiro a Porto Alegre
+Antes de chegarem a São Leopoldo, muitos colonos trocaram de navio no Rio. Para a leva do brigue-escuna Galvão, há uma relação nominal acompanhada de um aviso de 28 de novembro de 1825 e de um certificado de embarque de 3 de dezembro.
+
+1. Abra o [filme 008019303](https://www.familysearch.org/search/film/008019303?cat=1148361), com a conta aberta. Catálogo 1148361, imagens 2165 a 2174 (as imagens são numeradas no visor; o microfilme impresso tem outra numeração).
+2. Leia o aviso, percorra a relação de famílias e confira o certificado da imagem 2174. Este atesta 218 colonos embarcados com destino a Porto Alegre.
+3. Leia as observações finais e as notas junto aos nomes: há pessoas listadas que não embarcaram. Anote os nomes de todo o grupo, sem confundir o número individual com o número da família.
+4. Compare com o registro de chegada a São Leopoldo (AHRS, códice C-333), inclusive as outras famílias da leva, e com o manifesto do navio que atravessou o Atlântico.
+
+Exemplo inventado: Bento Jatobá consta na lista de transporte com Rita Curió e dois filhos. A anotação final informa que a família ficou no Rio. A relação, sozinha, não prova que chegaram ao Sul.
+
+*Engana:* a relação não é o manifesto transatlântico. O certificado da data de embarque não comprova o dia em que o navio partiu nem o dia em que chegou. Os totais das relações e do certificado podem não coincidir; um cabeçalho de chegada à colônia que atribui a leva a certo navio pode não valer para cada família. Testado em 31/12/2026: as folhas 2165 a 2174 foram examinadas, inclusive o certificado e os controles de famílias listadas e excluídas. O trecho cobre este traslado, não todos os transportes de 1825.
+
 ### Colonos de São Leopoldo em 1848, casa por casa
 Mostra a família inteira muito antes do registro civil, com quem veio da Europa e quem nasceu no Brasil.
 
