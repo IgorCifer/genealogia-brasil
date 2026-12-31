@@ -20,6 +20,16 @@ Exemplo inventado: falta o batismo de Rita Curió. No resumo do inventário de S
 - Cidade fora da lista não prova que não haja documento: só foi fotografado o que alguém levou para lá.
 - Há papéis recentes, que podem citar gente viva. Não copie dado de quem está vivo.
 
+### A pasta ou o índice não carrega? Abra a versão leve
+Serve para ler e buscar em índice guardado no Google sem baixar nada, quando a página fica em branco ou trava. Funciona no BrasilisGen e em qualquer arquivo público do Google.
+
+1. **É um documento de texto?** O endereço é assim: `docs.google.com/document/d/CÓDIGO/edit`. Troque tudo o que vem depois do código por `/mobilebasic`. O texto inteiro abre em uma página só, e o Ctrl+F acha o sobrenome.
+2. **É uma pasta?** O endereço é assim: `drive.google.com/drive/folders/CÓDIGO`. Copie o código para o fim deste: `https://drive.google.com/embeddedfolderview?id=CÓDIGO#list`. Vem a lista de arquivos e pastas, com os nomes inteiros.
+
+Exemplo inventado: o índice de inventários da cidade de Rita Curió não abre. Com `/mobilebasic` ele vira uma página de texto, e a busca por "Curió" mostra o ano e o número do processo.
+
+*Engana* porque só vale para arquivo público, e PDF ou foto dentro da pasta aparece só pelo nome. Índice grande demora a abrir: espere a página terminar antes de buscar, para não tomar por zero. Testado em 31/12/2026, sem login: quatro índices de Aracati abriram em texto, e as pastas do Ceará, em lista.
+
 ## Ceará
 **Do estado todo:** listas do que o Arquivo Público (APEC) guarda, com o acervo de cartórios (2023 e 2026) e os livros de terras; índices do cartório de órfãos (1717 a 1943); índice da Guarda Nacional (1850 a 1897); listas de inventários de várias cidades (1709 a 1964) e índice de testamentos (1825 a 1975) do NEDHIS; sesmarias; Acervo Studart; mapa das freguesias; índice da Diocese de Iguatu; donos de terra em 1920.
 
