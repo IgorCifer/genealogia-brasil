@@ -173,7 +173,7 @@ def outro_lugar(a, b):
 
 def itens_do_filme(x):
     """Os itens que a anotação diz: "filme 4700000, item 2", "itens 3 e 4". Um filme pode trazer vários livros. Sem item, vale o filme inteiro."""
-    m = ITEM.search(limpo(x["onde"]))
+    m = ITEM.search((x["onde"] or "").lower())  # sem o limpo(), que junta "3-5" em "35"
     return frozenset(map(int, re.findall(r"\d+", m[1]))) if m else frozenset()
 
 
