@@ -225,6 +225,13 @@ Nas edições antigas, a leitura automática muitas vezes **apaga** a letra com 
 
 **O que testei, em 29/12/2026, no ano de 1909:** "Viosa", 247 resultados; "Viçosa", 49. O site mudou de versão nesse dia, e a armadilha continua. *Engana* porque a leitura também erra outras letras: zero não prova ausência. Dica de [olucasfarias](https://github.com/olucasfarias), no [PR 616](https://github.com/jotage0410/genealogia-brasil/pull/616).
 
+**Abrir direto a página de um dia.** Serve quando outra busca, um livro ou um parente já deu a data e a página, e você não quer folhear o jornal.
+1. Comece por `https://www.jornalminasgerais.mg.gov.br/edicao-do-dia?dados=`
+2. Cole depois do sinal de igual, trocando a data, a página e a palavra: `{"dataPublicacaoSelecionada":"1920-05-10T00:00:00","paginaSelecionada":7,"textoPesquisa":"Jatob"}`
+3. A data vai como ano, mês e dia. Mude só a data, a página e a palavra: aspas, chaves e vírgulas ficam.
+
+Exemplo inventado: a nomeação da professora Rita Curió saiu em 10/05/1920, na página 7. O endereço acima abre nessa página. *Engana* porque palavra com acento não é achada (veja o passo 2 da lista de cima), e o endereço pode mudar quando o site trocar de versão. Testado em 30/12/2026, em edições de 1919 e 1935: abriu a página certa. Dica de [iarleylcs](https://github.com/iarleylcs).
+
 **Testamento dentro do inventário.** Serve para achar a terra de origem de um imigrante, que o testamento pode dizer. A ficha não avisa que ele está lá.
 1. Abra o PDF do inventário e leia o título de herdeiros.
 2. Siga até o fim, atrás de um traslado (cópia) de testamento juntado mais adiante.
