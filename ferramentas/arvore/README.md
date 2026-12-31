@@ -511,6 +511,18 @@ O botão **Compartilhar**, no alto da página, faz uma imagem pronta para mandar
 
 Escolha o formato (**Status**, **Quadrado** ou **Deitado**) e a aparência (**Clara** ou **Escura**). **A vista de agora** tem também **Tela**, do tamanho da tela e grande o bastante para imprimir.
 
+### Pôster: a árvore inteira, com todo nome legível
+
+Na vista **Árvore**, **A vista de agora** tem mais um formato: **Pôster**. A **Tela** fotografa só o que cabe na janela. Com a árvore grande e o zoom lá embaixo, sobra pouco lugar para cada cartão. O **Pôster** não depende da janela nem do zoom: abre todos os ramos e todos os parentes de lado e faz a imagem do tamanho que for preciso, com o nome inteiro e os anos de cada um.
+
+Embaixo da prévia, escolha o que vai nele:
+
+- **A árvore inteira, toda aberta**.
+- **De** um antepassado **para cima**: ele embaixo, com os irmãos, e tudo o que está acima dele. É o jeito de imprimir só o lado da mãe, ou só o de uma bisavó. Se alguém estava escolhido na árvore, a janela já abre nele.
+- O botão **Com o caminho até embaixo**, ao lado, junta a descida dele até a pessoa de baixo. Os outros lados ficam fechados, com a conta de quantos há ali.
+
+A imagem pode passar de 10.000 pontos de largura. É para imprimir grande ou para abrir no computador e ir chegando perto. No computador ela vai até 16.000 pontos de lado e 100 milhões de pontos; no celular, até 16 milhões. Passou disso, a letra diminui para caber. Na tela, nada muda: os ramos fechados e o zoom ficam como estavam.
+
 **Sem nome de quem está vivo** vem ligado toda vez que a janela abre. Desligar é uma escolha de cada vez, e com **Esconder vivos** ligado na página ele não desliga. O nome do arquivo ganha `sem-vivos`.
 
 A imagem é feita no próprio navegador, sem internet. Quando o navegador não deixa mandar direto para o WhatsApp, use **Salvar imagem** e mande pelo aplicativo.
