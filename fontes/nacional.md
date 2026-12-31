@@ -60,6 +60,8 @@ Serve para achar o dia da morte de quem morreu há pouco tempo e pedir a segunda
 3. Busque só o sobrenome da família, com o primeiro nome da mãe. Podem aparecer os irmãos.
 4. Confira a data com outro papel.
 
+Quando o pai aparece, ele também serve de busca: sobrenome mais o primeiro nome do pai acha os filhos dele, inclusive os de outra união. No endereço, para ficar só nesta coleção: `q.surname=Jatoba&q.fatherGivenName=Bento&f.collectionId=5000754`. Só o nome do pai, sem nome nenhum do falecido, o site recusa. Testado em 31/12/2026: vieram três filhos de um mesmo pai, um deles falecido em cidade sem livro filmado. A lista mistura outros pais de mesmo primeiro nome: leia o nome inteiro em cada ficha.
+
 **Exemplo inventado:** sobrenome "Jatobá", mãe "Benta". Aparecem três irmãos, cada um com o seu cartório.
 
 **Quando engana:** não tem imagem, o pai quase nunca aparece e o nome da mãe vem com erro. Às vezes falta o dia da morte, ou o sexo vem trocado. Muita gente não está nela. A ficha pode citar gente viva: use só para quem já morreu. Testado em 30/12/2026, com cinco pessoas: uma data bateu com outro papel oficial, e outra ficou dois dias antes.
