@@ -40,6 +40,8 @@
 .seloB.dito{margin-left:2px;padding:0 12px 0 8px;background:var(--c2)}
 .seloB::after{content:"";position:absolute;inset:-8px}
 .seloB:active{transform:scale(.95)}
+.fichaP .civil{margin-top:8px;font-size:16px;line-height:1.35;color:var(--tinta2);text-wrap:balance}
+.civil b{font-weight:600;color:var(--tinta)}
 .fichaP .par{margin-top:9px;font-size:16px;line-height:1.42;color:var(--tinta2);text-wrap:balance}
 .fichaP .anosP{margin-top:2px;font-size:16px;color:var(--tinta)}
 

@@ -94,6 +94,9 @@ def _converter_ansel(texto):
     return "".join(saida)
 
 
+TIPO_NOME = {"married": "casad", "maiden": "solteir"}
+
+
 def _limpar_nome_ged(valor):
     return " ".join((valor or "").replace("/", " ").split())
 
@@ -333,11 +336,14 @@ def parse_gedcom(texto):
             continue
         nomes_raw = [_limpar_nome_ged(n["val"]) for n in todos(r, "NAME") if _limpar_nome_ged(n["val"])]
         nome = nomes_raw[0] if nomes_raw else r["xref"].strip("@")
-        outros = nomes_raw[1:]
         sexo_no = primeiro(r, "SEX")
         sexo = sexo_no["val"].strip().upper()[:1] if sexo_no else ""
         if sexo not in ("M", "F"):
             sexo = ""
+        outros = []
+        for n in [n for n in todos(r, "NAME") if _limpar_nome_ged(n["val"])][1:]:  # "2 TYPE married" diz que é o nome de casada
+            tipo = TIPO_NOME.get((primeiro(n, "TYPE") or {}).get("val", "").strip().lower())
+            outros.append(_limpar_nome_ged(n["val"]) + (f" (de {tipo}{'o' if sexo == 'M' else 'a'})" if tipo else ""))
 
         def ler_evento(tags):
             candidatos = []
@@ -512,11 +518,11 @@ def _cita_vivo(pessoas, vivos_ids):
     def partes(nome):
         return [w for w in re.split(r"[\W_]+", monta.dobra(nome).lower()) if w]
 
-    mortos = {tuple(partes(n)) for i, p in pessoas.items() if i not in vivos_ids for n in (p["nome"], *p["outros_nomes"])}
+    mortos = {tuple(partes(n)) for i, p in pessoas.items() if i not in vivos_ids for n in (p["nome"], *monta.ditos_assim(p["outros_nomes"]))}
     primeiros_mortos = {m[0] for m in mortos if m}
     vivos, sobrenomes, tamanhos = {}, {}, {}
     for i in vivos_ids:
-        for n in (pessoas[i]["nome"], *pessoas[i]["outros_nomes"]):
+        for n in (pessoas[i]["nome"], *monta.ditos_assim(pessoas[i]["outros_nomes"])):
             t = tuple(partes(n))
             if t:
                 vivos.setdefault(t[0], set()).add(t)
@@ -1086,7 +1092,10 @@ def exportar(pasta_dados, saida_ged, sem_vivos=False, hoje=None):
         out.append(f"0 {iid} INDI")
         out.append(f"1 NAME {_nome_ged(p['nome'])}")
         for outro in p.get("outros_nomes") or []:
-            out.append(f"1 NAME {_nome_ged(outro)}")
+            tipo = monta.DE_REGISTRO.search(str(outro))
+            out.append(f"1 NAME {_nome_ged(monta.DE_REGISTRO.sub('', str(outro)))}")
+            if tipo:
+                out.append(f"2 TYPE {'married' if tipo[1].lower().startswith('casad') else 'maiden'}")
         if p.get("sexo") in ("M", "F"):
             out.append(f"1 SEX {p['sexo']}")
         if not p.get("vivo"):
@@ -1226,11 +1235,11 @@ def _nomes_da_arvore(pasta_dados, hoje):
             return
         if x.get("vivo"):
             vivos[str(x["nome"])] = x.get("sexo")
-            for n in x.get("outros_nomes") or []:
-                vivos[str(n)] = x.get("sexo")
+            for n in monta.ditos_assim(x.get("outros_nomes")):
+                vivos[n] = x.get("sexo")
         else:
             mortos.add(str(x["nome"]))
-            mortos.update(str(n) for n in x.get("outros_nomes") or [])
+            mortos.update(monta.ditos_assim(x.get("outros_nomes")))
 
     for p in pacote["pessoas"]:
         junta(p)
@@ -1254,7 +1263,7 @@ def _nomes_do_gedcom(caminho, hoje):
         raise ValueError("Nenhuma pessoa (INDI) encontrada no GEDCOM completo.")
     vivos, mortos, ids_vivos = {}, set(), set()
     for pid, p in pessoas.items():
-        nomes_p = [n for n in (p["nome"], *p["outros_nomes"]) if n]
+        nomes_p = [n for n in (p["nome"], *monta.ditos_assim(p["outros_nomes"])) if n]
         if _pessoa_viva(p, pessoas, familias, hoje):
             ids_vivos.add(pid)
             for n in nomes_p:

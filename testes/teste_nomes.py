@@ -367,6 +367,23 @@ class Aparece(Base):
         for x in ("M.el", "Gequitiba", "Inácio Jequitibá"):
             self.assertIn(x, s)
 
+    def test_formas_antes_e_depois_do_casamento(self):
+        for nome, par, tem, nao in (("Rita Curió", "Bento da Costa Jatobá", ("Rita Jatobá, Rita Curió Jatobá",), ("Como solteira",)),
+                                    ("Olívia Imbuia do Ipê", "Zeferino Angico do Ipê", ("Olívia do Ipê", "Como solteira:       Olívia Imbuia "), ("Ipê do Ipê",)),
+                                    ("Nair Ipê", "Raul Umbu Filho", ("Nair Umbu, Nair Ipê Umbu",), ("Nair Filho",)),
+                                    ("Dalva da Silva", "Raul da Silva", (), ("Como casada", "Como solteira"))):
+            self.nomes("anotar", nome, "--sexo", "F", "--conjuge", par)
+            s = self.nomes("formas", nome)
+            for x in tem:
+                self.assertIn(x, s, nome)
+            for x in nao:
+                self.assertNotIn(x, s, nome)
+
+    def test_nome_de_casada_guardado_com_a_palavra_ao_lado(self):
+        self.nomes("anotar", "Rita Curió", "--sexo", "F", "--forma", "Rita Curió Jatobá (de casada)")
+        self.assertIn("Rita Curió", self.partes("compareceu Rita Curió Jatobá").get("QUEM DA LISTA APARECE", ""))
+        self.assertIn("Já visto como:       Rita Curió Jatobá (de casada)", self.nomes("formas", "Rita Curió"))
+
     def test_prenome_com_grafia_antiga(self):
         for hoje, antiga in (("Inês", "Ignez"), ("Madalena", "Magdalena"), ("Raquel", "Rachel"), ("Escolástica", "Escholastica"), ("Bárbara", "Barbora"),
                              ("Ezequiel", "Ezechiel"), ("Petronilha", "Petronilla"), ("Hermenegildo", "Ermenegildo"), ("Ildefonso", "Idelfonso")):
