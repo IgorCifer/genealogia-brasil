@@ -81,6 +81,15 @@ A cúria de Salvador guarda também os processos de ordenação, no [Laboratóri
 
 **Sudoeste do estado:** o site da [Diocese de Caetité](https://diocesedecaetite.org.br/paroquias/) tem uma página por paróquia, com a data de fundação, o e-mail e o telefone da secretaria. Quando o FamilySearch só mostra o cartório de uma cidade, escreva à paróquia, com cópia para a cúria, e pergunte onde está o livro. *Engana* porque a paróquia ter sido fundada em 1840 não garante que o livro exista, e o que é de antes está em outra paróquia. Lida a página de Macaúbas em 27/12/2026; o pedido, ninguém testou. Dica de [moreiralud](https://github.com/moreiralud), na issue [118](https://github.com/jotage0410/genealogia-brasil/issues/118).
 
+**Norte do estado, Jacobina e Senhor do Bonfim:** a [Diocese de Bonfim](https://diocesedebonfim.org.br/paroquias/) tem uma ficha por paróquia, separadas por região. A [história da diocese](https://diocesedebonfim.org.br/historia-da-diocese/) conta que ela saiu da arquidiocese de Salvador em 1933. Serve para saber a quem perguntar por um livro que não está na internet.
+1. Ache a paróquia de hoje e veja que municípios e povoados ela atende.
+2. O registro é de antes de 1933? Pergunte pelo livro na paróquia e na cúria de Bonfim, e lembre que a cúria de Salvador pode ter papéis da época em que mandava ali.
+3. No pedido, diga o tipo de livro e o ano. Pergunte onde o livro está guardado hoje.
+
+Exemplo inventado: Rita Curió foi batizada em 1900 num povoado que hoje tem paróquia própria. A paróquia é nova, e o livro de 1900 deve ter ficado na matriz antiga.
+
+*Engana:* a área de hoje não garante onde se fez o registro antigo, nem quem guarda o livro. Testado em 30/12/2026: li a história e quatro fichas, e uma das paróquias atende dois municípios. Pedido de livro, não testei.
+
 ## Fora de Salvador
 - **Cachoeira, Nudoc da UFRB:** acervo da comarca de Maragogipe, 1804 a 1980, com inventários, livros de tabelião e habilitações de casamento ([relato da equipe](https://portal.febab.org.br/cbbd2019/article/view/1981)). Não fomos lá.
 - **Inventários de seis fóruns, no catálogo da UNEB:** o [catálogo](https://acervos.uneb.br/) traz a ficha de cada processo. São 1.223 fichas de Rio de Contas, 602 de Paratinga, 557 de Palmas de Monte Alto, 383 de Guanambi, 173 de Andaraí e 135 de Caetité. A mais antiga que vi é de 1735.
