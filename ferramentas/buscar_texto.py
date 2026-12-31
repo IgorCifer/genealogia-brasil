@@ -41,12 +41,14 @@ def ler_texto(caminho):
     return texto.replace("\r\n", "\n").replace("\r", "\n")
 
 
-def limpar(texto):
+def limpar(texto, trocar=True):
+    """Sem acento, minúsculo, sem linha partida. trocar: ß vira ss, ł vira l; na expressão regular a letra fica como está."""
     texto = re.sub(r"(\w)-\s*\n\s*(\w)", r"\1\2", texto)  # palavra partida
     # letras separadas por um espaço só; dois espaços continuam separando palavras
     texto = re.sub(r"(?<!\w)(?:\w ){3,}\w(?!\w)", lambda m: m.group().replace(" ", ""), texto)
     if not texto.isascii():
-        texto = "".join(c for c in unicodedata.normalize("NFD", texto) if not unicodedata.combining(c)).translate(LETRAS)
+        texto = "".join(c for c in unicodedata.normalize("NFD", texto) if not unicodedata.combining(c))
+        texto = texto.translate(LETRAS) if trocar else texto
     return re.sub(r"\s+", " ", texto).lower()
 
 
@@ -58,56 +60,28 @@ def paginas(texto):
     return list(enumerate(texto.split("\f"), 1))
 
 
-def sem_marca(texto):
-    return "".join(c for c in unicodedata.normalize("NFD", texto) if not unicodedata.combining(c)).lower()
-
-
 def limpar_regex(padrao):
     """Remove acentos e deixa minúscula preservando escapes como \\s, \\d e \\w."""
     saida, i = [], 0
-    classe, longas = None, []  # dentro de [...]: onde ela começou, e as letras que valem duas (ß vale ss)
     while i < len(padrao):
         if padrao[i] == "\\" and i + 1 < len(padrao):
             saida.append(padrao[i: i + 2])
             i += 2
             continue
-        letra = sem_marca(padrao[i])
-        nova = letra.translate(LETRAS)
-        if classe is None:
-            saida.append(nova if len(nova) < 2 else f"(?:{nova})")  # em grupo, para "ß?" valer pelas duas letras
-            if letra == "[":
-                classe, longas = len(saida) - 1, []
-                if padrao[i + 1: i + 2] == "^":
-                    saida.append("^")
-                    i += 1
-                if padrao[i + 1: i + 2] == "]":  # o "]" logo no começo é letra, não o fim
-                    saida.append("]")
-                    i += 1
-        elif letra == "]":
-            saida.append(letra)
-            dentro = saida[classe:]
-            if longas and dentro[1] == "^":  # [^ß] recusa os dois S de "ss": no texto limpo, Weiß e Weiss são iguais
-                fora = "".join(f"(?!{x})(?<!{x[0]}(?={x[1]}))" for x in longas)
-                saida[classe:] = [f"(?:{fora}{''.join(dentro)})"]
-            elif longas:  # [ß] sozinho vale só "ss"; [ßs] vale "ss" ou "s"
-                so_longas = len(dentro) == len(longas) + 2
-                saida[classe:] = [f"(?:{'|'.join(longas if so_longas else longas + [''.join(dentro)])})"]
-            classe = None
-        elif len(nova) > 1:
-            longas.append(nova)
-            saida.append(letra)  # fica na classe só para ela não se esvaziar: o texto limpo não tem mais essa letra
-        else:
-            saida.append(nova)
+        decomp = unicodedata.normalize("NFD", padrao[i])
+        sem = "".join(c for c in decomp if not unicodedata.combining(c))
+        saida.append(sem.lower())
         i += 1
     return "".join(saida)
 
 
-def procurar(texto, padroes, antes=80, depois=130):
-    """Devolve {termo: [(página, trecho)]}."""
+def procurar(texto, padroes, antes=80, depois=130, regex=()):
+    """Devolve {termo: [(página, trecho)]}. regex: os termos que são expressão regular, lidos com ß, ł e ø como no livro."""
     achados = {termo: [] for termo in padroes}
     for numero, corpo in paginas(texto):
-        corpo = limpar(corpo)
+        trocado, original = limpar(corpo), limpar(corpo, trocar=False) if regex else ""
         for termo, padrao in padroes.items():
+            corpo = original if termo in regex else trocado
             for m in padrao.finditer(corpo):
                 achados[termo].append((numero, corpo[max(0, m.start() - antes): m.end() + depois]))
     return achados
@@ -128,7 +102,7 @@ def main():
     ap.add_argument("arquivos_e_nomes", nargs="+", help="arquivos .txt, ou uma pasta com barra no fim, e nomes a procurar")
     ap.add_argument("--lista", help="arquivo com um nome por linha")
     ap.add_argument("--grafias", action="store_true", help="aceita as grafias antigas de cada nome")
-    ap.add_argument("--regex", action="append", default=[], help="expressão regular, sem acento")
+    ap.add_argument("--regex", action="append", default=[], help="expressão regular, sem acento. ß, ł e ø ficam como no livro: Wei(ß|ss)")
     ap.add_argument("--max", type=int, default=8, help="trechos por nome e arquivo (padrão: 8)")
     args = ap.parse_args()
 
@@ -156,8 +130,8 @@ def main():
     for nome in nomes:
         palavras = [expressao(p) if args.grafias else re.escape(limpar(p)) for p in nome.split()]
         padroes[nome] = re.compile(r"(?<!\w)" + r"\s+(?:d[aeo]s?\s+)?".join(palavras) + r"(?!\w)")
-    for r in args.regex:
-        padroes[r] = re.compile(limpar_regex(r), re.I)
+    regex = {(f"{r} (expressão)" if r in padroes else r): re.compile(limpar_regex(r), re.I) for r in args.regex}  # o mesmo termo pode ser nome e expressão
+    padroes.update(regex)
 
     for arquivo in arquivos:
         texto = ler_texto(arquivo)
@@ -165,7 +139,7 @@ def main():
         print(f"\n=== {arquivo}: {len(paginas(texto))} páginas, {letras} letras")
         if letras < 50 * len(paginas(texto)):
             print("  AVISO: quase sem texto. É foto? Rode pdf_texto.py com --ocr. Zero aqui não diz nada.")
-        for termo, lista in procurar(texto, padroes).items():
+        for termo, lista in procurar(texto, padroes, regex=regex).items():
             print(f"  {termo}: {len(lista)}")
             for numero, trecho in lista[: args.max]:
                 print(f"    p. {numero}: ...{trecho}...")

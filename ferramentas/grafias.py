@@ -71,8 +71,8 @@ VOGAIS = tuple(
 LETRAS = str.maketrans({"ß": "ss", "ẞ": "SS", "ł": "l", "Ł": "L", "ø": "o", "Ø": "O", "đ": "d", "Đ": "D", "ð": "d", "Ð": "D", "þ": "th", "Þ": "Th", "æ": "ae", "Æ": "Ae", "œ": "oe", "Œ": "Oe", "ı": "i", "ſ": "s"})
 
 
-def limpo(texto: str) -> str:
-    """Minúsculas e sem acento, mas guarda o ç para saber que tem som de s."""
+def limpo(texto: str, trocar: bool = True) -> str:
+    """Minúsculas e sem acento, mas guarda o ç para saber que tem som de s. Sem trocar, ß e ł também ficam."""
     fora = []
     for letra in texto.lower():
         if letra == "ç":
@@ -83,12 +83,12 @@ def limpo(texto: str) -> str:
             for c in unicodedata.normalize("NFD", letra)
             if not unicodedata.combining(c)
         ]
-    return "".join(fora).translate(LETRAS)
+    return "".join(fora).translate(LETRAS if trocar else {})
 
 
-def pedacos(nome: str) -> list[tuple[str, list[str]]]:
+def pedacos(nome: str, trocar: bool = True) -> list[tuple[str, list[str]]]:
     """Quebra o nome em pedaços: [(o que está escrito, [trocas])]."""
-    nome, i = limpo(nome), 0
+    nome, i = limpo(nome, trocar), 0
     saida: list[tuple[str, list[str]]] = []
     while i < len(nome):
         for padrao, trocas in PADROES:
@@ -113,6 +113,12 @@ def pedacos(nome: str) -> list[tuple[str, list[str]]]:
             saida.append((nome[i], []))
             i += 1
     return saida
+
+
+def escritas(nome: str) -> list[list[tuple[str, list[str]]]]:
+    """Os pedaços do nome. Com ß, ł ou ø são duas escritas: a trocada (weiss) e a do livro (weiß)."""
+    trocada, do_livro = pedacos(nome), pedacos(nome, trocar=False)
+    return [trocada] if trocada == do_livro else [trocada, do_livro]
 
 
 def peso(pedaco: str) -> int:
@@ -187,31 +193,35 @@ def variantes(nome: str, duas: bool = False) -> list[str]:
 
 def curingas(nome: str) -> list[str]:
     """Uma busca por letra duvidosa. Mantém ao menos três letras certas."""
-    p = pedacos(nome)
     saida: list[str] = []
-    for i, (atual, trocas) in enumerate(p):
-        if not trocas or i == 0:
-            continue
-        # um "?" por letra do pedaço: "gom??" acha Gomes e Gomez, e "gom?" não acha nenhum dos dois
-        sinal = "?" * len(atual) if all(len(t) == len(atual) for t in trocas[:2]) else "*"
-        novo = "".join(sinal if j == i else x for j, (x, _) in enumerate(p))
-        if len(re.sub(r"[?*]", "", novo)) >= 3 and novo not in saida:
-            saida.append(novo)
+    for p in escritas(nome):
+        for i, (atual, trocas) in enumerate(p):
+            if not trocas or i == 0:
+                continue
+            # um "?" por letra do pedaço: "gom??" acha Gomes e Gomez, e "gom?" não acha nenhum dos dois
+            sinal = "?" * len(atual) if all(len(t) == len(atual) for t in trocas[:2]) else "*"
+            novo = "".join(sinal if j == i else x for j, (x, _) in enumerate(p))
+            if len(re.sub(r"[?*]", "", novo)) >= 3 and novo not in saida:
+                saida.append(novo)
     return saida
 
 
 def expressao(nome: str) -> str:
     """Pega o nome certo e qualquer mistura das trocas, em texto sem acento."""
-    p = pedacos(nome)
-    return ("h?" if p and p[0][0] in VOGAIS else "") + "".join(
-        re.escape(a)
-        if not ts
-        else "(?:"
-        + "|".join(re.escape(x) for x in [a, *ts] if x)
-        + ")"
-        + ("?" if "" in ts else "")
-        for a, ts in p
-    )
+    formas = [
+        ("h?" if p and p[0][0] in VOGAIS else "")
+        + "".join(
+            re.escape(a)
+            if not ts
+            else "(?:"
+            + "|".join(re.escape(x) for x in [a, *ts] if x)
+            + ")"
+            + ("?" if "" in ts else "")
+            for a, ts in p
+        )
+        for p in escritas(nome)
+    ]
+    return formas[0] if len(formas) == 1 else f"(?:{'|'.join(formas)})"
 
 
 def linha_ou(nome: str, com: str = "", duas: bool = False, quantas: int = 8) -> str:

@@ -277,7 +277,6 @@ class Letras(unittest.TestCase):
         for busca, livro in (("Weiss", "Bento Weiß, colono"), ("Weiß", "Bento Weiss, colono"), ("Lucja", "Łucja Jatobá"), ("Søren", "Soren Curió")):
             texto = buscar_texto.limpar(livro)
             self.assertRegex(texto, nomes.expressao(busca), busca)
-            self.assertRegex(texto, buscar_texto.limpar_regex(busca), busca)
 
     def test_letra_com_acento_em_cima_tambem_vale(self):
         for escrito in ("H\u01ffst", "Ho\u0338\u0301st", "H\u00f8\u0301st"):  # a mesma letra, escrita de três jeitos no arquivo
@@ -285,9 +284,30 @@ class Letras(unittest.TestCase):
             self.assertEqual(buscar_texto.limpar(escrito), "host", ascii(escrito))
             self.assertEqual(grafias.limpo(escrito), "host", ascii(escrito))
 
-    def test_expressao_regular_guarda_a_estrutura(self):
-        for busca, texto, acha in ((r"\bWei[ßs]\b", "Bento Weiß", True), (r"\bWei[ßs]\b", "Bento Weis", True), (r"\bWeiß?\b", "Bento Wei", True), (r"\bWeiß?\b", "Bento Weis", False), (r"\bWei[^ß]\b", "Bento Weit", True), (r"\bWei[^ß]+\b", "Bento Weiß", False), (r"\bWeis[^ß]", "Bento Weiß", False), (r"\bWeis[^ß]", "Bento Weiss", False), (r"\bWei[^ßt]\b", "Bento Weit", False), (r"\bWei[^ß]+\b", "Bento Weis", True), (r"(?<=Wei[ß])mann", "Bento Weißmann", True), (r"(?<=Wei[ßæ])mann", "Bento Weißmann", True), (r"(?<=Wei[^ß])mann", "Bento Weitmann", True), (r"[]ß]x", "ßx", True), (r"\bJatob[áã]\b", "Bento Jatobá", True), (r"\[ß\]", "[ß]", True)):
-            self.assertEqual(bool(re.search(buscar_texto.limpar_regex(busca), buscar_texto.limpar(texto))), acha, (busca, texto))
+    def test_expressao_regular_le_a_letra_como_esta_no_livro(self):
+        for busca, texto, acha in ((r"\bWei[ßs]\b", "Bento Weiß", True), (r"\bWei\u00df\b", "Bento Weiß", True), (r"\bWei[^ß]+\b", "Bento Weiß", False), (r"(?<=Wei[ß])mann", "Bento Weißmann", True), (r"\b[æ-ø]gir\b", "Bento Ægir", True), (r"\bWei(ß|ss)\b", "Bento Weiss", True), (r"\bJatob[áã]\b", "Bento Jatobá", True)):
+            achados = buscar_texto.procurar(texto, {busca: re.compile(buscar_texto.limpar_regex(busca), re.I)}, regex=[busca])
+            self.assertEqual(bool(achados[busca]), acha, (busca, texto))
+
+    def test_mesmo_termo_como_nome_e_como_expressao(self):
+        with tempfile.TemporaryDirectory() as pasta:
+            livro = Path(pasta) / "livro.txt"
+            livro.write_text("Bento Weiß, colono", "utf-8")
+            r = subprocess.run([sys.executable, str(RAIZ / "ferramentas" / "buscar_texto.py"), str(livro), "Weiss", "--regex", "Weiss", "--regex", "Wei[ß]"], capture_output=True, text=True, encoding="utf-8")
+        self.assertEqual(r.returncode, 0, r.stderr)
+        for linha in ("  Weiss: 1", "  Weiss (expressão): 0", "  Wei[ß]: 1"):
+            self.assertIn(linha, r.stdout.splitlines())
+
+    def test_a_expressao_do_grafias_acha_as_duas_escritas(self):
+        for nome, livros in (("Weiß", ("Weiß", "Weiss", "Veiß")), ("Łucja", ("Łucja", "Lucja")), ("Søren", ("Søren", "Soren")), ("Ægir", ("Ægir", "Aegir"))):
+            for livro in livros:
+                for trocar in (True, False):
+                    self.assertRegex(buscar_texto.limpar(livro, trocar), f"^{grafias.expressao(nome)}$", (nome, livro, trocar))
+
+    def test_curinga_guarda_tambem_a_letra_do_livro(self):
+        self.assertIn("łuc?a", grafias.curingas("Łucja"))
+        self.assertIn("luc?a", grafias.curingas("Łucja"))
+        self.assertEqual(len(grafias.curingas("Menezes")), len(set(grafias.curingas("Menezes"))))
 
     def test_o_que_ja_funcionava_continua(self):
         for escrito, chave in (("Rita Müller", ["rita", "muller"]), ("Tomé Jatobá", ["tome", "jatoba"]), ("Simão d'Ipê", ["simao", "ipe"])):
