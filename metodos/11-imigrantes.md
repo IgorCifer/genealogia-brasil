@@ -1818,6 +1818,18 @@ Exemplo inventado: Bento Jatobá chega a São Leopoldo em dezembro, com dois fil
 
 Testado em 28/12/2026, com uma família de 1827: vieram a lista da fronteira, o navio, a aldeia e as mortes na viagem. O sobrenome da mulher e o ano de nascimento do marido não batiam com outras fontes. Procurei outros sobrenomes de imigrantes e vários não estavam. Dica de [bruschu](https://github.com/bruschu), no [PR 157](https://github.com/jotage0410/genealogia-brasil/pull/157).
 
+### Holanda: como separar navios com nomes parecidos
+A [MarHisData](https://www.marhisdata.nl/), base de uma fundação holandesa, reúne registros de navios mercantes desde 1813, com maior cobertura dos que navegaram sob bandeira holandesa. Serve para conferir a história do navio, não só a lista dos passageiros.
+
+1. Abra o site, escolha **Schip** (navio) nas opções de busca, ou [a busca de navios](https://www.marhisdata.nl/zoeken&s=schip). Procure pelo nome e variações; se precisar, procure o capitão em **Gezagvoerder**.
+2. Abra a ficha e compare as datas, o capitão, o porto, os nomes anteriores e a bandeira. Em **Algemene informatie** (informações gerais) ficam notícias de época; em **Akten** (atos), transcrições com a referência ao arquivo.
+3. Anote o jornal e a data para procurar o original no [Delpher](https://www.delpher.nl/) ou o ato no arquivo indicado.
+4. Compare a viagem com o manifesto de passageiros e o registro de chegada à colônia. Uma troca de navio no Rio de Janeiro pode explicar divergências.
+
+Exemplo inventado: o manifesto de Bento Jatobá traz o veleiro Cedro, mas uma lista posterior diz Cedro Azul. Compare os capitães e as datas, sem concluir que são o mesmo navio só pelo nome.
+
+*Engana:* a ficha é uma compilação. Uma notícia de chegada de navio não diz que determinada pessoa desembarcou, e as quantidades de passageiros podem variar conforme a fonte. A bandeira, o porto de saída e o local de registro do navio também são informações diferentes. Testado em 31/12/2026: a ficha de um navio de 1825 trouxe a transcrição da matrícula, o capitão, o porto de saída e notícia de chegada ao Rio. Os atos e jornais originais ainda não foram lidos.
+
 ### Holanda: a criança do navio com outro sobrenome
 Serve quando a lista de chegada traz uma família holandesa e, no meio dela, uma criança com **outro sobrenome**. Ela pode ser filha do primeiro marido da mãe. Na Holanda, a criança continuava com o sobrenome do pai morto, e a viúva aparecia nos registros com o nome de solteira.
 
