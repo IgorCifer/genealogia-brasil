@@ -413,6 +413,21 @@ Exemplo inventado: o batismo de João Jatobá não está no Rio Grande do Sul. P
 
 *Engana* porque o título diz 1879 a 2020, e cada lugar tem só alguns anos. Não achar não quer dizer nada para quem nasceu em Cerro Largo ou Rivera. Lida a tabela em 28/12/2026; os livros de Cerro Largo, ninguém abriu. Dica de [mvpsaraiva](https://github.com/mvpsaraiva), na issue [127](https://github.com/jotage0410/genealogia-brasil/issues/127).
 
+### Fronteira com o Uruguai: a busca de texto lê os livros, e a linha dos avós diz a nacionalidade
+Serve para saber de que lado da fronteira a pessoa nasceu, e quando e onde morreram os pais dela, quando os livros brasileiros não dizem. Filho casado costumava morar do outro lado, e registrava os filhos lá.
+
+A [busca de texto completo](https://www.familysearch.org/pt/search/full-text) do FamilySearch lê os livros do registro civil uruguaio que o índice de nomes não cobre, e mostra a imagem. Pede conta grátis.
+
+1. Busque pelos **avós**, não pela pessoa: `+Sobrenome +"Nome e sobrenome da avó"`. O sinal de mais obriga a palavra; as aspas prendem a frase.
+2. Escreva os prenomes em espanhol e tente as duas grafias: Estevão e Esteban, Thereza e Teresa, Guilherme e Guillermo.
+3. Escreva a cidade brasileira como o escrivão uruguaio escrevia. **Jaguarão é "Yaguarón"**, também sem acento. O estado vem como "Estado de Rio Grande, Brasil".
+4. No nascimento uruguaio, leia a linha "nieta por línea paterna de" e a seguinte. O formulário pede a nacionalidade de cada avô, e às vezes o dia e o lugar da morte. "Oriental" quer dizer uruguaio; do lado de cá, "natural do Estado Oriental".
+5. Repita a busca nos livros brasileiros do distrito da fronteira. O casamento civil daqui também diz quem é "natural do Estado Oriental".
+
+Exemplo inventado: Otília Curió some dos livros de Jaguarão. A busca `+Jequitibá +"Otilia Curió"` traz um nascimento de 1905 em Treinta y Tres: o filho dela declara a criança "nieta de Bento Jequitibá y Otilia Curió, aquel Brasilero y esta Oriental, ambos fallecidos". Outro registro, de um irmão dela, diz que o pai morreu "en Yaguarón" em agosto de tal ano.
+
+*Engana* porque quem declara é o neto ou o filho, de memória: o ano da morte pode estar errado. A nacionalidade também se troca: num termo brasileiro o escrivão inverteu avô e avó, repetindo a frase do termo vizinho; confira em mais de um registro. "Oriental" diz o país, não a cidade. A busca não acha tudo, porque a leitura do computador erra sobrenomes; zero resultado não quer dizer que não existe. Testado em 31/12/2026 com uma família do 2º distrito de Jaguarão: vieram livros de nascimento e de óbito de Treinta y Tres, de 1885 a 1917, com imagem, e três registros deram a nacionalidade de uma avó e duas datas de morte que não estão nos livros brasileiros on-line. A busca com "Yaguaron" trouxe um deles. Apareceu também um livro de nascimentos de Cerro Largo, 1879 a 1888, na lista de resultados; esse eu não abri. Os outros departamentos não foram testados.
+
 ### Montevidéu, 1816 a 1828: quem veio com a tropa portuguesa
 Serve para a família daqui que diz "natural de Montevidéu" ou "da Espanha" antes de 1830. Oficial e soldado português casaram lá nesses anos. O assento diz posto, terra e pais, e o batismo traz os quatro avós.
 
