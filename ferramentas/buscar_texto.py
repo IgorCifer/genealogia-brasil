@@ -85,8 +85,13 @@ def limpar_regex(padrao):
                     i += 1
         elif letra == "]":
             saida.append(letra)
-            if longas and saida[classe + 1] != "^":
-                saida[classe:] = [f"(?:{'|'.join(longas)}|{''.join(saida[classe:])})"]
+            dentro = saida[classe:]
+            if longas and dentro[1] == "^":  # [^ß] recusa os dois S de "ss": no texto limpo, Weiß e Weiss são iguais
+                fora = "".join(f"(?!{x})(?<!{x[0]}(?={x[1]}))" for x in longas)
+                saida[classe:] = [f"(?:{fora}{''.join(dentro)})"]
+            elif longas:  # [ß] sozinho vale só "ss"; [ßs] vale "ss" ou "s"
+                so_longas = len(dentro) == len(longas) + 2
+                saida[classe:] = [f"(?:{'|'.join(longas if so_longas else longas + [''.join(dentro)])})"]
             classe = None
         elif len(nova) > 1:
             longas.append(nova)

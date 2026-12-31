@@ -286,7 +286,7 @@ class Letras(unittest.TestCase):
             self.assertEqual(grafias.limpo(escrito), "host", ascii(escrito))
 
     def test_expressao_regular_guarda_a_estrutura(self):
-        for busca, texto, acha in ((r"\bWei[ßs]\b", "Bento Weiß", True), (r"\bWei[ßs]\b", "Bento Weis", True), (r"\bWeiß?\b", "Bento Wei", True), (r"\bWeiß?\b", "Bento Weis", False), (r"\bWei[^ß]\b", "Bento Weit", True), (r"[]ß]x", "ßx", True), (r"\bJatob[áã]\b", "Bento Jatobá", True), (r"\[ß\]", "[ß]", True)):
+        for busca, texto, acha in ((r"\bWei[ßs]\b", "Bento Weiß", True), (r"\bWei[ßs]\b", "Bento Weis", True), (r"\bWeiß?\b", "Bento Wei", True), (r"\bWeiß?\b", "Bento Weis", False), (r"\bWei[^ß]\b", "Bento Weit", True), (r"\bWei[^ß]+\b", "Bento Weiß", False), (r"\bWeis[^ß]", "Bento Weiß", False), (r"\bWeis[^ß]", "Bento Weiss", False), (r"\bWei[^ßt]\b", "Bento Weit", False), (r"\bWei[^ß]+\b", "Bento Weis", True), (r"(?<=Wei[ß])mann", "Bento Weißmann", True), (r"(?<=Wei[ßæ])mann", "Bento Weißmann", True), (r"(?<=Wei[^ß])mann", "Bento Weitmann", True), (r"[]ß]x", "ßx", True), (r"\bJatob[áã]\b", "Bento Jatobá", True), (r"\[ß\]", "[ß]", True)):
             self.assertEqual(bool(re.search(buscar_texto.limpar_regex(busca), buscar_texto.limpar(texto))), acha, (busca, texto))
 
     def test_o_que_ja_funcionava_continua(self):
