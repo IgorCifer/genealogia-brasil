@@ -44,7 +44,8 @@ BATE, NAO_HA = "bate", "não existe ficha"
 
 def sons(nome):
     """O nome inteiro, palavra por palavra pelo som, sem tirar "Filho" nem "de Jesus"."""
-    return [buscas.som(x) for x in nomes.palavras(nome)]
+    # nomes.palavras larga o que vem em minúscula, e "Bento Tomé filho" passaria por "Bento Tomé"
+    return [buscas.som(x) for x in nomes.palavras(" ".join(x[:1].upper() + x[1:] for x in (nome or "").split()))]
 
 
 class Peneira:

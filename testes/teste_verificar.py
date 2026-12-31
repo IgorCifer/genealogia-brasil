@@ -162,7 +162,7 @@ class AsCegas(Base):
             self.assertIn("Bateu.", self.roda("leu", nome, "--nome", lido, "--filho", "Tomé", "--ano", "1920", "--quem", "x"), (nome, lido))
 
     def test_sobrenome_que_tambem_e_prenome_nao_vale_pela_metade(self):
-        for nome, lido in (("Bento Tomé", "Bento"), ("Bento Tomé", "Bento Vicente"), ("Bento Tomé", "Tomé Bento"), ("Bento Tomé", "Rita Tomé"), ("Bento Tomé", "Bento Tomé Filho"), ("Bento Tomé", "Bento Tomé Neto"), ("Bento Tomé", "Bento Tomé de Jesus"), ("Bento de Jesus", "Bento")):
+        for nome, lido in (("Bento Tomé", "Bento"), ("Bento Tomé", "Bento Vicente"), ("Bento Tomé", "Tomé Bento"), ("Bento Tomé", "Rita Tomé"), ("Bento Tomé", "Bento Tomé Filho"), ("Bento Tomé", "Bento Tomé Neto"), ("Bento Tomé", "Bento Tomé filho"), ("Bento Tomé filho", "Bento Tomé"), ("Bento Tomé", "Bento Tomé neto"), ("Bento Tomé", "Bento Tomé de Jesus"), ("Bento de Jesus", "Bento")):
             self.registro.unlink(missing_ok=True)
             self.de(8)["nome"] = nome
             self.grava()
