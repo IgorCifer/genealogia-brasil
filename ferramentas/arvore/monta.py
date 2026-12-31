@@ -1280,6 +1280,8 @@ def quem_vive(dados, hoje=None):
 
 def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=False):
     """Lê a pasta dos dados e devolve (html, avisos, conta). so_nomes: para antes, e devolve quem_vive()."""
+    if sem_vivos and com_vivos:
+        raise ValueError('sem_vivos e com_vivos pedem coisas contrárias: escolha um.')
     dados, fotos = pathlib.Path(dados), pathlib.Path(fotos)
     hoje = hoje or datetime.date.today().year
     avisos = []
@@ -1401,7 +1403,7 @@ def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=Fa
     gente = Gente(validas, avisos)
     gente.entra(lados)
     gente.vidas(lambda pos: (resumo[raiz_grupo[pos]], geracao[raiz_grupo[pos]]), hoje)
-    retrato_no_lugar(gente, avisos)
+    retrato_no_lugar(gente, avisos, com_vivos)
     vida = {r: decide(v, geracao[r], hoje) for r, v in resumo.items()}  # vale para quem está em "fora". Dos outros, os parentes também contam
     vida.update({raiz_grupo[p['pos']]: gente.vida[f'p{p["pos"]}'] for p in validas})
     grupo_vivo = {r: v != 'nao' for r, v in vida.items()}
@@ -1680,7 +1682,7 @@ def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=Fa
             d['foto'] = None
         else:
             arqs[d['foto']] = f
-    arqs.update(poe_retratos(pessoas, parentes, docs, brutos, arqs, fotos, avisos))
+    arqs.update(poe_retratos(pessoas, parentes, docs, brutos, arqs, fotos, avisos, com_vivos))
 
     esc = None
     if sem_vivos:
@@ -1776,17 +1778,17 @@ def sem_contou(x):
     return {k: v for k, v in x.items() if k != 'contou' and not (k == 'por_que' and QUEM_CONTOU.match(str(v or '')))}
 
 
-def retrato_no_lugar(gente, avisos):
-    """De quem está vivo o retrato sai, nem com --com-vivos fica. De quem está em dois lugares da árvore, vai para a ficha que vale."""
+def retrato_no_lugar(gente, avisos, com_vivos):
+    """Sem --com-vivos, tira o retrato de quem vive. De quem está em dois lugares, leva o retrato para a ficha que vale."""
     for k, n in gente.nos.items():
-        if n['x'].get('retrato') and gente.vivo[k]:
+        if n['x'].get('retrato') and gente.vivo[k] and not com_vivos:
             n['x'].pop('retrato')
             avisos.append(f'{gente.endereco(k)} {n["x"]["nome"]}: o retrato não entrou, porque a pessoa está viva ou pode estar')
         elif n['x'].get('retrato') and k in gente.igual:
             gente.nos[gente.c(k)]['x'].setdefault('retrato', n['x']['retrato'])
 
 
-def poe_retratos(pessoas, parentes, docs, brutos, arqs, fotos, avisos):
+def poe_retratos(pessoas, parentes, docs, brutos, arqs, fotos, avisos, com_vivos):
     """Confere o campo "retrato" e deixa nele só o que a página usa. Devolve as fotos que não são de documento: {nome na página: arquivo}.
 
     O corte só vale em foto de documento que já está na página: a foto vai inteira para dentro do arquivo, e um grupo cortado
@@ -1813,7 +1815,7 @@ def poe_retratos(pessoas, parentes, docs, brutos, arqs, fotos, avisos):
         f = fotos / nome
         if id(x) in nas_linhas:
             erro = 'ponha a pessoa em "irmaos", "filhos" ou parentes.json. Em "irmaos_e_filhos" ele não aparece'
-        elif x.get('vivo'):
+        elif x.get('vivo') and not com_vivos:
             erro = 'a pessoa está viva ou pode estar'
         elif not nome or not f.is_file():
             erro = f'não achei a foto {nome}'
@@ -2095,7 +2097,7 @@ def main(argv=None):
     a.add_argument('fotos', nargs='?', help='pasta das fotos (padrão: fotos, ao lado da pasta dos dados)')
     a.add_argument('saida', nargs='?', help='arquivo que será criado (padrão: arvore.html, ao lado da pasta dos dados)')
     a.add_argument('--sem-vivos', action='store_true', help='troca o nome de quem está vivo por "Pessoa viva" dentro do próprio arquivo')
-    a.add_argument('--com-vivos', action='store_true', help='põe também as datas, os lugares e os documentos de quem está vivo. Só para guardar em casa: nunca em site aberto')
+    a.add_argument('--com-vivos', action='store_true', help='põe também as datas, os lugares, os documentos e os retratos de quem está vivo. Só para guardar em casa: nunca em site aberto')
     o = a.parse_args(argv)
     dados = pathlib.Path(o.dados).resolve()
     fotos = pathlib.Path(o.fotos) if o.fotos else dados.parent / 'fotos'

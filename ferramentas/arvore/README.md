@@ -493,7 +493,7 @@ O retrato aparece no cartão do antepassado na vista Árvore, no alto da ficha e
 - `corte`: o pedaço da foto, em `[x, y, largura]`, de 0 a 1. A altura sai sozinha, no formato 3 por 4. Só vale em foto que já está na página como documento, e por isso não aumenta o arquivo. Sem `corte`, vale o meio da foto.
 - `por`: quem diz que é aquela pessoa. Quem é quem vem da legenda ou da família, nunca do rosto.
 
-**De quem está vivo o retrato não entra, nem com `--com-vivos`.** O retrato que sai de um documento some junto com a foto dele: com **Esconder vivos** ligado, na imagem salva sem os nomes e na versão `--sem-vivos`. Já a foto que é só do retrato vai inteira para dentro da página, em todas as versões: se for de um grupo, recorte antes e guarde só o rosto de quem interessa.
+**O retrato de quem está vivo só entra com `--com-vivos`.** Ele some da tela com **Esconder vivos** ligado e não aparece na imagem salva sem os vivos. A foto continua dentro do HTML: guarde esse arquivo em casa, fora de sites abertos. O retrato que sai de um documento só aparece quando a foto desse documento pode aparecer. Uma foto usada só como retrato entra inteira no HTML: se for de um grupo, recorte antes e guarde só o rosto de quem interessa.
 
 ## Tamanho do arquivo
 
