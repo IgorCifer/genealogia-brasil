@@ -85,6 +85,12 @@ class Auditar(unittest.TestCase):
         self.assertIn("apenas 92 dias de diferença", avisos)
         self.assertIn("difere 10 anos de batismo-ruim", avisos)
 
+    def test_quem_nasceu_e_quem_morreu_sao_o_dono_do_papel(self):
+        for papel, tipo, ano in (("quem nasceu", "nascimento", 1912), ("quem foi batizado", "batismo", 1912), ("quem morreu", "óbito", 1990), ("quem já faleceu", "óbito", 1990)):
+            self.grava(pessoas={"pessoas": [{"pos": 1, "nome": "Clara Sabiá", "vivo": True}, {"pos": 2, "nome": "Bento Sabiá", "nasc": {"ano": 1900}, "morte": {"ano": 1970}, "nivel": "certo"}]},
+                       documentos={"documentos": [{"slug": "papel", "titulo": "Papel", "tipo": tipo, "ano": ano, "papeis": [{"pos": 2, "papel": papel}]}]})
+            self.assertTrue(any("anos de papel" in x for x in auditar.auditar(self.dados, hoje=2026)["avisos"]), papel)
+
     def test_mae_acima_de_55_e_pai_morto_mais_de_um_ano_antes(self):
         self.grava(pessoas={"pessoas": [
             {"pos": 1, "nome": "Clara Sabiá", "vivo": True},

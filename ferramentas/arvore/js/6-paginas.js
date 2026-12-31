@@ -273,7 +273,7 @@ function eventos() {
       e.gente.push(p.pos); e.titulo = tituloDe(f.texto, e.gente);
     }
     const tem = (ano, r) => (p.fatos || []).some(f => f.ano === ano && r.test(f.texto));
-    for (const [c, v, r1, r2] of [['nasc', 'Nasce', /nasc/i, /registrad/], ['morte', 'Morre', /morr|óbito|falec/i, /falecid/]]) {
+    for (const [c, v, r1, r2] of [['nasc', 'Nasce', /nasc/i, /registrad|^quem nasceu/i], ['morte', 'Morre', /morr|óbito|falec/i, /falecid|finad|^quem (?:já )?(?:morreu|faleceu)/i]]) {
       const z = p[c]; if (!z || !z.ano || tem(z.ano, r1) || temDoc(z.ano, r2)) continue;
       if (c === 'nasc' && /^batizad/i.test(z.texto || '') && (tem(z.ano, /batizad/i) || temDoc(z.ano, /batizad/i))) continue; // só se sabe o batismo, e ele já está na lista
       const limite = /^(?:(?:nasceu|morreu|(?:foi )?(?:batizad|registrad|sepultad|enterrad)[oa])\s+)?(?:entre|antes|depois)\b/i.test(z.texto || ''); // "antes de 12/11/1870" não é o dia

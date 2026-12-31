@@ -30,8 +30,8 @@ import nomes  # noqa: E402
 # Documento que o passo cita e que foi lido só em resumo ou índice (campo "lido" da ficha do documento).
 LIDO_FRACO = {"resumo", "índice", "indice", "não lido", "nao lido"}
 POS_MORTE_OK = re.compile(r"(morr|falec|óbito|obito|enterr|sepult|invent[áa]ri|testament|heran[çc]a|vi[úu]v|missa|exequi|já falec)", re.I)
-TITULAR_NASC = re.compile(r"^(?:[oa]\s+)?(?:registrad|batizad|nascid|rec[ée]m|beb[êe]|crian[çc]a)", re.I)
-TITULAR_OBITO = re.compile(r"^(?:[oa]\s+)?(?:falecid|defunt|mort|enterrad|sepultad)", re.I)
+TITULAR_NASC = re.compile(r"^(?:[oa]\s+|quem\s+(?:foi\s+)?)?(?:nasceu|registrad|batizad|nascid|rec[ée]m|beb[êe]|crian[çc]a)", re.I)
+TITULAR_OBITO = re.compile(r"^(?:[oa]\s+|quem\s+(?:foi\s+|j[áa]\s+)?)?(?:morreu|faleceu|falecid|finad|defunt|mort|enterrad|sepultad)", re.I)
 APROX = re.compile(r"(cerca|por volta|aprox|prov[áa]vel|antes de|depois de|entre|\?)", re.I)
 ANTES_DE = re.compile(r"\bantes\s+de\b", re.I)
 DEPOIS_DE = re.compile(r"\bdepois\s+de\b", re.I)
