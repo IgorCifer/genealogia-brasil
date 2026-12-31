@@ -283,6 +283,19 @@ Livros do cartório que abriram com conta grátis, em **Imagens**, no FamilySear
 
 *Engana* porque, em 1994, as folhas não seguem o dia da morte: avance algumas semanas além da data. No item 6 desse grupo, uma das últimas imagens é restrita. Livro recente cita gente viva: esses dados não se usam. Testado em 28/12/2026: folheando o livro de 1913 a 1920 voltou um óbito esperado, que a busca por nome não tinha mostrado. No grupo de 1992 a 1995 só li o fim do item 6. Dica de [math251](https://github.com/math251), no [PR 113](https://github.com/jotage0410/genealogia-brasil/pull/113).
 
+### Barão: óbitos de 1929 a 1940 num livro com o título "Bagé"
+No FamilySearch, coleção *Brasil, Rio Grande do Sul, Registro Civil, 1810-2022*, há um livro chamado "Obito: Bagé. Registros de óbito maio de 1929–abril de 1940", com 204 imagens. Os assentos não são de Bagé: são do cartório de Barão, no Vale do Caí, que era então distrito de Montenegro. Cobre Linha Francesa e arredores. Cada óbito dá idade, estado civil, os pais (vivos ou falecidos), quem declarou e o cemitério.
+
+Serve para achar o óbito de colono de Barão, Salvador do Sul ou São Vendelino nesses anos. Quem procura pelo nome do lugar não abre um livro de "Bagé".
+
+1. Abra a [busca de texto completo](https://www.familysearch.org/search/full-text/results), com conta grátis.
+2. Escreva, sem aspas, o nome e o sobrenome da pessoa, o sobrenome dos pais e a palavra `obito`.
+3. Abra o resultado e leia a imagem. O fecho do assento ("Barão, [dia] de [mês] de 19..") mostra o distrito.
+
+Exemplo inventado: Rita Curió, filha de Bento Jatobá, morreu em Linha Francesa em 1935. A busca `Rita Curió Jatobá obito` traz o assento nesse livro. O título diz Bagé, mas o fecho diz Barão.
+
+*Engana* porque a transcrição automática pode errar o ano: num assento de 1932 ela leu 1992. Confira a data na imagem. Não sei se há outros livros de Barão com o mesmo erro de título. Testado em 31/12/2026: pela busca de texto completo, voltou um óbito de 1932 que a busca por nome não mostrava, e o fecho da página dizia Barão.
+
 ### Ivoti: óbitos de 1868 a 1942, pela lista de nomes de cada página
 Serve quando a busca por nome não acha uma morte na antiga Bom Jardim, hoje Ivoti, porque a máquina leu o sobrenome errado. É o livro católico de São Pedro Apóstolo, com 93 imagens. Grátis, com conta.
 
