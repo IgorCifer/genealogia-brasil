@@ -127,6 +127,20 @@ A cúria de Salvador guarda também os processos de ordenação, no [Laboratóri
 - **Rio de Contas, Arquivo Público Municipal:** inventários, testamentos, cartas de alforria e livros de notas da antiga Minas do Rio de Contas, do século 18 ao 20. Fica no Largo do Rosário, CEP 46170-000, e o e-mail está na [ficha do CONARQ](https://www.gov.br/conarq/pt-br/servicos-1/consulta-as-entidades-custodiadoras-de-acervos-arquivisticos-cadastradas/entidades-custodiadoras-no-estado-da-bahia). Peça por caixa, maço e documento. Exemplo inventado: "caixa 10, maço 20, documento 30, inventário de Bento Jatobá, 1790". Esses números estão no Catálogo Seletivo de Fontes (IPAC, 2016), que em 27/12/2026 pedia autorização para abrir. Olhe antes o geneaSOBA e o catálogo da UNEB, que já trazem parte. Não testamos o pedido. Dica de [moreiralud](https://github.com/moreiralud), na issue [454](https://github.com/jotage0410/genealogia-brasil/issues/454).
 - **Tucano, casamentos da igreja de 1819 a 1897:** quatro livros em foto no Internet Archive, grátis e sem conta, sem busca por nome: [1819 a 1848](https://archive.org/details/2019-11-04-15-52-29-053), [1850 a 1864](https://archive.org/details/2019-11-05-09-18-35-046), [1864 a 1880](https://archive.org/details/2019-11-04-17-24-45-017) e [1882 a 1897](https://archive.org/details/2019-11-05-11-51-26-033). Trazem a data, os pais dos noivos e as testemunhas. Folheie pela margem, onde estão os nomes. Exemplo inventado: procure "Bento Jatobá com Rita Curió" nos anos perto do nascimento do primeiro filho. *Engana:* antes de 1833 a tinta vazou e quase não se lê. Testado em 29/12/2026: três casamentos de data conhecida estavam lá. Dica de [felipefjo](https://github.com/felipefjo), na issue [530](https://github.com/jotage0410/genealogia-brasil/issues/530).
 
+**Entre o Recôncavo e Jequié, livros de igreja com texto pesquisável:** o FamilySearch tem os de [Amargosa](https://www.familysearch.org/en/search/catalog/olib:1482750), de 1856 a 1956, e os de [Ubaíra](https://www.familysearch.org/en/search/catalog/olib:1482776), a antiga Areia, de 1853 a 1955. Servem para quem saiu dali para a zona de Jequié.
+1. No Catálogo, procure pelo nome da cidade. Procurar "igreja" ou "Jequié" não mostra estes livros.
+2. Abra os casamentos: abriram até os anos 1950. Os batismos abriram até cerca de 1925, e alguns de Ubaíra estavam fechados.
+3. Use a busca de texto completo dentro do livro, com o nome dos dois noivos.
+
+Exemplo inventado: Bento Jatobá mora em Jequié em 1940, e a família dizia que veio de Areia. O casamento dele pode estar nos livros de Ubaíra. Testado em 31/12/2026: abri os livros e busquei nomes no texto. *Engana:* a máquina erra nomes, então repita com "Maria" antes de acreditar num zero. Dica de [armand1m](https://github.com/armand1m).
+
+**Boa Nova e Vitória da Conquista, cartório com cadeado:** o livro de nascimentos de Boa Nova, de 1889 a 1922 (filme 008157704), não abre de casa no FamilySearch. O [geneaSOBA](https://geneasoba.github.io/) traz esse cartório transcrito, com avós em muitos registros, e também parte de Conquista e de Belo Campo.
+1. No geneaSOBA, busque o nome. No filtro de lugar, escolha Boa Nova, e ponha os anos.
+2. Para ler um ano inteiro, busque só "Boa Nova", com o ano, e vire as páginas.
+3. No FamilySearch, a [busca de registros](https://www.familysearch.org/pt/search/record/results) com `q.filmNumber=8157704` no endereço mostra os nomes do índice, sem a imagem.
+
+Exemplo inventado: Rita Curió nasceu em 1911. O livro está com cadeado, mas a transcrição dá o dia, os pais e os avós dela. Com o dia, peça a certidão. Testado em 31/12/2026: 2.113 registros com o filtro Boa Nova e 26.709 nomes no índice do filme. *Engana:* "Poções" naquele filtro é gente do livro de Boa Nova, e não o cartório de Poções. É transcrição: confira na certidão ou na imagem. Dica de [armand1m](https://github.com/armand1m).
+
 ## Cuidados daqui
 - No interior, o escrivão errava muito. Refaça os zeros com letra trocada e sobrenome no lugar do nome.
 - Freguesia com o mesmo santo existe em várias vilas. Leia o assento até o fim.
