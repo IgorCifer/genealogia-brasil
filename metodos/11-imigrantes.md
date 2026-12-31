@@ -718,6 +718,18 @@ Serve para subir de cerca de 1780 até perto de 1600. A coleção "Batizados da 
 
 **Quando engana:** as imagens que tentamos só abrem num centro do FamilySearch, então tudo fica como índice, e não como prova. O mesmo batismo pode estar em duas coleções, lido de jeitos diferentes. Quase nenhum batismo de antes de 1650 diz os avós. Testado em 30/12/2026, com vários casais dos séculos 17 e 18.
 
+### Espanha: povoados de Granada, busque pelo povoado e sem o ano
+Serve para achar família de povoado, que some no meio de milhares de resultados da cidade de Granada. A coleção "Espanha, Registros da Igreja Católica, 1307-2005" tem batismos, casamentos e enterros desses povoados. Vimos Maracena, com batismos de cerca de 1600 a 1900.
+
+1. Abra a [busca com o povoado já posto](https://www.familysearch.org/pt/search/record/results?q.anyPlace=Maracena%2C%20Granada%2C%20Espanha), com a conta grátis, e troque Maracena pelo seu. O povoado vem antes: "Maracena, Granada, Espanha", e não só "Granada, Espanha".
+2. **Não ponha ano.** Quando o índice não entende o ano, escreve 1000 ou 1307, e o filtro de data esconde a ficha.
+3. Ponha o sobrenome da pessoa e, no pai e na mãe, só o primeiro nome.
+4. Ache o ano certo por outro caminho. O processo do mesmo casal, em "Arquivos católicos de investigação pré-casamento, 1556-1899", costuma trazer um dia pouco antes do casamento. Ou compare com as fichas vizinhas do mesmo livro, pelo número da imagem.
+
+**Exemplo inventado:** o índice diz que Bento Jatobá casou com Rita Ipê em "14 de março de 1000". O processo do casal é de 12 de março de 1751. O dia e o mês combinam: o casamento é de 1751.
+
+**Quando engana:** no fim da lista voltam nomes parecidos de outros lugares. Ano tirado do processo é provável, não provado: dois casais podem ter o mesmo nome. Em livro de antes de 1700 o índice lê os nomes muito errado, e só a imagem resolve. As que tentamos só abrem num centro do FamilySearch. Testado em 31/12/2026: com o povoado vieram 8 fichas de um casal; só com "Granada", milhares.
+
 ### Espanha: Ronda (Málaga), o índice de nascimentos com pai e mãe, de 1841 a 1871
 Serve para achar os pais de quem nasceu em Ronda antes do registro civil, sem folhear o livro inteiro.
 
