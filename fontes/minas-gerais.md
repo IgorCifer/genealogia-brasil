@@ -389,6 +389,18 @@ Exemplo inventado: para Jacinto, filho de Bento Jatobá, batizado em 1885, leia 
 
 *Testado em 30/12/2026:* na letra J, um batismo já lido no livro apareceu com o pai e o ano certos. *Engana:* o índice tem falhas, e um batismo de 1884 que está na busca do FamilySearch não apareceu nele. O caderno do F começa em 1894. Muitas imagens têm cadeado. No catálogo, os casamentos de Luz vão só de 1902 a 1919.
 
+### Porteirinha: os batismos de 1882 a 1903
+
+O livro abre de casa, com conta grátis, e tem índice. Serve para achar os filhos de um casal do norte de Minas sem folhear. Na época, Porteirinha se chamava **Nossa Senhora da Conceição de Jatobá** e era distrito de Grão Mogol. O livro está no filme 004016080, item 3 ([catálogo](https://www.familysearch.org/pt/search/catalog/koha:387482)).
+
+1. Abra `https://www.familysearch.org/pt/search/record/results?q.filmNumber=1285539&q.fatherGivenName=Bento&q.motherGivenName=Rita`. Troque os nomes. O 1285539 é o número antigo do filme.
+2. Não veio? Use a busca de texto completo, com o número novo: `https://www.familysearch.org/pt/search/full-text/results?q.text=%2B%22Bento%20Jatobá%22&q.groupName=004016080`.
+3. Abra a imagem e leia os pais e os padrinhos.
+
+Exemplo inventado: Bento Jatobá dos Santos e Rita Curió tiveram Simão em 1887. No índice o menino está como "Simão dos Santos", sem o Jatobá. Pelo nome do pai, ele aparece.
+
+*Engana:* o índice pode guardar só o último sobrenome da criança. A busca de registros com o número novo do filme trouxe outra lista, com nomes mal lidos: use o antigo. De 1890 a 1892 há poucas linhas no índice, e zero ali não prova ausência. O catálogo não mostra nada em "Riacho dos Machados", ali perto: procure também em Porteirinha e em Grão Mogol. Testado em 31/12/2026: dois batismos, de 1887 e 1888, achados pelo nome do pai e lidos na imagem. Não li o livro inteiro.
+
 ## Cuidados daqui
 
 - **Mudanças de nome de vilas e distritos:** muitas cidades mineiras tinham nomes coloniais diferentes (Vila Rica virou Ouro Preto; São José del-Rei virou Tiradentes; Vila do Príncipe virou Serro; Tamanduá virou Itapecerica; Santo Antônio do Monte, Curvelo, Baependi e Campanha originaram dezenas de municípios). Confira sempre a formação administrativa antes de aceitar zero ([toponímia e desmembramentos](../metodos/19-toponimia-e-desmembramentos.md)).
