@@ -414,6 +414,36 @@ Exemplo inventado: "Jatobá" no filme dá zero. Com o período de 1866 a 1890, t
 
 **Quando engana:** sem o ano aparece gente de outra época, então confira a data na página. Por período, fica de fora o registro que o site não datou: para esse, só dentro do filme. Sobrenome comum só rende dentro de um filme. E zero que você teve com filtro de ano, no passado, precisa ser refeito.
 
+### Antes de anotar o zero: esse tipo de registro existe no índice daquele lugar?
+Serve antes de escrever "não achei o nascimento de fulano em tal cidade". O índice de uma cidade pode ter
+milhares de óbitos e de casamentos e **nenhum** nascimento, porque aquele livro não foi indexado. Procurar
+nascimento ali devolve zero sempre, para qualquer nome, e esse zero não quer dizer nada sobre a pessoa.
+É um teste de 30 segundos, e diferente de [fazer a conta do índice de um livro](#o-índice-deste-livro-serve-faça-a-conta),
+que mede a qualidade de um livro que você já achou: este diz se o livro chegou a entrar no site.
+
+1. Repita a sua busca **sem nome nenhum**: só o lugar e os anos. No campo do sobrenome ponha um curinga
+   largo, `*a*`, que o site exige algum sobrenome.
+2. Na lista, olhe o **tipo** de cada resultado: "Certidão de nascimento", "Certidão de óbito", "Certidão de
+   casamento", "Batismo".
+3. Não aparece nenhum do tipo que você procura, em página nenhuma? Então esse livro não está no índice.
+   O zero é do site, não da família.
+4. Anote isso no diário, com o número total de registros que o lugar tem no período, e vá para o cartório,
+   para a paróquia ou para as imagens não indexadas.
+
+**Exemplo inventado:** Rita Curió nasceu em 1937 na Vila do Cedro e a busca não acha. Refazendo só com
+"Vila do Cedro" e 1936 a 1939, sobrenome `*a*`, vêm 4.800 registros em 49 páginas, e todos são óbito ou
+casamento. O livro de nascimentos da vila não está no site: o zero não era dela.
+
+**O que voltou no teste, em 31/12/2026:** numa cidade da Baixada Fluminense, 1936 a 1939, a busca só por
+lugar e anos trouxe 4.800 registros e nenhum nascimento ou batismo. Num município do noroeste do mesmo
+estado, a mesma busca trouxe certidões de nascimento de 1899, 1903, 1906, 1916, 1918 e 1923 — ali o zero
+de um nome pesa. No segundo caso, o teste também mostrou que o distrito que eu procurava não tinha **nenhum**
+registro, enquanto os distritos vizinhos tinham: o livro daquele distrito não foi indexado.
+
+**Quando engana:** a lista vem por relevância, não por tipo, então olhe mais de uma página antes de
+concluir. O índice muda: o que falta hoje pode entrar no ano que vem, e por isso vale anotar a data do
+teste. E o tipo certo pode estar ali com o nome escrito de outro jeito, ou dentro de outra coleção.
+
 ### O catálogo deu zero? A busca de Imagens é outra base
 O catálogo (`/search/catalog`, campo Lugar) e a busca de Imagens (`/records/images/search-results`, caixa Place) **não leem o mesmo acervo**. Cidade que o catálogo não conhece pode ter centenas de grupos de imagem, e livro que está no catálogo pode não ter imagem nenhuma on-line.
 
@@ -850,6 +880,41 @@ Imagem realmente fechada ou com aviso de acesso limitado se vê num [centro Fami
 **Achar o centro mais perto.** A [lista de centros do Brasil](https://locations.familysearch.org/en/br) está em inglês. Abra o estado e depois a cidade: vem o endereço e, às vezes, o telefone. Use a lista, e não a busca por texto: em 28/12/2026 a busca deu zero numa cidade que tem cinco centros na lista. Antes de ir, ligue e pergunte o horário e se aquele filme abre ali, porque nem todo centro abre todo filme. Testamos a lista, não a visita. Dica de [rckmath](https://github.com/rckmath). O endereço veio deste [apanhado de Dan Munz](https://gist.github.com/danmunz/85b7725536aed8730d5b7f25018d78c2), que cita anihakutin/genealogy-research-skill.
 
 O índice aberto da mesma página pode ser usado, marcado como "só índice".
+
+### O livro existe, está filmado e está trancado: teste os filmes vizinhos
+Serve quando a busca não acha o batismo, o nascimento ou o óbito de uma paróquia e você não sabe se o livro
+nunca foi filmado ou se está ali, fechado. A diferença muda o próximo passo: livro não filmado é carta ao
+cartório ou à paróquia; livro filmado e fechado se vê num [centro FamilySearch](#porta-fechada).
+
+Uma paróquia ou um cartório costuma ter **vários filmes**, com números quase em sequência, e é comum que
+**um esteja aberto e os outros não**. Quem olha só o filme que abriu conclui que o resto não foi filmado.
+
+1. Abra uma imagem que você **já** conseguiu ver daquele lugar e clique em **Informações**. No alto do
+   painel vem o número do grupo de imagens, depois do `#`. Esse é o número do filme.
+2. Abra os vizinhos, um a um, trocando só o número:
+   `https://www.familysearch.org/pt/search/film/NÚMERO`, com `NÚMERO` mais 1, menos 1, mais 2, e assim por
+   diante, enquanto o **título da página** continuar dizendo o nome da mesma paróquia ou do mesmo cartório.
+   O título muda junto com o número: é ele que diz de quem é o filme.
+3. Em cada um, olhe a grade de miniaturas. Páginas à vista: está aberto, e dá para folhear. Só cadeados:
+   o livro existe, está filmado e está fechado. Clique num cadeado para ler o aviso e anotar a frase.
+4. Anote no diário, por filme: número, quantas imagens tem, de que lugar é e se abre. É essa lista que
+   você leva ao centro FamilySearch.
+
+**Exemplo inventado:** o casamento de Bento Jatobá e Rita Curió está no filme 104502482, da paróquia da
+Vila do Cedro, livro de casamentos de 1938 a 1941, que abre normalmente. O batismo do filho não aparece em
+busca nenhuma. Testando os vizinhos: o 104502481 é de outro município, mas o 104502483, o 104502484 e o
+104502485 têm o nome da mesma paróquia no título, com 211, 252 e 226 imagens — **todas de cadeado**. Logo
+os livros de batismo estão filmados, e é a eles que Bento vai pedir no centro.
+
+**O que voltou no teste, em 31/12/2026:** numa paróquia da Baixada Fluminense, o filme de casamentos de
+1938 a 1941 abriu em casa, com as 146 imagens, e os três filmes seguintes, da mesma paróquia, estavam
+inteiramente fechados, com o aviso "Imagem com restrição. O acesso à imagem geralmente é determinado pelas
+leis locais ou pelo responsável que possui o documento original".
+
+**Quando engana:** número vizinho nem sempre é do mesmo lugar — leia o título antes de contar as imagens.
+Filmes da mesma paróquia podem estar longe na numeração, então não achar vizinho não prova que não há
+outro filme. E isto não abre o cadeado: só diz que vale a viagem ao centro. Para os livros dentro de um
+mesmo filme, veja [Filme com vários livros](#filme-com-vários-livros-ache-onde-cada-um-começa).
 
 ### Livro de óbitos fechado: tente o cartório de notas
 Serve quando o óbito está num livro com cadeado e você quer saber quando a pessoa morreu e quem eram os parentes. O herdeiro que tinha bens longe passava **procuração** no cartório da cidade, e ela costuma dizer o parentesco.
