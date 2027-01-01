@@ -135,6 +135,20 @@ Serve para antepassado antigo, dos séculos 16 e 17, que mudou de terra: aqui n�
 
 *Testado* em 31/12/2026, em um caso do século 16, entre São Paulo e a Ilha da Madeira. As duas listas foram lidas em estudos que citam os documentos, e não nos originais.
 
+### O casamento não abre? Cruze os padrinhos de duas famílias
+Serve para achar o pai **provável** de alguém, quando o casamento e o batismo dele estão fechados e você já desconfia de uma família. O [caminho 13](01-caminhos.md) olha os padrinhos de um casal só. Aqui são duas listas, uma de cada casa.
+
+1. Liste os filhos do casal e abra a ficha de cada batismo no [FamilySearch](https://www.familysearch.org/pt/search/record/results).
+2. O mesmo batismo pode ter duas fichas. Abra a da coleção "Registros da Igreja Católica": ela mostra padrinhos e testemunhas em **Outras pessoas neste registro**. Em "Batizados da Espanha", o mesmo batismo vem sem eles.
+3. Anote todos os nomes que aparecem ali.
+4. Faça o mesmo com os filhos e os casamentos da família candidata, a do possível avô.
+5. Cruze as duas listas. Conte só quem aparece dos dois lados, e procure com quem cada um casou.
+6. Veja os nomes dos filhos do casal. O segundo ou o terceiro pode repetir o do avô.
+
+**Exemplo inventado:** Bento Ipê batiza três filhos na Vila do Cedro, entre 1820 e 1826. Tomé Sabiá é padrinho de um e testemunha de outro. Nos batismos dos filhos de Raimundo Ipê, da mesma vila, Tomé aparece duas vezes, e o casamento dele mostra que a mulher é filha de Raimundo. Raimundo passa a candidato a pai de Bento.
+
+**Quando engana:** testemunha que volta em muitos batismos da mesma igreja pode ser o sacristão. Procure o nome dela sozinho antes de contar. O candidato pode ser tio ou irmão mais velho, e não pai. Por isso o cruzamento dá **provável**, nunca provado. Testado em 01/01/2027, num caso de Granada do século 18, com seis batismos e dois casamentos, lidos nas fichas do índice.
+
 ## Para não trocar de pessoa
 Todos com família inventada.
 
