@@ -55,6 +55,13 @@ Achou a folha? Ponha `?view=fullText` no fim do endereço da imagem: a transcri�
 ## O que mais rende
 - **Um filme só.** Buscar pelo número do filme deixa a lista curta e vale mesmo quando o rótulo do livro está errado.
 - **Nome exato no mais raro**, nunca no sobrenome comum.
+- **O nome do meio pode estar junto do primeiro nome.** Esse teste ajuda quando um registro conhecido desaparece ao marcar o sobrenome como exato.
+  1. Na [busca de registros](https://www.familysearch.org/pt/search/record/results), mantenha o lugar e os anos de um registro conhecido.
+  2. Passe a palavra do meio para **Nomes**, junto do primeiro nome. Marque esse campo como exato e deixe só o último sobrenome em **Sobrenomes**, sem marcar exato.
+  3. Repita com as grafias que aparecem nos documentos. Para procurar os filhos, faça a mesma troca nos campos do pai.
+
+  Exemplo inventado. Se “Bento” e “Jesuíno Jatobá” não trazem o registro, tente “Bento Jesuíno” e “Jatobá”. Depois tente “Bento Gesuíno”. Compare a família na imagem antes de reunir os resultados. Podem aparecer homônimos. Confira o cônjuge, a idade e o lugar. Se um registro conhecido ainda faltar, tire a exigência de nome exato. Em 30/12/2026, em registros do Pará, o sobrenome composto exato deu zero. Com a palavra do meio em **Nomes**, veio um resultado com G e três com J. A busca pelo pai trouxe sete registros de filhos.
+
 - **Exato também no lugar e nos pais.** `.exact=on` serve também para o lugar e para o nome do pai e da mãe: `q.anyPlace.exact=on`, `q.fatherGivenName.exact=on`. Sem isso o site mistura outros lugares. Exemplo: filhos de Belmiro e `Ed*rge*` Curió, tudo exato, dá uma lista que cabe na tela. *Engana* porque o que foi indexado errado some: não veio? Tire um "exato" por vez.
 - **Todos de um sobrenome numa cidade só.** Quando a busca comum devolve o estado inteiro, prenda o lugar **do evento**, com "exato", na busca de registros:
   1. Comece por `familysearch.org/pt/search/record/results?q.surname=SOBRENOME&q.surname.exact=on`.
