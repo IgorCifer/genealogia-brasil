@@ -110,6 +110,19 @@ Exemplo inventado: Quirino Jatobá morreu solteiro. O inventário lista cinco so
 
 *Engana* porque o título e o ano no catálogo podem estar errados: uma divisão de terras de 1900 estava guardada como habilitação de casamento de 1881 a 1899. Testado em 27/12/2026, num inventário de 1913 do interior de Minas. Dica de [rodrigoleonessa](https://github.com/rodrigoleonessa), no [PR 64](https://github.com/jotage0410/genealogia-brasil/pull/64).
 
+### O óbito não diz a mãe? Ela pode estar entre os herdeiros
+Serve para subir uma geração quando o óbito diz "filiação ignorada", o que acontece muito quando quem avisou foi um vizinho. Quem fazia testamento podia deixar uma parte dos bens a quem quisesse, mesmo tendo filhos, e às vezes deixava para a mãe ou o pai. Essa parte era a **terça**, um terço. O [Decreto 1.839](https://www2.camara.leg.br/legin/fed/decret/1900-1909/decreto-1839-31-dezembro-1907-580742-publicacaooriginal-103597-pl.html), de 31/12/1907, art. 2º, passou para a metade.
+
+1. No [texto completo](https://www.familysearch.org/pt/search/full-text), procure o inventário pelo nome do **viúvo** ou da **viúva**, que costuma ser quem abre o processo.
+2. Leia a declaração dele, nas primeiras folhas. Ela diz se houve testamento e quem são os herdeiros.
+3. Procure "terça", "sua mãe", "sua sogra" e "seu sogro".
+4. Vá à partilha, no fim. O mesmo nome tem de voltar ali.
+5. Procure o testamento dentro do processo: ele pode dizer a terra da família.
+
+Exemplo inventado: o óbito de Rita Curió, de 1890, diz "filiação ignorada". No inventário, o viúvo Bento declara que ela deixou a filha Clara e "a terça a sua mãe Eulália Jatobá". Na partilha, Eulália aparece como "sogra do inventariante".
+
+*Engana* porque "sua mãe" e "sua sogra" dependem de quem está falando: leia desde o começo da frase. O nome do pai pode não aparecer. E sem testamento, com filhos vivos, a mãe não costuma entrar na lista. Testado em 31/12/2026, num inventário só, do Rio, de 1893: o nome da mãe estava na declaração do viúvo e de novo na partilha, e o óbito, copiado no mesmo processo, dizia filiação ignorada. O testamento ainda não foi achado. Dica de [rodrigoleonessa](https://github.com/rodrigoleonessa).
+
 ### Sem inventário na família? Leia o de quem emprestava dinheiro
 Padre e comerciante costumavam emprestar na vila. O inventário deles lista quem devia, e mostra quem vivia ali e quando.
 
