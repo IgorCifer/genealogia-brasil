@@ -313,7 +313,7 @@ Exemplo inventado: Rita Curió morreu em 1912. Pelo nome da pasta, você desisti
 ### Piauí
 **Do estado:** donos de terra em 1762; mapa de sesmarias de 1674.
 
-- **Campo Maior:** batismos (1839 a 1848), óbitos (1824 a 1871)
+- **Campo Maior:** 4 PDFs de imagem da Freguesia de Santo Antonio, sem transcrição nem índice: batismos rotulados 1839 a 1843 (100 páginas, fora de ordem: 1835 a 1837 e 1842 a 1844) e 1846 a 1848 (72 páginas, desde a folha 207, julho de 1846; falta 1844 a 1845); óbitos 1824 a 1838 (99 páginas, misto: páginas 1 a 11 são óbitos de 1831 a 1838 e 12 a 99 são batismos de 1824 a 1827) e óbitos 1835 a 1871 (401 páginas). O maior, de 157 MB, não abre na prévia do Drive ("arquivo grande demais"): baixe e leia no seu computador. Ctrl+F não funciona, é imagem pura de manuscrito. Testado em 31/12/2026: os quatro livros foram lidos página a página
 - **Castelo do Piauí:** casamentos (1798 a 1811), eleitores e censo (1876 a 1890)
 - **Jaicós:** processos de inventário ou testamento (1862 a 1889), terras (1854), batismos (1704 a 1907), nascimentos (1864), casamentos (1850 a 1967), eleitores e censo (1876), outros documentos (1883 a 1886)
 - **Oeiras:** batismos (1704 a 1835)
