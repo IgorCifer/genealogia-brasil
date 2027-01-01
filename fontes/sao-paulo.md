@@ -388,22 +388,22 @@ São os maços de população do Arquivo do Estado, microfilmados. Servem para a
 | Vila | Anos do catálogo | Filmes |
 |---|---|---|
 | [Sorocaba](https://www.familysearch.org/pt/search/catalog/koha:1124513) | 1765 a 1844; o catálogo avisa que falta 1784 | 008019305 (até 1811) e 008162421 (de 1813) |
-| [Itapetininga](https://www.familysearch.org/pt/search/catalog/koha:1052848) | 1769 a 1850 | 008162405 (até 1829) e 008162406 |
+| [Itapetininga](https://www.familysearch.org/pt/search/catalog/koha:1052848) | 1769 a 1850; o catálogo não lista 1800 nem 1837 a 1839 | 008162405 (até 1829) e 008162406 |
 | [Itapeva, a antiga Faxina](https://www.familysearch.org/pt/search/catalog/koha:1015403) | 1775 a 1846 | 008162398 (até 1815, no fim do rolo) e 008162399 (de 1816) |
 
 Cada casa traz nome, idade, estado civil, cor, ofício, filhos, agregados e pessoas escravizadas. Nas de Itapeva de 1805 e 1806 há também a terra natal.
 
 1. Abra o catálogo e clique na câmera do filme. Outra vila: procure no catálogo o nome antigo dela e "maços de população".
 2. Abra a grade de miniaturas. Cartões quadriculados separam os anos. O ano está no cartão ou no título da primeira folha.
-3. Em Itapeva, 1803 começa na imagem 2698, 1805 na 2790 e 1806 na 2838. Em Sorocaba, 1790 vai da 1450 à 1532. Digite o número no campo "Imagem".
+3. Em Itapeva, 1803 começa na imagem 2698, 1805 na 2790 e 1806 na 2838. Em Sorocaba, 1790 vai da 1450 à 1532. Em Itapetininga, o cartão de 1790 é a 492. Digite o número no campo "Imagem".
 4. Leia o chefe de cada casa e a última coluna. "Falta nesta casa" diz quem casou, morreu ou mudou.
 5. O número das casas voltou ao 1? É outra companhia do mesmo ano. Siga até o próximo cartão.
 
 **Exemplo inventado:** em 1805, a casa 11 tem Bento Jatobá, 49 anos, de Sorocaba, a mulher e cinco filhos. A última coluna diz que Rita e Ana casaram naquele ano: vá aos casamentos da vila.
 
-**Quando engana:** nos filmes em que testei, a busca por texto não achou nem "Maria", porque não há transcrição. É preciso folhear, e zero na busca não vale. A idade é aproximada, e a letra de alguns anos está apagada.
+**Quando engana:** no primeiro filme de cada vila, a busca por texto não achou nem "Maria", porque não há transcrição. É preciso folhear, e zero na busca não vale. A idade é aproximada, e a letra de alguns anos está apagada.
 
-Testado em 01/01/2027: abri imagens das três vilas e li casas de Sorocaba, 1790, e de Itapeva, 1805 e 1806.
+Testado em 01/01/2027: li casas de Sorocaba, 1790, e de Itapeva, 1805 e 1806. De Itapetininga, só vi as miniaturas. O segundo filme de cada vila não foi testado.
 
 ## Presencial
 
