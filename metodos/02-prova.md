@@ -198,6 +198,19 @@ Dois erros frequentes copiados em árvores on-line merecem conferência direta n
 
 *Engana:* dois casais com nomes parecidos podem casar na mesma semana; confira pais, profissão, testemunhas e moradia antes de descartar. Testado em 29/12/2026, em dois assentos paroquiais europeus lidos na imagem. Dica de [joaoschlickmann](https://github.com/joaoschlickmann), no [PR 409](https://github.com/jotage0410/genealogia-brasil/pull/409).
 
+## O batismo não diz o pai: siga as irmãs da mãe
+O batismo de filho natural cala o pai, mas muitas vezes diz os avós maternos. Com esses dois nomes se acham as irmãs da mãe. Se uma delas casou com um irmão do suposto pai, as duas famílias já conviviam. Serve quando o nome do pai só aparece anos depois, no papel de um neto, e falta saber se aquele homem é mesmo da mesma gente.
+
+1. Copie os nomes dos avós maternos como estão no batismo.
+2. No FamilySearch, em texto completo, busque os dois nomes juntos, só nos filmes de batismo e de casamento daquela paróquia: `+Bento +Luzia`, com o número do filme no campo do grupo de imagens.
+3. Anote com quem casaram as outras filhas do casal e quem são os sogros.
+4. Compare os sogros com os pais do suposto pai. O óbito da mãe dele costuma listar os filhos vivos, com a idade: é ali que se vê se os dois homens são irmãos.
+5. Abra a imagem do casamento e confira os quatro pais.
+
+**Exemplo inventado.** Rita, batizada em 1882, é filha natural de Ana, neta de Bento Jatobá e Luzia Sabiá. Em 1900, o batismo de uma filha de Rita diz que o avô é Tomé Curió. A busca por Bento e Luzia traz o casamento de Clara, irmã de Ana, com José Curió, em 1879. O óbito da mãe de José lista os filhos: José e Tomé. O nome de 1900 ganhou apoio, e o batismo de 1882 também.
+
+*Engana* porque mostra que as famílias eram ligadas, não que aquele homem é o pai: podia ser outro irmão. E os avós podem ter o mesmo nome de outro casal do lugar. O passo sobe de pista para **provável** e para ali, até um papel juntar os dois. Testado em 31/12/2026, em uma paróquia do Rio Grande do Sul, de 1877 a 1893: casamento e batismo lidos na imagem, óbito pela transcrição automática.
+
 ## O zero
 "Não achei" só vale com a lista do que foi procurado: palavras, grafias, anos e livros. Teste a busca com um registro que você sabe que existe, **no mesmo livro ou filme**, incluindo as letras trocáveis (`B`/`P`, `C`/`K`, `F`/`V`). Número de filme digitado errado também dá zero, e a tela é igual. Conte quantos registros de um sobrenome comum há naquele ano: sem cobertura, a ausência não diz nada. **Amostra não é varredura:** folhear páginas soltas (uma a cada cinco, por exemplo) e não achar nada não prova ausência; anote sempre como amostra no diário.
 
