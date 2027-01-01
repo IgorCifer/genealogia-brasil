@@ -35,6 +35,19 @@ Testado: as leis, lidas em 29/12/2026. E um livro paulista de nascimentos, lido 
 
 **Na imagem, o registro tardio pode dizer onde os pais casaram.** O índice não traz isso. A frase aponta a paróquia ou o cartório, muitas vezes na cidade de onde a família veio. Exemplo inventado: Rita Curió foi registrada aos quarenta anos, na vila onde morava. O termo diz que os pais casaram na freguesia do Ipê: é lá que está o casamento, com os quatro avós. *Engana* porque quem declara décadas depois pode errar a freguesia, e o lugar pode ter mudado de nome. Visto em 28/12/2026, em dois registros da mesma vila; não fomos atrás do casamento. Dica de [carcaralivre](https://github.com/carcaralivre), na issue [469](https://github.com/jotage0410/genealogia-brasil/issues/469).
 
+**Só tem o índice e a imagem não abre? As testemunhas dizem em que época o registro foi feito.** O índice mostra a data do nascimento e pode não mostrar a do registro. Serve para saber quanto vale um nome de avó ou avô que destoa dos outros papéis.
+
+1. Abra o registro no índice e copie os nomes de "Outras pessoas neste registro". São testemunhas, declarante ou oficial do cartório.
+2. Procure cada nome na mesma coleção e na mesma cidade. Abra os resultados e veja as datas.
+3. O livro da época do nascimento está aberto? Confira também nele. Criança que não está lá reforça que o registro é tardio.
+4. Anote a época provável e dê menos peso ao nome que destoa.
+
+Exemplo inventado: o índice diz que Tomé Jatobá nasceu em 1902 e dá outra avó materna. Uma das outras pessoas, Bento Curió, nasceu em 1899. A outra, Simão Ipê, só aparece em casamentos de 1941 a 1943. Uma criança de três anos não é testemunha: o registro deve ser dos anos 1940.
+
+*Engana* porque nome comum pode ser de outra pessoa, e o índice lê nomes errado. Dá uma época provável, não a data. E registro tardio não é registro falso: o nome que destoa ainda precisa da imagem.
+
+Testado em 01/01/2027, em um caso de São Leopoldo, no Rio Grande do Sul: o livro de 1902 estava aberto, sem transcrição, e a criança não aparecia nas folhas das primeiras semanas depois do nascimento. A imagem do registro continua fechada, então a data não foi confirmada. Dica de [bruschu](https://github.com/bruschu).
+
 ## Breve relato ou inteiro teor
 - **Breve relato** é o resumo que vem na segunda via.
 - **Inteiro teor** copia tudo o que está no livro, inclusive quem declarou e o que foi anotado depois. É a que serve para genealogia.
