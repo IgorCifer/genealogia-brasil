@@ -874,10 +874,28 @@ async function testaRetrato(b) {
   ok(await p.evaluate(() => { abrePessoa(2); $('.retP [data-doc]', painel).click(); return visor.open && visor.dataset.slug === 'casal'; }), 'o retrato não abre a foto de onde saiu'); await c.close();
 }
 
+// Muitas histórias: os botões de tema e a busca por palavra. Sem tema, a página fica como era.
+async function testaTemas(b, comTema) {
+  const pasta = path.join(tmp, 'temas' + comTema), arq = pasta + '.html', ok = (cond, oque) => { feitas++; if (!cond) falhas.push(`histórias ${comTema ? 'com' : 'sem'} tema: ${oque}`); }; fs.mkdirSync(pasta, { recursive: true });
+  const pessoas = [{ pos: 1, nome: 'Rita Buriti', sexo: 'F', anos: '1900 a 1970', nivel: 'certo' }, { pos: 2, nome: 'Bento Buriti', sexo: 'M', anos: '1870 a 1940', nivel: 'certo' }];
+  const conta = (slug, titulo, tema, texto) => ({ slug, titulo, resumo: `${titulo}.`, anos: '1900', ...(comTema ? { tema } : {}), quem: [], liga: [2], blocos: [{ t: 'p', x: [texto] }], fontes: ['inventada'] });
+  const historias = [conta('a-roca', 'A roça', 'Terra', 'Plantavam milho e feijão na beira do rio.'), conta('o-navio', 'O navio', 'Viagens', 'Bento atravessou o mar em trinta dias.'), conta('a-divisa', 'A divisa', 'Terra', 'A briga durou anos, por causa de uma cerca.')];
+  for (const [n, d] of [['pessoas', { pessoas }], ['familia', { titulo: 'Família Buriti' }], ['documentos', { documentos: [] }], ['lugares', { lugares: [] }], ['historias', { historias }]]) fs.writeFileSync(path.join(pasta, n + '.json'), JSON.stringify(d));
+  execFileSync(process.env.PYTHON || 'python3', ['-B', path.join(FERRA, 'monta.py'), pasta, path.join(pasta, 'fotos'), arq], { stdio: ['ignore', 'ignore', 'inherit'] }); paginas.push(arq);
+  const c = await b.newContext({ viewport: { width: 1440, height: 860 }, reducedMotion: 'reduce', offline: !servidor }), p = await c.newPage(); await abre(p, arq); await p.evaluate(() => aba('historias')); await p.waitForTimeout(500);
+  const vistos = () => p.evaluate(() => $$('#aba-historias .hsL > li:not([hidden]) [data-hist]').map(e => e.dataset.hist).sort().join()), todas = 'a-divisa,a-roca,o-navio';
+  ok(await vistos() === todas, 'não começou com todas'); ok(await p.evaluate(() => !!$('#hsBusca')) === !!comTema, 'o campo de busca');
+  if (comTema) {
+    await p.click('[data-tema-h="Terra"]'); ok(await vistos() === 'a-divisa,a-roca', 'o botão do tema não filtrou'); await p.click('[data-tema-h=""]'); await p.fill('#hsBusca', 'FEIJAO'); ok(await vistos() === 'a-roca', 'a busca sem acento não achou');
+    await p.click('[data-tema-h="Viagens"]'); ok(await vistos() === '', 'tema e busca não valem juntos'); await p.fill('#hsBusca', 'zzz'); ok(await p.evaluate(() => !$('#aba-historias .vazioP').hidden), 'não avisou que não achou nada'); await p.click('[data-limpa-h]'); ok(await vistos() === todas, 'não voltaram todas');
+  }
+  await c.close();
+}
+
 const b = await chromium.launch({ headless: true, ...(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {}) });
 const quais = [...paginas]; // testaPrimos, testaRel e testaRetrato põem mais páginas na lista
 const roda = (f, a, t) => () => f(b, a, t).catch(e => falhas.push(`${path.basename(a)}, ${t[0]}: parou: ${e.message.split('\n')[0]}`));
-const fila = [testa, testaTema].flatMap(f => quais.flatMap(a => TELAS.map(t => roda(f, a, t)))); if (!args.length && !so) fila.push(() => testaPrimos(b, 1), () => testaPrimos(b, 0), () => testaRel(b, 0), () => testaRel(b, 1), () => testaRetrato(b));
+const fila = [testa, testaTema].flatMap(f => quais.flatMap(a => TELAS.map(t => roda(f, a, t)))); if (!args.length && !so) fila.push(() => testaTemas(b, 1), () => testaTemas(b, 0), () => testaPrimos(b, 1), () => testaPrimos(b, 0), () => testaRel(b, 0), () => testaRel(b, 1), () => testaRetrato(b));
 try { await Promise.all(Array.from({ length: 6 }, async () => { while (fila.length) await fila.shift()(); })); } // seis de cada vez: com mais, a máquina da checagem atrasa os movimentos, e o teste mede no meio deles
 
 finally { await b.close(); if (servidor) servidor.close(); }

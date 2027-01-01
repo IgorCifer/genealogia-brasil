@@ -367,6 +367,7 @@ Opcional. Sem ele, a aba Histórias não aparece.
       "resumo": "Uma frase sobre a história.",
       "anos": "1908 a 1927",
       "lugar": "Vicenza e Caxias do Sul",
+      "tema": "Viagens",
       "quem": [[14, "o menino"], [28, "o pai"]],
       "liga": [14, 28],
       "blocos": [
@@ -381,6 +382,8 @@ Opcional. Sem ele, a aba Histórias não aparece.
   ]
 }
 ```
+
+`tema` é opcional. Com dois temas ou mais, a aba ganha um botão para cada tema e um campo que procura por título, nome, lugar ou palavra do texto. Acento não faz diferença. Serve para quem já tem muitas histórias.
 
 O botão "Copiar o texto" leva a história inteira como texto, com negrito e itálico do WhatsApp, o que ainda não é certo e as fontes. Os links viram texto comum e as fotos ficam de fora. Com "Esconder vivos" ligado, o texto copiado também sai sem os nomes.
 
