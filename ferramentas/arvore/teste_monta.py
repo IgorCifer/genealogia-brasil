@@ -339,6 +339,12 @@ class Vivos(Base):
         for p in ({'nasc': {'texto': 'entre 1880 e 1890'}}, {'nasc': {'ano': 1901, 'texto': '12/05/1901, registrado depois de 1950'}}, {'anos': 'nasceu depois de 1900, morreu em 1980'}):
             self.assertFalse(self.situacao(**p)[0], p)
 
+    def test_ou_e_decada_valem_o_ultimo_ano(self):
+        for p in ({'nasc': {'texto': '1900 ou 1950'}}, {'nasc': {'ano': 1900, 'texto': '12/05/1900 ou 12/05/1950, em Campinas'}}, {'anos': 'nasceu em 1900 ou 1950'}, {'nasc': {'ano': 1910, 'texto': 'década de 1910'}}, {'anos': 'nasceu na década de 1910'}):
+            self.assertTrue(self.situacao(**p)[0], p)
+        for p in ({'nasc': {'texto': '1880 ou 1890'}}, {'nasc': {'ano': 1900, 'texto': 'década de 1900'}}, {'nasc': {'ano': 1901, 'texto': '12/05/1901, registrado em 1950 ou 1951'}}, {'anos': 'nasceu em 1900 ou 1950, morreu em 1980'}):
+            self.assertFalse(self.situacao(**p)[0], p)
+
     def test_faixa_na_nota_ou_entre_nao_conta_como_morte(self):
         for p in ({'anos': 'nasceu entre 1900 a 1950'}, {'anos': 'entre 1940-1945'}):
             self.assertTrue(self.situacao(**p)[0], p)
@@ -794,6 +800,19 @@ class Familia(Casa):
         self.casa()
         r = self.js(f"religa({json.dumps(lista)}); return Object.fromEntries({json.dumps([*certo])}.map(n => [n, noDe('n:' + n.toLowerCase()).vivo]));")
         self.assertEqual(r, certo, 'página')
+
+    def test_ou_e_decada_valem_o_ultimo_ano_na_pagina_e_no_monta(self):
+        fichas = [('Nara', True, {'nasc': '1900 ou 1950'}), ('Ivone', True, {'anos': 'nasceu em 1900 ou 1950'}), ('Berta', False, {'nasc': '1880 ou 1890'}), ('Lina', False, {'nasc': {'ano': 1880, 'texto': 'década de 1880'}})]
+        lista, certo = [{'slug': n.lower(), 'nome': f'{n} Umbu', 'sexo': 'F', 'filho_de': ['p4', 'p5'], **x} for n, _, x in fichas], {n: vivo for n, vivo, _ in fichas}
+        r = self.casa(anotados=lista)
+        self.assertEqual({n: r[f'n:{n.lower()}']['vivo'] for n in certo}, certo, 'monta.py')
+        self.casa()
+        r = self.js(f"religa({json.dumps(lista)}); return Object.fromEntries({json.dumps([*certo])}.map(n => [n, noDe('n:' + n.toLowerCase()).vivo]));")
+        self.assertEqual(r, certo, 'página')
+        self.assertEqual(self.js("return ['década de 1910', 'na década de 1910, em Campinas', '12/05/1901 ou 12/05/1903', '1901'].map(nasc => nascimentoDe({ nasc }).ano);"), [1919, 1919, 1903, 1901])
+        for morte, vivo in (('1900 ou 1930', True), ('1900 ou 1910', False)):
+            self.casa(p4={'anos': None, 'morte': morte}, p5={'anos': None})
+            self.assertEqual(self.js("religa([{ slug: 'rita', nome: 'Rita Umbu', sexo: 'F', filho_de: ['p4', 'p5'] }]); return noDe('n:rita').vivo;"), vivo, morte)
 
     def test_anotado_filho_de_quem_morreu_em_data_aberta(self):
         for morte, vivo in (('depois de 1910', True), ('foi sepultado depois de 1910', True), ('entre 1900 e 1930', True), ('antes de 1910', False), ('entre 1900 e 1910', False)):
