@@ -256,6 +256,25 @@ Exemplo inventado: Bento Jatobá foi batizado em Varjota em 1905. A paróquia de
 
 *Engana* porque a data de criação não diz o ano do primeiro livro nem onde os volumes estão hoje. Conferido em 29/12/2026 na região Araras: Varjota (09/02/2008) e Reriutaba (03/11/1936). Ninguém escreveu para as secretarias. Dica de [lucassoaresol](https://github.com/lucassoaresol), no [PR 223](https://github.com/jotage0410/genealogia-brasil/pull/223).
 
+## Serra da Ibiapaba: livros de igreja do século 18, na Cúria de Tianguá
+A antiga freguesia de Viçosa, na serra da Ibiapaba, pegava também São Pedro de Ibiapina, hoje a cidade de Ibiapina. Uma [tese de história da UFF, de 2010](https://www.historia.uff.br/stricto/td/1232.pdf), lista na página 315 do PDF os livros que o autor consultou no Arquivo da Cúria Diocesana de Tianguá:
+
+| Livro | Anos |
+|---|---|
+| Batismos, nº 59 | 1766 a 1770 |
+| Batismos, nº 60 | 1780 a 1784 |
+| Batismos, nº 61 | 1781 a 1787 |
+| Batismos, nº 62 | 1787 a 1789 |
+| Batismos de São Pedro de Ibiapina, sem número | 1789 a 1802 |
+| Casamentos, nº 130 | 1775 a 1779 |
+| Casamentos, nº 131 | 1790 a 1806 |
+
+Serve quando um assento de Sobral ou de outra vila diz que a pessoa era "natural de Viçosa" ou "de São Pedro de Baiapina". Peça à cúria pelo número do livro, com o nome, os pais e os anos.
+
+Exemplo inventado: Simão Jatobá casou em Sobral em 1808 e o assento diz que nasceu em São Pedro de Baiapina. O batismo dele pode estar no nº 62 ou no livro de Ibiapina, e o casamento dos pais no nº 130.
+
+*Engana* porque a lista mostra só o que o autor da tese citou: pode haver outros livros, e entre 1779 e 1790 ela não traz casamento. Ela é de 2010. Testado em 31/12/2026: lemos a lista no texto da tese. Não falamos com a cúria, não sabemos se ela abre os livros ao público e não achamos as imagens na internet.
+
 ## Prefeitos e vereadores: resultados das eleições de 1947 a 1992
 
 O Tribunal Regional Eleitoral do Ceará publica os [resultados das eleições de 1930 a 1994](https://www.tre-ce.jus.br/eleicao/resultados), um arquivo ZIP por ano, grátis e sem cadastro. Serve para conferir a história de que "o avô foi prefeito" ou "foi vereador": dá o nome inteiro, o partido, os votos e se a pessoa foi eleita, ficou de suplente ou perdeu.
