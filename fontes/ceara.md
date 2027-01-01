@@ -525,6 +525,24 @@ Os cartórios de duas vilas de praia estão no índice do FamilySearch: Mundaú,
 Exemplo inventado: não há óbito de Bento Curió em Mundaú. Mas uma Rita Curió, sobrenome raro na vila, aparece como mãe num óbito de 1962. Vale ver se é parente dele.
 
 *Engana* porque o lugar precisa estar escrito como o site escreve: "Mundau, Trairi, Ceará, Brasil", sem acento em Mundau. O índice também troca Areias por "Areias, Quixadá". Só aparece o que foi indexado: não achar não prova que a pessoa não morreu ali. Os óbitos mais novos citam filhos e viúvos que podem estar vivos: não copie dado deles. Testado em 31/12/2026, com conta grátis, em casa: os 249 nomes foram lidos no índice, e as imagens que tentamos só abrem em centro.
+## Cascavel: óbitos da igreja abertos, do cartório fechados
+
+Serve para quem procura um óbito em Cascavel. Os livros de óbito da igreja de 1881 a 1946 estão abertos e com transcrição, num filme só. Os óbitos do cartório também foram filmados, mas têm cadeado em casa.
+
+| Livros | Onde | O que vimos |
+|---|---|---|
+| Óbitos da igreja de Cascavel, 1881 a 1946 | Filme 004815788, um item por livro (1881-1885, 1885-1889, 1889-1893, 1893-1898, ..., 1913-1916, 1918-1920, 1920-1923, 1923-1929, 1929-1946) | Páginas abertas e com transcrição |
+| [Registro civil de Cascavel](https://www.familysearch.org/pt/search/catalog/koha:467164), óbitos 1889 a 1922 | Filme 8107025, itens 5 a 12 | Cadeado nas imagens 1 e 1800 |
+| Idem, óbitos 1889 a mar/1927 | Filme 8162136 | Cadeado nas imagens 1 e 2500 |
+| Idem, óbitos 1922 a 1925 | Filme 8157685, itens 23 a 25 | Cadeado na imagem 1 |
+
+1. Comece pela igreja. Na [busca de texto completo](https://www.familysearch.org/pt/search/full-text), use o nome com `+` e restrinja ao filme 004815788. Nos resultados, o nome da coleção diz os anos de cada livro ("Religious Death Records 1913-1916").
+2. A busca não achou? Abra o livro dos anos certos e leia página por página: a transcrição erra nomes.
+3. Só se a igreja falhar, vá ao cartório. Anote o filme e o item da linha de óbitos do ano e veja as imagens num centro de FamilySearch (há um em Fortaleza) ou numa biblioteca afiliada. Ou peça a certidão ao cartório, com o ano aproximado.
+
+Exemplo inventado: Rita Curió morreu antes de 1925. A busca por "Curió" no filme da igreja não acha, mas ela aparece lendo o livro de 1913-1916 página por página, escrita "Corió".
+
+*Engana* porque nem a lista do filme nem a primeira busca mostram todos os livros: nós mesmos achamos primeiro só o de 1923-1929 e pensamos que era o começo. Confira o catálogo da paróquia de Cascavel (koha:1006129), que lista "Óbitos 1872-1883, 1885-1946". O catálogo koha:1006122, com os mesmos filmes de batismo, é de Aquiraz, não de Cascavel. A busca de texto dá zero nos filmes do cartório, até para "Silva": eles não têm transcrição. Testado em 01/01/2027, com conta grátis, em casa.
 
 ## Várzea Alegre: casamentos de 1902 a 1917 em livro de batismo
 Serve para quem procura um casamento em Várzea Alegre, ou no antigo povoado do Junco, e acha que o livro não existe. Os livros com título de casamento vistos na busca vão de 1882 a 1902 e recomeçam em 1917. Muitos casamentos desse intervalo estão em dois livros que o FamilySearch chama de "Registros de Batismo": 1902 a 1905 e 1909 a 1917.
