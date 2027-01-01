@@ -237,6 +237,7 @@ Passo a passo: [quem morreu no porto](../metodos/11-imigrantes.md#holanda-quem-m
 | [WieWasWie](https://www.wiewaswie.nl/) | Índice nacional de pessoas | navegador |
 | [CBG](https://cbg.nl/) | Centro de história da família | abriu |
 | [Delpher](https://www.delpher.nl/) | 130 milhões de páginas de jornais, livros e revistas | abriu |
+| [MarHisData](https://www.marhisdata.nl/), Fundação de Dados Históricos Marítimos | Navios mercantes do Benelux desde 1813, nomes anteriores, capitães, propriedade, bandeira e notícias de viagens | [Passo a passo](../metodos/11-imigrantes.md#holanda-como-separar-navios-com-nomes-parecidos) |
 | [Arquivo de Amsterdã](https://www.amsterdam.nl/stadsarchief/) | A cidade | navegador |
 | [Arquivo da Holanda do Norte](https://noord-hollandsarchief.nl/english/family-history) | A província | navegador |
 | [AlleFriezen](https://allefriezen.nl/) | Gente da Frísia | navegador |
