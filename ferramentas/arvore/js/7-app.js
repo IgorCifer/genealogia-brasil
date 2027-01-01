@@ -79,7 +79,7 @@ function aba(a) {
   if (a === estado.aba && a === 'arvore') return; if (estado.aba === 'arvore') atual().visto = retrato();
   estado.aba = a; escondeDica(); someRecado(); document.body.dataset.aba = a;
   $$('#abas [data-aba]').forEach(b => b.dataset.aba === a ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
-  $('#bOutros').toggleAttribute('aria-current', ['tempo', 'duvidas'].includes(a));
+  $('#bOutros').toggleAttribute('aria-current', ['tempo', 'duvidas', 'pesquisa'].includes(a));
   $$('main > section').forEach(s => { s.hidden = s.id !== 'aba-' + a; });
   $('#zoom').hidden = a !== 'arvore';
   if (a === 'arvore') { ajeitaCtl(); entra(); } else { if (!painel.hidden) fechaPainel(); if (!feitas.has(a)) { PAGINAS[a](); feitas.add(a); } }
@@ -394,6 +394,7 @@ addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimati
 /* ---------- Começo ---------- */
 document.body.dataset.aba = 'arvore';
 if (!HIST.length) $('[data-aba=historias]').hidden = true; // sem histórias, a aba não aparece
+$$('[data-aba=pesquisa],[data-ir=pesquisa]').forEach(b => { b.hidden = !PESQ; });
 /* A família inteira ou um lado só. A troca refaz a página: as posições e os endereços de todo mundo mudam. Ver recorta e doIrmao, em js/1-base.js */
 const recorte = (() => {
   const s = $('#sRecorte'), b = $('#bInteira'), diz = r => r[0] === 'i' ? troca(tituloDoIrmao(IRMAOS_R.find(q => 'i' + q.i === r).x)) : r === '2' ? 'Só o lado do pai' : 'Só o lado da mãe';

@@ -49,6 +49,39 @@ class Base(unittest.TestCase):
         return pagina, dados_de(pagina), avisos, conta
 
 
+class Pesquisa(Base):
+    GENTE = [{'pos': 1, 'nome': 'Rita Curió', 'vivo': True}, {'pos': 2, 'nome': 'Bento Jatobá', 'nivel': 'certo', 'morte': {'ano': 1950}}]
+
+    def com(self, sem_vivos=False, **p):
+        self.grava(pessoas=self.GENTE, pesquisa=p)
+        _, d, avisos, _ = self.monta(sem_vivos)
+        return d.get('pesquisa'), [a for a in avisos if 'pesquisa.json' in a]
+
+    def test_sem_o_arquivo_ou_vazio_a_aba_nao_vem(self):
+        self.grava(pessoas=self.GENTE)
+        self.assertNotIn('pesquisa', self.monta()[1])
+        self.assertEqual(self.com(passos=[]), (None, []))
+
+    def test_link_estranho_e_item_sem_titulo_saem(self):
+        d, avisos = self.com(passos=[{'titulo': 'Batismo', 'link': 'javascript:alert(1)'}, {'texto': 'sem título'}], hipoteses=[{'titulo': 'Irmãos', 'grau': 'xis'}])
+        self.assertEqual(d, {'passos': [{'titulo': 'Batismo'}], 'hipoteses': [{'titulo': 'Irmãos', 'grau': 'pode'}]})
+        self.assertEqual(len(avisos), 2)
+
+    def test_gente_viva(self):
+        p = {'passos': [{'titulo': 'Perguntar a Rita Curio'}]}
+        self.assertTrue(any('cita gente viva: Rita Curió' in a for a in self.com(**p)[1]))
+        self.assertEqual(self.com(sem_vivos=True, **p)[0], None)
+
+    def test_le_o_diario_sem_dizer_quem_procurou(self):
+        self.dados = self.pasta / 'arvore' / 'dados'
+        self.dados.mkdir(parents=True)
+        for sep, cod in ((',', 'utf-8-sig'), (';', 'cp1252')):
+            (self.pasta / 'buscas.csv').write_text(sep.join(['dia', 'procurei', 'resultado', 'quem']) + '\n' + sep.join(['2026-01-02', 'Bento Jatobá', 'não achei', 'Rita']) + '\n', cod)
+            self.assertEqual(self.com(buscas=True), ({'buscas': [{'procurei': 'Bento Jatobá', 'dia': '2026-01-02', 'resultado': 'não achei'}]}, []))
+        (self.pasta / 'buscas.csv').unlink()
+        self.assertEqual(self.com(buscas=True), (None, ['pesquisa.json: não achei o diário, buscas.csv']))
+
+
 class OutraArvore(Base):
     def link(self, v, sem_vivos=False):
         self.grava(pessoas=[{'pos': 1, 'nome': 'Rita Curió', 'nivel': 'certo', 'morte': {'ano': 1950}}], familia={'outra_arvore': v})

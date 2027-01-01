@@ -447,6 +447,10 @@ async function testa(b, arq, [tela, width, height]) {
   }
 
   // o botão de copiar leva a história inteira, sem sobra de código, e tem saída quando o navegador não deixa copiar
+  if (n.abas.includes('pesquisa')) { // a busca abre o grupo em que achou, e a pílula mostra uma parte só
+    await vaiAba('pesquisa'); const r = await p.evaluate(() => { const s = $('#aba-pesquisa'), ve = () => $$('.dvG', s).filter(x => !x.hidden).length, i = $('#pqBusca'), poe = v => { i.value = v; i.dispatchEvent(new Event('input', { bubbles: true })); }, total = ve(), li = $('.pqD li h4', s); if (!li) return { total }; poe(li.textContent.toUpperCase()); const achou = li.checkVisibility() && ve() > 0; poe('zzqx'); const nada = !ve() && !$('.vazioP', s).hidden; poe(''); const b = $('.pil', s); b?.click(); const uma = !b || ve() === 1; b?.click(); return { total, achou, nada, uma, volta: ve() === total }; });
+    ok(r.total && r.achou !== false && r.nada !== false && r.uma !== false && r.volta !== false, `pesquisa: ${JSON.stringify(r)}`);
+  }
   if (n.abas.includes('historias')) {
     const f = await p.evaluate(async () => {
       const r = [], espera = ms => new Promise(x => setTimeout(x, ms)), velho = document.execCommand; let foi = null;
@@ -765,8 +769,8 @@ async function testaTema(b, arq, [tela, width, height]) {
       const f = fundo(x), s = getComputedStyle(x), px = parseFloat(s.fontSize), k = f && razao(sobre(rgba(s.color), f), f); if (f && k < (px >= 24 || px >= 18.6 && s.fontWeight >= 600 ? 3 : 4.5)) r.add(`${a}: ${x.tagName}.${x.className} "${x.textContent.trim().slice(0, 20)}" ${k.toFixed(2)}`);
     } }
     aba('arvore'); const f = rgba(getComputedStyle(document.body).backgroundColor); return { r: [...r], escura: luz(f) < .1, clara: luz(f) > .9, letra: razao(rgba(getComputedStyle(document.body).color), f) };
-  }, ['historias', 'documentos', 'tempo', 'duvidas', 'resumo'].filter(a => a !== 'historias' || temHist));
-  const temHist = await p.evaluate(() => !!HIST.length), escolhe = async t => { await p.click('#bMostrar'); await esp(450); await p.click(`[data-tema=${t}]`); await esp(500); await p.keyboard.press('Escape'); await esp(100); };
+  }, ['historias', 'documentos', 'tempo', 'duvidas', 'pesquisa', 'resumo'].filter(a => a !== 'historias' || temHist).filter(a => a !== 'pesquisa' || temPesq));
+  const temHist = await p.evaluate(() => !!HIST.length), temPesq = await p.evaluate(() => !!PESQ), escolhe = async t => { await p.click('#bMostrar'); await esp(450); await p.click(`[data-tema=${t}]`); await esp(500); await p.keyboard.press('Escape'); await esp(100); };
   for (const [t, escura] of [['auto', true], ['claro', false], ['escuro', true]]) {
     await escolhe(t); const x = await cores(); ok(x.escura === escura && x.clara === !escura && x.letra > 10, `${t}: a página não ficou ${escura ? 'escura' : 'clara'}`); ok(!x.r.length, `${t}: letra difícil de ler: ${x.r.slice(0, 6).join('; ')}`);
     ok(await p.evaluate(t => guarda.le('tema') === t && $(`[data-tema=${t}]`).getAttribute('aria-pressed') === 'true', t), `${t}: a escolha não ficou guardada`);

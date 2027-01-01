@@ -412,6 +412,28 @@ Tipos de bloco:
  "fontes": ["Batismo de 1868"]}
 ```
 
+### pesquisa.json
+
+Opcional. Sem ele, a aba **Pesquisa** não aparece. É o acompanhamento do trabalho: o que falta fazer, o que se acha, o que já foi aberto e onde já se procurou. Serve para o parente que quer ajudar e para quem volta depois de meses.
+
+```json
+{
+  "passos": [{"titulo": "Batismo de Bento Jatobá", "texto": "Diz o nome dos avós.", "onde": "Livro de 1880, em Vila do Ipê", "quem": "familia"}],
+  "hipoteses": [{"titulo": "Bento é irmão de Rita Curió", "texto": "Mesmos pais em dois papéis.", "contra": "As idades não batem.", "falta": "O batismo dos dois.", "grau": "provavel"}],
+  "registros": [{"titulo": "Casamento de Bento", "texto": "Cita os pais dele.", "ano": 1902, "lugar": "Vila do Ipê", "tipo": "casamento", "situacao": "usado", "lido": "imagem", "link": "https://..."}],
+  "buscas": true,
+  "listas": [{"titulo": "Folhas para ler", "texto": "Já se sabe que existem.", "itens": [{"titulo": "Livro 3, folha 12", "texto": "", "link": "https://..."}]}],
+  "mudancas": [{"quando": "2026-12-31", "itens": ["Novo papel: casamento de Bento"]}]
+}
+```
+
+- Toda parte é opcional. O que não tem `titulo` fica de fora, com aviso.
+- `passos`: com `"quem": "familia"`, vai para **Só a família consegue**.
+- `hipoteses`: o `grau` é `quase`, `provavel`, `pode` ou `caiu`. Guarde também as que caíram: evitam que alguém siga o mesmo engano.
+- `registros`: a `situacao` é `usado`, `descartado`, `aberto` ou `pista`.
+- `buscas`: com `true`, a página lê o diário do `ferramentas/buscas.py`, que fica em `minha-familia/buscas.csv`. Quem procurou não vai para a página. Também aceita uma lista, com os mesmos nomes de coluna.
+- **Gente viva:** não escreva data, lugar nem documento de ninguém vivo aqui. O `monta.py` avisa quando o nome de alguém vivo aparece. Com `--sem-vivos`, e quando a página mostra um lado só da família, a aba inteira fica de fora.
+
 ### familia.json
 
 Opcional. Sem ele, valem os padrões.

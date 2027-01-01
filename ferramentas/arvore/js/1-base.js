@@ -126,7 +126,7 @@ function monta2(d, novo, R, casal, menos) {
   }).filter(x => x.papeis.some(z => z.pos) || citados.has(x.slug) || texto.includes(`[[${x.slug}|`) || texto.includes(`"${x.slug}"`));
   const tem = new Set(documentos.map(x => x.slug)), descartados = (d.descartados || []).filter(x => (x.docs || []).some(k => tem.has(k)));
   const nomes_curtos = {}; for (const [k, v] of Object.entries(d.familia?.nomes_curtos || {})) if (novo(+k)) nomes_curtos[novo(+k)] = v;
-  return { pes, resto: { pessoas: pes, ...(d.parentes && { parentes }), documentos, historias, descartados, familia: { nomes_curtos, fora: (d.familia?.fora || []).map(novo).filter(Boolean) } } };
+  return { pes, resto: { pessoas: pes, ...(d.parentes && { parentes }), documentos, historias, descartados, pesquisa: null, familia: { nomes_curtos, fora: (d.familia?.fora || []).map(novo).filter(Boolean) } } };
 }
 const D = RECORTE ? RECORTE[0] === 'i' ? doIrmao(INTEIRA, +RECORTE.slice(1)) : recorta(INTEIRA, +RECORTE) : INTEIRA;
 

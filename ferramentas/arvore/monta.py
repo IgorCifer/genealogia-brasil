@@ -10,7 +10,7 @@ saida = arvore.html, também ao lado da pasta dos dados. Com --sem-vivos, a saí
 Não altera os dados. O que vier fora do formato é pulado e avisado na tela.
 De quem está vivo, só o nome, o sexo e o lugar na família entram na página. Com --sem-vivos, nem o nome.
 """
-import argparse, base64, datetime, hashlib, html, json, os, pathlib, re, shutil, struct, subprocess, sys, tempfile, unicodedata, zlib
+import argparse, base64, csv, datetime, hashlib, html, json, os, pathlib, re, shutil, struct, subprocess, sys, tempfile, unicodedata, zlib
 
 AQUI = pathlib.Path(__file__).resolve().parent
 TETO = 15 * 1024 * 1024  # tamanho máximo do arquivo, antes de encolher as fotos
@@ -391,6 +391,62 @@ def junta_anotados(dados, avisos):
             elif velho[0] == f.name:  # dois na mesma lista: quem avisa é entra()
                 por[f'{k} {f.name}{i}'] = (f.name, x)
     return [x for _, x in por.values()], conta
+
+
+PARTES_DA_PESQUISA = {'passos': ('titulo', 'texto', 'onde', 'quem', 'link'), 'hipoteses': ('titulo', 'texto', 'contra', 'falta', 'grau', 'link'),
+                      'registros': ('titulo', 'texto', 'ano', 'lugar', 'tipo', 'situacao', 'lido', 'link'),
+                      'buscas': ('procurei', 'dia', 'onde', 'lugar', 'anos', 'resultado', 'falta', 'link')}
+
+
+def diario(dados, avisos):
+    """As linhas de minha-familia/buscas.csv, o diário do ferramentas/buscas.py."""
+    f = dados.parent.parent / 'buscas.csv'
+    try:
+        cru = f.read_bytes()
+    except OSError:
+        avisos.append(f'pesquisa.json: não achei o diário, {f.name}')
+        return []
+    try:
+        t = cru.decode('utf-8-sig')
+    except UnicodeDecodeError:  # o Excel do Windows salva assim
+        t = cru.decode('cp1252', 'replace')
+    um = t.split('\n', 1)[0]
+    return list(csv.DictReader(t.splitlines(True), delimiter=max(',;\t', key=um.count)))
+
+
+def pesquisa(dados, nomes_vivos, avisos):
+    """O acompanhamento do trabalho, para a aba Pesquisa. Sem o arquivo, ou sem nada nele, a aba não aparece."""
+    b, r = le(dados, 'pesquisa.json', None, avisos), {}
+    if b.get('buscas') is True:
+        b = {**b, 'buscas': diario(dados, avisos)}
+
+    def texto(x, k):
+        v = x.get(k)
+        return str(v).strip() if isinstance(v, (str, int)) and not isinstance(v, bool) else ''
+
+    def limpa(x, campos):
+        y = {k: texto(x, k) for k in campos if texto(x, k)}
+        if y.get('link') and not re.match(r'https?://', y['link']):
+            avisos.append(f'pesquisa.json: o link não começa com http, saiu: {y.get(campos[0])}')
+            del y['link']
+        return y
+    for parte, campos in PARTES_DA_PESQUISA.items():
+        todos = fichas(b, parte, 'pesquisa.json', avisos)
+        r[parte] = [y for y in (limpa(x, campos) for x in todos) if y.get(campos[0])]
+        if len(r[parte]) < len(todos):
+            avisos.append(f'pesquisa.json: {parte}: sem "{campos[0]}", ficaram de fora: {len(todos) - len(r[parte])}')
+    for x in r['hipoteses']:
+        if x.get('grau') not in ('quase', 'provavel', 'pode', 'caiu'):
+            x['grau'] = 'pode'
+    r['mudancas'] = [{'quando': texto(m, 'quando'), 'itens': l} for m in fichas(b, 'mudancas', 'pesquisa.json', avisos) for l in [[str(i) for i in lista(m.get('itens')) if isinstance(i, str) and i.strip()]] if l]
+    r['listas'] = [{'titulo': texto(l, 'titulo'), 'texto': texto(l, 'texto'), 'itens': i} for l in fichas(b, 'listas', 'pesquisa.json', avisos)
+                   for i in [[y for y in (limpa(x, ('titulo', 'texto', 'link')) for x in fichas(l, 'itens', 'pesquisa.json', avisos)) if y.get('titulo')]] if i and texto(l, 'titulo')]
+    r = {k: v for k, v in r.items() if v}
+    t = dobra(json.dumps(r, ensure_ascii=False)).lower()
+    citados = sorted(n for n in nomes_vivos if len(n.split()) > 1 and dobra(n).lower() in t)
+    if citados:
+        avisos.append(f'pesquisa.json: cita gente viva: {", ".join(citados)}. Deixe só o nome, sem data nem lugar')
+    return r or None
 
 
 def fichas(d, chave, nome, avisos):
@@ -1745,6 +1801,9 @@ def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=Fa
     js = '\n'.join(f.read_text('utf-8') for f in sorted((AQUI / 'js').glob('*.js')))
     modelo = (AQUI / 'modelo.html').read_text('utf-8').replace('/*TITULO*/', html.escape(familia['titulo']))
     pacote = {'familia': familia, 'pessoas': pessoas, 'parentes': parentes, 'documentos': docs, 'lugares': lugares, 'historias': historias, 'descartados': descartados}
+    acompanha = None if sem_vivos else pesquisa(dados, nomes_vivos, avisos)  # anotação de trabalho fala de todo mundo: não vai na versão sem os vivos
+    if acompanha:
+        pacote['pesquisa'] = acompanha
 
     def junta(imagens):
         t = json.dumps({**pacote, 'fotos': imagens}, ensure_ascii=False, separators=(',', ':'))
