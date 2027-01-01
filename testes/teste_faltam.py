@@ -117,6 +117,34 @@ class Faltam(unittest.TestCase):
         self.assertEqual(self.item(self.le(self.bento(), diario=[busca(procurei="Bento Jatobá", anos="1840-1850", resultado="não achei")]), 2, "nascimento")["situacao"], "nunca", "outros anos")
         self.assertEqual(self.item(self.le(self.bento(), diario=[busca(procurei="óbito de Bento Jatobá", resultado="erro, fora do ar")]), 2, "óbito")["situacao"], "metade")
 
+    def janela(self, fato, *pessoas, pos=2):
+        i = self.item(self.le([ficha(1, "Clara Jatobá", vivo=True), *pessoas]), pos, fato)
+        return i["de"], i["ate"], faltam.quando(i)
+
+    def test_data_com_limite_nao_vira_folga_de_cinco_anos(self):
+        def bento(nasc, morte, **mais):
+            return {"pos": 2, "nome": "Bento Jatobá", "nivel": "provado", "nasc": nasc, "morte": morte, **mais}
+        for texto, ano, quer in (("entre 1860 e 1895", 1895, (1860, 1895, "entre 1860 e 1895, pela data da ficha")), ("antes de 1880", 1880, (1830, 1880, "entre 1830 e 1880, a ficha só diz até quando")),
+                                 ("depois de 1880", 1880, (1880, 1930, "entre 1880 e 1930, a ficha só diz desde quando")), ("por volta de 1880", 1880, (1875, 1885, "por volta de 1880")), ("1880", 1880, (1880, 1880, "1880"))):
+            with self.subTest(nascimento=texto):
+                self.assertEqual(self.janela("nascimento", bento({"ano": ano, "texto": texto}, {"ano": 1950})), quer)
+        for texto, ano, quer in (("entre 1910 e 1930", 1930, (1910, 1930)), ("antes de 1921", 1921, (1850, 1921)), ("depois de 1880", 1880, (1880, 1950)), ("por volta de 1921", 1921, (1916, 1926)), ("1921", 1921, (1921, 1921))):
+            with self.subTest(morte=texto):
+                self.assertEqual(self.janela("óbito", bento({"ano": 1850}, {"ano": ano, "texto": texto}))[:2], quer)
+        igreja = self.item(self.le([ficha(1, "Clara Jatobá", vivo=True), bento({"ano": 1895, "texto": "entre 1860 e 1895"}, {"ano": 1950})]), 2, "nascimento")
+        self.assertIn("igreja (batismo) e, de 1889 em diante, cartório", igreja["onde"])
+        self.assertEqual(self.janela("nascimento", {"pos": 2, "nome": "Bento Jatobá", "nivel": "provado", "anos": "antes de 1880, morreu em 1921"})[:2], (1830, 1880), "a data também pode vir só no resumo")
+
+    def test_o_filho_mais_velho_fecha_o_lado_aberto(self):
+        def avo(nasc, morte):
+            return ficha(2, "Tomé Jatobá", 1900, 1970), {"pos": 4, "nome": "Bento Jatobá", "nivel": "provado", "nasc": nasc, "morte": morte}
+        self.assertEqual(self.janela("nascimento", *avo({"ano": 1880, "texto": "antes de 1880"}, {"ano": 1950}), pos=4)[:2], (1850, 1880))
+        self.assertEqual(self.janela("nascimento", *avo({"ano": 1860, "texto": "depois de 1860"}, {"ano": 1950}), pos=4)[:2], (1860, 1885))
+        self.assertEqual(self.janela("óbito", *avo({"ano": 1860}, {"ano": 1921, "texto": "antes de 1921"}), pos=4)[:2], (1900, 1921))
+        # "antes de 1895" não prova que ele só fez 14 anos em 1909
+        self.assertEqual(self.janela("casamento", *avo({"ano": 1895, "texto": "antes de 1895"}, {"ano": 1950}), pos=4)[:2], (1880, 1901))
+        self.assertEqual(self.janela("casamento", *avo({"ano": 1895, "texto": "entre 1870 e 1895"}, {"ano": 1950}), pos=4)[:2], (1884, 1901))
+
     def test_busca_com_curinga_e_anotacao_refeita(self):
         velha, nova = busca(procurei="batismo de Bento Jatob*", anos="1901", falta="31 a 50", resultado="não achei"), busca(dia="2026-12-05", procurei="batismo de Bento Jatob*", anos="1901", resultado="não achei")
         self.assertEqual(self.item(self.le(self.bento(), diario=[velha]), 2, "nascimento")["situacao"], "metade")
