@@ -24,12 +24,16 @@ Os caminhos de 72 em diante estão na ordem em que chegaram. Esta tabela junta t
 | **Data ou idade** que não bate | 32, 57, 66, 91, 104, 129, 146, 169 |
 | De que **cidade** ele era | 45, 48, 80, 100, 103, 107, 114, 132, 136, 142, 159, 162 |
 | A **busca deu zero** no FamilySearch | 15, 16, 80, 81, 82, 83, 111, 126, 137, 153, 154, 161, 163, 169 |
+| **Data ou idade** que não bate | 32, 57, 66, 91, 104, 129, 146 |
+| De que **cidade** ele era | 45, 48, 80, 100, 103, 107, 114, 132, 136, 142, 159, 162, 169 |
 | A **busca deu zero** no FamilySearch | 15, 16, 80, 81, 82, 83, 111, 126, 137, 153, 154, 161, 163 |
 | Livro **sem índice**, fora de ordem ou com ano errado | 17, 74, 90, 119, 122, 128, 130, 143, 144, 150, 157, 163, 166, 169 |
 | Livro **fechado** ou imagem que não abre | 46, 75, 96, 99, 101, 126, 138 |
 | Anos **sem livro** nenhum | 2, 72, 90, 130, 136 |
 | **Imigrante**, qualquer país | 95, 114, 116, 117, 137, 152, 155, 156, 158, 159, 162, 167 |
 | Veio de **Portugal**, Açores ou Madeira | 76, 96, 97, 98, 105, 169 |
+| **Imigrante**, qualquer país | 95, 114, 116, 117, 137, 152, 155, 156, 158, 159, 162, 167, 169 |
+| Veio de **Portugal**, Açores ou Madeira | 76, 96, 97, 98, 105 |
 | Veio da **Itália** | 121, 151, 164, 168 |
 | Veio da **Espanha** | 106, 123 |
 | **Pessoa escravizada** ou liberta | 78, 89, 114 |
@@ -241,5 +245,6 @@ Tem uma ideia nova? Leia antes os caminhos da linha dela: o mesmo pode estar esc
 169. Casamento ou batismo do começo do século 20 deu zero em **Registros** e na busca global de **Texto completo**? Testar o rolo em **Registros** só pelo número do filme (`q.filmNumber`) com `Ant*`, sem lugar e sem ano (para ver quais itens do filme entraram no índice e se a cidade saiu trocada para outro estado), conferir no **Catálogo** quais rolos pertencem de fato àquela paróquia (e não à freguesia vizinha) e abrir o livro em **Imagens** com `?view=fullText&lang=pt`: muitos volumes fora das duas buscas já trazem a transcrição lateral pronta em cada folha. Exemplo inventado: na Matriz da Vila da Praia, só o livro de 1927 a 1931 entrou no índice (metade gravada noutro estado), mas o livro de casamentos de 1898 a 1907 e o de batismos de 1905 a 1909 abrem com transcrição completa na página, levando ao casamento de Belmiro Sabiá e Lívia Jatobá em 1905. Engana quando o volume ainda não passou por leitura óptica (painel vazio) ou tem borda comida, pedindo leitura da margem na foto. Passo a passo em [deu zero](03-familysearch-buscar.md#livro-fora-das-duas-buscas-mas-já-com-transcrição-na-página). Testado em 30/12/2026.
 
 169. O filme é longo, o livro não tem índice por nome e o visor só anda página a página? Em vez de folhear, calcular em que imagem está o ano que você quer. Ache **dois pontos conhecidos**, isto é, duas imagens cujo ano você **leu dentro do próprio ato**; divida a diferença de imagens pela diferença de anos para saber quantas imagens o filme gasta por ano; multiplique pela distância até o ano que você procura, e some. Digite o número na caixa de imagem e confira o ano no ato. Errou? Ande de 20 em 20 para o lado certo: cada tentativa vira um ponto conhecido novo e a conta melhora. Exemplo: um filme de 3.288 imagens, com óbitos de 1866 a 1918; você lê 1884 na imagem 2107 e já tinha visto 1908 na 2921, o que dá 814 imagens para 24 anos, ou 34 por ano; para chegar a 1894 some dez anos a partir de 1884, ou seja 2107 mais 340, a imagem 2447. Confira a conta num terceiro ponto: 1918 cairia na 3250, e o filme tem 3.288, então bate. *Engana*: **nunca use um índice como ponto de referência** — ele pode estar no começo ou no fim do período que cobre, e você erra uma década inteira; use só imagens em que leu o ano dentro do ato. O filme também pode juntar séries diferentes (casamentos numa ponta, óbitos na outra), e aí a conta só vale dentro de uma série; e ano de epidemia tem muito mais páginas que os vizinhos.
+169. A matrícula da Hospedaria de São Paulo é de muito depois da chegada e não tem vapor? Não é a chegada ao país: é gente que já morava aqui e passou de novo pela Hospedaria. Ler no fim da ficha onde morava e há quanto tempo, e começar a busca no cartório e na paróquia daquele lugar, a partir daquele ano. Passo a passo em [São Paulo](../fontes/sao-paulo.md#hospedaria-a-família-inteira-na-ficha). Testado em 31/12/2026, só no índice. Dica de [Medawarjv](https://github.com/Medawarjv).
 
 Descobriu outro? Entra aqui, com o próximo número. Ponha o número também na tabela [Achar pelo assunto](#achar-pelo-assunto).
