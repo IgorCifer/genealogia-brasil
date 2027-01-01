@@ -212,6 +212,17 @@ O Acervo Minas Justiça só mostra parte dos processos. O índice do arquivo per
 
 **O que testei:** a busca, a pasta e as quatro comarcas que faltam, em 29/12/2026. Não testei o pedido de digitalização. Dica de [olucasfarias](https://github.com/olucasfarias), no [PR 616](https://github.com/jotage0410/genealogia-brasil/pull/616).
 
+### Livro de presos da cadeia: idade e filiação de um adulto
+
+Serve para achar o pai ou a mãe de um homem adulto quando não há batismo. Os registros da Chefia de Polícia de Minas, no FamilySearch, têm presos de cadeias do interior, com colunas de idade, estado civil, naturalidade, profissão e filiação.
+
+1. Na [pesquisa de texto completo](https://www.familysearch.org/pt/search/full-text), que pede conta grátis, escreva o sobrenome e a cidade entre aspas, cada um com `+` na frente.
+2. Abra os resultados com "Chefia de Polícia" no título e leia a imagem. A transcrição automática embaralha as colunas.
+
+**Exemplo inventado:** `+"Jatobá" +"Peçanha"` traz Simão Jatobá, 20 anos, filho de Bento Jatobá.
+
+**O que testei, em 31/12/2026:** só a cadeia de Peçanha, de 1909 a 1914; veio um preso com o nome do pai. *Engana:* um dos conjuntos se chama "Registros escolares" e é livro de presos. Muitos têm só um dos pais, e a letra pode ser fraca.
+
 ### Jornal Minas Gerais: tire a letra acentuada
 Nas edições antigas, a leitura automática muitas vezes **apaga** a letra com acento: "Viçosa" virou "Viosa". Quem procura a palavra certa perde a maior parte.
 

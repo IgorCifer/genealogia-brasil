@@ -114,6 +114,19 @@ Vai pessoalmente? `python3 ferramentas/viagem.py "CIDADE"` junta em uma folha to
 
 Quem pede e paga é a pessoa. O Claude deixa o texto pronto.
 
+### Não sabe a cidade: a busca do portal, e seus limites
+
+Serve quando o óbito ou o nascimento não tem cidade conhecida. A busca do [registrocivil.org.br](https://www.registrocivil.org.br) deixa a cidade em branco e procura no estado.
+
+1. Antes, preencha o endereço no cadastro da conta. Sem ele, o pagamento dá "Erro Interno: problema ao recuperar as informações do cadastro".
+2. Entre em "Busca de certidão", escolha o ato e o estado e salve. Preencha o nome, a filiação se quiser, e o intervalo de datas do registro.
+3. O intervalo vai até 10 anos. Maior que isso, o botão "Salvar" não libera. Para mais tempo, faça outra busca.
+4. Pague. O código Pix vale 24 horas. O resultado sai em "Minhas buscas", minutos depois.
+
+**Exemplo inventado:** Bento Jatobá estava vivo em 05/1960. Busque o óbito de 05/1960 a 04/1970 e, se não vier nada, o bloco seguinte.
+
+**O que testei, em 31/12/2026:** busca de óbito em Minas Gerais, R$ 5,00 por busca de 10 anos, Pix sem taxa (cartão tem). A minha voltou sem resultado; não vi como aparece um registro achado. *Engana:* o próprio portal avisa que há cartórios sem todos os registros na base. Zero não prova que o registro não existe.
+
 ## A matrícula diz onde está o livro
 A certidão nova traz 32 números. Eles são o endereço do registro:
 
