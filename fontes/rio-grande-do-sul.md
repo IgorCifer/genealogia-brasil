@@ -57,7 +57,7 @@ Exemplo inventado: a busca por `Jatobá` traz o testamento de Bento Jatobá, com
 
 Exemplo inventado: Bento Jatobá morreu por volta de 1870. A busca de 1868 a 1888 travou; a de 1868 a 1887 mostrou o inventário dele, de 1877, feito pela viúva.
 
-**Para pedir a cópia**, escreva para tele-apers@spgg.rs.gov.br, com número, ano, comarca e nomes. Para marcar visita: saladepesquisa@spgg.rs.gov.br. O arquivo também copia registros de cartório de 1929 a 1975, só para informação: mande nome, data do registro e cartório. O preço não está na página; pergunte.
+**Para pedir a cópia**, escreva para tele-apers@planejamento.rs.gov.br, com número, ano, comarca e nomes. Para marcar visita: saladepesquisa@planejamento.rs.gov.br. Em 01/01/2027, a [página do arquivo](https://www.apers.rs.gov.br/pesquisa-no-acervo) ainda escrevia os endereços antigos, com `@spgg`, mas o link de cada um já abria o novo. Use os daqui, e não copie o texto de lá. O arquivo também copia registros de cartório de 1929 a 1975, só para informação: mande nome, data do registro e cartório. O preço não está na página; pergunte.
 
 Testado em 29/12/2026: o mesmo sobrenome abriu com 19 anos (245 registros) e travou com 20. Comparamos com um sobrenome só, e o site pode mudar. Dica de [bruschu](https://github.com/bruschu).
 
