@@ -102,6 +102,25 @@ Testado em 31/12/2026, com conta grátis: li pelo nome na margem os batismos de 
 
 Exemplo inventado: Georg Curió, 40 anos, chega em 1861 com Carl, de 15, e "[um nascido a bordo]". Carl Curió casa na colônia em 1868, com 22 anos: a idade bate. *Engana* quando vêm vários casais juntos, porque o índice não diz de quem é o bebê. Testado em 29/12/2026: achamos uma anotação assim no volume 2. O passo 4 não foi testado. Dica de [patrickbatista42](https://github.com/patrickbatista42).
 
+### Joinville: óbitos do distrito de Pedreira guardados como Maranhão e Ceará
+Pedreira é o nome antigo de Pirabeiraba, distrito de Joinville. O nome [mudou depois da Segunda Guerra](https://www.nsctotal.com.br/?p=2609750). Três livros de óbito dali estão no FamilySearch com o lugar errado, e por isso não saem na lista de Joinville:
+
+| Filme | Anos | Onde o site guarda |
+|---|---|---|
+| [107753418](https://www.familysearch.org/pt/records/images/search-results?imageGroupNumbers=107753418) | dezembro de 1933 a maio de 1939 | Catarina, Saboeiro, **Ceará** |
+| [107753419](https://www.familysearch.org/pt/records/images/search-results?imageGroupNumbers=107753419) | maio de 1939 a janeiro de 1944 | Pedreiras, **Maranhão** |
+| [107753420](https://www.familysearch.org/pt/records/images/search-results?imageGroupNumbers=107753420) | janeiro de 1944 a julho de 1947 | Pedreiras, **Maranhão** |
+
+São talões, com cerca de 200 imagens cada filme. Cada folha repete um termo do livro do cartório e diz os pais, a idade, a terra de origem e o cemitério, e a busca por texto lê bem. O livro seguinte, 107753411, de agosto de 1947 a agosto de 1951, está no lugar certo.
+
+1. Entre na conta grátis e abra a [busca presa no filme](https://www.familysearch.org/pt/search/full-text/results?q.text=%2BJoinville&q.groupName=107753419&count=20).
+2. No endereço, troque `Joinville` pelo sobrenome. Repita com os outros dois números. Não ponha lugar.
+3. O talão dá o número da folha no livro do cartório. Para conferir, há outra cópia dos óbitos de Pirabeiraba, de 1933 a 1953, no [filme 004143850](https://www.familysearch.org/pt/records/images/search-results?imageGroupNumbers=004143850), itens 3 e 4.
+
+Exemplo inventado: Rita Curió morreu em Pedreira em 1942. A busca com Santa Catarina no lugar não traz o talão. Só com o número do filme e o sobrenome, ele vem como se fosse do Maranhão, com o nome dos pais.
+
+*Engana* porque a folha impressa diz só "Pedreira", sem o estado. Não confunda com Pedreiras, no Maranhão, nem com Pedreira, em São Paulo. As primeiras imagens têm cadeado: vá para o meio do livro. Testado em 31/12/2026, com conta grátis, em casa: li na imagem folhas dos três livros, com Joinville, a Estrada Dona Francisca e o cemitério protestante, e passei a lista dos 298 conjuntos de Joinville. Do filme 004143850, só vi a lista.
+
 ## Presencial
 
 Não testado. Falta levantar endereço, agendamento e regras de fotografia do Arquivo Público de SC.
