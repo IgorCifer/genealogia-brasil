@@ -626,6 +626,17 @@ Exemplo inventado: o casamento de Bento Jatobá e Rita Curió, de 1946, não est
 
 **Arquivo Histórico do Rio Grande do Sul (AHRS)**, em Porto Alegre ([cultura.rs.gov.br/arquivo-historico-do-rs](https://cultura.rs.gov.br/arquivo-historico-do-rs)). É instituição separada do APERS: enquanto o APERS concentra Judiciário, tabelionatos e registro civil, o AHRS guarda imigração, terras, colônias e administração provincial.
 
+**Do mapa de lotes à folha do livro, em São Leopoldo.** Serve para sair do nome do dono no mapa e chegar ao título original do lote.
+
+1. No mapa das [colônias de imigrantes RS/SC](https://colonias.heuser.pro.br/), busque o sobrenome e abra o lote.
+2. Anote a fonte da ficha. "C362 - 40 v" é o códice C-362, folha 40, verso.
+3. Confira o códice na [relação do AHRS](https://acervos.cultura.rs.gov.br/downloads/br-rs-ahrs-img.pdf). Lá estão os títulos de 1869 a 1889 (C-362) e de 1869 (C-363), os donos de cada colônia em 1834 (C-348) e Bom Jardim e outras picadas em 1867 (C-365).
+4. Marque a visita por agendamento-ahrs@sedac.rs.gov.br. Pode ir você ou alguém que você indicar.
+
+Exemplo inventado: o lote de Bento Jatobá traz "C362 - 40 v". Uma prima que mora em Porto Alegre marca a visita e pede o C-362, folha 40, verso.
+
+*Engana* porque nome igual não prova parentesco, e muito lote está sem dono: em Feitoria e Lomba Grande, os sete que abri estavam assim. Testado em 30/12/2026: quatro fichas traziam códice e folha, e os dois códices citados estão na relação. O arquivo respondeu por e-mail no mesmo dia que esses livros não estão digitalizados e que a consulta é só presencial, grátis, de terça a quinta, das 13h às 17h. Não vi as folhas. Dica de [bruschu](https://github.com/bruschu).
+
 ## Igreja
 
 A Diocese de São Pedro do Rio Grande do Sul (Porto Alegre) foi criada em **1848** (antes, o território dependia da Diocese do Rio de Janeiro). Em **1910** foram criadas as dioceses de Pelotas, Santa Maria e Uruguaiana; depois vieram Caxias do Sul (**1934**), Passo Fundo (**1951**) e outras. A página da Arquidiocese de Porto Alegre fica em [arquipoa.com](https://www.arquipoa.com/) (redirecionamento de `arquidiocesepoa.org.br`, conferido em 27/12/2026).
