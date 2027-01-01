@@ -21,7 +21,7 @@ DE = {4: 'avô, pai do pai', 5: 'avó, mãe do pai', 6: 'avô, pai da mãe', 7: 
 ESCONDIDO = 'Pessoa viva'
 # Só o verbo: Morretes, Morrinhos e Morro do Chapéu são cidades, e não notícia de morte
 MORTE = re.compile(r'\bmorr(?:e|eu|em|er|era|eram|endo|ia|iam|id[oa]s?)\b|\bfalec|\bóbito|\bfoi enterrad|\bfoi sepultad|†', re.I)
-NASCEU = re.compile(r'(?:[oa] )?(?:registrad|batizad|nascid|recém|beb[êé]|criança)', re.I)  # papel de quem o registro é
+NASCEU = re.compile(r'(?:[oa] |quem (?:foi )?)?(?:nasceu|registrad|batizad|nascid|recém|beb[êé]|criança)', re.I)  # papel de quem o registro é
 DE_ADULTO = re.compile(r'(?:Casa(?:-se)?|Batizam?|Registram?|É (?:padrinho|madrinha|testemunha|nomead[oa])) |(?:[oa] )?(?:pai|mãe|noiv[oa]|espos[oa]|padrinho|madrinha|testemunha|vi[úu]v[oa]|av[ôó])\b', re.I)  # fato ou papel de gente grande
 JA_ADULTO = re.compile(r'\b(?:cas(?:ou|ad[oa])|vi[úu]v[oa]|padrinho|madrinha|testemunha)\b[^.;\d]{0,30}(?:\d{1,2}/){0,2}(\d{4})(?!\d)', re.I)
 REGISTRO_DE = re.compile(r'(?:Batismo|Registro|Nascimento|Certidão de (?:nascimento|batismo)|Registro de nascimento) d[aeo] ([^,(]+)', re.I)

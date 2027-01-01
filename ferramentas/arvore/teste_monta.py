@@ -1199,6 +1199,17 @@ class DadosRuins(Base):
         self.assertTrue(por_pos[12]['vivo'])
         self.assertEqual(por_pos[4]['historia'][0], 'Pessoa viva contou isto em casa.')
 
+    def test_quem_nasceu_tambem_e_o_dono_do_registro(self):
+        for papel in ('a registrada', 'quem nasceu', 'quem foi batizada'):
+            self.grava(pessoas=[{'pos': 1, 'nome': 'Clara Jatobá', 'vivo': True}, {'pos': 2, 'nome': 'Bento Jatobá', 'anos': '1890 a 1960', 'nivel': 'certo'}],
+                       documentos=[{'slug': 'papel', 'titulo': 'Certidão da família', 'tipo': 'nascimento', 'ano': 1950, 'data': '03/05/1950', 'transcricao': 'Texto do cartório.',
+                                    'papeis': [{'pos': 1, 'papel': papel}, {'pos': 2, 'papel': 'pai'}]}])
+            pagina = self.monta(sem_vivos=True)[0]
+            for x in ('03/05/1950', 'Texto do cartório'):
+                self.assertNotIn(x, pagina, papel)
+            d = self.monta()[1]['documentos'][0]
+            self.assertEqual(([x['pos'] for x in d['papeis'] if x['papel'] == 'pai'], d.get('transcricao')), ([2], None), 'fica o que prova o pai, sem o texto')
+
     def test_implexo_inverso_ponteiro_vivo_esconde_canonica_em_geracao_alta(self):
         # A1 inverso: ponteiro vivo (ou em geração <= 3 sem datas) apontando para canônica em geração >= 4 sem datas
         for vivo_flag in (True, False):

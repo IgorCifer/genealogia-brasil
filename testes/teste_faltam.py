@@ -106,6 +106,12 @@ class Faltam(unittest.TestCase):
         obito = {"slug": "o", "titulo": "Óbito de Bento", "tipo": "óbito", "ano": 1970, "lido": "resumo", "papeis": [{"pos": 2, "papel": "o falecido"}]}
         self.assertEqual(self.item(self.le(self.bento(), [obito]), 2, "óbito")["situacao"], "indice")
         self.assertIsNone(self.item(self.le(self.bento(), [{**obito, "lido": "foto"}]), 2, "óbito"))
+        nascimento = {"slug": "n", "titulo": "Registro", "tipo": "nascimento", "ano": 1901, "lido": "foto"}
+        for papel in ("o registrado", "quem nasceu", "quem foi batizado"):
+            self.assertIsNone(self.item(self.le(self.bento(), [{**nascimento, "papeis": [{"pos": 2, "papel": papel}]}]), 2, "nascimento"), papel)
+        self.assertIsNotNone(self.item(self.le(self.bento(), [{**nascimento, "papeis": [{"pos": 2, "papel": "quem registrou"}]}]), 2, "nascimento"), "quem registrou só declarou")
+        for papel in ("quem morreu", "quem já faleceu", "o finado"):
+            self.assertIsNone(self.item(self.le(self.bento(), [{**obito, "lido": "foto", "papeis": [{"pos": 2, "papel": papel}]}]), 2, "óbito"), papel)
 
     def test_o_diario_muda_a_situacao(self):
         casos = {"zero": busca(procurei="batismo de Bento Jatobá", anos="1900-1902", resultado="não achei"),

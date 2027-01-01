@@ -95,13 +95,13 @@ const datas = (() => {
     const s = x.papel || '';
     if (/não aparece|não é el[ea]\b|não se sabe/i.test(s)) return 'outro';
     if (/já falecid/i.test(s)) return 'post';
-    const morto = d.tipo === 'óbito' && /^(?:[oa] )?falecid/i.test(s);
+    const morto = d.tipo === 'óbito' && /^(?:(?:[oa] )?(?:falecid|finad)|quem (?:já )?(?:morreu|faleceu))/i.test(s);
     if (/pode ser|provável|se for|deve ser|sem prova/i.test(s)) return morto ? 'mduvida' : /\bav[ôó](?!\p{L})|(?:pai|mãe) d[oa] noiv|\bfilh[oa]|irmã/iu.test(s) ? 'cduvida' : /batizad|registrad/i.test(s) && !/d[oa] (?:batizad|registrad)/i.test(s) ? 'nduvida' : 'duvida';
     if (morto) return 'morte';
     if (/^(?:[oa] )?(?:batizad|registrad|noiv|padrinho|madrinha|testemunha|candidat|profess|quem |nomead|juiz|don[oa]\b|oficial|mestre|funcion|aposentad|trabalhador|um dos|parte )/i.test(s)) return 'vida';
     // pai e mãe provam vida no registro de um bebê, não no de um adulto
     if (['batismo', 'nascimento', 'certidão'].includes(d.tipo) && /^(?:[oa] )?(?:pai|mãe)(?: d[oa]s? (?:batizad|registrad|criança|dois).*)?$/i.test(s)) {
-      const f = (d.papeis || []).find(y => y.pos && /^(?:[oa] )?(?:batizad|registrad)/i.test(y.papel || '')), n = f && PES.get(f.pos)?.nasc?.ano;
+      const f = (d.papeis || []).find(y => y.pos && /^(?:(?:[oa] |quem foi )?(?:batizad|registrad)|quem nasceu)/i.test(y.papel || '')), n = f && PES.get(f.pos)?.nasc?.ano;
       return n && d.ano - n > 2 ? 'cita' : 'vida';
     }
     return 'cita';

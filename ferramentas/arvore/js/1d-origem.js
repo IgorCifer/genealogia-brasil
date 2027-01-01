@@ -238,7 +238,7 @@ const { origemDe, codigoDe, resumoOrigens, bandeira, bandeiraSVG, marcaOrigem, f
       for (const { pos, nome: n, papel = '' } of d.papeis || []) {
         const id = pos ? 'p' + pos : porNome.get(limpa(n)); if (!id || !morto(id)) continue;
         if (como === 'casou') { if (/^(?:[oa] )?(?:noiv|espos)[oa]\b/i.test(papel)) poe(passou, id, e); }
-        else if (/^(?:[oa] )?(?:batizad|registrad|nascid|criança|recém)/i.test(papel)) { if (!/\d\d anos/.test(d.titulo + papel)) poe(nasceu, id, e); }
+        else if (/^(?:(?:[oa] |quem foi )?(?:batizad|registrad|nascid|criança|recém)|quem nasceu)/i.test(papel)) { if (!/\d\d anos/.test(d.titulo + papel)) poe(nasceu, id, e); }
         else if (nm && /^(?:[oa] )?(?:pai|mãe)\b/i.test(papel)) doFilho(id, nm, e);
       }
     }

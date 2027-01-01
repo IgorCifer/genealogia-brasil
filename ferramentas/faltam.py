@@ -44,9 +44,9 @@ UFS = dict(zip("ac al ap am ba ce df es go ma mt ms mg pa pb pr pe pi rj rn rs r
                "parana pernambuco piaui rio-de-janeiro rio-grande-do-norte rio-grande-do-sul rondonia roraima santa-catarina sao-paulo sergipe tocantins".split()))
 # De quem é o papel: "o batizado" e "a noiva" são; "pai do noivo" e "viúva" só aparecem nele
 FATOS = {
-    "nascimento": (re.compile(r"batis|batiz|nasc|certid", re.I), re.compile(r"^(?:[oa]s?\s+)?(?:filh[oa]\s+)?(?:registrad|batizad|nascid|rec[ée]m|beb[êe]|crian[çc]a)", re.I)),
+    "nascimento": (re.compile(r"batis|batiz|nasc|certid", re.I), re.compile(r"^(?:[oa]s?\s+|quem\s+(?:foi\s+)?)?(?:filh[oa]\s+)?(?:nasceu|registrad|batizad|nascid|rec[ée]m|beb[êe]|crian[çc]a)", re.I)),
     "casamento": (re.compile(r"casam|matrim|proclam|habilita|edital|certid", re.I), re.compile(r"^(?:[oa]s?\s+)?(?:noiv|nubent|contraent|espos|marid|c[ôo]njug)", re.I)),
-    "óbito": (re.compile(r"[óo]bito|falec|sepult|enterr|certid", re.I), re.compile(r"^(?:[oa]s?\s+)?(?:falecid|defunt|mort|enterrad|sepultad)", re.I)),
+    "óbito": (re.compile(r"[óo]bito|falec|sepult|enterr|certid", re.I), re.compile(r"^(?:[oa]s?\s+|quem\s+(?:foi\s+|j[áa]\s+)?)?(?:morreu|faleceu|falecid|finad|defunt|mort|enterrad|sepultad)", re.I)),
 }
 NO_DIARIO = {"nascimento": re.compile(r"batis|batiz|nasc"), "casamento": re.compile(r"casam|casou|matrim|noiv|proclam"), "óbito": re.compile(r"obito|morte|morreu|falec|sepult|enterr")}
 CASOU = re.compile(r"\bcas(?:a|ou|am|aram)(?:-se)? (?:\w+ )?com\b|^(?:se )?cas(?:ou|a-se|ou-se)\b", re.I)  # "testemunha no casamento da filha" não é o dela
