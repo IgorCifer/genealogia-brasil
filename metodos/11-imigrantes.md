@@ -461,6 +461,19 @@ Exemplo inventado: Bento Jatobá some dos livros da freguesia em 1702. No volume
 
 Testado em 28/12/2026, na imagem: um batismo da Sé achado pelo índice; batismos e casamentos do fim do século 17 e começo do 18 na Sé, em outras freguesias da cidade e em aldeias; e dois volumes da Misericórdia, lidos pela margem, em que a pessoa procurada não apareceu. Os volumes 0014 e 0015 abriram sem login; os outros, só vimos no catálogo. As listas de livros foram conferidas de novo em 29/12/2026. Dica de [JvChaveiro](https://github.com/JvChaveiro), no [PR 447](https://github.com/jotage0410/genealogia-brasil/pull/447).
 
+### Portugal: a herança de quem morreu no Brasil
+Serve para achar a aldeia, os pais, os irmãos e a data da morte do português que morreu no Brasil nos anos 1700. Quando ele deixava dinheiro aqui, os herdeiros de lá tinham de provar quem eram, num juízo de Lisboa. Os processos estão na Torre do Tombo, no fundo **Juízo da Índia e Mina**, série **Justificações Ultramarinas** (código `PT/TT/JIM-JJU`).
+
+1. Abra o [Digitarq](https://digitarq.arquivos.pt), sem login, e busque duas ou três palavras soltas: o sobrenome, a aldeia e "Brasil", ou a capitania ("Paraíba", "Ceará", "Minas").
+2. Leia o resumo da ficha. Ele costuma dizer pais, irmãos e o lugar da morte.
+3. Tem imagem? Folheie e procure três coisas: a guia do dinheiro, o que dizem as testemunhas e a cópia do testamento.
+4. Não achou? Troque a grafia da aldeia e tire o sobrenome.
+5. Anote a freguesia e vá ao [batismo](#portugal-chegar-na-foto-do-livro-da-igreja).
+
+Exemplo inventado: Gaspar Curió morreu solteiro em Goiás em 1742. A busca "Curió Cedro Brasil" traz o processo em que o pai, da aldeia do Cedro, pede o dinheiro dele. As testemunhas dizem o nome da mãe e dos avós.
+
+*Engana* de três jeitos. Há aldeias de nome quase igual: confira o bispado em outro papel, ou nas Memórias Paroquiais de 1758, no mesmo site. A testemunha é vizinha de quem cobra, então não é prova separada. E quem não deixou dinheiro não aparece: zero não prova nada. Testado em 01/01/2027: a busca por palavras soltas trouxe processos do século 18 com imagem aberta, e um deles tinha a cópia do testamento.
+
 ### Portugal: Olivença, a vila que hoje é da Espanha
 Olivença foi de Portugal até 1801. No FamilySearch, os livros de igreja estão em **Portalegre, Portugal**, e não na Espanha. Serve para a família de militar português que veio para o Sul do Brasil e dizia ser do Alentejo.
 
