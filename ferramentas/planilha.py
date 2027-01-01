@@ -9,6 +9,9 @@ Serve para a planilha que a tia já tem, também em .csv. Só a coluna "nome" é
 de nascimento, casamento, morte, lugar da morte, pai, mãe, cônjuge e observações. A data pode ser "12/03/1880", "março de
 1880", "1880" ou "cerca de 1880". Pai e mãe vão pelo nome, igual ao da linha deles; quem não tem linha própria também entra.
 
+Na coluna da morte, "sim" quer dizer que a pessoa morreu e não se sabe quando. "Viva", "ainda vivo", "vivo em 2024", "não
+sei" e "?" querem dizer que não há notícia de morte: a pessoa não entra como falecida.
+
 A árvore sai da primeira pessoa da planilha para trás, ou de quem você disser em --raiz. Quem pode estar vivo fica só com o
 nome, sem data nem lugar. Se já existe árvore, nada é gravado. Não instala nada e não acessa a internet.
 """
@@ -47,6 +50,11 @@ NS = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
 REL = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id"
 GRANDE = 50_000_000  # planilha maior que isto, aberta, não é uma lista de família
 EPOCA = datetime.date(1899, 12, 30)
+# A coluna da morte, já sem acento. "viveu até 1950" e "viúva" não entram aqui
+VIVE = re.compile(r"\bviv(?:[oa]|e|endo)\b")
+# "não está mais viva" e "morreu e deixou viva a irmã" são morte. "não morreu, está viva" não é
+MORREU = re.compile(r"\bnao(?: \w+){0,2} viv(?:[oa]|e|endo)\b|(?<!nao )(?<!sem )\b(?:morr|falec|obito)")
+NAO_SE_SABE = re.compile(r"[\s?\u2013\u2014-]*|n|nao(?: (?:sei|sabemos|se sabe|lembro|ha noticia|morreu|faleceu)\b.*)?|sem noticia.*")
 
 
 # ---------- ler ----------
@@ -183,6 +191,14 @@ def data_ged(texto):
     return (f"{antes}{ano}", bool(re.sub(r"[^\d]", "", t) == str(ano))) if ano else ("", False)
 
 
+def sem_morte(texto):
+    """A coluna da morte diz que a pessoa vive, ou que ninguém sabe: "ainda viva", "vivo em 2024", "não sei", "?"."""
+    t = nomes.limpo(texto).strip(" .!")
+    if VIVE.search(t):
+        return not MORREU.search(t)
+    return not nomes.ano_de(t) and bool(NAO_SE_SABE.fullmatch(t))
+
+
 def chave(nome):
     return re.sub(r"\s+", " ", nomes.limpo(nome))
 
@@ -218,7 +234,7 @@ def entender(linhas):
             if c == "morreu" and nomes.limpo(v) in ("sim", "s", "x", "falecido", "falecida", "morto", "morta", "morreu"):
                 p[c] = "Y"
                 continue
-            if c == "morreu" and nomes.limpo(v) in ("nao", "n", "vivo", "viva", "-"):
+            if c == "morreu" and sem_morte(v):
                 continue
             p[c], entendeu = data_ged(v)
             if not entendeu:

@@ -51,6 +51,18 @@ class Planilha(unittest.TestCase):
         texto = (self.dados / "pessoas.json").read_text("utf-8")
         self.assertNotRegex(texto, "1990|segredo")
 
+    def test_coluna_da_morte_que_diz_que_a_pessoa_vive(self):
+        def ver(morte):
+            self.tabela.write_text(f"nome;sexo;nascimento;lugar de nascimento;morte\nRita Curió;F;12/03/1950;Vila do Ipê;{morte}\n", "utf-8")
+            return self.roda("ver", self.tabela)
+
+        for morte in ("ainda viva", "Está vivo", "Viva!", "viva em 2024", "não morreu, estava viva em 2024", "não sei", "Não morreu", "?", "não", "-", ""):
+            s = ver(morte)
+            self.assertIn("Rita Curió (pode estar viva", s, morte)
+            self.assertNotRegex(s, "1950|2024|não entendi", morte)
+        for morte in ("sim", "faleceu jovem", "não está mais viva", "viveu até 2020", "morreu em 2020, deixou viva a irmã"):
+            self.assertIn("Rita Curió (nasceu 12/03/1950", ver(morte), morte)
+
     def test_montar_da_a_posicao_certa(self):
         self.roda("montar", self.tabela)
         por = {p["pos"]: p for p in json.loads((self.dados / "pessoas.json").read_text("utf-8"))["pessoas"]}
