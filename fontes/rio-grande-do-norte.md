@@ -127,6 +127,21 @@ O livro está numa coleção com nome de igreja, "Brasil, Rio Grande do Norte, R
 
 Testado em 30/12/2026: um óbito de agosto de 2010, achado pela busca com o nome do cônjuge e lido na imagem. Nome, cônjuge e cidade natal bateram com o que a família contava. Não foi conferido até que ano os livros de Natal estão abertos.
 
+### Mossoró: batismos e casamentos com busca por palavra, e a família do litoral leste do Ceará
+Os livros da matriz de Santa Luzia, de Mossoró, estão na coleção "Brasil, Rio Grande do Norte, Registros da Igreja Católica, 1755-2019", do FamilySearch, e a máquina já leu o texto. Vi batismos de 1860 a 1876 e de 1898 a 1901, e casamentos de 1894 a 1906. Pode haver mais.
+
+Serve para família de Mossoró. Serve também para quem procura gente de Icapuí, de Areias (hoje Ibicuitaba) ou de Aracati e perde a pista antes de 1880. Icapuí fica na divisa, e os pais podem ter batizado os filhos do lado de cá.
+
+1. Entre na conta grátis e abra a [busca de texto completo já presa nesta coleção](https://www.familysearch.org/pt/search/full-text/results?q.text=%2B%22Lima%22&c.collectionId=on&f.collectionId=2177294&count=50).
+2. No endereço, troque `Lima` pelo sobrenome. O `%2B` é o sinal de mais, que obriga a palavra a aparecer, e o `%22` são as aspas.
+3. Vieram muitas cidades? Acrescente `Mossoró` do mesmo jeito: `%2B%22Curió%22%20%2B%22Mossoró%22`.
+4. Para achar os irmãos, ponha o sobrenome do pai e o da mãe, cada um com o sinal de mais.
+5. Abra a imagem e leia os padrinhos: costumam ser tios.
+
+Exemplo inventado: Bento Curió casou em Icapuí em 1897, e ninguém acha o batismo dele em Aracati. A busca por Curió e Jatobá, os sobrenomes do pai e da mãe, traz o batismo em Mossoró, em 1873, e o de uma irmã no mesmo livro.
+
+*Engana* porque a máquina corta e troca nomes: vimos "Maria" virar "veia". Zero não prova ausência: tente só um sobrenome, ou outra grafia. "Faça sua busca novamente" é erro do site, e não zero: repita mais tarde. E nome igual do outro lado da divisa ainda precisa de um papel que ligue os dois, como o casamento que diga de onde o noivo era. Testado em 31/12/2026, com conta grátis, em casa: a busca trouxe batismos e casamentos de Mossoró, e um batismo do livro de 1860 a 1876 foi lido na imagem.
+
 ## Falta escrever
 - Arquivo público do estado, cartórios, dioceses e jornais.
 - As outras cidades. É do Rio Grande do Norte? Uma linha já ajuda.
