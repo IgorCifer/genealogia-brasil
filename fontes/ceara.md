@@ -229,28 +229,31 @@ O FamilySearch tem 210 itens, em 47 grupos de imagens, com processos de casament
 
 | Ano | Grupo de imagens | O que vimos |
 |---|---|---|
+| 1891 | 108215236 | 44 capas e um processo sem capa; no meio há processos de 1893, 1941 e 1945 |
+| 1920 e 1925 | 108215277 | 12 capas e um processo sem capa; só um é de 1920, e faltam números de 1925 |
+| 1922 | 108215278 | 10 capas e dois processos sem capa |
+| 1922 e 1945, "reposição" | 108398396 | 3 capas |
 | 1927 | 108303124 | 9 capas |
 | 1928 | 108215273 | 15 capas; o número pula cinco processos |
 | 1929 | 108215276 | 37 capas de 1929 e 3 de 1936; a numeração recomeça no meio |
 | 1930 | 108215279 | 17 capas e um processo solto de 1933 |
 | 1932 | 108303150 | 22 capas |
 | 1934 | 108303147 | 27 capas |
-| 1891 | 108215236 | só na lista, não aberta |
-| 1920 e 1925 | 108215277 | só na lista, não aberta |
-| 1936 | 108303129 e 108303132 | só na lista, não abertas |
-| 1937 e 1938 | 108303127 | só na lista, não aberta |
+| 1936 | 108303132 | 19 capas e um processo sem capa |
+| 1936 | 108303129 | 40 capas |
+| 1937 e 1938 | 108303127 | 63 capas e dois processos sem capa |
 
 1. Entre com a conta grátis e abra a [lista das caixas de Aracati](https://www.familysearch.org/pt/records/images/search-results?creator=Arquivo%20Publico%20do%20Estado%20do%20Cear%C3%A1&keyword=Aracati&place=5739&pageSize=100). Escolha pelo ano.
-2. Clique no botão de quadrinhos, no alto à direita da imagem, para ver as miniaturas.
-3. Role até o fim e anote o número das **folhas brancas**. Cada uma é a capa moderna de um processo: o ano, o número e os dois noivos, em letra grande. Há uma a cada 13 a 17 imagens. Na miniatura não dá para ler o nome.
+2. Abriu só um processo, com umas 20 imagens? No menu ao lado dos botões, no alto, troque "Ver somente o item" por **Ver grupo de imagens**. Agora clique no botão de quadrinhos, no alto à direita da imagem, para ver as miniaturas.
+3. Role até o fim e anote o número das **folhas brancas**. Cada uma é a capa moderna de um processo: o ano, o número e os dois noivos, em letra grande. Há uma a cada 8 a 17 imagens. Na miniatura não dá para ler o nome.
 4. Saia dos quadrinhos. Digite o número de cada capa no campo **Imagem** e aperte Enter. Uma caixa de 600 imagens vira 40 folhas.
-5. Achou o casal? Leia as folhas seguintes: o pedido, a idade, os pais e as certidões.
+5. Achou o casal? Leia as folhas seguintes: o pedido, a idade, os pais e as certidões. Tire a data do pedido, e não da capa.
 
 Exemplo inventado: Bento Jatobá e Rita Curió casaram perto de 1930, e a igreja não diz os pais dela. Nos quadrinhos da caixa do ano, a terceira folha branca traz os dois nomes. Nas folhas seguintes está o batismo dela, com pai e mãe.
 
-*Engana* porque alguns processos não têm capa branca: se duas capas estão muito longe uma da outra, abra as folhas do meio. Em várias caixas, a primeira ou as duas primeiras imagens têm cadeado, e o resto abre. Não confie na busca por texto aqui: na caixa de 1929, a única em que ela respondeu, um sobrenome comum deu zero. São processos da sede: distrito com cartório próprio pode não estar ali. Não vimos caixa de 1926, 1931, 1933 nem 1935. Nas mais novas há gente que pode estar viva.
+*Engana* porque alguns processos não têm capa branca: se duas capas estão muito longe uma da outra, abra as folhas do meio. Pode também ser um processo só, mais grosso: em 1922 há um de 34 imagens. O ano da capa às vezes está errado: na caixa de 1891, uma capa diz 1891 e o pedido é de 1945. Por isso, não pare na caixa do ano certo. Em várias caixas, a primeira ou as duas primeiras imagens têm cadeado, e o resto abre. Não confie na busca por texto aqui: na caixa de 1929, a única em que ela respondeu, um sobrenome comum deu zero. São processos da sede: distrito com cartório próprio pode não estar ali. Não vimos caixa de 1926, 1931, 1933 nem 1935. Nas mais novas há gente que pode estar viva.
 
-Testado em 31/12/2026 e 01/01/2027, de casa: lemos na imagem as capas de seis caixas, mais de 120. O casal procurado não estava.
+Testado em 31/12/2026 e 01/01/2027, de casa: lemos na imagem as capas dos treze grupos da tabela, mais de 300. O casal procurado não estava.
 
 ### Arrolamentos de bens de Tauá, de 1917 a 1921
 O FamilySearch tem um grupo com 1.246 imagens desses processos, e a busca por texto lê as folhas. Eles podem trazer o dia da morte, a viúva ou o viúvo, os herdeiros, a avaliação dos bens e o imposto. Servem quando não se acha o óbito. Há também processo de Arneiroz.
