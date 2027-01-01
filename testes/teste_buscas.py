@@ -166,6 +166,17 @@ class Diario(unittest.TestCase):
         self.assertIn("Fechou", self.anotar(**solta, lugar="Villa do Ipê, BA", teste="Rita Curió"))
         self.assertIn("Nada pela metade", self.roda("faltando"))
 
+    def test_anos_da_colecao_nao_sao_numero_de_livro(self):
+        colecao = dict(onde="FamilySearch, Registros da Igreja Católica, 1598-2007", como="busca", li="")
+        self.anotar(**colecao)
+        self.assertNotIn("Fechou", self.anotar(**colecao, lugar="Vila do Cedro", resultado="achei o batismo"))
+        self.assertIn("ZERO SEM TESTE: 1", self.roda("faltando"), "a busca em outra vila não fecha esta")
+        self.assertIn("1598-2007", self.roda("ver", "Igreja 1598"))
+        self.assertIn("Fechou", self.anotar(**colecao, teste="Rita Curió"))
+        self.assertIn("Nada pela metade", self.roda("faltando"))
+        self.anotar(onde="FamilySearch, Registro Civil, 1850-1999, filme 4800000", li="imagens 1 a 10", falta="11 a 50")
+        self.assertIn("Fechou", self.anotar(onde="FS, filme 4800000", li="imagens 11 a 50"), "o filme é o mesmo, com ou sem o nome da coleção")
+
     def test_numero_do_filme_vale_mais_que_o_lugar(self):
         self.anotar(li="imagens 1 a 30", falta="31 a 50")
         self.assertIn("Fechou", self.anotar(lugar="Matriz de Santa Rita", li="imagens 31 a 50"))
