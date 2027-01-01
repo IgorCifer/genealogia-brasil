@@ -142,6 +142,25 @@ Há livros mais novos na [lista do lugar](https://www.familysearch.org/pt/record
 
 Testado em 31/12/2026, de casa, com conta grátis: busquei nos livros 1, 2, 4, 5 e 6, e li cinco casamentos na imagem, nos livros 1 e 2. O livro 3 eu só vi na lista.
 
+### Luís Gomes: casamentos e batismos da paróquia, de 1921 a 1936
+A paróquia de Senhora Santana, de Luís Gomes, tem livros abertos no FamilySearch. Serve para famílias da divisa com a Paraíba: nos casamentos aparecem noivos de Sousa, de São João do Rio do Peixe, de Belém (hoje Uiraúna) e de Pau dos Ferros. O assento de casamento costuma dizer a idade e os pais dos noivos.
+
+| Livro | Anos | Número do grupo |
+|---|---|---|
+| Casamentos | 1921 a 1936, 366 imagens | 106795295 |
+| Batismos | 1921 a 1924 | 106795182 |
+| Batismos | 1924 a 1927 | 106795183 |
+
+1. Com a conta grátis aberta, abra [Imagens, Luís Gomes](https://www.familysearch.org/pt/records/images/search-results?place=8117911) e clique no número do grupo.
+2. As duas primeiras imagens do livro de casamentos têm cadeado. Clique duas vezes em uma página sem cadeado.
+3. Escreva o número da imagem na caixa do alto. Para se localizar: 1924 começa na 84, 1925 na 103, 1926 na 127, 1927 na 139 e 1928 perto da 170.
+4. **Abra só as imagens ímpares.** Elas mostram a página da esquerda inteira e, no canto, a margem da página da direita, com o nome dos noivos. Assim se folheia um ano na metade do tempo. Achou o nome? Abra a imagem seguinte.
+5. Clique em **Transcrição** para ler ao lado, e confira na imagem.
+
+Exemplo inventado: Bento Jatobá casou com Rita Curió em 1926. Da imagem 127 em diante, a margem da 133 mostra "Bento Jatobá e Rita Curió". O assento, na 134, diz os pais dos dois.
+
+*Engana* porque a busca por texto dá zero falso: um prenome escrito com clareza em uma folha não veio na busca presa ao livro. Folheie. Algumas páginas do meio têm cadeado, mas a margem delas aparece na imagem de antes. Testado em 01/01/2027: casamentos lidos de outubro de 1923 a dezembro de 1928. Os batismos foram vistos só na lista, sem abrir. Dica de [IgorCifer](https://github.com/IgorCifer).
+
 ### Seridó: livros de famílias que copiam os assentos
 [Velhas Famílias do Seridó](https://archive.org/details/velhas-familias-do-serido), de Olavo de Medeiros Filho, 1981, no Internet Archive, grátis. Traz doze famílias do Rio Grande do Norte e da Paraíba, de 1700 a cerca de 1850, com cópia de batismos, casamentos, óbitos e trechos de inventários. Serve para subir de um casamento de 1820 ou 1830 até quem povoou a região, e para conferir assento difícil de ler.
 
