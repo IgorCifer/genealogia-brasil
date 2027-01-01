@@ -946,6 +946,16 @@ Exemplo inventado: o livro de enterros de 1912 a 1923 dá "Imagem com restriçã
 Exemplo inventado: o livro de batismos de 1911 de Vila do Cedro estava fechado na segunda. Na quarta, `+Bento +Curió` dentro do filme trouxe 23 páginas.
 
 *Engana* porque a transcrição erra nomes, e zero não prova que o livro continua fechado: abra uma imagem do meio. Distrito com paróquia própria não está no livro da cidade. Testado em Minas Gerais: um livro de batismos e um de casamentos, fechados em 29/12/2026, abriram em 31/12/2026. Não sei por que foram liberados nem se isso é comum. Dica de [uaijoaopaulo](https://github.com/uaijoaopaulo).
+**O catálogo diz "com restrição"? Procure o link da imagem nas fontes de uma ficha.** Serve para livros paroquiais que o catálogo marca como fechados, quando alguém da árvore coletiva já anexou uma folha desse livro a uma ficha.
+
+1. Abra a ficha de alguém que viveu naquela paróquia e naqueles anos, de preferência da sua família, e vá em **Fontes** (`familysearch.org/pt/tree/person/sources/CÓDIGO-DA-FICHA`). Olhe também as fichas dos pais, dos filhos e dos irmãos.
+2. Procure a fonte cujo endereço começa com `https://www.familysearch.org/ark:/61903/3:1:`. É o link direto de uma imagem, posto por outro usuário.
+3. Abra o link. Se a imagem abrir, confira na trilha de cima se é o livro que você quer. Daí em diante as setas e o campo "Imagem N de 210" levam a qualquer folha do mesmo livro.
+4. Anote no diário o link que abriu o livro: é por ele que você volta.
+
+Exemplo inventado: o catálogo diz que "Matrimônios 1854–1875" da Vila do Ipê é imagem com restrição. Nas fontes da ficha de Bento Jatobá há um link `3:1:` desse livro. Ele abre a imagem 207, e as setas levam ao casamento de um irmão de Bento, na imagem 209.
+
+*Engana* de três jeitos. Não vale para todo livro: em registro civil do século 20 e em batismos de 1929 e 1930, o mesmo truque deu "Imagem com restrição" ou "Esta imagem não está disponível on-line". A numeração pode mudar de um dia para outro (uma folha que era a "208 de 212" virou a "207 de 210"): ache a folha pelo texto, não só pelo número. E fonte anexada não prova que a ficha está certa: leia a folha. Testado em 30 e 31/12/2026, em três livros paroquiais do Ceará do século 19 (dois de casamentos e um de batismos), marcados como fechados no catálogo: os três abriram assim. Em dois livros civis do Ceará (óbitos de 1974 e 1982) e em dois de batismos de 1929 e 1930, não abriram.
 
 Imagem realmente fechada ou com aviso de acesso limitado se vê num [centro FamilySearch](https://www.familysearch.org/pt/centers/locator), de graça. Anote filme, item e número da imagem, junte várias e ligue antes de ir. Não tente adivinhar o texto testando palavras na busca.
 
