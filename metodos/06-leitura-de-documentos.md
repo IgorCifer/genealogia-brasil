@@ -116,6 +116,16 @@ O primeiro diz se o antepassado comum já está na árvore. Se não está, mostr
 
 **Exemplo inventado.** No casamento de Bento Jatobá e Rita Curió, de 1875: "dispensados no segundo gráo de consanguinidade". São primos-irmãos, então o pai ou a mãe dele era irmão do pai ou da mãe dela. O pai de Bento é Manoel Jatobá, e a mãe de Rita é Anna Jathobá. O casamento de Anna diz que ela é filha de Simão Jatobá e Thereza Sabiá, os pais de Manoel. Pronto: são os avós dos dois, e Rita ganhou uma geração.
 
+**O grau pode confirmar o que só um livro de genealogia diz.** Serve quando o livro impresso, como a *Genealogia Paulistana*, dá os pais do seu antepassado, mas a folha do casamento dele sumiu.
+
+1. Liste os casamentos de todos os filhos dele, não só o da sua linha. Procure "dispensados" e "consanguinidade".
+2. No livro impresso, ache os pais do outro noivo e conte a distância até o casal em comum.
+3. O grau bate? Anote o livro e a dispensa juntos. Não bate? Desconfie do livro.
+
+Exemplo inventado: o livro diz que Bento Jatobá é filho de Rita Curió, e o casamento de Bento não existe mais. Em 1820, um filho dele casa com a filha de João Curió, "dispensados do terceiro gráo de consanguinidade". No livro, João é sobrinho de Rita. Os noivos são filhos de primos-irmãos: terceiro grau. Fecha.
+
+*Engana* porque o parentesco pode vir por outro lado da família, e dispensa de afinidade não é de sangue: leia a palavra "consanguinidade" na imagem. Sozinho, não prova. Testado uma vez, em Itapetininga, São Paulo, num casamento de 1819 lido na imagem, em 01/01/2027: o grau bateu.
+
 **Pai incógnito: o grau aponta a família dele.** Quando o filho de pai incógnito casava com parente do pai, também precisava de licença. O processo pode calar o nome do pai e mesmo assim dizer o grau, com palavras como "consanguinidade illicita". Serve quando batismo, casamento e óbito não dizem quem era o pai.
 
 1. Procure a dispensa de cada irmão, filho da mesma mãe, e não só a do seu antepassado.
