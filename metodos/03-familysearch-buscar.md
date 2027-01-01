@@ -433,6 +433,11 @@ Livro com texto completo mostra a transcrição ao lado da imagem, e ela muda ju
 
 Serve quando o padre escreveu "ignoram-se os avós", ou quando a máquina leu mal um dos nomes. Cuidado com o nome do padre, que se repete em cada assinatura. Testado em 28/12/2026. Dica de [henriquedpl](https://github.com/henriquedpl), no [PR 87](https://github.com/jotage0410/genealogia-brasil/pull/87).
 
+**Atalho: deixe o site grifar o nome.** No endereço da imagem aberta pelo texto completo (tem `view=fullText`), acrescente no fim `&keywords=` e as palavras separadas por vírgula, por exemplo `&keywords=Rosalva,Jatobá`, e recarregue. A partir daí, a cada número de imagem que você troca, o painel da transcrição grifa em amarelo essas palavras e também as grafias parecidas. Folha sem grifo, passe adiante. Folha com grifo, leia o assento inteiro e confira na imagem.
+- *Exemplo inventado:* procurando "Rosalva" num livro de batismos, o painel grifou "Rosalina", outra criança, e "Rosal", o sobrenome do padre. Não era a pessoa, mas mostra que a grafia torta também aparece.
+- *Testado* em 01/01/2027: 61 imagens seguidas de um livro de batismos de 1919, em uns 40 minutos. Antes, num livro de casamentos, conferi que o nome, quando está na folha, vem grifado.
+- *Engana:* às vezes o painel da transcrição fecha sozinho ao trocar de imagem, e sem painel não há grifo. Parece zero, mas não é: confira que ele está aberto. Contracapa e folha em branco não têm texto. Se a máquina leu a letra como outra palavra, o grifo não vem; zero aqui quer dizer "a transcrição não leu", e não "o nome não está no livro".
+
 ## Deu zero? Ainda não acabou
 
 O zero pode ser de coisas diferentes. Escolha o teste:
