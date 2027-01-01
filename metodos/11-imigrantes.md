@@ -276,11 +276,11 @@ Testado em 27/12/2026: [imptrck](https://github.com/imptrck) leu batismos e casa
 4. Não sabe qual dos livros é o do DGS? Em **Registros**, busque só pelo número do filme e um sobrenome comum. As datas dos outros registros mostram os anos do livro.
 5. No visualizador do Digitarq, o livro pode ter **duas séries de fotos**: primeiro as do microfilme antigo, em preto e branco e com duas páginas por foto, e depois as novas, em tons de cinza e com uma página por foto. O *Image Number* é o número do **ficheiro** da série nova, que aparece no rodapé (`..._m0098.jpg`), e não a posição na barra de navegar. Some a quantidade de fotos do microfilme.
 
-Exemplo inventado: o índice diz "Bento Jatobá, batizado em 1684, pai Baltazar Jatobá", DGS 100000001, imagem 120. O livro tem 300 fotos de microfilme e depois as novas: o termo está na posição 420, ficheiro m0120, e diz 1664.
+Exemplo inventado: o índice diz "Bento Jatobá, batizado em 1674, pai Baltazar Jatobá", DGS 100000001, imagem 120. O livro tem 300 fotos de microfilme e depois as novas: o termo está na posição 420, ficheiro m0120, e diz 1664.
 
 *Engana* porque esse índice é automático e erra muito. Trocou "sesenta" por "setenta", dez anos de diferença. Junta no mesmo registro os padrinhos e gente de outros termos da página, e muitas vezes não traz a mãe. Serve para chegar à página: só a imagem prova. Se o ano do índice não bate com a idade da pessoa, procure dez anos antes e dez depois. Nem todo livro tem as duas séries. Testado em 31/12/2026 num livro de batismos da Sé de Évora, de 1668 a 1673: a conta do passo 5 bateu em dois registros do mesmo DGS, e o batismo procurado estava lá, com pai, mãe e padrinhos. Dica de [knorrium](https://github.com/knorrium).
 
-O índice foi testado em 28/12/2026 em uma freguesia do distrito de Setúbal: três batismos e três casamentos achados por ele e lidos na imagem. Dica de [henriquedpl](https://github.com/henriquedpl), no [PR 88](https://github.com/jotage0410/genealogia-brasil/pull/88).
+O índice feito pelo padre, dos passos 4 e 5 lá de cima, foi testado em 28/12/2026 em uma freguesia do distrito de Setúbal: três batismos e três casamentos achados por ele e lidos na imagem. Dica de [henriquedpl](https://github.com/henriquedpl), no [PR 88](https://github.com/jotage0410/genealogia-brasil/pull/88).
 
 **Vai baixar as fotos do Digitarq?** Vá devagar e baixe só o que for usar. Depois de várias imagens seguidas, o site respondeu erro 429, que quer dizer pedidos demais. Vai pôr a foto num site da família? Veja a licença: nas do Arquivo Distrital do Porto que foram usadas, era a CC BY-SA 4.0, que pede o crédito ao arquivo. Visto em dezembro de 2026. Não sabemos quantas fotos disparam o erro, nem quanto ele dura. Quatro pedidos ao mesmo tempo já bastaram, em 29/12/2026, e no lugar da foto ficou um arquivo de 178 bytes: confira o tamanho do que baixou. Dica de [Takasss](https://github.com/Takasss), na issue [401](https://github.com/jotage0410/genealogia-brasil/issues/401).
 
@@ -618,7 +618,7 @@ Exemplo inventado: José Curió morre "viúvo de Ana Bicudo". O filho Bento, que
 
 ### Portugal: o registro brasileiro deu a invocação da igreja, não o nome da terra
 Serve quando um casamento ou um óbito no Brasil diz de que freguesia o português veio, você procura esse
-nome no mapa de Portugal e ele não existe — ou existe longe dali. Muitos registros brasileiros não escrevem
+nome no mapa de Portugal e ele não existe, ou existe longe dali. Muitos registros brasileiros não escrevem
 o topônimo: escrevem a **invocação** da igreja, o santo ou a Senhora a quem a paróquia é dedicada. "Nossa
 Senhora da Penha de França", "Nossa Senhora dos Remédios", "Santo Antônio": isso é o nome da igreja, e a
 terra tem outro.
@@ -645,14 +645,13 @@ Calheta. É nos livros da Ribeira Funda que está o batismo, e não em nenhum lu
 **O que testei, em 31/12/2026:** um casamento de 1876 no interior do Rio de Janeiro diz que o noivo
 português nasceu e foi batizado "na freguesia de Nossa Senhora da Penha de França, Ilha de São Miguel". Não
 existe freguesia com esse nome em São Miguel. A igreja de Nossa Senhora da Penha de França da ilha fica na
-freguesia da **Água Retorta**, concelho da **Povoação**, na ponta leste — e não em Ponta Delgada, que é onde
+freguesia da **Água Retorta**, concelho da **Povoação**, na ponta leste, e não em Ponta Delgada, que é onde
 eu tinha começado a procurar, por ser a cidade grande da ilha. Conferi em duas fontes: o catálogo gcatholic,
 que lista a igreja como paróquia da Água Retorta, e a descrição oficial da freguesia no
-[portal dos Açores](https://www.azores.gov.pt/Gra/srrn-cets-en/conteudos/livres/Parish+of+%C3%81gua+Retorta.htm),
-que dá Nossa Senhora da Penha de França como padroeira. Não cheguei a abrir os livros de batismo da
+portal do governo dos Açores, que dá Nossa Senhora da Penha de França como padroeira. Não cheguei a abrir os livros de batismo da
 freguesia.
 
-**Quando engana:** a mesma invocação está em muitos lugares — Penha de França existe também em Lisboa, no
+**Quando engana:** a mesma invocação está em muitos lugares: Penha de França existe também em Lisboa, no
 Posto Santo, na Terceira, e na Madeira. Sem a ilha ou o concelho, achar uma igreja com o nome certo não
 prova nada. A invocação pode ter mudado, ou a igreja pode ter sido capela de outra freguesia no ano do
 registro: veja [toponímia e desmembramentos](19-toponimia-e-desmembramentos.md). E o catálogo da diocese

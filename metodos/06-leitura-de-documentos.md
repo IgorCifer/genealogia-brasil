@@ -190,6 +190,7 @@ Serve quando a foto está nítida, mas a letra é tão deitada que nem você nem
 
 Testado em 31/12/2026, em um só assento, de um livro de casamentos do Nordeste dos anos 1920, com a letra deitada uns 45 graus para a esquerda: os pais dos noivos, que não se liam, apareceram.
 
+
 ## Tinta apagada: divida a foto pelo fundo dela
 Serve para página amarelada ou de tinta fraca, quando aumentar o contraste deixa tudo cinza. A conta compara cada ponto com o papel em volta dele: o papel fica branco, com mancha ou sem, e o traço escurece.
 

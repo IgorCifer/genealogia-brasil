@@ -169,6 +169,7 @@ Serve para família que passou pelo café da região de Ribeirão Preto e só ap
 
 Testado em 31/12/2026: busca de texto nos filmes 004618128, 004618131, 004618132, 004618133 e 004618134, e leitura folha por folha de cerca de 150 imagens dos casamentos de Cravinhos, de 1898 a 1906. Os casamentos que li dizem os pais dos noivos. Dica de [LeAlencar](https://github.com/LeAlencar).
 
+
 ### Jaboticabal: o livro que guarda a capela de Pitangueiras
 
 Serve para quem nasceu ou casou em Pitangueiras no fim do século 19. Na igreja de lá, os casamentos que estão no FamilySearch começam em 1902 e os batismos em 1904. Antes, o lugar era uma capela, e o padre anotava no livro de Jaboticabal.
@@ -195,6 +196,7 @@ Serve para quem nasceu ou casou em Pitangueiras no fim do século 19. Na igreja 
 
 Testado em 31/12/2026: busca de texto nos filmes 004633102, 004633103, 004633110 e 004633111, e imagens abertas de casa nos batismos de 1874 a 1895 e nos casamentos de 1890 a 1895. O filme 004633104 só vi no catálogo. Dica de [LeAlencar](https://github.com/LeAlencar).
 
+
 ### Cerquilho: o livro que aparece como Tupã
 
 Serve para achar família que trabalhou nas fazendas da região de Tietê antes de ir para a capital ou para o ABC. Na busca de texto completo, o livro de batismos da igreja de São José de Cerquilho de 1914 a 1925 tem o título errado: "São José, Tupã". Quem filtra por Cerquilho não vê o livro, e quem lê "Tupã" passa direto.
@@ -212,12 +214,13 @@ Serve para achar família que trabalhou nas fazendas da região de Tietê antes 
 4. Nesse livro o registro é um formulário impresso. Diz o dia e o lugar do nascimento, às vezes com o nome da fazenda, a nacionalidade dos pais e onde eles casaram.
 5. Achou o batismo? Peça no cartório de Cerquilho o nascimento, em inteiro teor. Um registro civil dos anos 1920 que vi no índice cita os quatro avós.
 
-**Exemplo inventado:** a família Jatobello só lembra que o tio Bento nasceu "para os lados de Tietê", em 1928. O índice não o mostra. Folheando o filme 007021970, ele está lá, com o nome da fazenda.
+**Exemplo inventado:** a família Jatobello só lembra que o tio Bento, já falecido, nasceu "para os lados de Tietê", em 1928. O índice não o mostra. Folheando o filme 007021970, ele está lá, com o nome da fazenda.
 
 **Quando engana:**
 - Zero na busca não prova nada: a máquina erra nomes, e sobrenome italiano mais ainda.
 - O batismo pode ser semanas depois do nascimento, e o nome da criança pode sair em português.
 - Os registros de Tupã de verdade estão em outros livros.
+- Quem nasceu há menos de 110 anos e não tem óbito conta como vivo: esse não se pesquisa.
 
 Testado em 31/12/2026: busca de texto nos filmes 004632373 e 004632392, e imagens dos dois livros de batismos abertas de casa. O de 1926 a 1929 folheei só em parte. Os casamentos só vi no catálogo, e o registro civil, só no índice. Dica de [LeAlencar](https://github.com/LeAlencar).
 

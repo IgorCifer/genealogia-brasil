@@ -149,7 +149,7 @@ python3 ferramentas/matricula.py "000000 01 55 1935 1 00012 034 0000567 17"
 Cuidado: matrícula de pessoa viva é dado pessoal. Não ponha em lugar público.
 
 ## A carteira de identidade também diz o livro e a folha
-Serve para pedir a certidão certa sem pagar busca, e para descobrir em que cidade a pessoa casou quando a família não lembra. A [Lei 7.116, de 1983](https://www.planalto.gov.br/ccivil_03/leis/1980-1988/l7116.htm), art. 3º, manda a identidade trazer o cartório, o livro, a folha e o número do registro.
+Serve para pedir a certidão certa sem pagar busca, e para descobrir em que cidade a pessoa casou quando a família não lembra. A [Lei 7.116, de 1983](https://www.planalto.gov.br/ccivil_03/leis/1980-1988/l7116.htm), art. 3º, manda a identidade trazer o cartório, o livro, a folha e o número do registro de nascimento. Quem a tirou com a certidão de casamento pode ter ali os dados do casamento.
 
 1. Peça à família uma foto do lado da identidade que tem o nome e a filiação. Cubra o CPF antes de guardar.
 2. Leia o campo "Doc. origem". "C.Cas." é certidão de casamento, e "C.Nasc.", de nascimento. Depois vêm o número, "Fls." (folha), "Liv." (livro) e a cidade.

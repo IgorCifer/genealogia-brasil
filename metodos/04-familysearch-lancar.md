@@ -16,7 +16,7 @@ A árvore é uma só para todo mundo. O que você muda, muda para todos.
 5. **Tradução perigosa:** "Excluir pessoa" ali é só o vínculo ("Remove Person"). Na dúvida, troque `/pt/` por `/en/` no endereço e releia.
 
 ## Subir um ramo inteiro, de uma vez
-Serve quando você tem casamentos antigos que dizem os pais e os avós dos noivos, e a ficha da árvore coletiva para num casal sem pais. Em Portugal, no século 18, quatro casamentos de uma aldeia podem dar trinta pessoas.
+Serve quando você tem casamentos antigos que dizem os pais e os avós dos noivos, e a ficha da árvore coletiva para num casal sem pais. Em Portugal, no século 18, quatro casamentos de uma aldeia podem dar trinta pessoas. Faça antes a lista de quem vai entrar, com o papel de cada ligação: o Claude só lança depois do seu sim.
 
 1. **Antes de criar, abra a ficha de cada ponta** e veja "Pais e irmãos". Muitas vezes outra pessoa já subiu o ramo, com outra grafia.
 2. Suba um casal por vez: primeiro o pai, em "Acrescentar pai ou mãe", depois a mãe, em "Acrescentar o cônjuge", no quadro dele.

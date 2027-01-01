@@ -37,7 +37,7 @@ Testado em 30/12/2026: uma busca montada sobre 2.738 jornais de um estado respon
 1. Fez a busca? Espere o aviso de carregando desaparecer. No código da página, é o elemento `div.updateprogressdiv`. Num teste levou de 3 a 80 segundos.
 2. Só então olhe o total, no alto. Há ocorrências? Aparece o número ("Matchs", com o site em inglês). Não há? Esse campo nem aparece.
 3. Repita uma palavra que você sabe que existe ali, como o nome de uma cidade. Ela tem de voltar com o mesmo número de antes.
-4. Dentro de um jornal, o zero de verdade abre uma janela: "Sem ocorrências", ou "No match" se o site estiver em inglês.
+4. Dentro de um jornal, o zero de verdade costuma abrir uma janela: "Sem ocorrências", ou "No match" se o site estiver em inglês. Alguns títulos não mostram a frase: veja [o zero da contagem](#o-zero-da-contagem-espere-e-use-dois-controles).
 5. Faça uma busca por vez. Com várias ao mesmo tempo, o site ficou lento e deu erro 500.
 
 **Exemplo inventado:** "Bento Jatobá" mostra 0 em todos os jornais do estado logo que a lista abre. Dez segundos depois o aviso some, e o jornal *Gazeta de Curió* passa a marcar 2.
@@ -277,11 +277,11 @@ Serve para achar alguém que some entre o nascimento e o óbito, e para saber qu
 1. Busque o nome entre aspas no acervo do diário oficial do estado. Nome raro vale mais: o sobrenome sozinho traz lixo demais.
 2. A busca costuma devolver o **volume**, que é o mês inteiro, e não a página. Baixe o PDF e procure o nome dentro dele com `python3 ferramentas/pdf_texto.py volume.pdf volume.txt` e depois `python3 ferramentas/buscar_texto.py volume.txt "NOME" --grafias`.
 3. Anote os **outros sócios**. Em empresa de interior, sócio costuma ser irmão, cunhado, sogro ou primo. Cada nome vira uma busca.
-4. Peça à Junta Comercial do estado a **cópia do contrato social** arquivado. Diferente da publicação, o contrato traz a qualificação completa de cada sócio: estado civil, profissão, endereço, documento e, muitas vezes, a **filiação**. É assim que a notícia vira prova de quem são os pais.
+4. Veja na Junta Comercial do estado como pedir a **cópia do contrato social** arquivado e quanto custa. Quem decide pedir e pagar é você. Diferente da publicação, o contrato traz a qualificação completa de cada sócio: estado civil, profissão, endereço, documento e, muitas vezes, a **filiação**. Se ela vier, a notícia leva à prova de quem são os pais.
 
 Exemplo inventado: ninguém acha Bento Jatobá entre 1930 e 1970. O diário oficial de 1955 publica o arquivamento do contrato social de uma madeireira na cidade de Cedro, com os sócios Bento Jatobá, Simão Curió e Lauro Curió. Os dois Curió são irmãos da mulher dele. O contrato na Junta Comercial diz que Bento é filho de Zeca Jatobá e Rita Sabiá.
 
-*Engana* porque a publicação não traz data de nascimento nem filiação: **nome igual não é a mesma pessoa**, e quem amarra é a cidade e a época. O texto do diário é lido por máquina e erra sobrenome, então sócio de nome parecido pode ser outro. E só aparece quem teve empresa registrada, que é a minoria.
+*Engana* porque a publicação não traz data de nascimento nem filiação: **nome igual não é a mesma pessoa**, e quem amarra é a cidade e a época. O texto do diário é lido por máquina e erra sobrenome, então sócio de nome parecido pode ser outro. E só aparece quem teve empresa registrada, que é a minoria. Sócio dos anos 1950 pode estar vivo: esse não se pesquisa, e endereço e documento não se copiam.
 
 Testado em 31/12/2026, num volume de outubro de 1955 do Diário Oficial do Estado da Bahia, com 961 páginas e 109 MB, baixado do acervo do Tribunal de Justiça. Um nome raro deu uma ocorrência: arquivamento de contrato social, com quatro sócios, capital, ramo e cidade da sede. O pedido do contrato à Junta Comercial **ainda não foi feito**, então a parte da filiação é o que a regra permite esperar, e não o que foi visto. Dica de [ferrazrafael2003-art](https://github.com/ferrazrafael2003-art).
 
