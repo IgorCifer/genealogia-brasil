@@ -76,6 +76,15 @@ Quando o pai aparece, ele também serve de busca: sobrenome mais o primeiro nome
 **Exemplo inventado:** a ficha de Rita Jatobá diz uma cidade de Minas, e a família diz que ela morreu em São Paulo. O CNPJ é de um cartório paulista: a cidade da ficha não serve para descartar.
 
 **Quando engana:** o CNPJ também não prova a cidade, porque pode haver cartórios misturados. Quem resolve é a certidão. Testado em 31/12/2026: três óbitos de "Onça de Pitangui, Minas Gerais" traziam o CNPJ 50.717.529/0001-07, que no cadastro é do cartório de Santa Rosa de Viterbo, SP, e os termos não seguiam a ordem dos anos. Não sei quantas cidades têm o problema.
+**O lugar na busca e o cartório podem divergir.** Comparar os dois campos ajuda a localizar o cartório antes de pagar por uma segunda via.
+
+1. Copie o lugar exibido na busca. Abra a ficha e leia a anotação do cartório.
+2. Guarde em separado o município e a UF da anotação, com livro, folha e termo. Se houver apenas a UF, procure uma anotação de óbito à margem do casamento.
+3. Repita a busca sem o município, usando o nome da mãe e o ano de nascimento. Confirme com o cartório se ele guarda o termo.
+
+**Exemplo inventado.** A busca mostra Vila das Pedras e a anotação cita o cartório de Vila do Cedro. Consulte o cartório de Vila do Cedro e deixe o lugar da morte em aberto até ler a certidão.
+
+O registro pode ter sido feito em outra cidade. A divergência, por si só, não identifica um erro nem prova onde ocorreu a morte. Em 31/12/2026, conferi três fichas. Uma trazia municípios diferentes, outra mostrava uma diocese na busca e um município na anotação, e a terceira informava só a UF na anotação.
 
 ### Diário de Justiça Eletrônico Nacional: o falecido que foi servidor ou parte em processo
 As publicações dos tribunais do país têm busca pelo nome da parte, no [site do CNJ](https://comunica.pje.jus.br). Ação coletiva de servidores lista os autores pelo nome completo, e o texto costuma dizer o cargo e a época. Também aparecem inventário e habilitação de herdeiros.
