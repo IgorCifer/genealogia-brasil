@@ -212,6 +212,34 @@ class Auditar(unittest.TestCase):
         self.assertIn("pos 4 (Tomé Jatobá): morte (1870) antes do nascimento (1880)", erros)
         self.assertIn("pos 5 (Ana Ipê, mãe de Bento Jatobá): morreu em 1880, antes do nascimento do filho (1890)", erros)
 
+    def citada_depois(self, papel, tipo="batismo"):
+        self.grava(
+            pessoas={"pessoas": [
+                {"pos": 1, "nome": "Clara Sabiá", "vivo": True},
+                {"pos": 2, "nome": "Bento Jatobá", "anos": "1908 a 1970", "nivel": "certo"},
+                {"pos": 5, "nome": "Ana Ipê", "anos": "1850 a 1883", "nivel": "familia"},
+            ]},
+            documentos={"documentos": [{"slug": "papel", "titulo": "Papel", "ano": 1908, "tipo": tipo, "papeis": [{"pos": 5, "papel": papel}]}]},
+        )
+        return [x for x in auditar.auditar(self.dados, hoje=2026)["avisos"] if "citado em" in x]
+
+    def test_avo_ja_morto_no_registro_do_neto_nao_e_contradicao(self):
+        for papel in ("avó materna", "avô paterno", "Avó", "a avó materna", "avós maternos", "bisavó materna", "trisavó", "tataravó", "tetravó materna", "avo materna", "avó da noiva", "avó materna do batizando"):
+            for tipo in ("batismo", "nascimento", "certidão", "casamento"):
+                self.assertEqual(self.citada_depois(papel, tipo), [], (papel, tipo))
+
+    def test_avo_que_estava_la_depois_de_morta_continua_no_aviso(self):
+        for papel in ("avó materna e madrinha", "avó, testemunha", "avó materna, declarante", "avó materna, registrante", "avó materna, viva", "tia-avó"):
+            self.assertEqual(len(self.citada_depois(papel)), 1, papel)
+
+    def test_avo_em_papel_que_nao_e_registro_do_neto_continua_no_aviso(self):
+        for tipo in ("escritura", "jornal", "imigração"):
+            self.assertEqual(len(self.citada_depois("avó materna", tipo)), 1, tipo)
+
+    def test_outros_papeis_depois_da_morte_continuam_no_aviso(self):
+        for papel in ("mãe", "madrinha", "testemunha"):
+            self.assertEqual(len(self.citada_depois(papel)), 1, papel)
+
     def sexos(self, *pessoas):
         self.grava(pessoas={"pessoas": [{"pos": 1, "nome": "Zelda Ximbica", "vivo": True}, *pessoas]})
         return [x for x in auditar.auditar(self.dados, hoje=2026)["avisos"] if "sexo" in x]
