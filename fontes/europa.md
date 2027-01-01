@@ -36,7 +36,7 @@ Testou um deles com um nome? Conte em uma issue o que voltou. É o que mais falt
 | [Censo de 1918, Universidade de Graz](https://albanischevolkszaehlung.uni-graz.at/de/quellen-und-daten/) | Explicação e dados do mesmo censo | abriu |
 
 ## Alemanha
-Passo a passo: [Renânia do Norte-Vestfália](../metodos/11-imigrantes.md#alemanha-renânia-do-norte-vestfália), [Hesse Renano](../metodos/11-imigrantes.md#alemanha-hesse-renano-da-aldeia-ao-livro-da-igreja), [Mosela e Sarre](../metodos/11-imigrantes.md#alemanha-mosela-e-sarre-listas-de-quem-emigrou), [livros de famílias da região de Trier](../metodos/11-imigrantes.md#alemanha-região-de-trier-os-índices-dos-livros-de-famílias-das-aldeias) e [o resto do país](../metodos/11-imigrantes.md#alemanha-o-resto-do-país).
+Passo a passo: [Renânia do Norte-Vestfália](../metodos/11-imigrantes.md#alemanha-renânia-do-norte-vestfália), [Hesse Renano](../metodos/11-imigrantes.md#alemanha-hesse-renano-da-aldeia-ao-livro-da-igreja), [Mosela e Sarre](../metodos/11-imigrantes.md#alemanha-mosela-e-sarre-listas-de-quem-emigrou), [cartório do Hunsrück e do Mosela](../metodos/11-imigrantes.md#alemanha-cartório-de-1798-em-diante-no-hunsrück-e-no-mosela-com-imagem), [livros de famílias da região de Trier](../metodos/11-imigrantes.md#alemanha-região-de-trier-os-índices-dos-livros-de-famílias-das-aldeias) e [o resto do país](../metodos/11-imigrantes.md#alemanha-o-resto-do-país).
 
 | Fonte | O que tem | 30/12/2026 |
 |---|---|---|
@@ -47,6 +47,7 @@ Passo a passo: [Renânia do Norte-Vestfália](../metodos/11-imigrantes.md#aleman
 | [CompGen](https://compgen.de/) | A associação que mantém o GenWiki e outras bases | navegador |
 | [Grabsteine](https://grabsteine.genealogy.net/) | Fotos de lápides, por cemitério | navegador |
 | [Casamentos da Renânia](https://www.landesarchiv-nrw.de/digitalisate/Abt_Rheinland/PA_3102/PA_3102_01.html) | Segunda via do registro civil, de 1874/76 a 1899, em foto. O que vem depois só se vê na sala de leitura, em Duisburg | abriu |
+| [APERTUS, arquivos da Renânia-Palatinado](https://apertus.rlp.de/) | Cartório do Hunsrück e do Mosela desde 1798, sem conta, com imagem de parte dos livros. Tem também um banco de emigrantes. [Como usar](../metodos/11-imigrantes.md#alemanha-cartório-de-1798-em-diante-no-hunsrück-e-no-mosela-com-imagem) | abriu (01/01/2027) |
 | [Arcinsys](https://arcinsys.hessen.de/) | Catálogo dos arquivos de Hesse | navegador |
 | [Arquivo de Hesse](https://landesarchiv.hessen.de/) | O arquivo do estado | abriu |
 | [LAGIS, registro civil de Hesse](https://www.lagis-hessen.de/de/subjects/intro/sn/pstr) | Nascimentos, casamentos e óbitos | não abriu |
