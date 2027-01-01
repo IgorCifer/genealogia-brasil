@@ -124,6 +124,23 @@ Exemplo inventado: `%2BJatobá` traz a folha do índice e a folha onde está Ben
 
 Destes três li só a descrição na relação, em 29/12/2026. Não vi os livros.
 
+### Dezembro de 1825: quem foi do Rio a Porto Alegre na Delfina e na S. Joaquim Protector
+Muitos colonos alemães trocaram de navio no Rio. Estas duas relações dizem quem ia em cada sumaca, família por família. Servem para saber o navio do último trecho e para achar parentesco: trazem enteado, sogra e cunhado. Grátis, com conta.
+
+| Navio | Imagens do [filme 008019303](https://www.familysearch.org/search/film/008019303?cat=1148361) | Embarque |
+|---|---|---|
+| S. Joaquim Protector | 2156 a 2159 | 10/12/1825, 128 pessoas |
+| Delfina | 2161 a 2165 | começo de dezembro de 1825 |
+
+1. Abra o filme e vá pelo número da imagem.
+2. Procure o sobrenome. Os prenomes estão em português: Johann virou João, Wilhelm virou Guilherme.
+3. Leia as observações no fim de cada lista. Elas dizem quem não embarcou, quem ficou doente e quem passou para outro navio.
+4. Não achou em uma? Leia a outra, e também a do brigue-escuna Galvão, logo depois no mesmo filme.
+
+Exemplo inventado: a família de Bento Jatobá está na lista da Protector, e a observação diz que ela já embarcou na Delfina.
+
+*Engana* porque estar na lista não prova o embarque. Muitos solteiros da Protector têm só o sobrenome, e há tiras coladas e manchas. Não achei ali a lista do bergantim Carolina, da mesma época. Testado em 31/12/2026: as listas foram lidas na imagem, menos algumas linhas cobertas ou manchadas. Dica de [bruschu](https://github.com/bruschu).
+
 ### Chegada a São Leopoldo: quem veio no mesmo grupo
 Dá o dia da chegada à colônia e quem veio junto, até cunhado e enteado com outro sobrenome.
 
