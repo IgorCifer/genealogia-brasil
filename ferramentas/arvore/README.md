@@ -103,6 +103,7 @@ Antes de mandar o arquivo a alguém, confira o que o programa não sabe ver:
 O botão com três pontos abre o menu **Como mostrar**. O que você escolhe fica guardado no aparelho, menos **Pistas**, que volta ao começo quando a página abre de novo.
 
 - **Quem aparece**: a família inteira, só o lado do pai, só o lado da mãe ou a família de um meio-irmão. Veja [Família inteira ou um lado só](#família-inteira-ou-um-lado-só).
+- **Juntar repetidos**: só aparece quando há casamento entre parentes. Começa desligado, e cada ramo mostra todos os seus antepassados. Ligado, o casal que vem por dois ramos é desenhado uma vez: na Árvore, a linha de cada filho desce dele; no Leque, o segundo lugar diz em que ramo o casal já está; em Datas, Documentos, Resumo e na imagem salva, cada pessoa conta uma vez.
 - **Pistas**: mostra ou esconde quem ainda é só possibilidade.
 - **Irmãos**: na Árvore, põe os irmãos de cada antepassado.
 - **Esconder vivos**: tira da tela e das imagens o nome de quem está vivo.
@@ -424,6 +425,7 @@ Opcional. Sem ele, valem os padrões.
 
 - `titulo`: o nome da página. O padrão é "Nossa família".
 - `ramos`: o nome de cada um dos quatro lados, nas posições 4, 5, 6 e 7. O padrão é o sobrenome. Para as avós vale o do pai delas, porque o nome costuma ser o de casada. Se dois lados ficam com o mesmo nome, os dois ganham a explicação, como "Aroeira (avó, mãe da mãe)".
+- `juntar_repetidos`: com `true`, a página já abre com **Juntar repetidos** ligado. O padrão é `false`. Quem abre a página pode mudar.
 - `fora`: posições que a família pediu para não pesquisar. Elas ficam em branco, e quem viria acima delas também não entra.
 - `nomes_curtos`: um nome menor, para quando o espaço é pouco.
 - `mesma_pessoa`: lista de grupos de posições (como `[[176, 180]]`) que são a mesma pessoa falecida, quando ainda faltam dados para o `monta.py` perceber sozinho.

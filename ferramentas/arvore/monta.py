@@ -1662,7 +1662,7 @@ def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=Fa
     curtos = bf.get('nomes_curtos') if isinstance(bf.get('nomes_curtos'), dict) else {}
     familia = {'titulo': str(bf.get('titulo') or 'Nossa família'), 'ramos': {r: {'nome': n} for r, n in ramos.items()}, 'fora': sorted(fora),
                'nomes_curtos': {k: str(v) for k, v in curtos.items() if str(k).isdigit() and (com_vivos or int(k) not in vivos)},
-               'outra_arvore': outra_arvore(bf.get('outra_arvore'), sem_vivos, avisos), 'sem_vivos': bool(sem_vivos), 'com_vivos': bool(com_vivos), 'feita': datetime.date.today().strftime('%d/%m/%Y')}
+               'outra_arvore': outra_arvore(bf.get('outra_arvore'), sem_vivos, avisos), 'juntar_repetidos': bf.get('juntar_repetidos') is True, 'sem_vivos': bool(sem_vivos), 'com_vivos': bool(com_vivos), 'feita': datetime.date.today().strftime('%d/%m/%Y')}
     titulos = bf.get('lados') if isinstance(bf.get('lados'), dict) else {}  # o título de quando a página mostra um lado só
     if any(titulos.get(k) for k in ('pai', 'mae')):
         familia['lados'] = {k: str(titulos[k]) for k in ('pai', 'mae') if titulos.get(k)}

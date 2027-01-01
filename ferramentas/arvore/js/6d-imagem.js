@@ -208,7 +208,7 @@ const imagem = (() => {
   const formas = new Map(); document.addEventListener('gente', () => formas.clear());
   function forma(abre) {
     if (formas.has(abre)) return formas.get(abre);
-    const { fundo: G, lado } = sabe(), r0 = G < 5 ? .24 : G < 8 ? .19 : .155, passo = (1 - r0) / Math.max(1, G - 1), casa = passo * (lado.size ? .7 : .95), sobe = q => ePonteiro(q) ? [] : [2 * q, 2 * q + 1].filter(ANT), memo = new Map(), casas = [], pts = [], c = { l: -r0 * .6, r: r0 * .6, t: -r0 * .6, b: r0 * .6 };
+    const { fundo: G, lado } = sabe(), r0 = G < 5 ? .24 : G < 8 ? .19 : .155, passo = (1 - r0) / Math.max(1, G - 1), casa = passo * (lado.size ? .7 : .95), sobe = q => ePonteiro(q) ? [] : [2 * q, 2 * q + 1].filter(z => ANT(z) && !(estado.juntar && ePonteiro(z))), memo = new Map(), casas = [], pts = [], c = { l: -r0 * .6, r: r0 * .6, t: -r0 * .6, b: r0 * .6 };
     const peso = q => { if (!memo.has(q)) memo.set(q, sobe(q).reduce((s, p) => s + peso(p), 0) || 1); return memo.get(q); }, cerca = (r, z) => { const X = r * Math.sin(z), Y = -r * Math.cos(z); c.l = Math.min(c.l, X); c.r = Math.max(c.r, X); c.t = Math.min(c.t, Y); c.b = Math.max(c.b, Y); };
     const vai = (q, a, b) => {
       const g = ger(q), r1 = r0 + Math.max(0, g - 2) * passo, r2 = q === 1 ? r0 * .72 : r1 + casa, s = sobe(q);

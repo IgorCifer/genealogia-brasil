@@ -150,7 +150,7 @@ const estado = {
   modo: lembra('modo', MODOS, comecoEm()),
   tema: lembra('tema', ['auto', 'claro', 'escuro'], 'auto'), origem: lembra('origem', ['bandeira', 'bolinha', 'nao'], 'bandeira'),
   pistas: true, esconder: !!FAM.sem_vivos || guarda.le('esconder') === 'sim', geracoes: 10, sel: null, fechados: new Set(),
-  irmaos: guarda.le('irmaos') !== 'nao', irmX: new Set(), irm: null, gente: null, falta: 0 // irmX: os grupos que fogem da regra geral. gente: o parente de lado que está na ficha aberta. falta: a posição vazia, quando a ficha é a de uma pergunta
+  irmaos: guarda.le('irmaos') !== 'nao', juntar: guarda.le('juntar') ? guarda.le('juntar') === 'sim' : !!FAM.juntar_repetidos, irmX: new Set(), irm: null, gente: null, falta: 0 // irmX: os grupos que fogem da regra geral. gente: o parente de lado que está na ficha aberta. falta: a posição vazia, quando a ficha é a de uma pergunta
 };
 
 /* Claro, escuro ou igual ao aparelho. A escolha só troca a condição dos blocos "prefers-color-scheme:dark" da folha de estilo, de qualquer arquivo.
@@ -264,7 +264,7 @@ function parentesco(pos) {
 /* O caminho até a pessoa 1 */
 const caminho = pos => { const r = []; for (; pos > 1; pos >>>= 1) r.push(pos); return r; };
 const passoDe = pos => { const p = PES.get(pos); return (p && p.passo) || {}; };
-const pendurados = pos => [...PES.keys()].filter(q => !ePista(q) && !acimaDePonteiro(q) && q > pos && (q >>> (ger(q) - ger(pos))) === pos).length;
+const pendurados = pos => new Set([...PES.keys()].filter(q => !ePista(q) && !acimaDePonteiro(q) && q > pos && (q >>> (ger(q) - ger(pos))) === pos).map(q => estado.juntar ? canonDe(q) : q)).size;
 
 /* Documentos de uma pessoa: os que a citam e os que os fatos dela citam */
 function docsDe(pos) {

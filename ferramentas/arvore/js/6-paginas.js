@@ -119,7 +119,7 @@ PAGINAS.resumo = (() => {
 
   /* A copa: cada geração é uma fila, da mais antiga, em cima, até a pessoa 1, embaixo */
   function copa(todos) {
-    const cs = [...casas(contas.fundo(), false).values()].filter(c => c.tipo !== 'vazia'), lado = new Map(); let h = '';
+    const cs = [...casas(contas.fundo(), false).values()].filter(c => c.tipo !== 'vazia' && !(estado.juntar && c.tipo === 'pessoa' && ePonteiro(c.pos))), lado = new Map(); let h = '';
     for (const n of todos) if (!n.pos) { const g = gerDe(n.id); if (!lado.has(g)) lado.set(g, []); lado.get(g).push(n); }
     for (let g = Math.max(contas.fundo() - 1, ...lado.keys()); g >= Math.min(0, ...lado.keys()); g--) {
       const c = cs.filter(x => ger(x.pos) === g + 1).sort((a, b) => a.pos - b.pos), l = lado.get(g) || [], sim = c.filter(x => x.tipo === 'pessoa'), nao = c.length - sim.length, n = sim.length + l.length;
@@ -171,7 +171,7 @@ PAGINAS.resumo = (() => {
     return `Dos ${ant} antepassados, ${vivos === 1 ? '1 está vivo ou sem notícia da morte e fica' : `${vivos} estão vivos ou sem notícia da morte e ficam`} fora desta conta. ${n === 1 ? 'Do outro' : `Dos outros ${n}`}, conferimos a ligação com o filho ou a filha. <b>${quantos}</b>${bom}`;
   }
   function mostra() {
-    const todos = gente(), q0 = [...PES.keys()].filter(ANT), pistas = [...PES.keys()].filter(q => ePista(q) && !acimaDePonteiro(q)), passos = q0.filter(q => q > 1 && !VIVOS.has(q) && !ePonteiro(q)), G = contas.geracoes(), rep = q0.filter(ePonteiro).length, ev = eventos(), docs = ordemDocs(), n = todos.length, ant = q0.length - rep - 1, de = n - ant - 1, vivos = ant - passos.length;
+    const todos = gente(), q0 = [...PES.keys()].filter(ANT), pistas = [...PES.keys()].filter(q => ePista(q) && !acimaDePonteiro(q)), passos = q0.filter(q => q > 1 && !VIVOS.has(q) && !ePonteiro(q)), G = contas.geracoes(), rep = estado.juntar ? 0 : q0.filter(ePonteiro).length, ev = eventos(), docs = ordemDocs(), n = todos.length, ant = q0.length - rep - 1, de = n - ant - 1, vivos = ant - passos.length;
     const nv = ['provado', 'certo', 'provavel', 'familia'].map(k => [k, passos.filter(q => nivel(q) === k).length]), firmes = nv[0][1] + nv[1][1], pontas = q0.filter(q => !ePonteiro(q) && [2 * q, 2 * q + 1].some(x => !FORA.has(x) && (!PES.has(x) || ePista(x)))).length, duv = listaDuvidas(), desde = contas.desde(todos);
     const frase = n < 2 ? 'Uma pessoa, por enquanto' : `São ${n} pessoas em ${plu(G, 'geração', 'gerações').replace(' ', '\u00a0')}${desde ? `, desde\u00a0${desde}` : ''}`, r = resumoOrigens();
     const papeis = docs.length ? `${docs.length > 1 ? `de ${docs.length} papéis` : 'de um papel'} e da memória da família` : 'da memória da família';
@@ -200,7 +200,7 @@ PAGINAS.resumo = (() => {
 /* ==================== Documentos ==================== */
 const pagDocumentos = PAGINAS.documentos = (() => {
   const sec = $('#aba-documentos'), papeis = new Map(), marcos = new Map(); let feito = -1, todos = [];
-  const comPapel = () => [...PES.keys()].filter(q => !acimaDePonteiro(q) && !FORA.has(q) && docsDe(q).length);
+  const comPapel = () => [...PES.keys()].filter(q => !(estado.juntar && ePonteiro(q)) && !acimaDePonteiro(q) && !FORA.has(q) && docsDe(q).length);
   const cartao = d => `<button type="button" class="dcP" data-doc="${esc(d.slug)}" data-chave="${esc(d.slug)}" style="--l:${n2(Math.sqrt(pagina.forma(d)))};--g:${n2(pagina.forma(d) ** .64)}">${pagina.papel(d)}<span class="dcL"><b>${T(d.titulo)}</b><small>${esc([d.ano, tipoNome(d.tipo)].filter(Boolean).join(', '))}${ramosDoDoc(d).map(r => `<i class="t${r}"></i>`).join('')}</small></span></button>`;
   const epoca = d => d.ano ? Math.floor(d.ano / 50) * 50 : 0, escolha = (id, rot) => `<label class="pil"><span></span>${icone('seta')}<select id="${id}" aria-label="${rot}"></select></label>`;
   const de = h => { const t = document.createElement('template'); t.innerHTML = h; return [...t.content.children]; };
@@ -262,7 +262,7 @@ function tituloDe(fato, quem) {
 }
 function eventos() {
   const ev = [];
-  for (const d of DOCS.values()) if (d.ano) ev.push({ ano: d.ano, data: d.data, doc: d, titulo: d.titulo, gente: [...new Set((d.papeis || []).map(x => x.pos))].filter(q => PES.has(q) && !FORA.has(q) && !acimaDePonteiro(q)), lugar: d.lugar });
+  for (const d of DOCS.values()) if (d.ano) ev.push({ ano: d.ano, data: d.data, doc: d, titulo: d.titulo, gente: [...new Set((d.papeis || []).map(x => estado.juntar ? canonDe(x.pos) : x.pos))].filter(q => PES.has(q) && !FORA.has(q) && !acimaDePonteiro(q)), lugar: d.lugar });
   const vistos = new Map();
   for (const p of D.pessoas) {
     if (oculto(p.pos) || ePonteiro(p.pos) || acimaDePonteiro(p.pos)) continue;

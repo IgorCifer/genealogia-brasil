@@ -316,6 +316,7 @@ function passa(velho, novo, [rx, ry], botao) {
 }
 
 function abrePessoa(pos, { traga = true, perto = false, espia = false } = {}) {
+  if (estado.juntar && !(estado.aba === 'arvore' && estado.modo === 'leque' && !leque.C?.has(canonDe(pos)))) pos = canonDe(pos);
   if (!PES.has(pos) || FORA.has(pos)) return;
   estado.sel = pos; estado.irm = estado.gente = null; abrePainel(htmlPessoa(pos), pos, { espia });
   if (estado.aba === 'arvore') {
