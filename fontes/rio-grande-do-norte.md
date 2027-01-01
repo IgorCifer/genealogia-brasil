@@ -149,8 +149,8 @@ A paróquia de Senhora Santana, de Luís Gomes, tem livros abertos no FamilySear
 |---|---|---|
 | Casamentos | 1921 a 1936, 366 imagens | 106795295 |
 | Batismos | 1921 a 1924 | 106795182 |
-| Batismos | 1924 a 1927, 90 imagens | 106795183 |
-| Batismos | 1928 a 1931, só 2 imagens | 106795184 |
+| Batismos | 1924 a 1927; a lista diz 90 imagens, que devem ser só as abertas | 106795183 |
+| Batismos | 1928 a 1931, 404 imagens, quase todas com cadeado | 106795184 |
 
 1. Com a conta grátis aberta, abra [Imagens, Luís Gomes](https://www.familysearch.org/pt/records/images/search-results?place=8117911) e clique no número do grupo.
 2. As duas primeiras imagens do livro de casamentos têm cadeado. Clique duas vezes em uma página sem cadeado.
@@ -160,7 +160,7 @@ A paróquia de Senhora Santana, de Luís Gomes, tem livros abertos no FamilySear
 
 Exemplo inventado: Bento Jatobá casou com Rita Curió em 1926. Da imagem 127 em diante, a margem da 133 mostra "Bento Jatobá e Rita Curió". O assento, na 134, diz os pais dos dois.
 
-*Engana* porque a busca por texto dá zero falso: um prenome escrito com clareza em uma folha não veio na busca presa ao livro. Folheie. Algumas páginas do meio têm cadeado, mas a margem delas aparece na imagem de antes. Testado em 01/01/2027: casamentos lidos de outubro de 1923 a dezembro de 1928. Os batismos foram vistos só na lista, sem abrir. **Buracos:** quase nada dos batismos de 1928 a 1931 foi filmado, e a lista pula dos casamentos de 1936 para os de 1944. Não achar nesses anos não quer dizer que o assento não existe. Dica de [IgorCifer](https://github.com/IgorCifer).
+*Engana* porque a busca por texto dá zero falso: um prenome escrito com clareza em uma folha não veio na busca presa ao livro. Folheie. Algumas páginas do meio têm cadeado, mas a margem delas aparece na imagem de antes. Testado em 01/01/2027: casamentos lidos de outubro de 1923 a dezembro de 1928. **O "Número de imagens" da lista engana:** ele conta só as que abrem. O livro de batismos de 1928 a 1931 aparece com 2, mas tem 404, e as outras têm cadeado: ficam para um centro do FamilySearch. Para saber o total, abra o livro e olhe a caixa do número da imagem. A lista pula dos casamentos de 1936 para os de 1944. Dos outros livros de batismo, só vi a lista. Dica de [IgorCifer](https://github.com/IgorCifer).
 
 ### Seridó: livros de famílias que copiam os assentos
 [Velhas Famílias do Seridó](https://archive.org/details/velhas-familias-do-serido), de Olavo de Medeiros Filho, 1981, no Internet Archive, grátis. Traz doze famílias do Rio Grande do Norte e da Paraíba, de 1700 a cerca de 1850, com cópia de batismos, casamentos, óbitos e trechos de inventários. Serve para subir de um casamento de 1820 ou 1830 até quem povoou a região, e para conferir assento difícil de ler.
