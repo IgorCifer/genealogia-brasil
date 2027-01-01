@@ -304,6 +304,33 @@ O nome do exemplo é inventado e serve de controle: deu zero, com `succeeded: tr
 
 Nas edições que li, os nomes saíam sobretudo em listas: presos recolhidos à casa de detenção (com o motivo e, às vezes, o município), julgamentos do Superior Tribunal, despachos de requerimentos, jurados sorteados, óbitos e batizados com o nome dos pais. As listas de jurados e de batizados que li eram do Recife. Dica de [gabrielfirminus-cmd](https://github.com/gabrielfirminus-cmd), no [PR 498](https://github.com/jotage0410/genealogia-brasil/pull/498).
 
+## Recife: o cartório de registro civil mudou de número
+A certidão velha do Recife traz o número antigo do cartório. Quem procura esse número hoje cai em outro bairro. A [lista oficial de cartórios](https://transparencia.registrocivil.org.br/cartorios) mostra os dois:
+
+| Número antigo | Hoje | Onde fica |
+|---|---|---|
+| 3º | 2º | Rua Barão da Vitória |
+| 4º | 3º | Rua Gervásio Pires |
+| 5º | 1º | Avenida Marquês de Olinda |
+| 6º | 4º | Espinheiro |
+| 7º | 5º | Campo Grande |
+| 8º | 6º | Afogados |
+| 9º | 7º | Madalena |
+| 10º | 8º | Tejipió |
+| 11º | 9º | Pina |
+| 12º | 10º | Casa Forte |
+| 13º | 11º | Casa Amarela |
+| 14º | 12º | Iputinga |
+| 15º | 13º | Arruda |
+
+1. Veja o número escrito na certidão ou no livro, e ache-o na primeira coluna.
+2. Abra a lista oficial, clique em **Pernambuco** e em **Recife**, e pegue o telefone e o endereço.
+3. Peça pelo número de hoje e diga também o antigo.
+
+**Exemplo inventado:** a certidão de Bento Jatobá, de 1950, diz "8º, Afogados". Hoje se pede no 6º. O 8º de hoje fica em Tejipió.
+
+*Engana:* a lista não diz desde que ano cada cartório existe, nem que bairros ele cobria. O 1º e o 2º antigos não aparecem nela, e não sei para onde foram os livros. Quem morreu em hospital pode estar no cartório do bairro do hospital. Lista lida em 31/12/2026, sem fazer pedido.
+
 ## Cuidados daqui
 
 - **Capitania-mãe do Nordeste:** Alagoas só se separou de Pernambuco em **1817** (e a comarca do São Francisco, hoje oeste da Bahia, passou de Pernambuco para a Bahia entre 1824 e 1827). Se a família era de Alagoas ou das margens do São Francisco antes de 1827, procure também nos acervos pernambucanos e na Diocese de Olinda.
