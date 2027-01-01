@@ -33,6 +33,18 @@ Exemplo inventado: "Jatobá" dá zero, mas o recibo de Bento Jatobá está nos a
 
 *Engana* porque a busca lê a ficha, não o manuscrito. Zero não prova que não há papel. Dica de [jadsonalmeidac2-netizen](https://github.com/jadsonalmeidac2-netizen), no [PR 243](https://github.com/jotage0410/genealogia-brasil/pull/243).
 
+## Famílias do tempo da colônia, na Revista do Instituto Histórico
+Serve para famílias que tinham terra em Sergipe de 1600 a 1800, e para sergipanos que foram para o Ceará. A [Revista do Instituto Histórico e Geográfico de Sergipe](https://periodicos.ufs.br/rihgse) publicou a série "Famílias Sergipanas do Período Colonial" e, no nº 36, "A participação sergipana na colonização cearense". Grátis, sem cadastro.
+
+1. Abra a revista, clique em **Arquivos** e vá número por número.
+2. Baixe o PDF do artigo.
+3. Procure o sobrenome sem acento e com as grafias da época.
+4. Anote o documento que o autor cita, como carta de sesmaria ou testamento, e procure o original.
+
+Exemplo inventado: Gaspar Sabiá casa no Ceará por volta de 1750 e é "natural de Sergipe del-Rei". Um artigo da série traz os Sabiá de Lagarto, com pais e filhos.
+
+*Engana* porque só trata de quem tinha terra e cargo: zero ali não quer dizer que a pessoa não existiu. O site pede que programas não usem a busca dele, então vá pela lista de números. Testado em 01/01/2027: os PDFs que abri baixaram e têm texto que se pesquisa.
+
 ## Cartórios de Aracaju que fecharam
 O 12º, o 13º, o 14º e o 15º Ofícios foram extintos no fim de 2023, e os livros deles foram para o **9º Ofício**. Foram também os de nascimento, casamento e óbito do 6º Ofício ([cronograma de fevereiro de 2024](https://www.irib.org.br/cronograma-para-desativacao-de-cartorios-e-reorganizacao-de-servicos-de-notas-e-registro-civil-em-aracaju/)). A sua certidão antiga traz um desses números? Peça a segunda via no 9º.
 
