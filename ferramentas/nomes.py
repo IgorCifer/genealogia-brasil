@@ -1072,6 +1072,26 @@ def abreviacoes(prenome):
     return [x for x in PRENOMES[GRUPO[prenome]] if x != prenome] if prenome in GRUPO else []
 
 
+def nome_de_casado(nome, conjuge):
+    """Como o nome pode estar depois do casamento, e antes dele. (["Rita Jatobá", "Rita Curió Jatobá"], "")
+    Se o nome já termina no sobrenome do cônjuge, ele pode ser o de casado: devolve também como seria sem ele."""
+    p, c = nome.split(), conjuge.split()
+    while len(c) > 1 and limpo(c[-1]) in ("filho", "neto", "junior", "sobrinho"):  # a mulher de Raul Umbu Filho não vira "Filho"
+        c.pop()
+    if len(c) < 2 or not p:
+        return [], ""
+    corte = len(c) - 1
+    while corte > 1 and c[corte - 1].lower() in PARTICULAS:
+        corte -= 1
+    fim = c[corte:]
+    if len(p) > 1 and limpo(p[-1]) == limpo(c[-1]):
+        antes = p[:-1]
+        while len(antes) > 1 and antes[-1].lower() in PARTICULAS:
+            antes.pop()
+        return [f"{p[0]} {' '.join(fim)}"] if len(antes) > 1 else [], " ".join(antes) if len(antes) > 1 else ""
+    return list(dict.fromkeys(" ".join([*x, *fim]) for x in (p[:1], p))), ""
+
+
 def cmd_formas(args):
     lista = abrir_lista(args)
     if args.nome:
@@ -1092,10 +1112,12 @@ def cmd_formas(args):
                 print(f"  {s.capitalize() + ':':<20} comum demais: junte lugar, cônjuge ou pais")
             else:
                 print(f"  {s.capitalize() + ':':<20} " + ", ".join(v.capitalize() for v in variantes(s)[:8]) + "   curinga: " + ", ".join(v.capitalize() for v in curingas(s)[:3]))
-        if x["sexo"] != "M":
-            for c in partes(x["conjuge"]):
-                if len(palavras(c)) > 1:
-                    print(f"  Como casada:         {x['nome'].split()[0]} {c.split()[-1]}")
+        for c in partes(x["conjuge"]):
+            casada, solteira = nome_de_casado(x["nome"], c)
+            if casada and x["sexo"] != "M":  # o homem raramente muda de nome. Mudou? O papel diz, e fica em outras_formas
+                print("  Como casada:         " + ", ".join(casada))
+            if solteira and x["sexo"] != "M":
+                print(f"  Como solteira:       {solteira}   (se {x['nome'].split()[-1]} veio do marido)")
         for rotulo, campo in (("Pelos pais", "pais"), ("Pelo cônjuge", "conjuge")):
             if x[campo]:
                 print(f"  {rotulo + ':':<20} " + " e ".join(partes(x[campo])) + ", com o nome da pessoa em branco")

@@ -28,7 +28,7 @@ const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'arvore-')), vivosDe = {}; pro
 let paginas = args.map(a => path.resolve(a));
 if (!paginas.length) {
   // os nomes de quem está vivo: os marcados nos arquivos e os que o monta.py tratou como vivos, em qualquer profundidade
-  const nomes = new Set(), junta = x => { if (x.vivo) for (const s of [x.nome, ...(x.outros_nomes || [])]) nomes.add(s); for (const k of ['irmaos', 'pares', 'filhos', 'irmaos_e_filhos', 'outro_lado']) (x[k] || []).forEach(junta); };
+  const nomes = new Set(), junta = x => { if (x.vivo) for (const s of [x.nome, ...(x.outros_nomes || []).map(o => o.replace(/\s*\((?!ou )[^)]*\)/, ''))]) nomes.add(s); for (const k of ['irmaos', 'pares', 'filhos', 'irmaos_e_filhos', 'outro_lado']) (x[k] || []).forEach(junta); };
   const fotosDir = fs.existsSync(EXEMPLO_FOTOS) ? EXEMPLO_FOTOS : path.join(tmp, 'fotos');
   // o exemplo, mais o botão para uma segunda árvore, que é o caso com mais botões no alto
   const dados = path.join(tmp, 'dados'), fam = path.join(dados, 'familia.json'); fs.cpSync(EXEMPLO, dados, { recursive: true });
@@ -45,6 +45,8 @@ if (!paginas.length) {
     const um = d.pessoas.find(p => p.pos === 1), mae = d.pessoas.find(p => p.pos === 3), outro_lado = [{ pos: 2, nome: 'Hugo Cedro', sexo: 'M', vivo: true }, { pos: 4, nome: 'Abel Cedro', sexo: 'M', anos: '1925 a 1990', nota: 'Era ferreiro.' }, { pos: 5, nome: 'Rute Peroba', sexo: 'F', anos: '1930 a 2001' }];
     (um.irmaos ||= []).push({ nome: 'Davi Sabiá Cedro', sexo: 'M', vivo: true, lado: 'mae', par: 'Hugo Cedro', outro_lado }); (mae.pares ||= []).push({ nome: 'Hugo Cedro', sexo: 'M', vivo: true });
     Object.assign(um, { nasc: '12/05/1984, em Curitiba', anos: 'nasceu em 1984', outros_nomes: ['Beija-flor Inventada'], historia: ['Marina guarda as fotos da família.'] });
+    // o nome de casada: da mãe, que está viva, e de uma avó, que já morreu
+    mae.outros_nomes = ['Lúcia Quaresmeira (de casada, desde 1981)', 'Pintassilga']; d.pessoas.find(p => p.pos === 5).outros_nomes = ['Dalva Quaresmeira (de casada, desde 1956)', 'Dalwa Ipê'];
   });
   for (const [a, k] of [['pessoas', 'pessoas'], ['parentes', 'parentes'], ['anotados', 'parentes']]) { const f = path.join(dados, a + '.json'); if (fs.existsSync(f)) JSON.parse(fs.readFileSync(f, 'utf8'))[k].forEach(junta); }
   for (const f of ['outra.html', 'outra-sem-vivos.html']) fs.writeFileSync(path.join(tmp, f), '<title>outra</title>');
@@ -383,6 +385,17 @@ async function testa(b, arq, [tela, width, height]) {
       if (!/1984/.test(olha()) || !/guarda as fotos/.test(olha()) || anosDe('p1') !== 'nasceu em 1984') r.push('a ficha não tem os dados'); if (![...GENTE.values()].filter(n => n.vivo && !n.semNoticia).every(n => noAno(vidaDaGente(n), hoje) === 'certo')) r.push('parente vivo não conta hoje');
       $('#bVivos').click(); if (/1984|guarda as fotos|Beija-flor/.test(olha()) || anosDe('p1') !== 'viva' || noDe('p1').nasc || !vidaDe(1).vivo || docsDe(1).length) r.push('com os vivos escondidos, os dados continuam na tela'); $('#bVivos').click(); return r;
     }); ok(!inteira.length, `com-vivos: ${inteira}`);
+  }
+  // o nome de casada fica embaixo do nome, também em quem está vivo, e some com "Esconder vivos". A data e o apelido de quem vive só aparecem com --com-vivos
+  if (vivosDe[arq]) {
+    const casada = await p.evaluate(() => {
+      const r = [], cheia = !!FAM.com_vivos, ficha = q => { abrePessoa(q); const t = [$('.civil', painel)?.textContent || '', painel.innerText]; fechaPainel(); return t; }, acha = t => { abreBusca(); $('#buscaTexto').value = t; $('#buscaTexto').dispatchEvent(new Event('input', { bubbles: true })); const x = $$('#buscaLista [data-pos]').map(e => e.dataset.pos); $('#busca').close(); return x; };
+      const [avo, tudo] = ficha(5), [mae, dela] = ficha(3), viva = FAM.sem_vivos ? '' : cheia ? 'De casada, desde 1981: Lúcia Quaresmeira' : 'De casada: Lúcia Quaresmeira';
+      if (avo !== 'De casada, desde 1956: Dalva Quaresmeira') r.push(`a avó: "${avo}"`); if (!/também aparece como Dalwa Ipê\./.test(tudo)) r.push('o outro nome da avó saiu do lugar'); if (mae !== viva) r.push(`a mãe: "${mae}"`); if (!cheia && /1981|Pintassilga/.test(dela)) r.push('a ficha de quem vive diz mais que o nome');
+      if (acha('quaresmeira').join() !== (FAM.sem_vivos ? '5' : '3,5')) r.push(`a busca achou ${acha('quaresmeira')}`);
+      if (!FAM.sem_vivos) { const era = estado.esconder; if (!era) $('#bVivos').click(); if (ficha(3)[0] || acha('quaresmeira').join() !== '5') r.push('com os vivos escondidos, o nome de casada ficou'); if (!era) $('#bVivos').click(); }
+      return r;
+    }); ok(!casada.length, `nome de casada: ${casada.join('; ')}`);
   }
   // o país escrito em "nasc" manda no lugar: a Pomerânia, hoje, é na Polônia
   const pais = await p.evaluate(() => { const x = [...GENTE.values()].find(x => x.pos > 3 && !x.vivo && !x.mesmo && x.nivel !== 'pista' && !x.origem && !(PES.get(x.pos).fatos || []).some(f => /^(?:Nasce|É batizad)/.test(f.texto))), era = x.nasc, d = n => { x.nasc = n; document.dispatchEvent(new Event('gente')); return origemDe(x.id)?.codigo; }, r = [d({ texto: '1844, em Trento, Itália' }), d({ texto: '1830, em Pomerânia', pais: 'Polônia' }), d({ texto: '1830, no Recife', pais: 'Portugal' }), d({ texto: '1850, em Estocolmo, Suécia' }), d({ texto: '1850, em Praga, República Tcheca' })]; x.nasc = era; document.dispatchEvent(new Event('gente')); return r.join(); });

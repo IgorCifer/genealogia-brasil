@@ -1029,6 +1029,17 @@ class Ver(unittest.TestCase):
             self.assertNotIn(dado, s + self.ver("--nome", "Zelda"))
         self.assertNotIn("Pais", self.ver("--nome", "Zelda"))
 
+    def test_nome_de_casada_vai_e_volta_com_o_tipo(self):
+        with tempfile.TemporaryDirectory() as pasta:
+            dados = Path(pasta) / "dados"
+            dados.mkdir()
+            gente = [{"pos": 1, "nome": "Otávio Jatobá", "sexo": "M", "anos": "1900 a 1960"}, {"pos": 3, "nome": "Rita Curió", "sexo": "F", "anos": "1870 a 1940", "outros_nomes": ["Rita Curió Jatobá (de casada, desde 1890)", "Ritta Curió"]}]
+            (dados / "pessoas.json").write_text(json.dumps({"pessoas": gente}), "utf-8")
+            texto = gedcom.exportar(dados, Path(pasta) / "a.ged", hoje=HOJE) and (Path(pasta) / "a.ged").read_text("utf-8")
+        self.assertIn("1 NAME Rita Curió /Jatobá/\n2 TYPE married\n1 NAME Ritta /Curió/\n", texto)
+        pessoas, _, _ = gedcom.parse_gedcom(texto)
+        self.assertEqual(next(p for p in pessoas.values() if p["nome"] == "Rita Curió")["outros_nomes"], ["Rita Curió Jatobá (de casada)", "Ritta Curió"])
+
     def test_ver_acha_pelo_nome_com_outra_grafia(self):
         self.assertIn("@I2@  Bento Jathobá, 1901 a 1970. Pais: Simão Jatobá", self.ver("--nome", "Bento Jatobá"))
         self.assertIn("2 com esse nome", self.ver("--nome", "jatoba"))

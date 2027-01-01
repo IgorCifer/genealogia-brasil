@@ -573,8 +573,11 @@ def parente(x, geracao, hoje, tratados, nomes, com_vivos=False):
     if x.get('outro_lado'):  # o outro pai ou a outra mãe de um meio-irmão, e quem vem acima: cada um com a posição na árvore do irmão
         x['outro_lado'] = [parente(y, geracao + ger(y['pos']) - 1, hoje, tratados, nomes, com_vivos) for y in fichas_de(x, 'outro_lado') if isinstance(y.get('pos'), int) and not isinstance(y['pos'], bool) and y['pos'] > 1]
     if vivo and not com_vivos:
-        nomes.update({str(n): x.get('sexo') for n in lista(x.get('outros_nomes')) if n})  # sai da ficha, mas ainda precisa sair dos textos
+        nomes.update({n: x.get('sexo') for n in ditos_assim(x.get('outros_nomes'))})  # sai da ficha, mas ainda precisa sair dos textos
+        civis = de_registro(x.get('outros_nomes'))
         x = {k: x[k] for k in SO_DO_VIVO if x.get(k)}
+        if civis:
+            x['outros_nomes'] = civis
         for k in ('rel', 'relacao'):
             if re.search(r'\d', str(x.get(k) or '')):  # "filho, nascido em 1980" conta quando a pessoa nasceu
                 x[k] = (outro_parente(x) if k == 'rel' else 'parente') if re.search(r'\d', re.split('[,;(]', x[k])[0]) else re.split('[,;(]', x[k])[0].strip()
@@ -617,6 +620,20 @@ def escritas(nome):
     s = re.sub('["\u201c\u201d][^"\u201c\u201d]*["\u201c\u201d]', ' ', str(nome or ''))
     m = re.search(r'(\S+)\s*\(\s*ou\s+([^)]+)\)', s, re.I)
     return [' '.join(re.sub(r'\([^)]*\)', ' ', t).split()) for t in ([s[:m.start()] + x + s[m.end():] for x in (m[1], m[2])] if m else [s])]
+
+
+DE_REGISTRO = re.compile(r'\((?:de )?((?:casad|solteir)[oa])\b[^)]*\)\s*$', re.I)
+
+
+def de_registro(nomes):
+    """"Rita Curió Jatobá (de casada, desde 1890)", em outros_nomes: o nome de antes ou de depois do casamento.
+    É nome, como o principal: fica também na ficha de quem está vivo, sem a data nem o que vier escrito junto."""
+    return list(dict.fromkeys(DE_REGISTRO.sub(lambda m: f'(de {m[1].lower()})', str(x)) for x in lista(nomes) if DE_REGISTRO.search(str(x))))
+
+
+def ditos_assim(nomes):
+    """Os outros nomes como estão na ficha e também sem o que vem entre parênteses, para achar nos textos."""
+    return [t for x in lista(nomes) if x for t in dict.fromkeys((str(x), *escritas(x))) if t]
 
 
 def pecas(nome):
@@ -1420,7 +1437,7 @@ def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=Fa
             nomes_vivos.update({n: x.get('sexo') for n in formas})
             ditos.update(() if x.get('sem_noticia') else formas)
         else:
-            nomes_mortos.update(formas, (str(n) for n in lista(x.get('outros_nomes'))))
+            nomes_mortos.update(formas, ditos_assim(x.get('outros_nomes')))
         for y in [y for k in ('filhos', 'irmaos', 'pares', 'outro_lado') for y in x.get(k) or []] if desce else ():
             anota(y)
 
@@ -1468,9 +1485,12 @@ def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=Fa
             nomes_grupo = []
             for m in grupos[raiz_g]:
                 nomes_grupo.append(m['nome'])
-                nomes_grupo.extend(map(str, lista(m.get('outros_nomes'))))
+                nomes_grupo.extend(ditos_assim(m.get('outros_nomes')))
             nomes_vivos.update({n: p.get('sexo') or canon.get('sexo') for n in nomes_grupo})
             ficha_viva = {'pos': pos, 'nome': p['nome'], 'sexo': p.get('sexo') or canon.get('sexo'), 'vivo': True, 'nivel': p['nivel'] if p.get('nivel') in NIVEIS else 'certo'}
+            civis = de_registro([n for m in grupos[raiz_g] for n in lista(m.get('outros_nomes'))])
+            if civis:
+                ficha_viva['outros_nomes'] = civis
             if vida[raiz_g] == 'sim':
                 ditos.update(nomes_grupo)
             else:
@@ -1868,6 +1888,8 @@ def tira_vivos(esc, pessoas, parentes, docs, historias, arqs, avisos, limite):
         for x in map(sem_contou, l):
             y = {k: v if k in ('nome', 'outros_nomes', 'par', *DENTRO) else endereco(v) if k in ('id', 'par_id', 'mesmo_que', 'filho_de', 'irmao_de', 'casou_com') else esc.tudo(v, ('docs', 'hist', 'lugar')) for k, v in x.items()}
             y['nome'] = ESCONDIDO if x['vivo'] else x['nome']
+            if x['vivo']:
+                y.pop('outros_nomes', None)
             if y.get('par') and (y['par'] in esc.vivos or not x.get('par_id')):
                 y['par'] = ESCONDIDO
             for k in DENTRO:
@@ -1879,7 +1901,7 @@ def tira_vivos(esc, pessoas, parentes, docs, historias, arqs, avisos, limite):
     novas = []
     for p in map(sem_contou, pessoas):
         if p['vivo']:
-            novas.append({**p, 'nome': ESCONDIDO, **{k: limpa(p[k]) for k in DENTRO if p.get(k)}})
+            novas.append({**{k: v for k, v in p.items() if k != 'outros_nomes'}, 'nome': ESCONDIDO, **{k: limpa(p[k]) for k in DENTRO if p.get(k)}})
             continue
         q = {k: v if k in ('nome', 'outros_nomes', 'id', *DENTRO) else [esc.tudo(f, ('lugar', 'docs'), antigo(f['ano'])) for f in v] if k == 'fatos' else esc.tudo(v, ('lugar', 'docs')) for k, v in p.items()}
         novas.append({**q, **{k: limpa(p[k]) for k in DENTRO if k in p}})

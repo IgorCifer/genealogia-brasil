@@ -214,6 +214,7 @@ Parente de lado sem `nivel` entra como `certo` até a altura dos avós. Mais par
 O que cada campo quer dizer:
 
 - `titulo`: vem antes do nome, como "Padre" ou "Capitão".
+- `outros_nomes`: os outros jeitos como o nome aparece nos papéis. O nome de casado e o de solteiro também vão aqui, com a palavra entre parênteses no fim: `"Rita Curió Jatobá (de casada)"`, `"Rita Curió (de solteira)"`. Pode dizer mais: `"Rita Curió Jatobá (de casada, desde 1890)"`. A página mostra esses dois logo abaixo do nome, e a busca acha a pessoa por qualquer um. No `nome`, prefira o de solteira. Só conhece o de casada? Ponha esse em `nome` e, quando descobrir, troque os dois de lugar. Em quem está vivo, vale o mesmo: ficam só os nomes marcados assim, sem a data. Com "Esconder vivos" e com `--sem-vivos`, eles somem junto com o nome.
 - `id`: o código da pessoa no FamilySearch, se houver. Vira um link na ficha.
 - `lugar` e `docs`: usam o `slug` do lugar e do documento. Slug é um apelido curto, sem espaço e sem acento.
 - `anos`: o resumo que aparece embaixo do nome. Formas que a página entende: `1901 a 1980`, `cerca de 1901 a 1980`, `nasceu em 1901`, `morreu em 1950`, `batizado em 1890`, `batizado em 1868, morreu em 1940`, `citado em 1900`, `1901, morreu bebê`. A data tem dúvida? Escreva a dúvida: `cerca de 1901`, `morreu antes de 1950`, `nasceu em 1901, morreu antes de 1950`, `cerca de 1901, morreu por volta de 1950`.

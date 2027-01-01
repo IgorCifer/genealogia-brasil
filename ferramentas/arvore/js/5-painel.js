@@ -163,9 +163,9 @@ function htmlFicha(n, pos = n.pos || 0) {
   const seloB = vivo || pos === 1 ? '' : `<button type="button" class="seloB${duvida || aberto ? ' dito' : ''}" data-sabe aria-label="${NIVEIS[k].rot}${aberto ? ', com uma dúvida' : ''}. Ver como sabemos" title="Ver como sabemos">${selo(k, n.ramo ?? 0)}${duvida ? NIVEIS[k].rot : aberto ? 'Com uma dúvida' : ''}</button>`;
   const outro = !pos && n.deQuem, irmao = !pos && !outro && irmaosDo(n.id).map(x => ({ ...x, n: noDe(x.id) })).find(x => x.n.pos > 1), rel = pos ? parentesco(pos) : maiuscula(relacaoCom(n.id)) + daRaiz();
   const vida = vivo ? [] : vidaDe(n, c), anosT = n.semNoticia ? maiuscula(SEM_NOTICIA) : n.vivo ? porSexo(n, 'Vivo', 'Viva') + (vida.length || !n.anos ? '' : ', ' + n.anos) : vida.length < 2 && n.anos ? maiuscula(n.anos) : '';
-  const cab = `<header class="pcab t${n.ramo ?? 0}">${retratoFicha(n)}<div class="nomeP"><h2 tabindex="-1">${tit ? `<span class="titulo">${T(tit)} </span>` : ''}${semPartir(T(nm))}</h2>${seloB ? ' ' + seloB : ''}</div>
+  const cab = `<header class="pcab t${n.ramo ?? 0}">${retratoFicha(n)}<div class="nomeP"><h2 tabindex="-1">${tit ? `<span class="titulo">${T(tit)} </span>` : ''}${semPartir(T(nm))}</h2>${seloB ? ' ' + seloB : ''}</div>${htmlCivis(n.id)}
     <p class="par">${outro ? `${T(maiuscula(outro.rel))} de ${T(nomeDe(outro.id))}.` : T(frase(rel))}${irmao ? ` ${T(maiuscula(c.rel || porSexo(n, 'irmão', 'irmã')))} de ${T(nome(irmao.n.pos))}${irmao.meio ? `, só por parte de ${irmao.meio === 'pai' ? 'pai' : 'mãe'}` : ''}.` : ''}</p>${anosT ? `<p class="anosP">${T(anosT)}</p>` : ''}</header>`;
-  const outros = (vivo ? [] : c.outros_nomes || []).map(troca), hs = vivo ? [] : pos ? histDe(n.pos || pos) : HIST.filter(h => (c.hist || []).includes(h.slug));
+  const outros = avulsosDe(n.id).map(troca), hs = vivo ? [] : pos ? histDe(n.pos || pos) : HIST.filter(h => (c.hist || []).includes(h.slug));
   const hist = c.historia?.length ? paras(c.historia) : n.nota ? `<p>${T(frase(n.nota))}</p>` : '';
   return cab + `<div class="corpo t${n.ramo ?? 0}">${htmlVida(vida)}${n.vivo ? '' : fichaOrigem(n.id)}${acoes(n, !vivo && lugaresDe(n, c, docs).length > 0)}
     ${vivo ? `<p class="notaP">${n.semNoticia ? 'Sem saber se a pessoa morreu' : 'De quem está vivo'}, a página só mostra o nome e a família.</p>` : ''}

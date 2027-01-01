@@ -622,6 +622,25 @@ class Parentes(Casa):
         self.assertEqual([x['casou_com'] for x in r.values() if x.get('casou_com')], [[{'com': raul['id']}]])
         self.assertEqual(raul['docs'], ['papel-1'])
 
+    CASADA = {'nome': 'Nair Umbu', 'sexo': 'F', 'vivo': True, 'outros_nomes': ['Nair Umbu Cedro (de casada, desde 1993)', 'Zizinha', 'Nair do Ipê (como a vizinha dizia)']}
+
+    def test_vivo_fica_com_o_nome_de_casado_e_mais_nenhum(self):
+        """"(de casada)" é nome, como o principal. A data e o apelido continuam de fora, no antepassado e no parente de lado."""
+        r = self.casa([{'slug': 'nair', 'filho_de': [4, 5], **self.CASADA}], p3={'vivo': True, 'outros_nomes': ['Marina Curió (de solteira)', 'Mimi']})
+        self.assertEqual(r['s:nair']['outros_nomes'], ['Nair Umbu Cedro (de casada)'])
+        self.assertEqual(self.d['pessoas'][2]['outros_nomes'], ['Marina Curió (de solteira)'])
+        for t in ('1993', 'Zizinha', 'vizinha', 'Mimi'):
+            self.assertNotIn(t, json.dumps(self.d, ensure_ascii=False))
+
+    def test_sem_vivos_esconde_o_nome_de_casado(self):
+        p4 = {'outros_nomes': ['Bento Sabiá Cedro (de casado)'], 'historia': ['Morou com Nair Umbu Cedro, com Marina Curió e com a Zizinha. Assinava Bento Sabiá Cedro.']}
+        self.casa([{'slug': 'nair', 'filho_de': [4, 5], **self.CASADA}], sem_vivos=True, p3={'vivo': True, 'outros_nomes': ['Marina Curió (de solteira)']}, p4=p4)
+        escrito = json.dumps(self.d, ensure_ascii=False)
+        for t in ('Nair', 'Marina', 'Zizinha', 'Umbu'):
+            self.assertNotIn(t, escrito)
+        self.assertEqual(next(p for p in self.d['pessoas'] if p['pos'] == 4)['outros_nomes'], ['Bento Sabiá Cedro (de casado)'], 'o de quem já morreu fica')
+        self.assertIn('Assinava Bento Sabiá Cedro.', escrito)
+
     def test_sem_vivos_nao_diz_quem_contou(self):
         conta = [{'slug': 'raul', 'nome': 'Raul Sabiá', 'anos': '1925 a 1999', 'filho_de': [4, 5], 'contou': 'Tia Marlene, num almoço', 'por_que': 'Quem contou: Tia Marlene, num almoço.'}]
         self.assertEqual(self.casa(anotados=conta)['n:raul']['contou'], 'Tia Marlene, num almoço')

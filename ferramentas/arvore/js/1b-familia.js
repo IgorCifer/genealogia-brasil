@@ -15,7 +15,7 @@
    Quem desenha ouve document.addEventListener('gente', ...). refDe(id) dá o endereço que se escreve no arquivo, e achaRef(texto) faz o contrário. */
 const GENTE = new Map();
 let ANOTADOS = [];
-const { noDe, nomeDe, anosDe, paisDe, unioesDe, filhosDe, irmaosDo, relacaoCom, entre, eramParentes, caminhoAte, antepassadoDe, gerDe, abreGente, religa, refDe, achaRef, fichaDe, jaMorreu, nascimentoDe } = (() => {
+const { noDe, nomeDe, anosDe, paisDe, unioesDe, filhosDe, irmaosDo, relacaoCom, entre, eramParentes, caminhoAte, antepassadoDe, gerDe, abreGente, religa, refDe, achaRef, fichaDe, outrosDe, avulsosDe, htmlCivis, jaMorreu, nascimentoDe } = (() => {
   const igual = new Map(), geracao = new Map(), memoRel = new Map(), crus = new Map(), fichas = l => (Array.isArray(l) ? l : l ? [l] : []).filter(x => x && x.nome);
   const C = id => { const v = new Set(); while (igual.has(id) && !v.has(id)) { v.add(id); id = igual.get(id); } return id; };
   const ePos = id => /^p\d+$/.test(id), dentro = (id, i) => ePos(id) ? `${id.slice(1)}:${i}` : `${id}/${i}`, soma = (l, x) => { if (x && !l.includes(x)) l.push(x); };
@@ -193,6 +193,11 @@ const { noDe, nomeDe, anosDe, paisDe, unioesDe, filhosDe, irmaosDo, relacaoCom, 
   const noDe = id => GENTE.get(C(typeof id === 'number' ? 'p' + id : id));
   const fichaDe = id => { const n = noDe(id); return n && !omite(n) && crus.get(n.id) || {}; };
   const nomeDe = id => { const n = noDe(id); return !n ? '' : n.vivo && estado.esconder ? ESCONDIDO : n.pos ? nome(n.pos) : aspas(n.nome); };
+  /* Os outros nomes que a página pode mostrar. "Rita Curió Jatobá (de casada, desde 1890)" é o nome de antes ou de depois do casamento: vale também para quem está vivo */
+  const CIVIL = /^(.*\S)\s*\(((?:de )?(?:casad|solteir)[oa]\b[^)]*)\)\s*$/i;
+  const outrosDe = id => { const n = noDe(id), l = n && crus.get(n.id)?.outros_nomes; return !Array.isArray(l) || n.vivo && estado.esconder ? [] : l.map(String).filter(s => !omite(n) || CIVIL.test(s)); };
+  const avulsosDe = id => outrosDe(id).filter(s => !CIVIL.test(s));
+  const htmlCivis = id => outrosDe(id).map(s => CIVIL.exec(s)).filter(Boolean).map(([, nm, q]) => `<p class="civil">${T(maiuscula(/^de /i.test(q) ? q : 'de ' + q))}: <b>${T(nm)}</b></p>`).join('');
   const anosDe = id => { const n = noDe(id); return !n ? '' : n.anos || (n.semNoticia ? SEM_NOTICIA : n.vivo ? (n.sexo === 'F' ? 'viva' : 'vivo') : ''); };
   const paisDe = id => noDe(id)?.pais || [], unioesDe = id => noDe(id)?.unioes || [], filhosDe = id => [...new Set(unioesDe(id).flatMap(u => u.filhos))], gerDe = id => geracao.get(C(typeof id === 'number' ? 'p' + id : id)) ?? null;
   const soltosDe = id => { const eu = noDe(id), r = []; const anda = n => n.soltos.forEach(q => { if (q !== eu.id && !r.includes(q)) { r.push(q); anda(GENTE.get(q)); } }); if (eu) anda(eu); return r; };
@@ -331,7 +336,7 @@ const { noDe, nomeDe, anosDe, paisDe, unioesDe, filhosDe, irmaosDo, relacaoCom, 
   function escondeTambem() {
     const L = '\\p{L}', rx = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), lim = x => new RegExp(`(?<!${L})${x}(?!${L})`, 'gu'), lig = /^(d[aeo]s?|e)$/, formas = s => { const t = s.replace(/["“][^"”]*["”]/g, ' '), m = /(\S+)\s*\(\s*ou\s+([^)]+)\)/i.exec(t); return [s, ...(m ? [t.replace(m[0], m[1]), t.replace(m[0], m[2])] : [t])].map(x => x.replace(/\s+/g, ' ').trim()).filter(Boolean); };
     const vivos = new Map(), ditos = new Set(), mortos = new Set(), poe = x => formas(x.nome).forEach(n => { if (!x.vivo) { mortos.add(n); return; } vivos.set(n, x.sexo); if (!x.sem_noticia && !x.semNoticia) ditos.add(n); });
-    const outros = x => { if (x.outros_nomes && x.vivo) for (const nome of x.outros_nomes) poe({ ...x, nome }); else if (x.outros_nomes) x.outros_nomes.flatMap(n => [n, ...formas(n.replace(/\((?!\s*ou\s)[^)]*\)/gi, ' '))]).forEach(n => mortos.add(n)); // "(como o cartório escrevia)" não é nome
+    const outros = x => { if (x.outros_nomes && x.vivo) for (const nome of x.outros_nomes.flatMap(n => [n, n.replace(/\((?!\s*ou\s)[^)]*\)/gi, ' ').trim()])) poe({ ...x, nome }); else if (x.outros_nomes) x.outros_nomes.flatMap(n => [n, ...formas(n.replace(/\((?!\s*ou\s)[^)]*\)/gi, ' '))]).forEach(n => mortos.add(n)); // "(como o cartório escrevia)" não é nome
       for (const k of ['irmaos', 'pares', 'filhos', 'irmaos_e_filhos', 'outro_lado']) (x[k] || []).forEach(y => { poe(y); outros(y); }); };
     for (const x of [...INTEIRA.pessoas, ...(INTEIRA.parentes || [])]) { if (x.nome && !x.mesmo_que) poe(x); outros(x); } // sempre a família inteira: num lado só, os textos ainda podem citar quem ficou de fora
     D.pessoas.forEach(outros); (D.parentes || []).forEach(outros); for (const n of GENTE.values()) poe(n); vivos.delete(ESCONDIDO);
@@ -363,5 +368,5 @@ const { noDe, nomeDe, anosDe, paisDe, unioesDe, filhosDe, irmaosDo, relacaoCom, 
     document.dispatchEvent(new Event('gente')); return { gente: [...GENTE.values()].filter(n => !n.mesmo).length, perdidos };
   }
   religa();
-  return { noDe, nomeDe, anosDe, paisDe, unioesDe, filhosDe, irmaosDo, relacaoCom, entre, eramParentes, caminhoAte, antepassadoDe, gerDe, abreGente, religa, refDe, achaRef, fichaDe, jaMorreu, nascimentoDe };
+  return { noDe, nomeDe, anosDe, paisDe, unioesDe, filhosDe, irmaosDo, relacaoCom, entre, eramParentes, caminhoAte, antepassadoDe, gerDe, abreGente, religa, refDe, achaRef, fichaDe, outrosDe, avulsosDe, htmlCivis, jaMorreu, nascimentoDe };
 })();

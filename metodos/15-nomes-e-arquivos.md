@@ -25,7 +25,7 @@ Vivos não entram. A lista vai para cada agente e cada busca.
 ## Um nome tem muitas caras
 - **Grafia**: Teresa, Thereza, Theresa. O escrivão escrevia de ouvido.
 - **Abreviação**: M.el (Manoel), Ant.º (Antônio), Fran.co (Francisco), Joaq.m (Joaquim), M.ª (Maria), J.e (José). E de sobrenome: Ferr.ª (Ferreira), Nogr.ª (Nogueira), Guim.es (Guimarães). Copie com o ponto e a maiúscula: é assim que o `nomes.py` reconhece o sobrenome.
-- **De casada**: o sobrenome do marido no fim, ou no lugar do dela.
+- **De casada e de solteira**: o sobrenome do marido entra no fim, ou no lugar do dela. A mesma mulher está com um nome no próprio casamento e com outro no óbito e nos papéis dos filhos. Guarde os dois em `outras_formas`, com a palavra ao lado: `Rita Curió Jatobá (de casada)`. Hoje o homem também pode mudar. `nomes.py formas` mostra como ficaria o nome depois do casamento e antes dele.
 - **Devoção**: "Maria de Jesus" num papel, "Maria da Conceição" no outro. Mesma mulher.
 - **Só o primeiro nome**: mãe no batismo, escravizado no inventário, criança.
 - **Sobrenome que muda** entre irmãos, ou que o filho pega do avô ou do padrinho.
