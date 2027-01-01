@@ -1258,7 +1258,7 @@ Exemplo inventado: Bento Jatobá e Rosa Curió casaram no civil em 1895, e a fil
 *Engana* a idade: o filho pode ter nascido depois do casamento, então confira em mais de um papel. E extrato sem filhos não prova que não houve reconhecimento. Lido em 29/12/2026: os artigos e o relatório de 1894. **Ainda não achamos um nascimento por este caminho**, e o passo 6 é dedução. Dica de [Avila237](https://github.com/Avila237).
 
 ### Itália: o noivo era exposto, e a certidão do hospital está nos anexos do casamento
-Serve quando o casamento civil italiano diz que o noivo ou a noiva é *figlio di ignoti*, *di genitori ignoti* ou *esposto*. Exposto é a criança deixada na roda de um hospital, o *Istituto* (ou *Ospizio*) *degli Esposti*, também chamado *brefotrofio*. O hospital dava à criança nome e sobrenome. Por isso não adianta procurar os pais pelo sobrenome: ele foi inventado. E a data de nascimento da árvore on-line costuma estar errada.
+Serve quando o casamento civil italiano diz que o noivo ou a noiva é *figlio di ignoti*, *di genitori ignoti* ou *esposto*. Exposto é a criança deixada na roda de um hospital, o *Istituto* (ou *Ospizio*) *degli Esposti*, também chamado *brefotrofio*. O hospital dava à criança nome e sobrenome. Por isso não adianta procurar os pais pelo sobrenome: ele foi inventado. E a data de nascimento da árvore on-line costuma estar errada. É no sul, antes de 1866? Veja também [o registro da roda no maço](#itália-sul-antes-de-1866-o-registro-da-criança-da-roda-e-o-avô-no-casamento).
 
 1. **Leia o casamento na imagem.** Procure *figlio di ignoti*, *genitori ignoti*, *padre ignoto e madre ignota* ou *esposto*. O índice quase nunca traz essas palavras.
 2. **Abra o maço de anexos do mesmo casamento** (*Matrimoni, allegati*), do mesmo comune e do mesmo ano. A capa do maço traz o número do ato, os nomes dos noivos e quantos papéis há dentro (*Documenti inclusivi N.*). Leia todos. No FamilySearch, os anexos às vezes estão num filme separado do livro de casamentos. Procure no catálogo pelo comune: aparece como "*Comune*. Stato civile", e não na coleção que tem o índice.
@@ -1271,6 +1271,19 @@ Serve quando o casamento civil italiano diz que o noivo ou a noiva é *figlio di
 **Quando engana:** o dia na certidão costuma vir escrito por extenso e apertado, e é difícil de ler. O sobrenome dado pelo hospital muda de grafia entre os papéis, ganhando ou perdendo letra dobrada. Nem todo *ignoti* é criança de hospital: o filho natural podia ser declarado pela parteira sem os pais (veja [o filho nasceu antes do casamento civil](#itália-o-filho-nasceu-antes-do-casamento-civil-dos-pais)). E a vila do pedido de proclama é residência anterior, que pode ser trabalho de adulto e não a casa de criação: confira nos livros dela.
 
 Testado em 30/12/2026, num casamento de 1890 de um comune da província de Rovigo: o maço tinha nove papéis, lidos todos na imagem do FamilySearch, logado. Vieram a certidão do hospital da província, com matrícula, a certidão de batismo da noiva, os dois proclamas, as certidões de que ninguém se opôs e dois pedidos de proclama, um deles para uma vila que não aparecia em nenhum outro papel. O passo 5, o pedido ao arquivo, **não foi testado**.
+
+### Itália, sul, antes de 1866: o registro da criança da roda e o avô no casamento
+Completa os dois guias acima para o sul, no registro civil de antes da unificação. Ali o casamento diz "*padre incerto*" e "*madre incognita*", e o papel do maço pode ser o próprio registro da criança, e não a certidão do hospital.
+
+1. Abra *Matrimoni, processetti* do ano do casamento e ache [o maço do casal](#itália-sul-os-papéis-do-casamento-trazem-avós-e-bisavós).
+2. Procure a cópia do nascimento, feita na cidade do orfanato. Ela pode dizer o dia e a **hora** em que a criança foi posta na roda (*messo nella ruota*), como estava vestida, se tinha algum sinal no corpo e quem escolheu o nome.
+3. Anote a cidade do orfanato. Costuma ser a capital da província, e não a vila onde a pessoa casou.
+4. O pai de um dos noivos já tinha morrido? Leia o **verso** do casamento. O avô paterno (*avo paterno*) aparece de um jeito ou de outro: vivo, dando o consentimento, ou morto, com o óbito dele no maço.
+5. Passe as testemunhas pela sua lista. Um parente do outro lado da família pode estar ali.
+
+Exemplo inventado: Gil Curió casa em 1850, e o ato diz "*padre incerto*". No maço está a cópia do registro de 1822: posto na roda às oito da noite, sem nenhum sinal no corpo. A noiva, Rita Jatobá, é órfã de pai, e no verso quem consente é Simão Jatobá, o avô.
+
+*Engana* de três jeitos. A data é a do dia da roda, e a criança podia ter nascido antes. O óbito da mesma pessoa pode dizer que ela nasceu na vila onde morreu. E o maço pode não ter tudo: em 1829, uma noiva jurou que não sabia onde os pais tinham morrido, e os óbitos não estavam lá. Testado em 31/12/2026, num comune da Calábria, com os casamentos e os maços de 1829, 1856 e 1858 lidos na imagem. No de 1856 estavam o registro da roda e os óbitos do pai e do avô da noiva. No de 1858, o avô estava vivo e consentiu. Dica de [rodrigoleonessa](https://github.com/rodrigoleonessa).
 
 ### Itália: Vicenza, quando só há índice decenal, *allegati* e listas militares
 Serve quando o comune da província de Vicenza (Vêneto) não tem os livros principais de 1871 a 1900 no [Portale Antenati](https://antenati.cultura.gov.it). Em várias comunas desse fundo (*Archivio di Stato di Vicenza*, *Stato civile italiano*, a partir de setembro de 1871), estão publicados apenas os *indici decennali* (1871 a 1901), alguns anos soltos depois de 1900 e os volumes de anexos (*Nati, allegati*, *Matrimoni, allegati* e *Morti, allegati*).
