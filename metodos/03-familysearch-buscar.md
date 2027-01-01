@@ -227,6 +227,23 @@ Exemplo inventado: `+"Barra"` num livro de óbitos traz "barra de ferro", "Barra
 
 Testado em 29/12/2026: a palavra curta somada a um sobrenome devolveu oito resultados, e **os oito** eram a coluna vertebral — "neoplasia coluna", "coluna cervical", "fratura de coluna". Com o nome por extenso, a mesma busca deu zero, que era a resposta verdadeira. Dica de [araujogbs](https://github.com/araujogbs), no [PR 200](https://github.com/jotage0410/genealogia-brasil/pull/200).
 
+### Todos de um sobrenome numa cidade, e o teste do Silva
+
+O painel de filtros do texto completo deixa escolher o lugar e o século do livro. O filtro também funciona escrito no endereço. Assim, para repetir a busca com outro sobrenome ou em outra cidade, basta trocar uma palavra.
+
+1. Comece por `https://www.familysearch.org/pt/search/full-text/results?count=100&q.surname=SOBRENOME`.
+2. Para ficar no estado, junte: `&c.recordPlace1=on&f.recordPlace0=8&c.recordPlace2=on&f.recordPlace1=8%2CBrazil&c.recordPlace3=on&f.recordPlace2=8%2CBrazil%2CMinas%20Gerais`. O `8` é um código do site e fica como está; o nome do país vai em inglês.
+3. Para ficar na cidade, junte também: `&f.recordPlace3=8%2CBrazil%2CMinas%20Gerais%2CCIDADE`. Espaço é `%20`, e os acentos ficam.
+4. Para um século, junte: `&c.recordYear1=on&f.recordYear0=1800`.
+5. **Deu zero? Troque o sobrenome por `Silva`.** Se Silva também der zero, aquela cidade não tem livro com texto, e o primeiro zero não diz nada. Se vierem dezenas, havia livro, e o zero já vale como indício.
+6. Olhe os títulos dos resultados do Silva: eles mostram que livros e que anos a busca alcança ali.
+
+Qual a diferença para `q.anyPlace`, da [tabela lá de cima](#as-quatro-buscas)? Este é o filtro do painel: só entra lugar que existe na lista do site, e dá para somar o século.
+
+Exemplo inventado: Curió em Minas traz centenas de folhas. Com a cidade e o século, sobram três, e dá para ler uma por uma. Na cidade vizinha vem zero, e Silva traz 60, todos de óbitos de 1932 a 1936: falta procurar os outros anos no cartório.
+
+*Engana:* a cidade é a do título do livro, e o título pode estar errado. Livro sem texto não entra na conta. Nas minhas tentativas, o filtro de década só deu erro. "Faça sua busca novamente" também é erro: repita a página ou tire o século. Testado em 31/12/2026, em oito cidades de Minas e de São Paulo: numa delas, um sobrenome deu zero e Silva deu 67. Dica de [LeAlencar](https://github.com/LeAlencar).
+
 ### O nome antigo do distrito: onde achá-lo, e o que mais ele entrega
 
 A regra de cima manda buscar pelo nome antigo. Veja como descobrir esse nome e o que mais ele mostra.
