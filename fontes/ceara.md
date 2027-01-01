@@ -259,6 +259,56 @@ Serve para saber, antes de começar, se vale procurar on-line ou se é melhor pe
 Exemplo inventado: Bento Jatobá Curió batizou filhos por volta de 1910. Com o sobrenome Curió vêm dois batismos. Com Jatobá, no lugar Imperatriz, vem mais um, num livro de Itapajé. Já uma filha casada em 1970 não está nos filmes: peça a certidão em inteiro teor.
 
 *Engana* porque a transcrição erra muito nome, e zero não prova ausência. O padre também trocava o sobrenome da mãe de um filho para outro. Não testamos os batismos de 1928 a 1937, de junho a dezembro de 1942, de 1944 a 1945 e de 1946 a 1950. Nos livros mais novos há gente viva: use só para quem já morreu. Testado em 29 e 30/12/2026, com conta grátis, em casa. Como controle, dois batismos já conhecidos voltaram na mesma busca. Dica de [gabeldev](https://github.com/gabeldev).
+
+### Itapipoca antiga: batismos de 1779 a 1871, casamentos com o lugar errado e óbitos sem o primeiro nome
+
+Serve para subir famílias de Itapipoca antes de 1890. São três coisas que o catálogo e o índice do FamilySearch escondem.
+
+**Os batismos antigos estão em outro filme.** Quem só usa o filme 004682961 vê quase tudo a partir de 1861 e acha que não há livro mais velho. O 004682960 tem batismos de 1779 a 1789, 1811, 1821 a 1832 e 1839 a 1871, em 3.235 imagens.
+1. Na [busca de texto completo](https://www.familysearch.org/pt/search/full-text), ponha o sobrenome e `q.groupName=004682960` no endereço, sem o lugar.
+2. Abra as folhas dos anos que faltam e confira na imagem.
+
+Exemplo inventado: o batismo de Rita, filha de Bento Jatobá, em 1845, está nesse filme. Testado em 31/12/2026: vieram 91 folhas para um sobrenome, dez foram abertas e quatro lidas na imagem. *Engana* nas folhas de tinta fraca, em que a transcrição erra muito.
+
+**Os casamentos de 1877 a 1886 estão como "Imperatriz, Maranhão".** Itapipoca se chamava Imperatriz, e o [filme 004682963](https://www.familysearch.org/pt/search/full-text/results?q.groupName=004682963) trocou o estado nas partes de 1877 a 1886 e de 1882. Nesses livros o casamento diz os pais dos noivos, mas quem filtra por Itapipoca não vê esses anos.
+1. Busque com `q.groupName=004682963`, sem o lugar.
+2. Ponha `q.surname=Lima`, sobrenome do vigário, que assina quase toda página.
+3. Em `q.text=`, ponha "com" e o nome da noiva entre aspas: o padre escrevia "Fulano, filho de..., com Fulana".
+
+Exemplo inventado: `+"com Rita Maria" +Bento` traz as folhas em que uma Rita Maria é a noiva. Testado em 30/12/2026: vieram 27 folhas e 15 foram abertas. *Engana* porque a máquina lê mal a letra desse vigário: zero não quer dizer que o casamento não está lá.
+
+**Muitos óbitos do cartório estão sem o primeiro nome.** Na coleção do [registro civil](https://www.familysearch.org/pt/search/collection/4157393), óbitos de Itapipoca vistos de 1946 a 1981 estão só com o sobrenome, como "da Conceição" ou "de Sousa". Pais e filhos também perdem o nome.
+1. Busque só o sobrenome, com `q.deathLikePlace=Itapipoca, Itapipoca, Ceará, Brasil` e `q.deathLikePlace.exact=on`.
+2. Aperte pelo ano de nascimento, não pelo nome.
+3. Compare os pais e os filhos do registro.
+
+Exemplo inventado: "Rita Jatobá" dá zero, e "Jatobá", nascida entre 1890 e 1900, traz a ficha sem o nome. Testado em 30/12/2026, em quatro buscas. *Engana* porque, sem o nome, é só pista até ver a imagem ou a certidão. E há gente recente: não procure quem está vivo. Dica de [IgorCifer](https://github.com/IgorCifer).
+
+### Itapipoca no BrasilisGen: cartório, terras e Guarda Nacional
+
+A pasta de Itapipoca no [BrasilisGen](brasilisgen.md#ceará) tem três conjuntos que cobrem o que falta no FamilySearch. São fotos, grátis e sem conta, mas sem busca por palavra.
+
+**[Registro civil](https://drive.google.com/drive/folders/1iRQ7TacPBMxdywo45oq1oX4cdpm19mEc):** as imagens que o FamilySearch restringe em casa. Nascimentos de 1892 a 1897 (199 fotos), 1898 a 1903 (206), 1905 a 1918 (240) e 1918 a 1931 (206); casamentos de 1890 a 1892, incompleto (134). O nascimento diz os quatro avós.
+1. Abra a pasta do período. Cada foto traz no nome o código da imagem no FamilySearch.
+2. Achou a pessoa no índice do FamilySearch? Procure a foto com o mesmo código.
+3. Sem código, leia a margem, que traz o nome da criança.
+
+Exemplo inventado: Bento Jatobá nasceu em 1913, e o registro dele está entre os de outubro de 1917. *Engana* porque muita criança foi registrada anos depois, e várias páginas de 1918 a 1931 estão comidas por inseto. Traz gente que pode estar viva. Testado em 30 e 31/12/2026, passando pelas fotos dos cinco conjuntos.
+
+**[Registro de terras, 1857 a 1858](https://drive.google.com/drive/folders/10t_O6JPFMPBEzWQDoN72LHVQGbH7F5Rj):** o livro, uma transcrição de 298 páginas e um índice à mão de 29 páginas. Mostra quem tinha terra num sítio e com quem fazia divisa.
+1. Comece pelo índice. Ele está em ordem de letra do lugar, não do dono.
+2. Anote a folha e o número.
+3. Vá à transcrição e some 599 ou 600 ao número: o nº 9 do índice é o 608.
+
+Exemplo inventado: Bento Jatobá vivia no sítio Cedro, e a letra C traz os donos do Cedro. *Engana* porque só aparece quem declarou terra, e a declaração não diz parentesco. A transcrição tem 1,2 GB, só abre baixando, e falta nela um trecho, mais ou menos do número 1332 ao 1344. Testado em 31/12/2026: índice inteiro e sete páginas da transcrição.
+
+**[Guarda Nacional](https://drive.google.com/drive/folders/1d3tRYUlj0YQH4Bl1ZVkAviJeNfL0CStv):** duas listas com nome, idade, estado civil, profissão e renda. A pasta "1866 - B" tem cerca de 2.140 homens do serviço ativo; a "1869 - B", cerca de 840, de 50 anos ou mais nas folhas vistas. Servem para achar a idade e o quarteirão de um homem quando o livro da igreja está apagado.
+1. A folha da esquerda tem os nomes; a da direita, a profissão e o lugar do quarteirão.
+2. Dentro do quarteirão, os nomes vão quase em ordem alfabética.
+3. Abreviaturas: "Fr.co" é Francisco, "M.el" é Manoel, "S.a" é Silva, "Per.a" é Pereira, "Roiz" é Rodrigues, "C.ta" é Costa.
+
+Exemplo inventado: Bento Jatobá aparece na lista de 1866 com 30 anos, solteiro, lavrador. Nasceu perto de 1836. *Engana* porque não diz os pais, e nome comum pode ser outro homem. As pastas de 1867 e 1868 são só ofícios. Testado em 31/12/2026: nomes das duas listas lidos na imagem, em leitura rápida. Dica de [IgorCifer](https://github.com/IgorCifer).
+
 ## Várzea Alegre: casamentos de 1902 a 1917 em livro de batismo
 Serve para quem procura um casamento em Várzea Alegre, ou no antigo povoado do Junco, e acha que o livro não existe. Os livros com título de casamento vistos na busca vão de 1882 a 1902 e recomeçam em 1917. Muitos casamentos desse intervalo estão em dois livros que o FamilySearch chama de "Registros de Batismo": 1902 a 1905 e 1909 a 1917.
 
