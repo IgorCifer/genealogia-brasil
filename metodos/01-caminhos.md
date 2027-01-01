@@ -13,6 +13,9 @@ Os caminhos de 72 em diante estão na ordem em que chegaram. Esta tabela junta t
 | **Casamento** que não aparece | 7, 36, 113, 115, 118, 119, 132, 140, 143, 147, 151, 155, 160, 165 |
 | **Nascimento ou batismo** que não aparece | 57, 58, 111, 133, 138, 141, 153, 154, 159, 163, 166 |
 | Não sei quem são **os pais** | 10, 11, 14, 42, 45, 88, 111, 124, 125, 148, 149, 168, 169 |
+| **Casamento** que não aparece | 7, 36, 113, 115, 118, 119, 132, 140, 143, 147, 151, 155, 160, 165, 169 |
+| **Nascimento ou batismo** que não aparece | 57, 58, 111, 133, 138, 141, 153, 154, 159, 163, 166, 169 |
+| Não sei quem são **os pais** | 10, 11, 14, 42, 45, 88, 111, 124, 125, 148, 149, 168 |
 | **Viúvo**, viúva, segundo casamento | 7, 149 |
 | **Padrinho**, testemunha, compadre, vizinho | 13, 34, 37, 43, 84, 86, 88, 121, 139, 145 |
 | **Mulher** que muda de nome | 9, 44, 60, 160 |
@@ -20,8 +23,8 @@ Os caminhos de 72 em diante estão na ordem em que chegaram. Esta tabela junta t
 | **Nome escrito errado** ou trocado | 5, 43, 54, 82, 85, 116, 133, 144, 148, 153, 161, 165 |
 | **Data ou idade** que não bate | 32, 57, 66, 91, 104, 129, 146 |
 | De que **cidade** ele era | 45, 48, 80, 100, 103, 107, 114, 132, 136, 142, 159, 162 |
-| A **busca deu zero** no FamilySearch | 15, 16, 80, 81, 82, 83, 111, 126, 137, 153, 154, 161, 163 |
-| Livro **sem índice**, fora de ordem ou com ano errado | 17, 74, 90, 119, 122, 128, 130, 143, 144, 150, 157, 163, 166 |
+| A **busca deu zero** no FamilySearch | 15, 16, 80, 81, 82, 83, 111, 126, 137, 153, 154, 161, 163, 169 |
+| Livro **sem índice**, fora de ordem ou com ano errado | 17, 74, 90, 119, 122, 128, 130, 143, 144, 150, 157, 163, 166, 169 |
 | Livro **fechado** ou imagem que não abre | 46, 75, 96, 99, 101, 126, 138 |
 | Anos **sem livro** nenhum | 2, 72, 90, 130, 136 |
 | **Imigrante**, qualquer país | 95, 114, 116, 117, 137, 152, 155, 156, 158, 159, 162, 167 |
@@ -234,5 +237,6 @@ Tem uma ideia nova? Leia antes os caminhos da linha dela: o mesmo pode estar esc
 
 168. O casamento italiano diz que o noivo era *figlio di ignoti* ou *esposto*? Não procure os pais pelo sobrenome, que foi dado pelo hospital. Abra o maço de anexos do casamento (*Matrimoni, allegati*) e leia todos os papéis: a certidão do hospital dos expostos traz a matrícula e o dia certo do nascimento, e o pedido de proclama mostra a vila onde ele morou antes, quase sempre a da família de criação. Com a matrícula, peça a ficha ao arquivo da província. Exemplo inventado: a árvore dava 1868 para Bento Jatobá, e a certidão do hospital diz 5 de abril de 1866. Passo a passo em [imigrantes](11-imigrantes.md#itália-o-noivo-era-exposto-e-a-certidão-do-hospital-está-nos-anexos-do-casamento). Testado em 30/12/2026, num casamento de 1890 da província de Rovigo.
 169. O antepassado é do século 16 ou 17 e nenhum papel diz quem era o pai? Comparar **duas listas de irmãos**: a que ele, o filho ou o neto deu numa petição, testamento ou dispensa, e a dos filhos de um casal na terra de origem. Vale quando um dos irmãos tem um dado raro nas duas, como o nome do marido, e entra como provável. Passo a passo em [prova](02-prova.md#nenhum-papel-diz-quem-é-o-pai-compare-duas-listas-de-irmãos). Testado em 31/12/2026.
+169. Casamento ou batismo do começo do século 20 deu zero em **Registros** e na busca global de **Texto completo**? Testar o rolo em **Registros** só pelo número do filme (`q.filmNumber`) com `Ant*`, sem lugar e sem ano (para ver quais itens do filme entraram no índice e se a cidade saiu trocada para outro estado), conferir no **Catálogo** quais rolos pertencem de fato àquela paróquia (e não à freguesia vizinha) e abrir o livro em **Imagens** com `?view=fullText&lang=pt`: muitos volumes fora das duas buscas já trazem a transcrição lateral pronta em cada folha. Exemplo inventado: na Matriz da Vila da Praia, só o livro de 1927 a 1931 entrou no índice (metade gravada noutro estado), mas o livro de casamentos de 1898 a 1907 e o de batismos de 1905 a 1909 abrem com transcrição completa na página, levando ao casamento de Belmiro Sabiá e Lívia Jatobá em 1905. Engana quando o volume ainda não passou por leitura óptica (painel vazio) ou tem borda comida, pedindo leitura da margem na foto. Passo a passo em [deu zero](03-familysearch-buscar.md#livro-fora-das-duas-buscas-mas-já-com-transcrição-na-página). Testado em 30/12/2026.
 
 Descobriu outro? Entra aqui, com o próximo número. Ponha o número também na tabela [Achar pelo assunto](#achar-pelo-assunto).

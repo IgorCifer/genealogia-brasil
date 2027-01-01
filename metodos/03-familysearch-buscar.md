@@ -584,6 +584,21 @@ Em livros de casamento de catedrais e matrizes grandes diagramados em duas colun
 
 Testado em 30/12/2026, num livro de casamentos em duas colunas de uma catedral brasileira (1927 a 1931): o índice automático havia substituído o nome inteiro do noivo pelo do noivo do assento superior e trocado letras dos nomes da noiva e da mãe dela; a busca pelo primeiro nome da noiva com curinga somado ao pai da noiva trouxe o registro em dois resultados, e a leitura das duas páginas manuscritas confirmou o noivo verdadeiro e destravou seus dois pais.
 
+### Livro fora das duas buscas, mas já com transcrição na página
+Em microfilmes paroquiais do fim do século 19 e das primeiras décadas do século 20, é comum **só o último livro do rolo** ter entrado na busca por nome, enquanto sete ou mais volumes anteriores do mesmo filme dão zero tanto em **Registros** quanto na busca global de **Texto completo**. Mesmo assim, vários desses livros já têm a transcrição pronta dentro de cada página.
+
+1. Na [busca de registros](https://www.familysearch.org/pt/search/record/results), preencha só o número do filme em **Filme/Ficha/Número do grupo de imagens** (`q.filmNumber=000000000`) e um prenome comum com curinga em **Nomes** (como `Ant*`), **sem lugar e sem ano**.
+2. Olhe as datas e as cidades do que voltar: isso mostra na hora quais livros do rolo entraram no índice e se o indexador automático gravou parte dos assentos numa cidade de outro estado (o que esconde até o livro indexado quando você filtra por cidade ou estado).
+3. Antes de passar para o número de filme vizinho, abra a ficha da paróquia no **Catálogo** e confira quais itens de cada rolo são mesmo daquela matriz: duas freguesias do mesmo centro costumam dividir rolos seguidos ou misturados.
+4. Abra o volume não indexado em **Imagens** (pule da Imagem 1 para a Imagem 2 se a placa inicial mostrar cadeado) e acrescente `?view=fullText&lang=pt` ao fim do endereço: mesmo quando o livro dá zero na busca global de texto completo, o painel lateral **Transcrição** muitas vezes já traz o texto inteiro das duas colunas da folha, mudando junto a cada número digitado na caixa **Imagem**.
+5. Achou o nome no painel ou nos anos-alvo? Confira sempre os nomes na margem e no corpo da própria imagem.
+
+**Exemplo inventado:** na Matriz da Vila da Praia, toda busca por nome ou texto completo para o casamento de Belmiro Sabiá e Lívia Jatobá (por volta de 1905) e para o batismo do primeiro filho (1906) dá zero. Testando o rolo só com `Ant*`, vê-se que apenas o livro de 1927 a 1931 entrou no índice (com metade dos casamentos gravada por engano numa cidade de outro estado), enquanto os sete livros de 1898 a 1926 ficaram de fora; e o Catálogo avisa que o rolo seguinte inteiro pertence à vizinha Freguesia do Cedro. Abrindo em **Imagens** o livro de casamentos de 1898 a 1907 e o rolo anterior de batismos de 1905 a 1909 com `?view=fullText&lang=pt`, todas as páginas já mostram a transcrição lateral pronta, levando direto ao casamento de 1905 e ao batismo de 1906.
+
+**Quando engana:** alguns livros ainda não passaram pela leitura óptica e abrem mesmo com o painel **Transcrição** vazio; e páginas manchadas ou de borda comida ("Volume em Mal Estado") podem pular linhas inteiras no texto lateral — nos meses mais prováveis, leia também os nomes escritos na margem da foto.
+
+Testado em 30/12/2026, nos microfilmes de uma catedral de capital brasileira: sete livros seguidos de casamentos (1898 a 1927) e dezoito de batismos (1905 a 1925) davam zero em **Registros** e na busca global de **Texto completo**, metade do único livro indexado do rolo (1927 a 1931) saíra com cidade de outro estado, o rolo imediato pertencia a outra paróquia do Centro, e três volumes não indexados (1898 a 1908, 478 aberturas conferidas) já traziam transcrição lateral completa em `?view=fullText&lang=pt`, revelando um casamento de 1905 e dois batismos de 1906 e 1908 conferidos na imagem.
+
 ## Folhear um livro
 1. Abra uma imagem do começo, uma do meio e uma do fim. Anote o ano de cada uma.
 2. Calcule a posição pela data e pule direto.
