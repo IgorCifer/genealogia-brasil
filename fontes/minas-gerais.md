@@ -448,6 +448,27 @@ Para casamento, abra o grupo 004449440. O site diz 1922, mas ele chega pelo meno
 
 Testado em 30/12/2026: li na imagem as Marias de 1906 a 1911 e a letra S. No livro de casamentos, li pela transcrição automática de 1925 a maio de 1927.
 
+### Oliveira: dois livros com o rótulo errado no FamilySearch
+Serve para achar casamento em Santo Antônio do Amparo e em Morro do Ferro, distrito de Oliveira. Os dois livros existem, mas o título engana: quem procura pelo lugar ou pelo tipo certo não chega neles.
+
+| Grupo de imagens | O site diz | O que tem |
+|---|---|---|
+| 004950589 | Oliveira, casamentos, 1884 a 1902 | Casamentos da matriz de **Santo Antônio do Amparo**. O termo do fim, na imagem 219, cita essa freguesia |
+| 004433548 | Morro do Ferro, óbitos, 1880 a 1934 | Antes da imagem 78, **proclamas de casamento**, com os pais dos dois noivos. Da 78 em diante, óbitos soltos |
+
+1. Com a conta grátis aberta, abra [Imagens](https://www.familysearch.org/pt/records/images/) e escolha o lugar que o site usa: "Oliveira" para o primeiro livro, [Morro do Ferro](https://www.familysearch.org/pt/records/images/search-results?place=8117216) para o segundo. Procure o número do grupo na lista.
+2. A primeira imagem tem cadeado. Escreva outro número no campo "Imagem": 110 no primeiro livro, 5 no segundo.
+3. No segundo livro não há transcrição: leia a olho. As proclamas começam com "Com o favor de Deus querem casar".
+4. Não achou em Morro do Ferro? Em 1900 o distrito era de Bom Sucesso. Veja também [os livros de lá](https://www.familysearch.org/pt/records/images/search-results?place=3053511), que incluem inventários.
+
+**Exemplo inventado:** Bento Jatobá casou em Santo Antônio do Amparo em 1890. O livro não aparece com esse nome: está no grupo 004950589, com o título de Oliveira.
+
+**Quando engana:**
+- As proclamas de Morro do Ferro não trazem o ano. Pelos nomes, as que vi parecem dos anos 1930 em diante.
+- Os óbitos do mesmo livro estão fora de ordem e com falhas. Vi folhas de 1888 e 1889, 1900 a 1903, 1907 a 1912 e 1930 a 1934. Os de 1933 e 1934 costumam dar os pais.
+
+Testado em 31/12/2026: no primeiro livro, imagens 110 a 219, pela transcrição automática; não li da 1 à 109. No segundo, li a olho os óbitos da 78 à 117, menos a 93, e oito páginas de proclamas.
+
 ### Luz: o índice de batismos feito pela paróquia
 A paróquia de Nossa Senhora da Luz fez cadernos com os batismos separados pela letra do primeiro nome. Cada linha traz a criança, o pai ou a mãe, a folha e o ano. O [catálogo do FamilySearch](https://www.familysearch.org/pt/search/catalog/koha:343809) dá os anos de 1863 a 1963, que mudam de letra para letra. Serve para achar um batismo sem folhear o livro e para ver quantas crianças de mesmo nome tinham pai de mesmo sobrenome.
 
