@@ -132,6 +132,29 @@ class Gedcom(unittest.TestCase):
         ]:
             self.assertEqual(gedcom._anos_para_ged(texto), espera, texto)
 
+    def test_ou_decada_e_a_partir_de_nao_viram_data_certa(self):
+        for texto, ano, espera in (
+            ("1880 ou 1885", 1880, "BET 1880 AND 1885"),
+            ("1885 ou 1880, em Campinas", 1880, "BET 1880 AND 1885"),
+            ("12/05/1880 ou 12/05/1885", 1880, "BET 1880 AND 1885"),
+            ("década de 1880", 1880, "BET 1880 AND 1889"),
+            ("nasceu na década de 1880", None, "BET 1880 AND 1889"),
+            ("foi sepultado em 1920 ou 1925", 1920, "BET 1920 AND 1925"),
+            ("a partir de 1880", 1880, "AFT 1880"),
+            # o começo do texto é que diz a data, e o ano da ficha manda
+            ("12/05/1880, registrado em 1890 ou 1891", 1880, "12 MAY 1880"),
+            ("1880 ou 1885", 1900, "1900"),
+            ("1880", 1880, "1880"),
+        ):
+            with self.subTest(texto=texto, ano=ano):
+                self.assertEqual(gedcom.para_data_ged(None, ano, texto), espera)
+        self.assertEqual(gedcom.para_data_ged("12/05/1880", 1880, "1880 ou 1885"), "12 MAY 1880")  # a data do campo próprio é exata
+        for texto, espera in (("nasceu em 1880 ou 1885, morreu em 1950", ("BET 1880 AND 1885", "1950", False)),
+                              ("nasceu em 1880, morreu em 1950 ou 1952", ("1880", "BET 1950 AND 1952", False)),
+                              ("1880 a 1950", ("1880", "1950", False))):
+            with self.subTest(texto=texto):
+                self.assertEqual(gedcom._anos_para_ged(texto), espera)
+
     def test_importar_protege_vivos_e_marca_implexo(self):
         arq = self.pasta / "fam.ged"
         arq.write_text(GED_EXEMPLO, "utf-8")
