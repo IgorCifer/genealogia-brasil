@@ -567,6 +567,18 @@ Exemplo inventado: a margem de 1899 diz "Bento e Rita", e o termo, "Bento Jatob�
 
 *Engana* a busca por palavra, que não alcançou este item: zero ali não diz nada. Há margens apagadas, e um distrito podia ter livro próprio. Testado em 31/12/2026: margens de 1886 a 1906 lidas na imagem; as de 1861 a 1886, não. Dica de [gustoleao](https://github.com/gustoleao), na issue [1158](https://github.com/jotage0410/genealogia-brasil/issues/1158).
 
+### Belo Horizonte: os livros da matriz de São José não aparecem no catálogo pela cidade
+
+No catálogo do FamilySearch, a busca pelo lugar "Brasil, Minas Gerais, Belo Horizonte" mostra só três conjuntos de livros de igreja: Boa Viagem, Venda Nova e Calafate. A matriz de São José, no centro, não aparece, mas dois livros dela estão abertos, com login:
+- casamentos de 1915 a 1919, no filme 004640555;
+- batismos de 1917 a 1919, no filme 004640554.
+
+O casamento, num formulário impresso, traz a idade e os pais dos noivos e onde cada um nasceu e foi batizado. Para imigrante, isso costuma incluir a cidade na Itália.
+
+**Como chegar:** na [busca de texto completo](https://www.familysearch.org/search/full-text), ponha o sobrenome e, em lugar, "Belo Horizonte". Abra um resultado "Igreja de São José". O número do filme aparece no alto da imagem, e dali se folheia o livro inteiro. Exemplo inventado: Bento Jatobá casou em 1917 na matriz. Pelo catálogo, só aparecem os livros da Boa Viagem. Pelo texto completo, vem o casamento, com os pais dele e a cidade italiana onde nasceu.
+
+*Testado* em 01/01/2027: buscar no catálogo o lugar "Brasil, Minas Gerais, Belo Horizonte, São José" deu zero. Pelo texto completo, os dois livros abriram inteiros. *Engana:* o livro de batismos termina em julho de 1919, e o seguinte não apareceu nem no catálogo nem no texto completo. Pode haver mais livros de São José em filmes que ainda não passaram pela transcrição.
+
 ## Cuidados daqui
 
 - **Mudanças de nome de vilas e distritos:** muitas cidades mineiras tinham nomes coloniais diferentes (Vila Rica virou Ouro Preto; São José del-Rei virou Tiradentes; Vila do Príncipe virou Serro; Tamanduá virou Itapecerica; Santo Antônio do Monte, Curvelo, Baependi e Campanha originaram dezenas de municípios). Confira sempre a formação administrativa antes de aceitar zero ([toponímia e desmembramentos](../metodos/19-toponimia-e-desmembramentos.md)).
