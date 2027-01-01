@@ -67,7 +67,7 @@ class Tinta(unittest.TestCase):
             with contextlib.redirect_stdout(fala):
                 t.main([nomes[0], nomes[1], "80,60,1180,1560", nomes[2], "1,5"])
             self.assertIn("Encaixe", fala.getvalue())
-            self.assertNotIn("Nota baixa", fala.getvalue())
+            self.assertNotIn("Nota", fala.getvalue())
             self.assertEqual(t.abre(nomes[2]).shape, (2250, 1650))
 
     def teste_sem_argumento_mostra_como_usar(self):

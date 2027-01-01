@@ -236,7 +236,7 @@ Serve para página de livro antigo em que a escrita do outro lado passou pelo pa
 
 1. Ache a foto do outro lado. Em livro aberto, com duas páginas por foto: a **página da esquerda** tem o verso na foto **anterior**; a **da direita**, na foto **seguinte**.
 2. Baixe as duas no maior tamanho que o site der.
-3. Anote o retângulo da página que você quer ler, sem a borda escura: esquerda, topo, direita e base, em pontos da foto.
+3. Anote o retângulo da página que você quer ler, sem a borda escura **e sem pedaço da página vizinha**, que tem outro verso: esquerda, topo, direita e base, em pontos da foto.
 4. Rode:
 
 ```
@@ -244,7 +244,7 @@ uv run --no-project --with opencv-python-headless --with numpy \
   python ferramentas/tinta_que_atravessa.py FOTO.jpg VERSO.jpg 1200,280,2450,2250 SAIDA.png 1,5
 ```
 
-5. Veja a nota do encaixe. **Abaixo de 0,5, a folha é outra** ou falta folha no livro: não use a imagem.
+5. Veja a nota do encaixe. De 0,5 para cima, a folha é a certa. **Abaixo de 0,25, a folha é outra** ou falta folha no livro: não use a imagem. Entre as duas, a tinta pode só ter atravessado pouco: confira se o laranja é mesmo a letra da outra foto, no espelho.
 6. Leia a saída ao lado da foto original. Preto é desta página, laranja claro é do outro lado, marrom é onde as duas têm a mesma força.
 
 Exemplo inventado: num batismo de 1809, o nome do padrinho está embaixo de uma linha do verso, e só se lê "Gaspar". Com os lados separados, lê-se "Gaspar Imbuia".
@@ -253,11 +253,11 @@ Exemplo inventado: num batismo de 1809, o nome do padrinho está embaixo de uma 
 - No marrom o programa não sabe de quem é a tinta. Não complete a palavra por ele.
 - Borrão e mancha de água que passaram o papel aparecem dos dois lados com a mesma força.
 - Traço fino desta página, em cima de traço grosso do outro lado, pode sair claro. Confira na original antes de dizer que uma letra não existe.
-- Livro com folha solta, perdida ou fotografada duas vezes quebra a regra da foto vizinha. A nota baixa avisa.
+- Livro com folha solta, perdida ou fotografada duas vezes quebra a regra da foto vizinha. A nota baixa avisa; tente a foto seguinte ou a de antes.
 
 Anote a leitura como imagem tratada, e guarde a foto original junto.
 
-Testado em 01/01/2027 num livro de casamentos do século XVIII, de microfilme, do [BrasilisGen](../fontes/brasilisgen.md). Em 8 páginas, a folha certa deu nota de 0,65 a 0,85, e a errada, de 0,04 a 0,18. Nomes que estavam cobertos pelo verso deram leitura; alguns continuaram sem dar. Não testado em foto colorida nem no FamilySearch.
+Testado em 01/01/2027 num livro de casamentos do século XVIII, de microfilme, do [BrasilisGen](../fontes/brasilisgen.md). Em 20 páginas, a folha certa deu nota de 0,37 a 0,85 (só uma folha ficou abaixo de 0,5), e a errada, no máximo 0,18. Nomes que estavam cobertos pelo verso deram leitura; alguns continuaram sem dar, e página muito apagada continuou apagada. Não testado em foto colorida nem no FamilySearch.
 
 ## Varrer um livro inteiro pela coluna da margem
 

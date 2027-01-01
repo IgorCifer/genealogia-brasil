@@ -12,6 +12,7 @@ FOTO        a foto com a página que você quer ler
 VERSO       a foto que mostra o outro lado da MESMA folha:
             página da esquerda: a foto anterior; página da direita: a foto seguinte
 x0,y0,x1,y1 o retângulo da página dentro de FOTO, em pontos, sem a borda escura
+            e sem pedaço da página vizinha
 zoom        aumento da saída: 1 é o tamanho da foto
 
 Na saída: preto é tinta desta página; laranja claro é do outro lado; marrom é onde as
@@ -150,8 +151,10 @@ def main(args):
         sys.exit(f"O recorte ficou pequeno. A foto tem {foto.shape[1]} por {foto.shape[0]} pontos.")
     tinta, t, n = separa(recorte, abre(args[1]))
     print(f"Encaixe: {n:.2f} de 1.")
-    if n < .5:
-        print("Nota baixa: deve ser a folha errada, ou falta folha no livro. Não confie na imagem.")
+    if n < .25:
+        print("Nota baixa: deve ser a folha errada, ou falta folha no livro. Não use a imagem.")
+    elif n < .5:
+        print("Nota fraca: a tinta atravessou pouco, ou a folha é outra. Só use se o laranja for a letra da outra foto.")
     im = cv2.resize(pinta(tinta, t), None, fx=zoom, fy=zoom, interpolation=cv2.INTER_CUBIC)
     ok, dados = cv2.imencode(os.path.splitext(args[3])[1] or ".png", im)
     if not ok:
