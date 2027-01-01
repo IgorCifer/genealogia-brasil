@@ -15,7 +15,7 @@ const { origemDe, codigoDe, resumoOrigens, bandeira, bandeiraSVG, marcaOrigem, f
       |SP São Paulo|SE Sergipe,Sergipe del Rei,Sergipe del Rey,Sergipe d'El-Rei,*Aracaju|TO Tocantins|BR Brasil,Brazil`,
     fora: `PT Portugal,*Açores,*Ilha da Madeira,*Minho,*Trás-os-Montes,*Alentejo,*Algarve,*Lisboa,*Porto,*Braga,*Coimbra|IT Itália,*Vêneto,*Lombardia,*Trentino,*Calábria,*Sicília,*Toscana,*Piemonte,*Campânia,*Basilicata,*Friuli,*Gênova,*Nápoles
       |ESP Espanha,*Galiza,*Andaluzia,*Catalunha,*Ilhas Canárias|DE Alemanha,Império Alemão,*Prússia,*Pomerânia,*Baviera,*Renânia,*Hunsrück,*Saxônia,*Vestfália|JP Japão,*Okinawa|LB Líbano,*Monte Líbano,*Beirute|SY Síria,*Damasco
-      |PL Polônia|UA Ucrânia|RU Rússia,Império Russo|AT Áustria,Áustria-Hungria,Império Austro-Húngaro,*Tirol|CH Suíça|SUE Suécia,Reino da Suécia,*Estocolmo|CZ República Tcheca,Tchéquia,*Boêmia,*Morávia|FR França,*Alsácia|NL Holanda,Países Baixos|BE Bélgica
+      |PL Polônia|UA Ucrânia|RU Rússia,Império Russo|AT Áustria,Áustria-Hungria,Império Austro-Húngaro,*Tirol|CH Suíça|SUE Suécia,Reino da Suécia,*Estocolmo|CZ República Tcheca,Tchéquia,*Boêmia,*Morávia|FR França,*Alsácia|NL Holanda,Países Baixos|BE Bélgica|LU Luxemburgo,Grão-Ducado de Luxemburgo
       |GB Inglaterra,Reino Unido,Grã-Bretanha,*Escócia,*País de Gales,*Irlanda do Norte|IE Irlanda|HU Hungria|ROU Romênia|LT Lituânia|GR Grécia|TR Turquia,Império Otomano|ARM Armênia|IL Israel|EG Egito|MAR Marrocos
       |AO Angola,*Benguela,*Luanda|MZ Moçambique|CV Cabo Verde|GW Guiné-Bissau,*Cacheu|ST São Tomé e Príncipe,São Tomé|NG Nigéria|BJ Benim,Benin,Daomé|GH Gana|CD Congo,República Democrática do Congo,Zaire|CG República do Congo
       |CN China,*Macau|KR Coreia do Sul,Coreia|AR Argentina|UY Uruguai,Banda Oriental|PY Paraguai|BO Bolívia|PER Peru|CL Chile|CO Colômbia|VE Venezuela|US Estados Unidos,Estados Unidos da América,EUA`
@@ -140,6 +140,7 @@ const { origemDe, codigoDe, resumoOrigens, bandeira, bandeiraSVG, marcaOrigem, f
     FR: () => empe('#002654 #fff #ce1126'),
     NL: () => deita('#ae1c28 #fff #21468b'),
     BE: () => empe('#000 #fdda24 #ef3340'),
+    LU: () => deita('#ef3340 #fff #00a3e0'),
     GB: () => chao('#012169') + barra('#fff', 11, -31, -31, 31, 31) + barra('#fff', 11, 31, -31, -31, 31) + [[-1, -1], [1, -1], [1, 1], [-1, 1]].map(([a, b]) => { const x = b * 1.5, y = -a * 1.5; return barra('#c8102e', 3.4, x, y, a * 31 + x, b * 31 + y); }).join('') + barra('#fff', 17, 0, -31, 0, 31) + barra('#fff', 17, -31, 0, 31, 0) + barra('#c8102e', 10, 0, -31, 0, 31) + barra('#c8102e', 10, -31, 0, 31, 0),
     IE: () => empe('#169b62 #fff #ff883e'),
     HU: () => deita('#ce2939 #fff #477050'),
