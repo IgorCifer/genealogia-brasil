@@ -74,6 +74,17 @@ Folha de Bíblia, caderno do avô, certidão guardada na gaveta: muita gente fot
 
 Testado em 28/12/2026, em um caso, com a foto e o óbito lidos na imagem. Dica de [bruschu](https://github.com/bruschu), no [PR 177](https://github.com/jotage0410/genealogia-brasil/pull/177). No mesmo dia, [felipewilliam2](https://github.com/felipewilliam2) abriu as Recordações de 52 fichas, uma a uma: a foto de uma certidão deu os pais de um noivo cujo livro estava fechado, e em outra ficha seis fotos confirmaram três irmãos ([issue 166](https://github.com/jotage0410/genealogia-brasil/issues/166)).
 
+### A recordação presa numa fonte
+O contrário também acontece: o papel está nas Fontes, e a aba Recordações não mostra. Serve para achar passaporte, certidão ou foto que outro parente subiu.
+
+1. Abra a aba Fontes da ficha e desça até as fontes sem data, no fim da lista.
+2. Procure títulos escritos à mão, como "Passaporte" ou "Foto da família", sem nome de coleção.
+3. Abra a fonte e clique em "Ver recordação". A imagem abre em outra página e pode ser baixada.
+
+**Exemplo inventado:** a aba Recordações de Bento Jatobá tem uma foto só. Nas Fontes há um "Registro de Passaporte", com a idade e o pai dele.
+
+**Quando engana:** quem subiu pode não ter anotado o arquivo nem o livro. Leia a imagem e procure a cota antes de citar. Testado em 31/12/2026, em uma ficha: a aba mostrava um item, e as Fontes tinham outras três imagens.
+
 ## Homônimos: a linha do tempo
 Dois homens com o mesmo nome no mesmo lugar? Faça uma linha para cada registro com data, estado civil, profissão, cônjuge e moradia. Se um é "solteiro" num ano em que o outro já é "viúvo", são dois. Isso já derrubou um ramo inteiro que parecia pronto.
 
