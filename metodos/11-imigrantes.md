@@ -567,6 +567,29 @@ Exemplo inventado: a ficha diz "Inquirição de genere de Anselmo Jatobá, 1740,
 
 *Engana* de quatro jeitos. O sobrenome abreviado na petição ("Glz", "Frz", "Roiz") só se confirma na comissão ou nas testemunhas. O padre pode usar um sobrenome que não é o do pai nem o da mãe. Ter processo não quer dizer que ele se ordenou. E o processo prova os avós dele: que o seu antepassado era irmão, quem prova é outro papel. Testado em 30/12/2026, em duas freguesias do Minho, com cerca de vinte processos de 1689 a 1826: o número da ficha levou à pasta certa. Alguns foram lidos por dentro; na maioria, só a petição. Dica de [fornalhacriativa](https://github.com/fornalhacriativa).
 
+### Portugal: o processo de padre copia assento de livro perdido
+Serve para ler um batismo ou casamento cujo livro sumiu ou não tem imagem. A partir de meados de 1700, vários processos copiam os assentos dos pais e dos avós, com o número da folha e do livro.
+
+1. No [texto completo do FamilySearch](https://www.familysearch.org/pt/search/full-text), com login grátis, busque a freguesia e um sobrenome, com `+` antes de cada palavra: `+Ipê +Jatobá`. Procure os resultados de "Processos de habilitação sacerdotal", de Braga. Não filtre por país: no nosso teste, deu erro.
+2. Abra o processo e vá até o fim, onde costumam estar as cópias. Procure "revendo o livro".
+3. Confira na imagem a data, os pais e as testemunhas.
+
+Exemplo inventado: o livro de casamentos do Ipê não está na internet, mas o processo do padre Bento Curió copia o casamento dos avós dele, com as testemunhas.
+
+*Engana* porque a transcrição troca nomes, e a cópia antiga também erra: numa delas, a data não batia com a do livro. O processo pode estar guardado sob outra freguesia do mesmo santo. Testado em 31/12/2026, numa freguesia do Minho, com um processo lido na imagem. Dica de [fornalhacriativa](https://github.com/fornalhacriativa).
+
+### Portugal: dois homens com o mesmo nome, separados pelo neto padre
+Serve quando há dois homens com o mesmo nome no lugar, ou quando o óbito parece trocar o nome da mulher. O processo do neto traz os quatro avós e testemunhas da terra deles.
+
+1. No óbito, veja se quem cumpre o testamento é um filho que mora em outra freguesia.
+2. Procure o casamento desse filho na freguesia onde ele mora. O assento dá os pais dele.
+3. No [Arquivo Distrital de Braga](https://pesquisa.adb.uminho.pt), busque o nome desse filho e o da mulher. Se tiveram filho padre, aparece o número do processo.
+4. Chegue à imagem pelo passo a passo de [cima](#portugal-o-processo-de-padre-de-braga-do-índice-à-imagem). Leia os avós na petição e o que dizem as testemunhas.
+
+Exemplo inventado: José Curió morre "viúvo de Ana Bicudo". O filho Bento, que morava em outra freguesia, casou lá como filho de José Curió e Ana Tico. O processo do neto confirma Ana Tico. O José que morreu não é o marido da Ana Bicudo que se procurava.
+
+*Engana* porque o sobrenome da mulher mudava de um papel para outro. Não separe os dois só por isso: compare os filhos e as datas. Testado em 31/12/2026, num caso do Minho, com óbito, casamento e processo lidos na imagem. Dica de [fornalhacriativa](https://github.com/fornalhacriativa).
+
 ### Açores: a família já montada e o passaporte
 Serve quando o papel do Brasil diz só a ilha, ou quando a foto do livro não abre.
 
