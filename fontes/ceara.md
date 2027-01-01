@@ -620,6 +620,17 @@ Exemplo inventado: falta o pai de Bento, nascido por volta de 1905 em Aracoiaba.
 
 Testado em 31/12/2026: lidas na imagem as cidades de Aracoiaba, Baturité, Lavras, Limoeiro, Quixadá, Quixeramobim e Redenção; as outras, só o título. *Engana:* só entra quem foi sorteado, não todos os alistados. A lista não diz idade nem povoado, então pai de nome comum é só pista.
 
+### Recrutamento de 1931: a classe de 1909 no jornal *O Povo*
+Serve para homem nascido por volta de 1909 no interior, sem registro de nascimento. É outra lista, em outro jornal: a 17ª Circunscrição de Recrutamento publicou, município por município, os rapazes da classe de 1909, com o nome do pai ou da mãe.
+
+1. Abra a página na Hemeroteca: [18/05/1931](https://memoria.bn.gov.br/DocReader/DocReader.aspx?bib=126969&pagfis=6126), [19/05/1931](https://memoria.bn.gov.br/DocReader/DocReader.aspx?bib=126969&pagfis=6134) e [20/05/1931](https://memoria.bn.gov.br/DocReader/DocReader.aspx?bib=126969&pagfis=6144). É grátis. O site pede um código, e quem digita é a pessoa.
+2. Os municípios vêm em ordem alfabética. As três edições vão de Acaraú a Limoeiro.
+3. Leia o município inteiro na imagem e procure pelo **pai**: o rapaz muitas vezes sai só com o primeiro nome.
+
+Exemplo inventado: falta o pai de Bento, nascido em 1909 em Limoeiro. Na lista está "Bento, filho de Simão Jatobá".
+
+*Engana* porque a busca por palavra falha nessas páginas, então zero na busca não quer dizer nada. Pai de nome comum é só pista. As edições com os municípios depois de Limoeiro ficaram por achar. Testado em 29/12/2026: li na imagem Limoeiro, com 26 nomes, e Jaguaribe-Mirim.
+
 ## Cuidados daqui
 
 - **O nome da cidade sai torto no índice.** Já vimos "Acaracu", "Acara - u" e até "Nicara - ú" para Acaraú. Deu zero com o lugar? Tire o lugar, ou procure por um pedaço do nome. O zero pode ser falso: em 12/2026, um prenome raro buscado com o lugar "Acaraú" deu zero, e a pessoa estava em dois nascimentos de lá, como mãe. Ela só apareceu na busca pelo marido, sem lugar.
