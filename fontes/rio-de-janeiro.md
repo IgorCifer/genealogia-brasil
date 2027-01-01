@@ -93,6 +93,21 @@ Exemplo inventado: `"Jatobá Curió"` com o lugar traz um inventário de 1937 co
 
 *Engana* porque a leitura automática erra muito em letra à mão, e nem todo livro da comarca foi fotografado. Testado em 28/12/2026: um sobrenome raro trouxe 22 resultados em cinco coleções, todos da comarca, e um inventário com dez herdeiros. Dica de [FellipeMAF](https://github.com/FellipeMAF), na issue [195](https://github.com/jotage0410/genealogia-brasil/issues/195).
 
+### São João da Barra e Campos: as famílias antigas, num livro de 1868 e num blog
+Serve para subir gerações quando os livros da igreja não estão na internet. Os dois são grátis e sem conta.
+
+- **O livro:** Fernando José Martins, história de São João da Barra e Campos dos Goytacazes, 1868, em [reedição da Essentia, a editora do IFF (PDF)](https://editoraessentia.iff.edu.br/index.php/livros/article/download/14250/11551/35901). O capítulo VII da terceira parte, a partir da página 245, traz a descendência dos fundadores, de 1640 a cerca de 1800. Há também listas de juízes, vereadores e escrivães.
+- **O blog:** [Cultura Sanjoanense](https://culturasanjoanense.blogspot.com/2012/05/uma-familia-quatrocentona.html), numa página só, muito longa, com descendentes até cerca de 1870. Cita batismos, casamentos, óbitos e inventários.
+
+1. Comece pelo blog. Procure com Ctrl+F o nome do marido e depois o da mulher.
+2. O número antes do nome, como 5-7, marca a geração. Suba a página até o número anterior: são os pais.
+3. Abra o livro, procure o mesmo casal no capítulo VII e compare os filhos.
+4. Procure o nome também nas listas de cargos. O ano do cargo diz quando a pessoa vivia.
+
+Exemplo inventado: Bento Jatobá aparece no blog como 6-2, filho do casal 5-4. No livro, o avô dele é vereador em 1740.
+
+*Engana* porque nenhum dos dois é registro. O livro quase não traz datas, repete nomes em gerações seguidas e usa grafia antiga (Izabel, Queiroz). O blog não mostra as imagens, tem datas impossíveis, e o autor avisa quando só supõe. Os dois juntos também não provam: um pode ter copiado do outro. Testado em 30 e 31/12/2026: os dois abriram, e a busca por palavra funcionou.
+
 ### Processos do Tribunal: a lista no começo do filme
 Os inventários e testamentos do Tribunal do Rio, de 1890 a 1937, estão no texto completo do FamilySearch como "Rio de Janeiro. Probate Records" e "Probate Estate Case Files". Nos filmes vistos, as primeiras imagens trazem a **lista datilografada da caixa**: tipo do processo, nome do morto e dos herdeiros.
 
