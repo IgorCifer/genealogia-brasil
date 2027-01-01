@@ -78,6 +78,29 @@ class Lista(Base):
         self.assertIn(["rita", "jatoba"], p.formas)
         self.assertNotIn(["rita", "filho"], p.formas)
 
+    def test_montar_poe_a_mae_descoberta_depois_sem_repetir_a_pessoa(self):
+        dados = self.casa / "dados"
+        dados.mkdir()
+        bento = {"pos": 8, "nome": "Bento Jatobá", "sexo": "M", "anos": "1850 a 1910", "irmaos": [{"nome": "Tomé Jatobá", "sexo": "M", "anos": "1853 a 1920"}]}
+        pai, mae = {"pos": 16, "nome": "Simão Jatobá", "sexo": "M", "anos": "1820 a 1890"}, {"pos": 17, "nome": "Rita Curió", "sexo": "F", "anos": "1828 a 1899"}
+        for gente in ([bento, pai], [bento, pai, mae], [bento, pai, mae]):
+            (dados / "pessoas.json").write_text(json.dumps({"pessoas": gente}, ensure_ascii=False), "utf-8")
+            self.nomes("montar", dados)
+        filhos = [(x["nome"], x["pais"]) for x in nomes.ler(self.lista) if "Jatobá" in x["nome"] and x["pais"]]
+        self.assertEqual(filhos, [("Bento Jatobá", "Simão Jatobá|Rita Curió"), ("Tomé Jatobá", "Simão Jatobá|Rita Curió")])
+        self.assertNotIn("mais de uma", self.nomes("anotar", "Tomé Jatobá", "--forma", "Thomé Jatobá"))
+
+    def test_os_pais_dizem_se_e_a_mesma_pessoa(self):
+        linha = nomes.linha
+        for a, b, quer, fica in (("Simão Jatobá", "Simão Jatobá|Rita Curió", True, "Simão Jatobá|Rita Curió"), ("Simão Jatobá|Rita Curió", "Rita Curió", True, "Simão Jatobá|Rita Curió"),
+                                 ("Rita Curió|Simão Jatobá", "Simão Jatobá|Rita Curió", True, "Rita Curió|Simão Jatobá"), ("", "Simão Jatobá", True, "Simão Jatobá"),
+                                 ("Simão Jatobá|Rita Curió", "Simão Jatobá|Clara Ipê", False, "Simão Jatobá|Rita Curió"), ("Simão Jatobá", "Tomé Imbuia", False, "Simão Jatobá")):
+            with self.subTest(a=a, b=b):
+                velha, nova = linha("Bento Jatobá", pais=a), linha("Bento Jatobá", pais=b)
+                self.assertEqual(nomes.mesma(velha, nova), quer)
+                nomes.completar(velha, nova)
+                self.assertEqual(velha["pais"], fica)
+
     def test_montar_guarda_o_que_a_pessoa_escreveu(self):
         self.nomes("montar", DADOS)
         self.nomes("anotar", "Firmina Bem-te-vi", "--forma", "Firmina Bentevy")
