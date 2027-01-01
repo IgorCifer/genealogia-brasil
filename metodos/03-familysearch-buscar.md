@@ -63,6 +63,12 @@ Achou a folha? Ponha `?view=fullText` no fim do endereço da imagem: a transcri�
   Exemplo inventado. Se “Bento” e “Jesuíno Jatobá” não trazem o registro, tente “Bento Jesuíno” e “Jatobá”. Depois tente “Bento Gesuíno”. Compare a família na imagem antes de reunir os resultados. Podem aparecer homônimos. Confira o cônjuge, a idade e o lugar. Se um registro conhecido ainda faltar, tire a exigência de nome exato. Em 30/12/2026, em registros do Pará, o sobrenome composto exato deu zero. Com a palavra do meio em **Nomes**, veio um resultado com G e três com J. A busca pelo pai trouxe sete registros de filhos.
 
 - **Exato também no lugar e nos pais.** `.exact=on` serve também para o lugar e para o nome do pai e da mãe: `q.anyPlace.exact=on`, `q.fatherGivenName.exact=on`. Sem isso o site mistura outros lugares. Exemplo: filhos de Belmiro e `Ed*rge*` Curió, tudo exato, dá uma lista que cabe na tela. *Engana* porque o que foi indexado errado some: não veio? Tire um "exato" por vez.
+- **Mãe de nome duplo: "exato" só acha o começo do nome.** Na busca de registros, "Aroeira" exato no nome da mãe não acha a mãe que se chama "Maria Aroeira". O zero, aí, é falso.
+  1. Busque com o nome duplo inteiro no campo da mãe, com "exato".
+  2. Repita só com o primeiro nome, e depois só com o segundo. São três listas diferentes.
+  3. Junte o primeiro nome do pai, também exato, para a lista caber na tela.
+
+  Exemplo inventado: a mãe de Bento Jatobá é Maria Aroeira. Com "Aroeira" exato vêm só mães chamadas Aroeira. Com "Maria Aroeira" exato vem Bento. *Engana:* a ficha com duas leituras do nome da mãe aparece em mais de uma lista, e o nome mal lido some das três. Testado em 31/12/2026, no Brasil todo, com o mesmo sobrenome e o mesmo pai: só o segundo nome da mãe deu 87 fichas, nenhuma com o nome duplo como primeira leitura. O nome duplo inteiro deu 12, e 11 delas não estavam nas 87.
 - **Todos de um sobrenome numa cidade só.** Quando a busca comum devolve o estado inteiro, prenda o lugar **do evento**, com "exato", na busca de registros:
   1. Comece por `familysearch.org/pt/search/record/results?q.surname=SOBRENOME&q.surname.exact=on`.
   2. Para óbito, junte `&q.deathLikePlace=Cidade, Cidade, Estado, Brasil&q.deathLikePlace.exact=on`. O nome da cidade vai **duas vezes**: distrito e município.
