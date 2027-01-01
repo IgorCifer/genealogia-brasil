@@ -227,6 +227,22 @@ Boletim Eleitoral, 1946 a 1952: lista de eleitores excluídos por morte, com a d
 
 Edital recente cita gente viva. Guarde só a parte dos pais.
 
+### Contrato social: o antepassado que teve negócio
+O homem que a família lembra como "tinha uma loja", "mexia com gado" ou "tinha serraria" pode não estar em livro de igreja nem de cartório, mas estar no diário oficial. Antes de a empresa existir, o contrato social era arquivado na Junta Comercial, e o pedido saía publicado na seção de atos do comércio, com o **nome inteiro de cada sócio**, o capital, o ramo e a **cidade da sede**.
+
+Serve para achar alguém que some entre o nascimento e o óbito, e para saber que posição social ele tinha.
+
+1. Busque o nome entre aspas no acervo do diário oficial do estado. Nome raro vale mais: o sobrenome sozinho traz lixo demais.
+2. A busca costuma devolver o **volume**, que é o mês inteiro, e não a página. Baixe o PDF e procure o nome dentro dele com `python3 ferramentas/pdf_texto.py volume.pdf volume.txt` e depois `python3 ferramentas/buscar_texto.py volume.txt "NOME" --grafias`.
+3. Anote os **outros sócios**. Em empresa de interior, sócio costuma ser irmão, cunhado, sogro ou primo. Cada nome vira uma busca.
+4. Peça à Junta Comercial do estado a **cópia do contrato social** arquivado. Diferente da publicação, o contrato traz a qualificação completa de cada sócio: estado civil, profissão, endereço, documento e, muitas vezes, a **filiação**. É assim que a notícia vira prova de quem são os pais.
+
+Exemplo inventado: ninguém acha Bento Jatobá entre 1930 e 1970. O diário oficial de 1955 publica o arquivamento do contrato social de uma madeireira na cidade de Cedro, com os sócios Bento Jatobá, Simão Curió e Lauro Curió. Os dois Curió são irmãos da mulher dele. O contrato na Junta Comercial diz que Bento é filho de Zeca Jatobá e Rita Sabiá.
+
+*Engana* porque a publicação não traz data de nascimento nem filiação: **nome igual não é a mesma pessoa**, e quem amarra é a cidade e a época. O texto do diário é lido por máquina e erra sobrenome, então sócio de nome parecido pode ser outro. E só aparece quem teve empresa registrada, que é a minoria.
+
+Testado em 31/12/2026, num volume de outubro de 1955 do Diário Oficial do Estado da Bahia, com 961 páginas e 109 MB, baixado do acervo do Tribunal de Justiça. Um nome raro deu uma ocorrência: arquivamento de contrato social, com quatro sócios, capital, ramo e cidade da sede. O pedido do contrato à Junta Comercial **ainda não foi feito**, então a parte da filiação é o que a regra permite esperar, e não o que foi visto. Dica de [ferrazrafael2003-art](https://github.com/ferrazrafael2003-art).
+
 ## Processo antigo pelo número
 O número velho vira o novo (`NNNNNNN-DD.AAAA.J.TR.OOOO`) e o dígito se calcula:
 
