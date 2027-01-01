@@ -61,6 +61,12 @@ class Diario(unittest.TestCase):
         self.assertIn("Fechou", self.anotar(onde="filme 4700000", li="imagens 31 a 50"))
         self.assertIn("Nada pela metade", self.roda("faltando"))
 
+    def test_so_homonimo_e_zero(self):
+        for i, zero in enumerate(("Só homônimos", "só um homônimo, de outra vila", "Apenas homônimas")):
+            self.assertIn("sem teste", self.anotar(onde=f"filme 470000{i}", como="busca", li="", resultado=zero), zero)
+        for i, achou in enumerate(("homônimo descartado; achei o batismo", "só o casamento de 1880")):
+            self.assertNotIn("sem teste", self.anotar(onde=f"filme 471000{i}", como="busca", li="", resultado=achou), achou)
+
     def test_zero_sem_teste(self):
         for i, zero in enumerate(("não achei", "0", "00", "não encontrado", "sem resultado", "não apareceu", "ninguém")):
             self.assertIn("sem teste", self.anotar(onde=f"filme 480000{i}", como="busca", li="", resultado=zero), zero)

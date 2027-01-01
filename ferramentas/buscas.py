@@ -43,7 +43,7 @@ from tabela_csv import detectar, em_texto, trava  # noqa: E402
 DIARIO = Path(__file__).resolve().parent.parent / "minha-familia" / "buscas.csv"
 COLUNAS = ["dia", "onde", "lugar", "anos", "procurei", "como", "li", "falta", "teste", "resultado", "link", "quem"]
 COMO = ("imagem", "transcrição", "busca", "índice", "livro")
-ZERO = re.compile(r"(nada|zero|0+(?!\d)|nao (ha|achei|achou|achado|encontr|aparece|consta|tem)|nenhum|ninguem|sem resultado)")
+ZERO = re.compile(r"(nada|zero|0+(?!\d)|nao (ha|achei|achou|achado|encontr|aparece|consta|tem)|nenhum|ninguem|sem resultado|(so|apenas|somente) (um |uma |dois |duas )?homonim)")
 FALHA = re.compile(r"\b(erro|falh|nao abri|nao carreg|fora do ar|nao pesquisad|nao respond|nao funcion|em manutencao|tempo esgotado|captcha|"
                    r"faca sua busca novamente|tente (novamente )?mais tarde|sessao (venc|expir)|(site|busca|acesso) (\w+ )?(bloque|caiu|travou))")
 # "429", "deu 503" e "403, acesso negado" são o site recusando. "403 fichas" é resultado de busca.
