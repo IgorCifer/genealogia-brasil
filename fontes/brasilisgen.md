@@ -428,5 +428,40 @@ Ficam em **Drives de Pesquisa**, fora da pasta do estado:
 - **Espanha:** guia dos arquivos da Igreja e mudanças de nome dos municípios desde 1842.
 - **Itália:** nascidos no Trentino (1815 a 1923) e guias de arquivos.
 
+## Por dentro de alguns arquivos
+Serve para não perder tempo com índice que a busca do PDF não lê, e para não confundir buraco do arquivo com "não existe".
+
+### Centro-sul do Ceará: índices com casamento e nascimento do século 20
+| Arquivo | O que traz | Cuidado |
+|---|---|---|
+| [Várzea Alegre, nascimentos até 1939](https://drive.google.com/file/d/1O8UBKExjfNhXMr7tMX7Hm21aX_ykHhy5/view) | 183 páginas impressas, com os pais | É foto: Ctrl+F não acha nada |
+| [Várzea Alegre, habilitações de casamento, 1918 a 1998](https://drive.google.com/file/d/1O0gn-kdgwdDrYiJHblUAHWLoL5ObMam5/view) | 96 páginas impressas, com os noivos | É foto também |
+| Jucás, habilitações, [1890 a 1928](https://drive.google.com/file/d/1PZ3xgRcJzTvsVoedu1uj-LxbBJJFoDoY/view) e [1928 a 1939](https://drive.google.com/file/d/1P_-md5NUN7Lr_6OYQcomVDX5VgDdelKQ/view) | Noivos, pacote e processo | Quase tudo à mão. Faltam os pacotes 5 (1923-24) e 9 (1928-29) |
+| [Iguatu, nascimentos, 1917 a 1926](https://drive.google.com/drive/folders/1Kg6_6aO84zuOlaxugbY6FsKka72bIzD1) | 166 fotos, com os pais | A segunda metade das fotos repete a primeira |
+| [Índice da Diocese de Iguatu](https://drive.google.com/file/d/1lRtTZYg5jEUnFD614MeWJ5ew9SAC5I54/view) | Lista de livros de paróquia | Não tem nome de pessoa |
+
+1. Abra o índice e procure pelo noivo, pela noiva ou pelos pais.
+2. No impresso em foto, passe um leitor de texto. No manuscrito, leia com os olhos: o leitor não serve.
+3. Achou? Anote pacote e processo para pedir ao Arquivo Público.
+
+Exemplo inventado: Bento Jatobá e Rosa Curió aparecem em 1927, no pacote 8, processo 40. *Engana:* leitor de texto erra nome, e zero nele não prova ausência. Há registros recentes, com gente viva. Testado em 31/12/2026: Jucás lido inteiro na imagem; Várzea Alegre e Iguatu, por leitor de texto.
+
+### Sousa e Cajazeiras (PB): folhas soltas e fora de ordem
+Servem também para Uiraúna e São João do Rio do Peixe, lugares que aparecem nesses livros.
+- [Casamentos de Sousa](https://drive.google.com/file/d/1WqA4VvLt0rwNGYsR4b0U9mRIyf4-MRGj/view), 80 folhas. O título diz 1864 a 1867, mas há folhas de 1853 a 1855 e de 1859. Dizem os pais dos noivos.
+- [Óbitos de Sousa](https://drive.google.com/file/d/1Wr-0cF6k7PBK3WZQhojRAjsJ_PzsXTBT/view), 92 folhas, dos anos 1850. Algumas são mais velhas do que o título diz.
+- [Notificações de casamento, 1933 a 1947](https://drive.google.com/file/d/1oXvrnRrCdXFRsC5OdLMzDv-c4GrWUrPL/view), 120 folhas. Quase todas são avisos à paróquia de Sousa sobre quem foi batizado lá e casou em outro lugar.
+
+Leia todas as folhas, e não só as do ano que procura. Exemplo inventado: Rita Curió, batizada em Sousa, casou em Cajazeiras em 1936; o aviso diz os pais e as testemunhas. *Engana:* há folhas rasgadas ou repetidas, e parte das notificações foi fotografada sem o alto da página. Testado em 31/12/2026: as três vistas na imagem, os óbitos em leitura rápida.
+
+### Itapipoca (CE), terras de 1857 e 1858: não confie só no índice
+O índice à mão deixa donos de fora. Um declarante do nº 849 e os dos nº 1495 e 1496 não foram vistos nele e estão na [transcrição de 298 páginas](https://drive.google.com/file/d/1ZG_AxeXYwoMp_rqy0rSFICXKEvzP_4Eh/view).
+
+1. Achou o lugar no índice? Some 599 ao número para chegar ao número do livro. A soma foi conferida em três casos e falhou por dois num quarto, no fim do índice.
+2. Não achou? Leia a transcrição inteira. Só as páginas 2 a 17 e 293 a 298 são datilografadas; o resto é letra de mão clara, que leitor de texto não lê.
+3. Achou um dono? Procure os vizinhos que ele cita. A declaração deles confirma o lugar.
+
+Exemplo inventado: Bento Jatobá não está no índice, mas declara um sítio no nº 900, e o vizinho Simão Curió cita as terras dele no nº 912. *Engana:* o papel não diz mulher, pais nem idade, e homônimo é comum. Testado em 31/12/2026: a transcrição foi lida inteira, em tamanho reduzido; o livro original não foi conferido.
+
 ## O que foi testado
 Em 30/12/2026, a lista de pastas foi lida quase inteira; faltaram as internas de alguns livros já citados. Só nas listas de Tauá e Mombaça houve busca por sobrenome, com algumas folhas conferidas na imagem.
