@@ -118,11 +118,23 @@ Exemplo inventado: a família sabe que Bento Jatobá nasceu em 5 de março de 19
 
 *Engana* porque o índice erra os sobrenomes: a busca pelo nome completo deu zero, e o registro existia. Ele pode ter sido feito mais de um ano depois do parto. De 1930 não apareceu nascimento nas buscas feitas, e isso não prova que o livro não exista. Testado em 30/12/2026, com conta grátis: as imagens abriram em casa, e um nascimento da década de 1920 deu os pais e os avós, confirmados por outros papéis. Dica de [IgorCifer](https://github.com/IgorCifer), no [PR 657](https://github.com/jotage0410/genealogia-brasil/pull/657).
 
+### Uiraúna: o óbito de quem morreu velho diz os pais, e a busca pelos pais acha quem a busca pelo nome não achou
+Serve para quem nasceu por volta de 1905, depois do fim dos livros de batismo de Sousa que estão no FamilySearch. O óbito dos anos 1980 dá a idade, onde nasceu, o estado civil, os pais e quem declarou.
+
+1. Abra a busca de registros com `q.fatherGivenName=` e `q.motherGivenName=`, o lugar de falecimento Uiraúna e `f.collectionId=2015754`. Deixe o nome da pessoa em branco.
+2. Abra a imagem e leia tudo. Compare o **estado civil** e o sobrenome com o que você sabe do marido ou da mulher.
+3. Só depois procure o óbito do pai, que pode dizer os avós.
+
+Exemplo inventado: a busca por Bento Jatobá dá zero. A busca pelos pais, Simão e Rita, traz o óbito dele, de 1984.
+
+*Engana* porque o papel pode não dizer o nome do cônjuge. Vimos uma mulher "casada" anos depois da morte do homem que a árvore coletiva dava como marido: pode ser outra pessoa de mesmo nome. Testado em 01/01/2027, com conta grátis: três óbitos, de 1933 a 1989, foram lidos na imagem. Dica de [IgorCifer](https://github.com/IgorCifer).
+
 ### Sousa e a região de Uiraúna: batismos de 1876 a 1898 em um filme só
 
 O [filme 004016089](https://www.familysearch.org/pt/search/full-text/results?q.groupName=004016089), do FamilySearch, tem 830 imagens, com batismos de Sousa de 1876 a 1888 e de 1892 a 1898. Entram também capelas e altares da região de Uiraúna, então Belém. Diz os pais, os padrinhos e se eram solteiros ou casados.
 
 1. Na busca de texto completo, use `q.groupName=004016089`, sem o lugar.
+   Procura gente de Uiraúna? Busque `+Belem` nesse filme: vieram 40 folhas, com batismos feitos no Belém por um padre de lá. Veja as folhas vizinhas, porque a máquina também lê "Belém" errado. Há batismos em sítios, como Quixaba, no livro da matriz. Visto em 01/01/2027.
 2. Busque pela mãe, se o nome dela for raro. O do pai muda de um filho para outro.
 3. Abra cada folha e leia os padrinhos: costumam ser parentes.
 
