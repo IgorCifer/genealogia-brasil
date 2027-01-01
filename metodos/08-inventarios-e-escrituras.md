@@ -110,6 +110,19 @@ Exemplo inventado: Quirino Jatobá morreu solteiro. O inventário lista cinco so
 
 *Engana* porque o título e o ano no catálogo podem estar errados: uma divisão de terras de 1900 estava guardada como habilitação de casamento de 1881 a 1899. Testado em 27/12/2026, num inventário de 1913 do interior de Minas. Dica de [rodrigoleonessa](https://github.com/rodrigoleonessa), no [PR 64](https://github.com/jotage0410/genealogia-brasil/pull/64).
 
+### Edital de herdeiros ausentes: a herança que reaparece décadas depois
+Quando um herdeiro morava longe ou ninguém sabia dele, o juiz mandava chamar pelo jornal oficial. O edital diz de quem é o inventário e dá o nome dos herdeiros que faltavam, muitas vezes com marido, mulher e o lugar onde moravam. Serve quando o óbito e os autos não aparecem, e para saber para onde foi um ramo que sumiu.
+
+1. Procure no diário oficial ou no diário da justiça do estado o nome do **morto**, e também o dos filhos e netos.
+2. **Não pare nos anos perto da morte.** O inventário podia abrir ou continuar muito depois. Procure até uns cinquenta anos adiante, e mais se havia terra.
+3. Procure também "sobrepartilha", que é a divisão do que ficou de fora da primeira vez.
+4. Compare os herdeiros chamados com os filhos que você já conhece. Vários nomes iguais, no mesmo lugar, mostram que o morto é mesmo o seu.
+5. Anote a comarca, a data e o cartório. É com isso que se pede a cópia dos autos, onde está a lista completa com o parentesco.
+
+Exemplo inventado: Bento Jatobá morreu em 1930 na Vila do Ipê. Um edital de 1972 chama, no inventário dele, "Rita Jatobá Curió e seu marido". Rita era filha de Simão Jatobá, já morto. É apoio para dizer que Simão era filho de Bento, e os autos podem confirmar.
+
+*Engana* porque o edital quase nunca diz se o herdeiro é filho, neto ou sobrinho, e só chama quem estava ausente: a lista não é a família toda. A data do edital não é a da morte: prova só que a pessoa já tinha morrido. Herdeiro de edital recente pode estar vivo, e o nome dele não vai para página pública. Testado em 01/01/2027, no texto automático de 740 volumes do diário oficial da Bahia, com a imagem aberta nos achados: um inventário ainda corria 44 anos depois da morte, e uma sobrepartilha, 79 anos depois. Num terceiro, os seis herdeiros chamados tinham os nomes de seis filhos já conhecidos. Pedido dos autos, não testei.
+
 ### Sem inventário na família? Leia o de quem emprestava dinheiro
 Padre e comerciante costumavam emprestar na vila. O inventário deles lista quem devia, e mostra quem vivia ali e quando.
 
