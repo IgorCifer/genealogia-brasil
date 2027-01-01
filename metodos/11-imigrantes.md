@@ -930,6 +930,33 @@ Serve para achar quem some dos livros da igreja na velhice. O Real Hospicio era 
 
 **Quando engana:** o nome da mulher ou dos pais pode ficar em branco, e aí o nome sozinho não prova quem é. Idade de velho costuma ser arredondada. Sem sinal ao lado do número, o livro não conta o fim. Testado em 31/12/2026: a folha de rosto, o índice e uma página de assentos abriram de casa.
 
+### Espanha: Granada, Málaga e Almería, o cadastro de 1750 a 1753 com a família e as idades
+Serve para ver a casa inteira em 1752, mesmo quando os livros da igreja do povoado só abrem num centro do FamilySearch. É a cópia do *Catastro de Ensenada* guardada na *Real Chancillería* de Granada. O catálogo tem umas 280 fichas, uma por povoado do antigo reino de Granada, com o título "Censo, 1750-1753". Muitos povoados têm três partes: a lista das casas, com nome, ofício e idade; um índice; e uma folha por dono, com a casa, a terra e o gado.
+
+1. No catálogo, procure o cadastro com o nome do povoado. Troque só a última palavra: `https://www.familysearch.org/pt/search/catalog/results?count=50&q.keywords=Catastro%20Ensenada%20POVOADO`. Anote o número do filme digital.
+2. Abra o filme em grade: `https://www.familysearch.org/pt/search/film/NÚMERO`.
+3. Um filme pode ter vários povoados. Procure as folhas de rosto com "Sección Catastro" e um número: ali começa outro volume.
+4. Ache a lista das casas e leia do começo ao fim. Filho casado e avó viúva podem estar duas páginas adiante.
+5. Depois vá ao índice. Ele segue o **primeiro nome** (Juan, Manuel), e não o sobrenome, e dá a folha de cada dono.
+6. Confira a casa pelos nomes e idades dos filhos, contra o índice de batismos. A idade leva ao ano do batismo que falta.
+
+**Exemplo inventado:** Bento Ipê, *jornalero*, 48 anos, aparece com a mulher e três filhos. No índice, três batismos do casal dão os mesmos nomes, nos anos certos. O batismo dele se procura por volta de 1704.
+
+**Quando engana:** nem todo povoado tem a lista das casas. O filme de Santa Fe só traz donos, tabelas e gado. Quem não tinha casa nem terra fica fora do índice de donos, mas está na lista das casas. Idade de adulto é arredondada. O *j* no meio da palavra parece *s* ou *f*, e o 4 pode parecer 1: procure também o sobrenome com *x*. Não há busca por texto, é folhear. Testado em 31/12/2026 e 01/01/2027: os filmes de quatro povoados abriram de casa, com a conta grátis, e três tinham a lista das casas.
+
+### Espanha: cidade de Granada, a lista de moradores de 1752 está com a data de 1771
+O mesmo cadastro, na cópia da cidade, do *Archivo Municipal*. Os livros chamados *Personal de legos* trazem os moradores de cada paróquia, com ofício e idade. Servem para achar a família e os vizinhos numa cidade grande.
+
+1. Abra a [ficha no catálogo](https://www.familysearch.org/pt/search/catalog/olib:1505698). A lista de moradores está nos filmes 005002236 a 005002242, em três tomos.
+2. A segunda imagem de cada tomo diz que paróquias ele tem e a folha em que cada uma começa. O tomo 1 começa no filme [005002236](https://www.familysearch.org/pt/search/film/005002236), o 2 no [005002239](https://www.familysearch.org/pt/search/film/005002239) e o 3 no [005002241](https://www.familysearch.org/pt/search/film/005002241).
+3. Descubra a paróquia pelo índice de batismos dos filhos.
+4. Abra em grade e leia a paróquia inteira. Umas seguem a ordem das casas, outras a do primeiro nome do chefe.
+5. Leia também as casas vizinhas. O casal só se formou depois de 1752? Procure cada um sozinho: ele na casa dos pais, ela também, ou com um marido anterior.
+
+**Exemplo inventado:** o índice diz que Gaspar Jatobá batizou dois filhos na mesma paróquia, em 1740 e 1749. Na lista ele está lá, carpinteiro, com filhos de 12 e 3 anos.
+
+**Quando engana:** o catálogo diz 1771, mas as idades só batem com os batismos se a lista for de 1752, mais ou menos. Vizinho com o mesmo sobrenome é pista, não parentesco. O sobrenome pode vir pela metade. Não há busca por texto. Testado em 31/12/2026 e 01/01/2027: os filmes dos três tomos abriram de casa, e lemos cinco paróquias inteiras.
+
 ### Espanha: provas de nobreza de outra família contam quem morava no povoado
 Serve para achar gente comum, que não era nobre, em anos em que o livro da igreja não abre. Para dar um hábito de Santiago, Alcántara ou Calatrava, a ordem mandava gente ao povoado do candidato. Ela ouvia moradores, com a idade de cada um, e copiava listas antigas de imposto, com os nomes de quem mandava na câmara.
 
