@@ -39,6 +39,19 @@ Exemplo inventado: Bento Jatobá, português, já estava em Salvador em 1850. Co
 
 **Português que chegou a Salvador, 1830 a 1889.** O recém-chegado se inscrevia no Consulado de Portugal. De 1852 em diante, segundo [Tania Gandon](https://saberaberto.uneb.br/server/api/core/bitstreams/b65da201-c9a6-4c24-8867-be0694c68d64/content), o livro traz a freguesia, o concelho, o porto, o navio, a data da chegada, a profissão e a idade. Os originais foram para Lisboa em 1977. Os microfilmes ficaram num centro da UFBA que acabou em 2008: pergunte às [bibliotecas da UFBA](https://sibi.ufba.br/bibliotecas-universitarias-especiais) se ainda existem, que anos cobrem e se há índice. Exemplo inventado: Bento Jatobá, português, casou em Salvador em 1870. Peça as inscrições de 1860 a 1870. *Engana* porque muitos se inscreviam anos depois, e nem todos se inscreviam. Só li a descrição, em 29/12/2026; ninguém confirmou os microfilmes. Dica de [moreiralud](https://github.com/moreiralud), na issue [453](https://github.com/jotage0410/genealogia-brasil/issues/453).
 
+### Parente médico ou farmacêutico: a dedicatória da tese
+Para se formar em medicina na Bahia, o estudante imprimia uma tese. As primeiras páginas costumam dizer de quem ele era filho, onde nasceu e a quem dedica o trabalho: mãe, irmãos, irmãs, avós, tios e padrinhos, muitas vezes com nome e profissão. É um retrato da família em um ano certo. Serve quando o batismo não aparece e para saber quem já tinha morrido.
+
+1. Abra o [Internet Archive com a busca pronta](https://archive.org/search?query=%22Faculdade+de+Medicina+da+Bahia%22+these). Em 01/01/2027 ela deu 407 trabalhos. É grátis e sem login.
+2. Junte o sobrenome à busca: `"Faculdade de Medicina da Bahia" these Jatobá`. Não veio? Marque **Search text contents**, que procura dentro dos livros, e repita com a grafia antiga.
+3. Abra a tese e leia as dez primeiras páginas **na imagem**. A leitura automática erra muito nas letras enfeitadas da dedicatória.
+4. Separe quem vem depois de "à memória de": já tinha morrido naquele ano. Os outros, em geral, estavam vivos.
+5. Procure também a tese dos irmãos. Um pode dar os nomes que o outro calou.
+
+Exemplo inventado: Bento Jatobá se forma em 1870 e dedica a tese "à memória de meu pai", à mãe, Rita Curió, e à irmã, D. Joana. O pai morreu antes de 1870. A Joana, sem batismo achado, ganha mãe e irmão em papel de época.
+
+*Engana* porque nem toda tese tem dedicatória, e algumas só dizem "a meus irmãos". A folha de rosto pode calar um dos pais. "Irmão" e "tio" podem ser cunhado ou tio por casamento. "Dona" e "doutor" são tratamento e não dão idade. Nem toda tese foi digitalizada: zero não prova que o parente não se formou. Testado em 31/12/2026, em três teses de 1870 e 1872: uma trouxe todos os irmãos com nome, outra só "a meus irmãos", e a terceira não tinha dedicatória.
+
 ## Índice de inventários: como tirar proveito
 - Procure nas duas colunas de nomes.
 - Os acentos saem trocados no texto do PDF. Busque por pedaços sem acento, ou use o script.
