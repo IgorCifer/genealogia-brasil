@@ -198,6 +198,27 @@ Dois erros frequentes copiados em árvores on-line merecem conferência direta n
 
 *Engana:* dois casais com nomes parecidos podem casar na mesma semana; confira pais, profissão, testemunhas e moradia antes de descartar. Testado em 29/12/2026, em dois assentos paroquiais europeus lidos na imagem. Dica de [joaoschlickmann](https://github.com/joaoschlickmann), no [PR 409](https://github.com/jotage0410/genealogia-brasil/pull/409).
 
+### Cinco casais podem ser os pais? Risque pela lista de herdeiros
+Serve quando você sabe o nome do antepassado e a região, o sobrenome é comum e não há batismo. Em vez de procurar o casal certo, você elimina os errados.
+
+1. No índice de processos da comarca, liste todos os casais com aquele sobrenome, nos anos em que os pais dele podem ter morrido.
+2. Abra o inventário ou arrolamento de cada um e leia o **título de herdeiros** inteiro.
+3. Anote, para cada casal: o dia da morte, os filhos com idade, os genros e os filhos já mortos representados por netos.
+4. O seu não está? Risque o casal, com o número do processo ao lado.
+5. Está? Confira idade, lugar e cônjuge antes de comemorar.
+6. Guarde a lista dos riscados no dossiê. Ela evita refazer a busca e mostra quem sobrou.
+
+**Exemplo inventado:** Bento Jatobá, nascido por volta de 1875, pode ser filho de quatro casais. Três inventários listam todos os filhos, e nenhum é Bento. Sobra Simão e Clara, sem inventário achado. Simão vira **pista**, e não prova: pode haver um quinto casal.
+
+*Engana* de quatro jeitos:
+
+- **Filho pode faltar na lista:** o que morreu sem filhos, o que já tinha recebido a parte dele, o natural não reconhecido. Por isso "riscado" quer dizer improvável.
+- **O mesmo homem casou duas vezes?** São duas listas. Leia as duas.
+- **Homônimo aparece no caminho.** Um filho com o nome de outro antepassado seu não é ele só por isso. Anote idade e pais e deixe de lado.
+- **Sobrar um só não prova.** O casal entra como certo quando um papel disser que ele é o pai.
+
+Testado em 01/01/2027, numa comarca de Minas: cinco casais do mesmo sobrenome riscados pela leitura dos herdeiros, três deles conferidos na imagem. O pai certo ainda não apareceu.
+
 ## O batismo não diz o pai: siga as irmãs da mãe
 O batismo de filho natural cala o pai, mas muitas vezes diz os avós maternos. Com esses dois nomes se acham as irmãs da mãe. Se uma delas casou com um irmão do suposto pai, as duas famílias já conviviam. Serve quando o nome do pai só aparece anos depois, no papel de um neto, e falta saber se aquele homem é mesmo da mesma gente.
 
