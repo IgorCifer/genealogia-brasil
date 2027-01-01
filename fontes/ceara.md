@@ -369,6 +369,22 @@ Serve para quem procura batismo, casamento ou óbito antigo da paróquia Senhor 
 Exemplo inventado: Bento Jatobá casou em Crateús por volta de 1842. Nos casamentos ele não aparece, porque o livro começa em 1847. O batismo do filho, de 1845, está nos batismos de 1834 a 1852 e dá os avós dos dois lados.
 
 *Engana* porque dois padres escreviam no mesmo livro, o vigário e o coadjutor, e as datas vão e voltam algumas páginas. Há páginas fotografadas duas vezes: as imagens 48 e 49 do item 4 são iguais. Esses livros não estão no índice, então é preciso folhear. Testado em 31/12/2026, com conta grátis, em casa: lidos os nomes da margem das imagens 4 a 49 do item 4, de abril de 1847 a novembro de 1851, com uns 9 termos por imagem. Dica de [gabrielmarrocos](https://github.com/gabrielmarrocos).
+## Trairi e Mundaú: livros da igreja que abrem de casa
+Os livros da paróquia de Nossa Senhora do Livramento, de Trairi, têm busca por palavra no FamilySearch, e as imagens abrem em casa. Servem para achar gente da praia de Mundaú e quem veio de outra praia para lá. O casamento dos anos 1940 diz onde cada noivo nasceu e foi batizado.
+
+| Filme | O que tem |
+|---|---|
+| 004682976 | Batismos de 1920 a 1930, casamentos de 1872 a 1891, de 1906 a 1922 e de 1931 a 1955, óbitos de 1942 a 1957, e um livro só da vila de Mundaú, de 1948 a 1953 |
+| 004682975 e 004682974 | Outros livros da mesma paróquia. O 004682974 traz também casamentos de Pentecoste, de 1900 a 1914 e de 1945 a 1955 |
+
+1. Entre na conta grátis e abra a [busca presa no filme 004682976](https://www.familysearch.org/pt/search/full-text/results?q.text=%2BLima&q.groupName=004682976&count=100).
+2. No endereço, troque `Lima` pelo sobrenome. O `%2B` é o sinal de mais, que obriga a palavra a aparecer.
+3. Para outro filme, troque o número depois de `q.groupName=`. Serve para qualquer filme do FamilySearch que tenha texto.
+4. Olhe os anos no título de cada resultado e abra a imagem antes de aceitar.
+
+Exemplo inventado: Bento Curió casou em Trairi em 1936, e o termo diz "natural de Itapipoca". O batismo dele está nos livros de lá, e não nos de Trairi.
+
+*Engana* porque a transcrição erra muito nome. Faltam os casamentos de novembro de 1922 a novembro de 1931. Nos óbitos, o sobrenome do vigário aparece em toda página: veja se o nome achado é do morto ou só a assinatura. Nos livros mais novos há gente que pode estar viva: use só para quem já morreu. Testado em 31/12/2026, com conta grátis, em casa: um sobrenome comum trouxe 1.027 resultados no primeiro filme, e páginas de casamento e o livro de óbitos de Mundaú foram abertos na imagem.
 
 ## Cuidados daqui
 
