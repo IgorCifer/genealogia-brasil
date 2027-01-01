@@ -302,6 +302,22 @@ class Lista(Base):
         self.assertEqual(self.lista.read_bytes(), antes, "só mostra, não muda a lista")
 
 
+class AnoDoPapel(unittest.TestCase):
+    def no_ano(self, ano, **datas):
+        return nomes.Pessoa(nomes.linha("Bento Jatobá", **datas)).no_ano(ano)
+
+    def test_nascimento_com_limite(self):
+        self.assertEqual(self.no_ano(1870, nasceu="antes de 1880"), (True, ""))
+        for nasceu in ("1880", "12/05/1880", "depois de 1880", "entre 1880 e 1890", "cerca de 1880"):
+            self.assertFalse(self.no_ano(1870, nasceu=nasceu)[0], nasceu)
+
+    def test_morte_com_limite(self):
+        for morreu in ("depois de 1900", "após 1900", "entre 1900 e 1910", "1900 ou 1910", "década de 1900"):
+            self.assertEqual(self.no_ano(1908, morreu=morreu), (True, ""), morreu)
+        for morreu in ("1900", "antes de 1900", "entre 1900 e 1910", "1900 ou 1910", "década de 1900"):
+            self.assertIn("já tinha morrido em 1915", self.no_ano(1915, morreu=morreu)[1], morreu)
+
+
 class Letras(unittest.TestCase):
     def test_letra_que_nao_e_acento_nao_parte_a_palavra(self):
         for escrito, chave in (("Bento Weiß", ["bento", "weiss"]), ("Łucja Jatobał", ["lucja", "jatobal"]), ("Stanisław Curió", ["stanislaw", "curio"]), ("Søren Ipê", ["soren", "ipe"]), ("Bento Weiſs", ["bento", "weiss"])):
