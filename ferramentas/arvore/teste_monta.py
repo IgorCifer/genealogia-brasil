@@ -225,6 +225,22 @@ class Exemplo(Base):
         self.assertEqual([a for a in avisos if 'pessoa viva' in a], [],
                          'com --com-vivos não há papel tirado, logo não há aviso disso')
 
+    def test_espera_so_de_quem_morreu_e_so_com_quem_responde(self):
+        e = [{'quem': ' Cartório de Campinas ', 'o_que': 'O óbito.', 'desde': '10/03/2026', 'outro': 'x'}, {'o_que': 'Engano A'}, 'Engano B']
+        gente = [{'pos': 1, 'nome': 'Clara Sabiá', 'vivo': True, 'espera': [{'quem': 'Engano C'}]},
+                 {'pos': 2, 'nome': 'Renato Jequitibá', 'nivel': 'certo', 'anos': '1940 a 2001', 'espera': e, 'irmaos': [{'nome': 'Nina Jequitibá', 'sexo': 'F', 'anos': '1936 a 1996', 'espera': e}, {'nome': 'Zeca Jequitibá', 'sexo': 'M', 'vivo': True, 'espera': [{'quem': 'Engano D'}]}]},
+                 {'pos': 3, 'nome': 'Rita Curió', 'nivel': 'certo', 'anos': '1942 a 2000', 'espera': [{'quem': 'Clara Sabiá'}]}]
+        self.grava(pessoas={'pessoas': gente})
+        for modo in ({}, {'com_vivos': True}, {'sem_vivos': True}):
+            _, d, avisos, _ = self.monta(**modo)
+            p, certo = {x['pos']: x for x in d['pessoas']}, [{'quem': 'Cartório de Campinas', 'o_que': 'O óbito.', 'desde': '10/03/2026'}]
+            self.assertNotIn('espera', p[1], modo)
+            self.assertEqual(p[2]['espera'], certo, modo)
+            self.assertEqual(p[2]['irmaos'][0]['espera'], certo, modo)
+            self.assertNotIn('Engano', json.dumps(d, ensure_ascii=False), modo)
+            self.assertEqual(len([a for a in avisos if '"espera" pulado' in a]), 2, modo)
+        self.assertNotIn('Clara', json.dumps(p[3], ensure_ascii=False))
+
     def test_com_vivos_nao_muda_quem_ja_morreu(self):
         _, padrao, _, _ = self.monta()
         _, com, _, _ = self.monta(com_vivos=True)
