@@ -72,6 +72,18 @@ Exemplo inventado: o índice dá "Jatobá, família" no volume de 1946. A págin
 
 *Engana* porque é memória de família publicada, sem documento ao lado. O autor escreve "de tal" quando não sabe um sobrenome. Use como pista e confira no registro. O endereço antigo do banco de imagens por ano está quebrado. Testado em 30/12/2026, só no ano de 1946: a página e o PDF abriram sem código, e foram lidas 22 das 32 páginas de um artigo. Os índices não foram testados. Dica de [IgorCifer](https://github.com/IgorCifer), no [PR 656](https://github.com/jotage0410/genealogia-brasil/pull/656).
 
+### Memórias de um professor da zona de Sobral, na revista de 1913
+O volume de 1913 traz as memórias de um professor nascido em Sobral em 1807: [PDF de 109 páginas](https://www.institutodoceara.org.br/revista/Rev-apresentacao/RevPorAno/1913/1913-MemoriasdoProfessorManoelXimenessdeAragao.pdf), grátis e sem conta. Ele conta a genealogia da própria família e o que viveu: secas, escolas, a revolta de 1824. Serve para quem tem gente em Sobral, Groaíras e arredores entre 1750 e 1850, e para entender como se vivia ali.
+
+1. Abra o PDF. Ele é só imagem: Ctrl+F não funciona, é preciso ler com os olhos ou passar por leitura automática.
+2. Comece pela genealogia, nas primeiras páginas. Depois leia o resto, porque aparecem vizinhos, padres e donos de terra.
+3. Anote o que ele viu e o que só ouviu contar.
+4. Procure cada parentesco nos livros de igreja.
+
+Exemplo inventado: ele diz que Rita Curió era filha de um mascate português. O casamento dela, no livro da igreja, confirma o pai e dá a terra dele.
+
+*Engana* porque é memória, escrita muito tempo depois: datas e parentescos podem estar errados. Faltam no PDF as páginas 87 e 88. Testado em 31/12/2026: lemos o PDF inteiro, na imagem.
+
 ### Revista da Academia Cearense de Letras
 A [coleção digital da revista](https://academiacearensedeletras.org.br/revista/) está aberta desde o primeiro volume (1896), sem cadastro e sem código de verificação, com um PDF separado para cada artigo. Além de estudos históricos, memórias de cidades e necrológios, os primeiros tomos trazem resenhas bibliográficas de livros e folhetos impressos em tipografias do interior que desapareceram, e volumes posteriores transcrevem ofícios oitocentistas do Arquivo Público do Estado do Ceará (APEC).
 
