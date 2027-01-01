@@ -16,6 +16,7 @@ Exemplo inventado: falta o batismo de Rita Curió. No resumo do inventário de S
 
 **Quando engana**
 - Os anos são os do nome do arquivo e juntam do mais antigo ao mais novo. Pode haver anos faltando no meio, e o nome pode estar errado.
+- Confira antes de dizer "não está aqui". Abra a primeira foto: o cartão do microfilme diz o tipo de registro e os anos de verdade, e às vezes uma pasta chamada "Casamentos" traz só batismos soltos. Depois olhe uma foto a cada cinco e anote o ano e o número da folha, no canto de cima. Se a folha pula (de 50 para 62) e o ano pula junto (de 1805 para 1825), faltam folhas no filme. Anote os anos que faltam no diário e procure-os em outro livro ou na paróquia vizinha. Exemplo inventado: o casamento de Bento Jatobá, de uns 1815, não aparece na pasta "Casamentos 1790-1840" de Vila do Ipê, mas a pasta vai da folha 50, de 1805, direto para a folha 62, de 1825. Isso não prova que ele não casou ali.
 - Índice e relação não são o processo. A transcrição de Mombaça troca anos, como 1976 por 1876, e o texto automático do índice de Tauá junta linhas vizinhas.
 - Cidade fora da lista não prova que não haja documento: só foi fotografado o que alguém levou para lá.
 - Há papéis recentes, que podem citar gente viva. Não copie dado de quem está vivo.
