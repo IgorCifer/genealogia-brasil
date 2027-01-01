@@ -195,4 +195,13 @@ Exemplo inventado: Bento Curió casou em Icapuí em 1897, e ninguém acha o bati
 - As outras cidades. É do Rio Grande do Norte? Uma linha já ajuda.
 
 ## São José de Mipibu: inventários on-line na UFRN
-O [repositório do LABIM/UFRN](https://repositoriolabim.cchla.ufrn.br) tem a coleção "Inventários e Partilhas" do 1º Cartório de São José de Mipibu, com pastas vistas de 1870 a 1930 (originais sob guarda do LABRE/UFRN). Grátis, sem login. Busque "Inventários e Partilhas", abra a pasta e leia o resumo, que traz inventariante e inventariado. Exemplo inventado: procurar "Bento Jatobá" como inventariado. Testado em 30/12/2026. Quando engana: a busca lê só o resumo, não o manuscrito; nome ausente do resumo pode estar no PDF.
+O [repositório do LABIM/UFRN](https://repositoriolabim.cchla.ufrn.br) tem a coleção "Inventários e Partilhas" do 1º Cartório de São José de Mipibu: dez pastas, da 3 à 12, de 1870 a 1930, com 206 PDFs (originais sob guarda do LABRE/UFRN). Grátis, sem login. Serve para achar viúva, filhos e genros.
+
+1. Busque "Inventários e Partilhas" e abra a pasta dos anos que interessam.
+2. Na **pasta 6** (1890 a 1895), leia o resumo: traz inventariante e inventariado de boa parte dos processos.
+3. Nas **outras pastas** o resumo não traz nomes, e o PDF só tem um código, como "P10V13-1922". Abra a primeira página de cada um: quase sempre diz quem morreu e quem fez o inventário.
+4. Achou o sobrenome? Siga no PDF até a lista de herdeiros.
+
+**Exemplo inventado:** a busca por "Bento Jatobá" dá zero. Na primeira página de um PDF da pasta 10 está "Rita Curió, inventariante, Bento Jatobá, inventariado".
+
+*Engana* porque a busca do site lê só o resumo: zero nela não prova nada. A primeira página também não traz os herdeiros, e em alguns processos ela é uma petição difícil de ler. Testado em 01/01/2027: abri a primeira página dos PDFs de todas as pastas, menos parte da 6, que li pelo resumo. Um PDF de 1921 não abriu. Não li os processos inteiros.
