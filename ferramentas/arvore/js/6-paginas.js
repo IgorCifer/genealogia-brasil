@@ -1,4 +1,4 @@
-/* As páginas de leitura: Resumo, Documentos, Ano a ano e Dúvidas. As Histórias moram em 6c-historias.js e usam as peças daqui.
+/* As páginas de leitura: Resumo, Documentos, Ano a ano e Dúvidas. As Histórias moram em 6c-historias.js, o "ache a sua data" do Ano a ano em 6e-data.js, e os dois usam as peças daqui.
    Cada página se refaz inteira por PAGINAS[nome](); os filtros só mexem no que mudou. */
 const filtro = { ramo: 0, tipo: '', tramo: 0, pessoa: 0, dec: 0, brasil: 0 };
 const PAGINAS = {};
@@ -360,10 +360,10 @@ const pagTempo = PAGINAS.tempo = (() => {
     const novo = feito !== refeita || !$('.pg', sec); if (novo) { feito = refeita; todos = eventos(); } if (!todos.length) { sec.innerHTML = `<div class="pg">${pagina.cabeca('Ano a ano', 'Nenhum fato com ano anotado ainda.')}</div>`; return; }
     const ev = todos.filter(e => !filtro.tramo || e.gente.some(q => ramo(q) === filtro.tramo || outrosLugares(q).some(o => ramo(o) === filtro.tramo)));
     const noBrasil = BRASIL.filter(e => e.ano >= todos[0].ano && e.ano <= todos[todos.length - 1].ano), juntos = () => filtro.brasil ? [...ev, ...noBrasil].sort((a, b) => a.ano - b.ano || dataNum(a.data) - dataNum(b.data)) : ev;
-    if (novo) sec.innerHTML = `<div class="pg tpP">${pagina.cabeca('Ano a ano', `De ${todos[0].ano} a ${todos[todos.length - 1].ano}, ${plu(todos.length, 'acontecimento', 'acontecimentos')}. O ponto cheio tem papel. O vazado ainda não. Para ver uma vida ao lado da outra, <a href="#" class="lk" data-ir="datas">abra as Datas</a>.`)}
+    if (novo) sec.innerHTML = `<div class="pg tpP">${pagina.cabeca('Ano a ano', `De ${todos[0].ano} a ${todos[todos.length - 1].ano}, ${plu(todos.length, 'acontecimento', 'acontecimentos')}. O ponto cheio tem papel. O vazado ainda não. Para ver uma vida ao lado da outra, <a href="#" class="lk" data-ir="datas">abra as Datas</a>.`)}${suaData.html()}
       ${RAMOS_SIM.length > 1 || noBrasil.length ? `<div class="filtrosP" role="group" aria-label="O que mostrar"><div>${pagina.ramos(filtro.tramo, 'tramo')}${noBrasil.length ? `<button type="button" class="pil" data-brasil aria-pressed="${!!filtro.brasil}">No Brasil, nesses anos</button>` : ''}</div></div>` : ''}<div class="tpG"></div></div>`;
     const g = $('.tpG', sec), mexe = () => { g.innerHTML = `<ol class="tpL">${lista(juntos(), novo)}</ol>${regua(ev)}`; $('[data-brasil]', sec)?.setAttribute('aria-pressed', !!filtro.brasil); $$('[data-fr]', sec).forEach(b => b.setAttribute('aria-pressed', +b.dataset.fr === filtro.tramo)); if (novo) return; const y = g.offsetTop - ($('.filtrosP', sec)?.offsetHeight || 0) - 12; if (sec.scrollTop > y) sec.scrollTop = Math.max(0, y); };
-    if (novo) { mexe(); aosPoucos(); pagina.prende(sec); pagina.estreia(sec); } else { arruma(); pagina.rearruma(g, mexe); avisa(plu(ev.length, 'acontecimento', 'acontecimentos') + '.'); }
+    if (novo) { suaData.mostra(); mexe(); aosPoucos(); pagina.prende(sec); pagina.estreia(sec); } else { arruma(); pagina.rearruma(g, mexe); avisa(plu(ev.length, 'acontecimento', 'acontecimentos') + '.'); }
     pagina.olha(sec); pagina.segue(sec, '[id^=dec-]', e => { const k = e ? e.id.slice(4) : ''; for (const b of $$('.tpR button', sec)) b.dataset.dec === k ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current'); });
   };
 })();

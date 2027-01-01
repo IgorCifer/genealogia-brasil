@@ -465,6 +465,21 @@ async function testa(b, arq, [tela, width, height]) {
     ok(!f.length, `copiar a história para o WhatsApp falhou: ${f}`);
   }
 
+  // ache a sua data: todo dia tem resposta, o próprio dia ou os mais perto, sem gente viva, e a data escolhida não fica guardada
+  const sd = await p.evaluate(async () => {
+    aba('tempo'); const r = [], s = $('#aba-tempo'), espera = ms => new Promise(x => setTimeout(x, ms)), muda = (k, v) => { const e = $(`[name=${k}]`, s); e.value = v; e.dispatchEvent(new Event('change', { bubbles: true })); }; if (!$('.sd', s)) return eventos().length ? ['não apareceu'] : r;
+    if ($('.sdR', s).textContent) r.push('começou com resposta'); const vivos = new Set([...GENTE.values()].filter(q => q.vivo).map(q => q.nome)), mortos = new Set([...GENTE.values()].filter(q => !q.vivo).map(q => q.nome)); let foi = null, n = 0;
+    for (let m = 1; m < 13; m++) for (let d = 1; d < 32; d += m % 2 ? 1 : 3) {
+      muda('sdMes', m); muda('sdDia', d); if ($('[name=sdDia]', s).value !== String(d)) continue; const t = $('.sdR', s).textContent, h = $('.sdR h4', s).textContent; n += !h.includes('ninguém');
+      if (/undefined|NaN|null|\[object/.test(t) || !$('.sdR li', s)) r.push(`${d}/${m}: ${h}`); if ($$('.sdR .pgP b', s).some(b => vivos.has(b.textContent) && !mortos.has(b.textContent))) r.push(`gente viva em ${d}/${m}`);
+    }
+    if (!n) r.push('nenhum dia achado'); muda('sdDia', 31); muda('sdMes', 2); if ($('[name=sdDia]', s).value !== '29') r.push('31 de fevereiro');
+    const f = D.pessoas.find(q => !q.vivo && !ePista(q.pos) && !FORA.has(q.pos) && !ePonteiro(q.pos) && !acimaDePonteiro(q.pos) && /^\d\d\/\d\d\/\d{4}/.test(q.morte?.texto || '')); if (f) { const [d, m] = f.morte.texto.split('/').map(Number); muda('sdMes', m); muda('sdDia', d); if (!$$('.sdR .pgP b', s).some(b => b.textContent === nome(f.pos))) r.push(`${f.nome} não apareceu no dia em que morreu`); }
+    Object.defineProperty(navigator, 'clipboard', { configurable: true, value: { writeText: async t => { foi = t; } } }); $('[data-copia-dia]', s).click(); await espera(20); if (!foi || /undefined|NaN|\[\[/.test(foi) || !foi.includes('na nossa família')) r.push('copiar'); delete navigator.clipboard;
+    if (JSON.stringify(localStorage).includes('sdDia') || /sdDia|sdMes/.test(location.href)) r.push('a data ficou guardada'); muda('sdDia', 0); muda('sdMes', 0); if ($('.sdR', s).textContent) r.push('não limpou'); return r;
+  });
+  ok(!sd.length, `ache a sua data: ${sd.slice(0, 6)}`);
+
   // o resumo também se copia, e os cartões dele abrem a pessoa
   const res = await p.evaluate(async () => {
     aba('resumo'); const r = [], espera = ms => new Promise(x => setTimeout(x, ms)); let foi = null; Object.defineProperty(navigator, 'clipboard', { configurable: true, value: { writeText: async t => { foi = t; } } });

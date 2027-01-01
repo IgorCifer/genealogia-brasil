@@ -14,6 +14,8 @@ Quando você troca de vista, cada pessoa voa para o lugar novo dela. Tem também
 
 Em **Ano a ano**, o botão **No Brasil, nesses anos** põe no meio da história da família o que mudou no país e nos papéis: a Lei do Ventre Livre, o começo do registro civil, o casamento civil, o fim do mil-réis. Cada um tem a fonte. Começa desligado.
 
+No alto do **Ano a ano** fica o **Ache a sua data**. A pessoa escolhe o dia e o mês do aniversário e vê o que aconteceu na família nesse dia: quem nasceu, casou, morreu ou aparece num papel. Se não houver nada, a página mostra os dois dias mais perto. Um botão copia a resposta para o grupo da família. Não precisa de arquivo novo: ele lê as fichas, os parentes de lado e os papéis, e só de quem já morreu. O dia escolhido não é gravado nem sai do aparelho.
+
 A busca acha por nome, por parentesco ("bisavó", "vó Dalva"), por papel e por lugar. Letra trocada não atrapalha: "Manoel" acha Manuel.
 
 No computador, a tecla Ctrl (ou ⌘) com K abre a busca, as setas andam de pessoa em pessoa e Esc fecha. O **Voltar** do celular e do navegador fecha o que está aberto, uma coisa por vez, antes de sair da página.
