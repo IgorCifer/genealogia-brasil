@@ -827,6 +827,9 @@ Vimos uma vez, em 28/12/2026, depois de algumas dezenas de buscas. Dica de [virg
 | Volta 31 minutos depois, com 6 segundos entre as buscas | 429 de novo, na terceira |
 | Outra noite, com 6 segundos entre as buscas | 429 em dez minutos. Esperar 4 minutos não bastou, nem 38 |
 | 583 páginas numa noite, uma por vez, com uns 10 segundos entre elas | nenhum 429 |
+| Lista longa pela busca interna que a página usa por trás, 100 resultados de cada vez, depois de umas 15 buscas comuns no dia | 429 já no pedido da **segunda** página |
+
+O bloqueio não depende só de quantas buscas você fez: pedir várias páginas seguidas da mesma lista também conta. Para achar alguém numa lista grande, não leia página por página: refine na tela, com ano, cônjuge, pais ou lugar exato, até a lista caber numa página. Visto em 31/12/2026, uma vez.
 
 1. Não recarregue na hora. Num dos avisos o próprio site escreveu "Do not keep reloading right now".
 2. Volte depois de 30 minutos, com **uma** tentativa. Falhou? Depois de 1 hora, e depois de 2. Falhou nas três, fica para o dia seguinte.
