@@ -222,6 +222,21 @@ Exemplo inventado: Rita Curió casou em 1955 na Vila do Ipê. A paróquia da Vil
 
 *Engana* porque a data de criação não diz onde os livros estão hoje: alguns foram para a cúria, em Crato. O próprio site troca o nome de uma paróquia na mesma notícia ("Imaculado Coração" e "Imaculada Conceição"). Conferido em 29/12/2026: [Abaiara](https://diocesedecrato.org/abaiarenses-celebram-o-jubileu-de-prata-da-igreja-matriz-na-festa-da-pascoa/) tem paróquia só desde 06/01/1990. A cidade saiu de Milagres (IBGE), cuja paróquia é de 1850: é lá que se procura o que é de antes. Que os livros antigos estejam mesmo lá é dedução, ainda não conferida com a secretaria. Dica de [dyauss](https://github.com/dyauss), no [PR 568](https://github.com/jotage0410/genealogia-brasil/pull/568).
 
+## Quixeramobim: casamentos da igreja de 1755 a 1895, com busca por palavra
+Os casamentos da paróquia de Santo Antônio de Quixeramobim estão quase seguidos em um filme só do FamilySearch, o 004683136, com busca por palavra e imagem aberta. Servem para achar casal do sertão central. O registro costuma dizer os pais dos noivos e a freguesia onde cada um nasceu, como Icó, Baturité ou Canindé.
+
+Livros vistos: 1755 a 1800, 1800 a 1818, 1818 a 1831, 1831 a 1843, 1844 a 1859, 1859 a 1865, 1863 a 1871, 1871 a 1884 e 1884 a 1895. No mesmo filme há batismos de 1872 a 1879.
+
+1. Entre na conta grátis e abra a [busca presa no filme](https://www.familysearch.org/pt/search/full-text/results?q.text=%2BLima&q.groupName=004683136&count=100).
+2. No endereço, troque `Lima` pelo sobrenome. O `%2B` é o sinal de mais, que obriga a palavra a aparecer.
+3. Olhe os anos no título de cada resultado, para saber de que livro ele é.
+4. Abra a imagem antes de aceitar. O nome dos noivos está na margem.
+5. Leia de onde cada noivo era. O passo seguinte é o livro daquela freguesia.
+
+Exemplo inventado: Bento Curió casou em Quixeramobim em 1868. O termo diz que ele era "natural da freguesia de Canindé" e traz o nome dos pais. O batismo se procura em Canindé.
+
+*Engana* porque a transcrição troca nome de gente e de lugar: confira os dois na imagem. No livro de 1818 a 1831, as imagens 182 a 193, mais ou menos de junho de 1830 a janeiro de 1831, têm a tinta vazada e não dão leitura. A partir de meados dos anos 1830, o sobrenome do vigário enche a busca: veja se o nome achado é do noivo ou só a assinatura. A busca com duas palavras às vezes dá erro, que não vale como zero. Testado em 31/12/2026, com conta grátis, em casa: a transcrição de umas 200 imagens, de 1827 a 1838, foi lida, e um sobrenome comum trouxe 1.474 resultados, dos nove livros.
+
 ## Filmes de Sobral e de Santana do Acaraú: em que imagem cai cada ano
 
 No FamilySearch, os livros antigos de Sobral estão juntos em poucos filmes, fora de ordem. O site lista os 12 livros de batismo do filme 005190603 com a mesma descrição, "Sobral, 1834 a 1868", sem dizer o ano de cada um. Com este mapa você vai direto ao mês.
