@@ -495,6 +495,43 @@ Serve para achar casamento em Santo Antônio do Amparo e em Morro do Ferro, dist
 
 Testado em 31/12/2026: no primeiro livro, imagens 110 a 219, pela transcrição automática; não li da 1 à 109. No segundo, li a olho os óbitos da 78 à 117, menos a 93, e oito páginas de proclamas.
 
+### Oliveira: quatro livros de batismo e o que cada um cobre
+Serve para saber, antes de dizer "não achei", se o livro cobre mesmo o lugar e o ano. Nestes quatro, do FamilySearch, o título não bate com as folhas.
+
+| Grupo de imagens | O título diz | O que vi nas folhas |
+|---|---|---|
+| 004950717 | Oliveira, 1880 a 1894 | Batismos de Desterro de Entre Rios (por amostra) |
+| 004438009 | Oliveira, 1871 a 1886 | Só 1871 a 1879 nas folhas que abri (por amostra) |
+| 102483163 | Carmo da Mata, 1883 a 1904 | Cinco imagens de 1883 e 1884; depois salta para 1897 |
+| 004433484 | Morro do Ferro | Nas imagens 2 a 12, batismos antigos copiados mais tarde |
+
+1. Com a conta grátis aberta, abra [Imagens](https://www.familysearch.org/pt/records/images/), escolha o lugar e procure o número do grupo na lista.
+2. Leia a data de uma folha do começo, uma do meio e uma do fim. Se a imagem 1 tiver cadeado, vá para a seguinte.
+
+**Exemplo inventado:** Rita Curió foi batizada em Carmo da Mata em 1890. O livro 102483163 diz "1883 a 1904", mas salta esse ano. Não estar ali não prova nada.
+
+**Quando engana:** depois de uma imagem com cadeado, o painel da transcrição fecha, e as folhas seguintes parecem sem texto. Clique em "Transcrição" para reabrir.
+
+Testado em 1/1/2027: li o 102483163 pela transcrição, menos a imagem 1; o 004433484, imagens 2 e 4 a 24; os outros dois, só por amostra.
+
+### Itapecerica: casamentos sem índice, e um livro que é de Divinópolis
+Serve para achar casamento de 1894 a 1910. São dois livros do FamilySearch: um não aparece na busca por nome, e o outro está com o nome da cidade vizinha. Os dois trazem os pais dos noivos.
+
+| Grupo de imagens | O que é |
+|---|---|
+| 004640569, item 2 | Casamentos da sede de Itapecerica, abril de 1894 a maio de 1910, sem índice nem transcrição |
+| 004232960 | Título "Itapecerica, 1884 a 1905", mas são casamentos de Espírito Santo do Itapecerica, hoje Divinópolis |
+
+1. Em [Imagens](https://www.familysearch.org/pt/records/images/), escolha Itapecerica e procure o número do grupo.
+2. No primeiro livro, abra o item 2 e pule a imagem 1, que tem cadeado.
+3. Use os prenomes escritos na margem como índice. A imagem 59 é de abril de 1898; a 94, da virada para 1901; a 145, de novembro de 1904.
+
+**Exemplo inventado:** para achar Bento Jatobá e Rita Curió, procure "Bento e Rita" na margem.
+
+**Quando engana:** há folhas borradas em 1899 e 1900. Não li o primeiro livro inteiro.
+
+Testado em 1/1/2027: li a olho 84 imagens do primeiro livro e, pela transcrição, 137 folhas do segundo.
+
 ### Luz: o índice de batismos feito pela paróquia
 A paróquia de Nossa Senhora da Luz fez cadernos com os batismos separados pela letra do primeiro nome. Cada linha traz a criança, o pai ou a mãe, a folha e o ano. O [catálogo do FamilySearch](https://www.familysearch.org/pt/search/catalog/koha:343809) dá os anos de 1863 a 1963, que mudam de letra para letra. Serve para achar um batismo sem folhear o livro e para ver quantas crianças de mesmo nome tinham pai de mesmo sobrenome.
 
