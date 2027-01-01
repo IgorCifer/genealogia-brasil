@@ -138,6 +138,18 @@ Exemplo inventado: Bento Jatobá nasceu em 1905 num sítio de Ubaúna, em Corea�
 ### BrasilisGen: 76 cidades do Ceará
 O acervo aberto do BrasilisGen tem índices do Arquivo Público, inventários fotografados, registros de terras, livros de igreja e de cartório. Veja [a lista por cidade, com os anos e o modo de usar](brasilisgen.md#ceará).
 
+### Russas no BrasilisGen: o livro da capela de São João Batista
+Além do livro da matriz, as Russas têm um livro de batismos da **capela de São João Batista**, filial da freguesia, de 1827 a 1840. É outro livro. Está no BrasilisGen, grátis e sem login, na pasta da cidade, em Registros Vitais, "Batismos (1828 a 1840)". No FamilySearch, fica no mesmo filme da matriz, 004016144, nas imagens 289 a 413, e essas imagens estão fechadas. Serve para quem não achou o batismo no livro da matriz nesses anos, porque a família pode ter batizado na capela.
+
+1. Abra a pasta. A foto 1 é o cartão do microfilme, "Nascimentos 03".
+2. Leia só a margem de cada página, onde vem o nome da criança.
+3. O nome bate? Leia a entrada inteira e confira os pais. O termo diz "nesta Capela de S. João Baptista filial a Russas".
+4. Anote o número da foto, para voltar nela.
+
+Exemplo inventado: Bento Jatobá nasceu nas Russas por volta de 1832 e não está no livro da matriz. No livro da capela, a margem traz "Bento", e a entrada dá os pais.
+
+*Engana* de três jeitos. O título diz 1828, mas há batismos de 1827, e as datas vêm fora de ordem. Há fotos repetidas da mesma página, que parecem páginas novas. E há páginas com estrago de água, que só dá para ler em parte. Testado em 01/01/2027: as fotos 1 a 37, de 1827 a 1836, foram lidas na imagem, e cada entrada conferida trazia nome, pais, padrinhos e data.
+
 ### Aracati no BrasilisGen: casamentos pela margem, e o buraco nos óbitos
 Os livros da matriz de Aracati estão fotografados no BrasilisGen, grátis e sem login. Não há índice, mas nos casamentos o nome dos noivos está escrito na margem. Serve para achar um casamento lendo só essa coluna, sem ler o texto.
 
