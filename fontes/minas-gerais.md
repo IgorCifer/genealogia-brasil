@@ -438,6 +438,20 @@ Exemplo inventado: no FamilySearch, a paróquia de Bento Jatobá só tem batismo
 
 **Diocese de Itabira–Coronel Fabriciano:** o [inventário público da Cúria](https://dioceseitabira.org.br/acervo-de-livros-de-registros-na-curia-diocesana/) relaciona livros por município, paróquia, sacramento e período. Em Coronel Fabriciano, lista cópia do livro de batizados de São Sebastião de 1944 a 1951, além de índices e livros posteriores. O inventário ajuda a saber se vale pedir uma busca, mas não oferece consulta às imagens. As [orientações da Diocese](https://dioceseitabira.org.br/publicacoes_oficiais/orientacoes-para-emissao-de-certidoes-declaracoes-e-para-pesquisa-nos-arquivos-paroquiais-e-diocesano/) pedem nome completo, cidade, paróquia e comunidade, data aproximada e filiação; o solicitante também deve apresentar identificação e requerimento assinado com a finalidade. Para certidão de outra pessoa, é exigida comprovação de parentesco. Funcionários consultam os livros, que não ficam nas mãos do requerente; taxa e envio podem ser cobrados. Páginas e regras conferidas em 30/12/2026; não consultei imagem nem assento individual. Dica de [canedoga](https://github.com/canedoga), no [PR 654](https://github.com/jotage0410/genealogia-brasil/pull/654).
 
+### Campanha: batismos desde 1741 e processos de casamento
+Serve para quem acha, em São Paulo ou no Paraná, um antepassado "natural da Campanha do Rio Verde", hoje Campanha. Na [coleção da igreja de Minas](https://www.familysearch.org/search/collection/2177275) há batismos da Matriz de Santo Antônio, de 1741 a 1806, e casamentos de 1791 a 1802, grátis, com conta. Os batismos de 1770 a 1788 que abrimos dizem de onde eram os pais, e vários trazem os quatro avós.
+
+1. No [texto completo](https://www.familysearch.org/pt/search/full-text), ponha o lugar "Campanha, Minas Gerais, Brasil" e sempre o sobrenome.
+2. Busque a mãe e repita com cada grafia: Catharina, Catherina, Caterina.
+3. Abra a imagem e compare a terra dos pais e os padrinhos.
+4. Casou antes de 1791? Em [Imagens](https://www.familysearch.org/pt/records/images/), procure Campanha e abra o volume 004381949, de janeiro de 1777 a setembro de 1789, com 233 imagens de processos de casamento e dispensas.
+
+**Exemplo inventado:** "Catharina Curió" trouxe só um filho. "Catherina Curió" trouxe o batismo da filha Rita, de 1788, e o da própria mãe, de 1770, com a mesma madrinha.
+
+**Quando engana:** o título do livro nem sempre bate com os anos: um livro "agosto de 1781 a março de 1784" tem batismos de 1785 a 1788. De 1788 a 1791 não achamos batismos. O nome da mãe se repete na filha. No volume 004381949 a transcrição é muito ruim: zero nela não vale, leia a imagem. "Inclua o sobrenome" é recusa, não zero.
+
+Testado em 01/01/2027: três batismos lidos na imagem. O volume de 1777 a 1789 foi passado só na transcrição, e o casamento procurado não apareceu. Dica de [ParksLorna](https://github.com/ParksLorna).
+
 ### Passos: os livros da matriz, de 1835 a 1903
 Serve para achar o batismo quando a criança só aparece com o primeiro nome e a busca devolve o estado inteiro. A coleção da igreja de Minas, vista **por cidade**, tem de Passos 20 livros de batismo (1835 a 1901), 9 de casamento (1836 a 1902) e 8 de óbito (1836 a 1903), cada um com os anos no nome.
 
