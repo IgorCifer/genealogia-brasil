@@ -99,6 +99,17 @@ class Planilha(unittest.TestCase):
         with self.assertRaises(SystemExit):
             self.roda("ver", self.tabela, "--raiz", "Quirino")
 
+    def test_data_com_hifen(self):
+        for texto in ("1880-03-12", "1880-03-12 00:00:00", "1880-03-12T00:00:00", "12-03-1880"):
+            self.assertEqual(planilha.data_ged(texto), ("12 MAR 1880", True), texto)
+        self.assertEqual(planilha.data_ged("03-1880"), ("MAR 1880", True))
+        self.assertEqual(planilha.data_ged("cerca de 03-1880"), ("ABT MAR 1880", True))
+        self.assertEqual(planilha.data_ged("1880-02-30"), ("", False), "30 de fevereiro não existe")
+        self.tabela.write_text("nome;sexo;nascimento;morte\nBento Jatobá;M;1880-03-12;1950-07-01\n", "utf-8")
+        s = self.roda("ver", self.tabela)
+        self.assertIn("Bento Jatobá (nasceu 12/03/1880, morreu 01/07/1950)", s)
+        self.assertNotIn("não entendi", s)
+
     def test_o_modelo_abre_como_planilha_e_volta(self):
         x = self.pasta / "modelo.xlsx"
         self.roda("modelo", x)

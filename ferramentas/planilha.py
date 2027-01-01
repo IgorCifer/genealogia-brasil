@@ -176,7 +176,7 @@ def data_ged(texto):
     if duas:  # célula de data do Excel: em 1597 é mais fácil ser 15/05/1904
         return data_ged(duas[2] if int(duas[1]) < 1700 else duas[1])[0], False
     antes = next((g for rx, g in ((r"^(?:cerca de|c\.|ca\.?|por volta de|aprox\w*\.?|uns|~)\s*", "ABT "), (r"^antes de\s*", "BEF "), (r"^(?:depois de|apos)\s*", "AFT ")) if re.match(rx, t)), "")
-    m = re.fullmatch(r"(\d{4})-(\d\d)-(\d\d)(?:[ t].*)?", t)
+    m = re.fullmatch(r"(\d{4})-(\d\d)-(\d\d)(?:[ t].*)?", texto.strip().lower())  # no texto como veio: o limpo() junta "1880-03-12" em "18800312"
     lidas = [] if m else [x for x in datas.ler(texto) if x["de"]]
     try:
         d = datetime.date(*map(int, m.groups())) if m else lidas[0]["de"] if lidas and lidas[0]["de"] == lidas[0]["ate"] else None
@@ -184,7 +184,7 @@ def data_ged(texto):
         return "", False
     if d:
         return f"{antes}{d.day} {gedcom.NUM_MES_GED[d.month]} {d.year}", True
-    m = re.search(rf"\b({'|'.join(gedcom.MESES_PT[1:])}|marco)\b\D+(\d{{4}})\b", t) or re.search(r"\b(\d{1,2})[/.-](\d{4})\b", t)
+    m = re.search(rf"\b({'|'.join(gedcom.MESES_PT[1:])}|marco)\b\D+(\d{{4}})\b", t) or re.search(r"\b(\d{1,2})[/.-](\d{4})\b", texto)  # "03-1880": também no texto como veio
     if m:
         meses = [nomes.limpo(x) for x in gedcom.MESES_PT]
         n = int(m[1]) if m[1].isdigit() else meses.index(m[1])
