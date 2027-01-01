@@ -481,6 +481,20 @@ Na lista de resultados da busca de Imagens, o botão "Abrir imagens" de uma linh
 **Exemplo inventado:** a lista de uma cidade mostra "Registros de óbito, out. 1936 - mar. 1938". O botão dessa linha abre "Registros de casamento, mar. 1938 - jan. 1940", o primeiro da lista. Pelo endereço com o número do grupo dos óbitos, abre o livro certo.
 
 **Quando engana:** não acontece sempre, e o mesmo botão pode funcionar numa outra hora. Testado em 31/12/2026, com conta grátis, em casa, em duas cidades diferentes: o erro apareceu três vezes, e nas três o endereço com o número abriu o livro certo.
+### Teste de cobertura: a cidade vizinha diz mais que o estado inteiro
+O passo acima manda testar o estado antes de aceitar um zero de cidade. O estado quase sempre responde, então esse teste passa também quando o problema é o **filtro** ou a **grafia do lugar**, e não o acervo. Repetir a mesma busca numa cidade **vizinha**, de porte parecido, testa o mesmo filtro na mesma altura e separa três coisas que, na tela, parecem iguais: busca quebrada, filtro que não serve para aquele município, e acervo que não existe.
+
+1. Deu zero na cidade que você procura? Não pare no estado.
+2. Refaça a **mesma** busca, com o **mesmo** filtro, trocando só o nome da cidade pelo de uma vizinha de porte parecido.
+3. A vizinha também deu zero: é a busca ou o filtro. Tire o `.exact` do lugar, mude a grafia, refaça.
+4. A vizinha respondeu e a sua não: o zero é de acervo. Confirme na outra base (catálogo e Imagens não leem o mesmo acervo).
+5. Anote no diário as duas buscas, com o número que cada uma devolveu.
+
+**Exemplo inventado:** casamentos Jatobá em Vila do Cedro dão zero. Com o sobrenome mais comum da região, também zero, e é fácil concluir que o filtro quebrou. O mesmo filtro em Vila das Pedras, ao lado, devolve 33 casamentos. O filtro está bom: o Cedro é que não tem casamento indexado.
+
+**Testei** em 31/12/2026, em dois municípios vizinhos do interior do Rio de Janeiro. No primeiro: catálogo zero, Imagens zero, e nenhum casamento indexado, nem com o sobrenome mais comum. No segundo, com as mesmas buscas: uma obra no catálogo e 33 casamentos de um sobrenome só. Antes do teste da vizinha, eu tinha concluído que o filtro de lugar estava derrubando registros do município inteiro. Estava errado, e só o teste da vizinha mostrou isso.
+
+**Quando engana:** a cidade vizinha pode ter sido de outro município, de outra comarca ou de outra diocese na época, e aí o acervo dela não diz nada sobre a sua. Porte parecido importa: comparar um distrito pequeno com a sede da comarca engana. E zero nas duas não prova que o livro não existe, só que não está no site. Dica de [amenoarnt](https://github.com/amenoarnt).
 
 ### O catálogo dá zero até para cidade grande? Pergunte direto
 Às vezes a página do Catálogo mostra "Resultados da pesquisa (0)" para qualquer lugar, até para cidade que com certeza tem livro. É a página que falhou, e não o acervo. Dá para fazer a mesma pergunta pelo endereço que ela usa por trás.
