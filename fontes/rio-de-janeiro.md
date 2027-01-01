@@ -43,6 +43,19 @@ Exemplo inventado: Rita Curió nasceu em 1930, termo 4000, mas o livro de 1930 a
 
 *Engana* porque a busca por nome falha: na 7ª Pretoria, "silva" deu zero. A numeração recomeça a cada ano, faltam livros, e há folha destruída. Muita gente ali pode estar viva: não use nem guarde esses dados. Testado em 29/12/2026, em 40 livros de uma freguesia: o nascimento procurado estava no ano do registro tardio. Dica de [yan-provenzano](https://github.com/yan-provenzano), na issue [458](https://github.com/jotage0410/genealogia-brasil/issues/458).
 
+**A mesma segunda via, com busca por palavra.** O [texto completo do FamilySearch](https://www.familysearch.org/pt/search/full-text), com conta grátis, traz parte desses talões. Vi de Campo Grande, Guaratiba e Santa Cruz: nascimentos de 1934 e 1935 e óbitos de 1929 a 1961. O carimbo no alto da folha começa com "BR AN,RIO" ou "BR RJANRIO". Serve para achar pelo nome o que no SIAN só se acha folheando.
+
+**Que cartório é este?** Identidade e certidão antiga às vezes dizem só livro, folha e termo. Os talões ajudam a descobrir de onde é:
+
+1. No texto completo, procure talões da freguesia onde a pessoa pode ter nascido, no ano do registro.
+2. Leia o número do livro escrito no talão. É o mesmo do seu papel? Anote o termo e a folha.
+3. Ache mais um ou dois termos do mesmo livro. Divida os termos pelas folhas e veja se, nesse passo, o seu termo cai na sua folha.
+4. Fechou? O nome do cartório está impresso no talão. Peça a certidão ao cartório que guarda os livros dele hoje.
+
+Exemplo inventado: a identidade de Rita Curió diz livro 9-B, folha 200, termo 5.400. Um talão traz, no livro 9-B, o termo 5.200 na folha 100, e outro, o 5.300 na 150. São dois termos por folha: o 5.400 cai na 200.
+
+*Engana* de vários jeitos. Outro cartório pode ter livro com o mesmo número: confira também a data. A leitura automática erra nome e número, e zero não descarta. Há talão com restrição: nesse caso, tente o PDF no SIAN. A conta dá um cartório provável, não prova: só a certidão confirma. Testado em 31/12/2026, com um livro de nascimentos de 1934 e 1935: um termo lido na imagem e dois na leitura automática caíram no mesmo passo. Ainda não há certidão que confirme.
+
 ### Petrópolis: os livros do site são dos outros distritos
 Serve para não concluir que a pessoa "não nasceu em Petrópolis". Na lista de nascimentos de 1899 a 1912, em Imagens, no FamilySearch, não achamos nenhum livro do 1º distrito, o Centro.
 
