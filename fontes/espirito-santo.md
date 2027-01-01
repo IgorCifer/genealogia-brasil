@@ -72,6 +72,7 @@ Exemplo inventado: a família só sabe que Bento Jatobá morreu em Vila Velha. A
 
 *Engana:*
 - A lista é por **comarca**, que pode juntar municípios. O cartório de Sooretama está em "Comarca de Linhares". Não achou a cidade? Procure o nome dela no PDF inteiro.
+- **O e-mail pode estar desatualizado, mesmo sem voltar com erro.** Leia a resposta automática: um dos cartórios só avisou, por ela, que pedidos de busca e certidão vão para outro endereço. Reenvie para o que ele indicar, se for do mesmo cartório.
 - Mostra só o contato de hoje. Não diz desde que ano há livros, nem quem ficou com os de cartório fechado: para isso, veja a [Justiça Aberta](nacional.md#justiça-aberta-para-onde-foi-o-livro-do-cartório-que-fechou).
 
-Testado em 01/01/2027, na versão de 16/01/2026: o texto do PDF abriu pesquisável, e os contatos de quatro comarcas estavam lá. Escrevemos para cartórios de quatro comarcas; no mesmo dia, nenhum e-mail tinha voltado com erro e ainda não havia resposta.
+Testado em 01/01/2027, na versão de 16/01/2026: o texto do PDF abriu pesquisável, e os contatos de quatro comarcas estavam lá. Escrevemos para cartórios de várias comarcas da lista: no mesmo dia nenhum e-mail voltou com erro, e um respondeu, de forma automática, que os pedidos vão para outro endereço. Ainda não havia resposta de gente.
