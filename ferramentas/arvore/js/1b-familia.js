@@ -136,9 +136,10 @@ const { noDe, nomeDe, anosDe, paisDe, unioesDe, filhosDe, irmaosDo, relacaoCom, 
   const MORTE = /\bmorr(?:e|eu|em|er|era|eram|endo|ia|iam|id[oa]s?)(?!\p{L})|\bfalec|óbito|\bfoi (?:enterrad|sepultad)|†/iu, SEM = /não (?:se sabe|sabemos|há notícia)|sem notícia|se (?:já )?morreu|não (?:morreu|faleceu)/i;
   const VIDA_NA_NOTA = /^(?:cerca de )?(?:\d{1,2}\/\d{1,2}\/\d{4} (?:a|até) \d{1,2}\/\d{1,2}\/\d{4}(?!\d)|\d{4} (?:a|até) \d{4}[^\p{L}\d]*$)/u; // "14/08/1936 a 09/11/1996, no Rio"
   const ABERTA = /^[^\p{L}\d]*(?:(?:nasceu|nascid[oa]|batizad[oa]|registrad[oa])\s+)?(?:depois de|após|a partir de)\s/iu, ENTRE = /^[^\p{L}\d]*(?:(?:nasceu|nascid[oa]|batizad[oa]|registrad[oa])\s+)?entre\s.*?(?<!\d)(\d{4})(?!\d).*?(?<!\d)(\d{4})(?!\d)/iu;
+  const OU = /^[^\p{L}\d]*(?:(?:nasceu|nascid[oa]|batizad[oa]|registrad[oa])\s+)?(?:em )?(?:(?:cerca|por volta) de )?(?:\d{1,2}\/){0,2}(\d{4})\s+ou\s+(?:\d{1,2}\/){0,2}(\d{4})(?!\d)/iu, DECADA = /^[^\p{L}\d]*(?:(?:nasceu|nascid[oa]|batizad[oa]|registrad[oa])\s+)?(?:na )?d[ée]cada de (\d{3})0(?!\d)/iu;
   const escrita = v => String(v?.texto ?? v?.ano ?? (typeof v === 'object' ? '' : v) ?? '');
-  /* Em "entre 1900 e 1950" vale 1950. "Depois de 1900" não tem limite: não prova que a pessoa já morreu */
-  const limites = (...l) => { const a = /(?<!\d)\d{4}(?!\d)/, t = l.find(t => a.test(t || '')) || '', m = ENTRE.exec(t); return ABERTA.test(t) ? { apos: +a.exec(t)[0] } : { ate: m && Math.max(+m[1], +m[2]) }; };
+  /* Em "entre 1900 e 1950" e em "1900 ou 1950" vale 1950. Em "década de 1910" vale 1919. "Depois de 1900" não tem limite: não prova que a pessoa já morreu */
+  const limites = (...l) => { const a = /(?<!\d)\d{4}(?!\d)/, t = l.find(t => a.test(t || '')) || '', m = ENTRE.exec(t) || OU.exec(t), d = DECADA.exec(t); return ABERTA.test(t) ? { apos: +a.exec(t)[0] } : { ate: m ? Math.max(+m[1], +m[2]) : d && +(d[1] + '9') }; };
   /* ano: o último em que pode ter nascido. apos: nasceu depois dele, e não se sabe até quando */
   const nascimentoDe = x => { const { ate, apos } = limites(escrita(x.nasc), x.anos, x.nota); return apos ? { ano: null, apos } : { ano: ate || x.nasc?.ano || +(/\d{4}/.exec(escrita(x.nasc)) || [])[0] || nasceu({ anos: x.anos }) || nasceu({ anos: x.nota }), apos: null }; };
   /* Uma faixa de anos só vale como nascimento e morte em "anos", ou quando a nota começa por ela. "Morou lá de 1975 a 1990" não diz que alguém morreu */

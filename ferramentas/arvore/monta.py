@@ -29,6 +29,8 @@ VIDA_NA_NOTA = re.compile(r'(?:cerca de )?(?:\d{1,2}/\d{1,2}/\d{4} (?:a|até) \d
 SEM_NOTICIA = re.compile(r'não (?:se sabe|sabemos|há notícia)|sem notícia|se (?:já )?morreu|não (?:morreu|faleceu)', re.I)
 _COMECO = r'\W*(?:(?:nasceu|nascid[oa]|batizad[oa]|registrad[oa])\s+)?'
 SEM_LIMITE = re.compile(_COMECO + r'(?:depois de|após|a partir de)\b', re.I)  # nascimento sem ano máximo
+OU = re.compile(_COMECO + r'(?:em )?(?:(?:cerca|por volta) de )?(?:\d{1,2}/){0,2}(\d{4})\s+ou\s+(?:\d{1,2}/){0,2}(\d{4})(?!\d)', re.I)  # "1910 ou 1930"
+DECADA = re.compile(_COMECO + r'(?:na )?d[ée]cada de (\d{3})0(?!\d)', re.I)
 ENTRE = re.compile(_COMECO + r'entre\b.*?(?<!\d)(\d{4})(?!\d).*?(?<!\d)(\d{4})(?!\d)', re.I)
 # O fato é a morte da própria pessoa. "Morre o pai", "Morre sua mãe" e "Morre um filho" são a de outra
 MORRE_ELE = re.compile(r'(?:Morre|Morreu|Falece|Faleceu)\b(?! (?:o|a|seu|sua) | uma? (?:filh|irm|net))')
@@ -54,13 +56,13 @@ def ano_de(v):
 
 
 def limites_do_nascimento(*textos):
-    """(o último ano em que a pessoa pode ter nascido, o ano depois do qual nasceu). Em "entre 1900 e 1950" vale 1950, e não 1900.
-    "Depois de 1900" não tem limite: não prova que a pessoa já morreu."""
+    """(o último ano em que a pessoa pode ter nascido, o ano depois do qual nasceu). Em "entre 1900 e 1950" e em "1900 ou 1950" vale 1950, e não 1900.
+    Em "década de 1910" vale 1919. "Depois de 1900" não tem limite: não prova que a pessoa já morreu."""
     t = next((str(t) for t in textos if ano_de(t)), '')
     if SEM_LIMITE.match(t):
         return None, ano_de(t)
-    m = ENTRE.match(t)
-    return (max(int(m[1]), int(m[2])) if m else None), None
+    m, decada = ENTRE.match(t) or OU.match(t), DECADA.match(t)
+    return (max(int(m[1]), int(m[2])) if m else int(decada[1] + '9') if decada else None), None
 
 
 def nasceu_ate(hoje, ano, *textos):

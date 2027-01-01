@@ -109,7 +109,7 @@ class Lista(Base):
 
     def test_vivo_nao_entra_por_anotar_com_data_em_duvida(self):
         recente = nomes.HOJE - 40
-        for nasceu in (f"entre 1900 e {recente}", f"c{recente}", f"depois de {recente}"):
+        for nasceu in (f"entre 1900 e {recente}", f"1900 ou {recente}", f"c{recente}", f"depois de {recente}"):
             self.assertIn("não entra", self.nomes("anotar", "Bento Curió", "--nasceu", nasceu), nasceu)
         self.assertFalse(self.lista.exists())
         self.assertIn("Entrou", self.nomes("anotar", "Rita Curió", "--nasceu", "entre 1880 e 1890"))
