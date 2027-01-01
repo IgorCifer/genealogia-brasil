@@ -194,7 +194,7 @@ const { noDe, nomeDe, anosDe, paisDe, unioesDe, filhosDe, irmaosDo, relacaoCom, 
   const noDe = id => GENTE.get(C(typeof id === 'number' ? 'p' + id : id));
   const fichaDe = id => { const n = noDe(id); return n && !omite(n) && crus.get(n.id) || {}; };
   const nomeDe = id => { const n = noDe(id); return !n ? '' : n.vivo && estado.esconder ? ESCONDIDO : n.pos ? nome(n.pos) : aspas(n.nome); };
-  /* Os outros nomes que a página pode mostrar. "Rita Curió Jatobá (de casada, desde 1890)" é o nome de antes ou de depois do casamento: vale também para quem está vivo */
+  /* Os outros nomes que a página pode mostrar. O que termina em "(de casada, desde 1890)" é o nome de antes ou de depois do casamento: vale também para quem está vivo */
   const CIVIL = /^(.*\S)\s*\(((?:de )?(?:casad|solteir)[oa]\b[^)]*)\)\s*$/i;
   const outrosDe = id => { const n = noDe(id), l = n && crus.get(n.id)?.outros_nomes; return !Array.isArray(l) || n.vivo && estado.esconder ? [] : l.map(String).filter(s => !omite(n) || CIVIL.test(s)); };
   const avulsosDe = id => outrosDe(id).filter(s => !CIVIL.test(s));
