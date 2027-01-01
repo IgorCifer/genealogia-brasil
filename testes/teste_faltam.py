@@ -160,6 +160,14 @@ class Faltam(unittest.TestCase):
                 self.assertEqual(i["situacao"], quer, i["frase"])
                 self.assertEqual("Confira se esta foi achada" in i["frase"], quer == "metade")
 
+    def test_grafias_da_mesma_pessoa_nao_sao_varias_pessoas(self):
+        for procurei, quer in (("batismos: Bento Jatobá; Bento Jathobá", "achado"), ("Bento Jatobá, Bento Jatubá, Bento Jatobbá", "achado"), ("batismos: Bento Jatobá; Bento Jathobá; Rita Curió", "metade")):
+            i = self.item(self.le(self.bento(), diario=[busca(procurei=procurei, anos="1900-1902", resultado="achei, imagem 12")]), 2, "nascimento")
+            self.assertEqual(i["situacao"], quer, procurei)
+        casal = [ficha(1, "Clara Jatobá", vivo=True), ficha(2, "Bento Jatobá", 1901, 1970), ficha(3, "Rita Curió", 1905, 1980)]
+        r = self.le(casal, diario=[busca(procurei="casamentos: Bento Jatobá; Rita Curió", resultado="achei, imagem 4")])
+        self.assertEqual(self.item(r, 2, "casamento")["situacao"], "achado", "os dois noivos")
+
     def test_casamento_vale_pelo_nome_de_um_dos_dois(self):
         casal = [ficha(1, "Clara Jatobá", vivo=True), ficha(2, "Bento Jatobá", 1901, 1970), ficha(3, "Rita Curió", 1905, 1980)]
         for resultado, quer in (("achei o de Rita Curió, imagem 4", "achado"), ("achei o de Tomé Umbu", "metade")):
