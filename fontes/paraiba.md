@@ -86,14 +86,14 @@ Serve para ir direto ao livro certo e para não tomar um buraco do livro por "n�
 
 | Livro | Filme |
 |---|---|
-| Teixeira, batismos | 004815938, itens 21 (1855 a 1858), 22 (1859 a 1867) e 23 (1867 a 1873), e 004815939 (1873 a 1937) |
+| Teixeira, batismos | 004815938, itens 20 (agosto de 1850 a agosto de 1853), 21 (1855 a 1858), 22 (1859 a 1867) e 23 (1867 a 1873), e 004815939 (1873 a 1937) |
 | Teixeira, casamentos de igreja | 004815941, itens 1 (1865 a 1912) e 6 (1943 a 1948) |
 | Teixeira, óbitos de igreja | 004815941, itens 8 (1792 a 1867), 9 (1867 a 1884), 10 (1884 a 1914) e 11 (tem 1916 e 1917) |
 | Teixeira, cartório | nascimentos de 1889 a 1931 e casamentos de 1890 a 1936 em 004116945; óbitos de 1889 a 1962 em 004116947, itens 7 a 17 |
 | Imaculada, cartório | nascimentos desde 1911 em 004965670; óbitos desde setembro de 1936 em 004965671 |
 | Patos, igreja | batismos de 1865 a 1920 em 004816012; casamentos desde novembro de 1884 em 004816015; óbitos em 004815938, com um buraco de 1850 a 1884 |
 
-1. **Não confie no rótulo do 004815941 e do 004815938.** O item 9 do primeiro aparece como casamentos de 1877 a 1884, mas são enterros de 1867 a 1884. O item 11 aparece como Patos, e o catálogo o dá como Teixeira. O item 23 do segundo aparece como 1867 a 1869, mas vai até dezembro de 1873.
+1. **Não confie no rótulo do 004815941 e do 004815938.** O item 9 do primeiro aparece como casamentos de 1877 a 1884, mas são enterros de 1867 a 1884. O item 11 aparece como Patos, e o catálogo o dá como Teixeira. O item 23 do segundo aparece como 1867 a 1869, mas vai até dezembro de 1873. O item 20 aparece como "Registros de Óbito paroquiais", mas as folhas abertas são de batismos da capela de Santa Maria Madalena, com os pais, o dia do nascimento e os padrinhos. Exemplo inventado: Benta Jatobá, nascida em 1851, não está no item 21, e sim no 20. As imagens 60 e 61 têm cadeado. Testado em 01/01/2027: imagens 7 a 59 pela transcrição, que troca muito os sobrenomes, e a 7 e a 32 na imagem.
 2. **A primeira imagem tem cadeado? Vá adiante.** No item 1 do 004815941, as sete primeiras estavam fechadas e as seguintes abriram. O mesmo aconteceu nos batismos do 004815939.
 3. **Anos que faltam em Teixeira:** batismos de dezembro de 1898 a setembro de 1906 (o catálogo diz que o volume 8 não foi filmado) e óbitos de cartório de 1903 a 1909. Nesse buraco, veja os óbitos de igreja do item 10.
 4. Nos casamentos de igreja de 1865 a 1867 há nome, idade, cor e testemunhas, **mas não os pais**. Os batismos dão os pais, o sítio e os padrinhos.
