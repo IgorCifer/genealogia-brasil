@@ -57,7 +57,7 @@ Serve para achar o dia da morte de quem morreu há pouco tempo e pedir a segunda
 
 1. Busque o nome completo do falecido.
 2. Abra a ficha e copie da anotação o cartório, o livro, a folha e o termo.
-3. Busque só o sobrenome da família, com o primeiro nome da mãe. Podem aparecer os irmãos.
+3. Busque só o sobrenome da família, com o primeiro nome da mãe. Podem aparecer os irmãos. Compare os pais de cada ficha pelo sobrenome, porque o nome deles muda de uma para outra.
 4. Confira a data com outro papel.
 
 Quando o pai aparece, ele também serve de busca: sobrenome mais o primeiro nome do pai acha os filhos dele, inclusive os de outra união. No endereço, para ficar só nesta coleção: `q.surname=Jatoba&q.fatherGivenName=Bento&f.collectionId=5000754`. Só o nome do pai, sem nome nenhum do falecido, o site recusa. Testado em 31/12/2026: vieram três filhos de um mesmo pai, um deles falecido em cidade sem livro filmado. A lista mistura outros pais de mesmo primeiro nome: leia o nome inteiro em cada ficha.
@@ -65,7 +65,7 @@ Quando o pai aparece, ele também serve de busca: sobrenome mais o primeiro nome
 
 **Exemplo inventado:** sobrenome "Jatobá", mãe "Benta". Aparecem três irmãos, cada um com o seu cartório.
 
-**Quando engana:** não tem imagem, o pai quase nunca aparece e o nome da mãe vem com erro. Às vezes falta o dia da morte, ou o sexo vem trocado. Muita gente não está nela. A ficha pode citar gente viva: use só para quem já morreu. Testado em 30/12/2026, com cinco pessoas: uma data bateu com outro papel oficial, e outra ficou dois dias antes.
+**Quando engana:** não tem imagem, o pai quase nunca aparece e o nome da mãe vem com erro. Quando o pai aparece, o nome dele vem com erro tão grande quanto o da mãe, e **muda de ficha para ficha entre os próprios irmãos**: num grupo de três, o mesmo pai estava escrito de três jeitos, trocando uma letra no meio do nome em cada uma. Por isso, ao juntar irmãos por esta coleção, compare os pais **pelo sobrenome**, nunca pelo nome inteiro, senão três irmãos viram três famílias. Testado em 31/12/2026, num grupo de três irmãos com óbito entre 2015 e 2017, mesmo estado e mesma mãe. Às vezes falta o dia da morte, ou o sexo vem trocado. Muita gente não está nela. A ficha pode citar gente viva: use só para quem já morreu. Testado em 30/12/2026, com cinco pessoas: uma data bateu com outro papel oficial, e outra ficou dois dias antes.
 
 **A cidade do óbito pode estar errada.** Ela vem do cadastro do cartório, e o cadastro pode estar trocado. Não descarte um parente só porque a cidade não bate, nem conclua que a família era de lá.
 
