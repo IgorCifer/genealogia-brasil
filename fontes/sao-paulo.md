@@ -271,6 +271,24 @@ Serve para achar óbito da igreja nessas cidades, e para não dizer "não achei"
 
 Testado em 29/12/2026, por amostra: 14 imagens do primeiro e 4 do segundo. Dica de [bzangi](https://github.com/bzangi).
 
+### Macatuba: os óbitos de 1930 a 1932 estão em Bocaiúva, Minas Gerais
+
+Macatuba chamava-se **Bocaiúva** de 1912 a 1944, e há uma Bocaiúva em Minas Gerais. No FamilySearch, em **Imagens**, um livro de óbitos do cartório de Macatuba está guardado na cidade mineira. Serve para achar óbito de 1930 a 1932 em Macatuba, e para quem pesquisa a Bocaiúva mineira não juntar gente de outra cidade à família.
+
+| O site diz | O que é |
+|---|---|
+| Grupo de imagens 103302852, "Óbitos", Bocaiúva, Bocaiúva, Minas Gerais, outubro de 1930 a agosto de 1932, 196 imagens | Óbitos do **registro civil de Macatuba, São Paulo**, guardados no Arquivo do Estado de São Paulo |
+
+1. Com conta grátis, abra [o grupo 103302852](https://www.familysearch.org/pt/records/images/search-results?page=1&imageGroupNumbers=103302852). Pela cidade, o caminho é Imagens, lugar "Bocaiúva, Minas Gerais", data de 1931 a 1955.
+2. Abra o livro e clique em **Informações**. O "Criador" diz Registro Civil de Macatuba (e de Bocaina), e o "Guardião" é o Arquivo do Estado de São Paulo. A coleção do grupo é a do registro civil de São Paulo, não a de Minas.
+3. Folheie pela data: os assentos estão em ordem. A leitura começa na imagem 4.
+
+**Exemplo inventado:** Bento Jatobá morreu em Macatuba em 1931. O livro desse ano não aparece pela cidade de hoje: está guardado em Bocaiúva, Minas Gerais.
+
+**Quando engana:** as três primeiras imagens têm cadeado. O painel cita também Bocaina, São Paulo, então um trecho pode ser de lá: confira a cidade no corpo do assento, que na época se escrevia "Bocayuva". Não sabemos se outros livros de Macatuba estão no mesmo lugar.
+
+Testado em 01/01/2027: painel lido e uma página aberta, de outubro de 1930, que diz "cidade de Bocayuva". O [IBGE](https://cidades.ibge.gov.br/brasil/sp/macatuba/historico) confirma o nome antigo. Não folheamos o resto do livro nem testamos a busca pelo nome de Macatuba.
+
 ### A rua mudou de nome: o endereço antigo no Diário da Justiça
 Serve quando a certidão diz "Rua X, nº 3" e ninguém sabe qual é a casa de hoje. O edital de processo de imóvel costuma trazer o endereço novo e o antigo, a matrícula e o cartório de imóveis.
 
