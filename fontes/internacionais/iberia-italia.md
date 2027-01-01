@@ -74,6 +74,19 @@ Use a naturalidade de um casamento no Brasil para identificar o município. No c
 | [Repositório Genealógico Nacional (Portugal)](https://porgener.csarmento.uminho.pt/c1602) | batismos, casamentos, óbitos, livros religiosos | português | respondeu |
 | [Tombo.pt](https://tombo.pt/) | índices, livros religiosos, livros e estudos | português | respondeu — [Guia do projeto](../lista.md) |
 
+### Digitarq: o rótulo do livro pode não bater com o que está dentro
+
+Nos arquivos distritais de Portugal, um livro catalogado na série "Registos de casamentos" pode ser um livro misto, com batismos no começo e casamentos só no fim. Quem confia no rótulo desiste de um período ("o livro de casamentos não cobre esses anos") ou deixa de ver batismos que estão ali.
+
+1. Abra o livro e olhe o nome do arquivo no rodapé do visor. O código da série aparece no nome: num livro catalogado como casamentos (série 002), as imagens se chamavam `...-001-0004_m0832.jpg`, e 001 era a série de batismos da paróquia.
+2. Salte para quatro ou cinco imagens espalhadas (começo, meio, três quartos, fim). Leia a primeira linha de um termo em cada uma: "batizei" é batismo, "recebi in facie ecclesiae" é casamento.
+3. Anote em que imagem o livro muda de batismo para casamento e os anos de cada parte.
+4. Olhe as últimas folhas. Podem ter termos tardios, como justificações de batismo feitas décadas depois.
+
+Exemplo inventado: procura-se o casamento de Bento Jatobá, por volta de 1720. A série de casamentos tem o livro 0005, de 1726 a 1769, e o 0004, sem datas na descrição. O 0004 tem 900 imagens: batismos até a imagem 760 e casamentos de 1715 a 1726 no fim. O casamento estava na imagem 832.
+
+Testado em 31/12/2026, num livro de uma paróquia do Arquivo Distrital de Beja, em https://digitarq.arquivos.pt/. Foi um livro só: em outras paróquias o rótulo pode estar certo. Dica de [knorrium](https://github.com/knorrium).
+
 ## Fontes e créditos
 
 Seleção a partir do [diretório de danmunz](https://gist.github.com/danmunz/85b7725536aed8730d5b7f25018d78c2/d9f8a81a595d7141c19dbc19c9978a19e7c2e9cf). O [arquivo de origem](https://gist.githubusercontent.com/danmunz/85b7725536aed8730d5b7f25018d78c2/raw/d9f8a81a595d7141c19dbc19c9978a19e7c2e9cf/genealogy-sources-by-country.json) indica os créditos de cada entrada. As orientações e os testes de acesso são desta contribuição.
