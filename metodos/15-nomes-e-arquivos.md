@@ -64,6 +64,7 @@ Uma lista só do que já foi procurado, por todos. Sem ela, outro agente abre o 
 - **O filme tem vários livros?** Diga o item em `--onde`, como "FamilySearch, filme 004700000, item 2". Cada item fecha só o dele: ler o item 2 não fecha o item 1 que ficou pela metade. A linha sem item vale para o filme inteiro e fecha também as dos itens.
 - `python3 ferramentas/buscas.py faltando` mostra o que ficou pela metade, o que o site não abriu e os zeros sem teste.
 - `python3 ferramentas/buscas.py placar` conta o que rendeu, por jeito de procurar e por site. Serve para decidir o próximo passo: se a imagem achou em 7 de 9 e a busca solta em 1 de 26, abra primeiro as fichas que ainda não têm imagem lida. Comece o resultado pelo que achou: linha que começa com "não achei", "nada" ou "zero" conta como zero. *Engana* com poucas buscas: menos de dez não provam nada.
+- **Que fontes nunca foram abertas?** Opcional, para quando o ramo para. Pegue o guia do lugar, como `fontes/bahia.md`, e liste as fontes das tabelas cujo endereço não aparece em `buscas.csv` nem no `DOSSIE.md`. Risque as que não servem ao lugar ou à época, com o motivo, e ponha o resto na fila. Exemplo inventado: das 30 fontes do guia, 18 nunca foram abertas, e quatro cobrem Vila do Ipê. *Engana* porque conta o endereço, e não o que foi procurado: fonte aberta uma vez parece usada, mesmo que falte um sobrenome. Testado em 31/12/2026, num diário com centenas de buscas: mais da metade das fontes de um estado nunca tinha aparecido. Dica de [leoporto15](https://github.com/leoporto15), na issue [1177](https://github.com/jotage0410/genealogia-brasil/issues/1177).
 
 ## Arquivos
 
@@ -102,3 +103,13 @@ python3 ferramentas/copia.py guardar
 - **De tempos em tempos,** `copia.py conferir` abre a cópia e diz se ela está boa. Pendrive velho estraga em silêncio.
 
 *Engana* porque a cópia não tem senha. Quem abrir o arquivo lê tudo, também o que é de gente viva. Pense antes de pôr em pasta que sobe para a nuvem ou em pendrive emprestado, e nunca mande a cópia para outra pessoa. O script se recusa a gravar dentro de uma pasta com git, porque dali ela poderia ir para a internet.
+
+## A conversa roda na nuvem?
+No aplicativo e no site, o Claude pode trabalhar numa máquina da nuvem, e não no computador da pessoa. Quatro coisas mudam:
+
+- **A máquina some.** Ela para quando fica sem uso e pode ser apagada depois. `minha-familia/` não vai para o git, então some junto, e a cópia do `copia.py` também nasce lá. No fim do dia, entregue o arquivo da cópia para a pessoa baixar.
+- **Só abrem os sites liberados.** Junte os endereços que a pesquisa vai usar e peça à pessoa para liberar todos de uma vez ([como liberar](https://code.claude.com/docs/en/cloud-environments#network-access), em inglês). Os menus mudam: confira na página antes de explicar.
+- **Site que recusa a nuvem:** não insista de lá. Siga no navegador da pessoa, uma página por vez, se ela quiser e se o site não proibir.
+- **Várias conversas ao mesmo tempo:** cada site com conta, como o FamilySearch, fica com uma só. A conta é a mesma, e um pedido de verificação pode parar todas.
+
+Exemplo inventado: a pesquisa dos Jatobá tem três conversas. Uma usa o FamilySearch, outra lê jornais e a terceira, diários oficiais. Testado em 30 e 31/12/2026: de nove sites liberados, seis abriram na nuvem e três só no navegador da pessoa. Dica de [leoporto15](https://github.com/leoporto15), na issue [1176](https://github.com/jotage0410/genealogia-brasil/issues/1176).

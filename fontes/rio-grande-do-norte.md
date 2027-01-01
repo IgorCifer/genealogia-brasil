@@ -9,6 +9,7 @@ Quem testou e quando: [luancavalcanti11](https://github.com/luancavalcanti11), n
 | FamilySearch, igreja de Goianinha, grupo de imagens (DGS) 008162722 | Batismos e casamentos de 1853 a 1897, com falhas, inclusive de povoados como Brejinho. **Casamentos também de 1823 a 1855.** O mesmo filme traz batismos de Nísia Floresta | Conta grátis. Passo a passo: [1823 a 1855](#goianinha-casamentos-de-1823-a-1855) e [1890 a 1897](#goianinha-casamentos-dentro-de-um-livro-de-batismos) | testado em 28/12/2026: a busca achou registros que depois foram lidos na imagem, mas deixou passar um batismo que só apareceu folheando |
 | [Recenseamento de 1920, donos de terra do Rio Grande do Norte](https://archive.org/details/recenseamento1920rn), no Internet Archive | Nome do dono, por município. Ajuda também quem tem família na divisa com a Paraíba | Grátis, sem login. Baixe o texto e procure só o sobrenome | baixou em texto em 28/12/2026 |
 | FamilySearch, óbitos do cartório de Natal de 2010, na coleção "Brasil, Rio Grande do Norte, Registros da Igreja Católica, 1755-2019" | Termos de óbito civil de Natal, pelo menos de agosto e setembro de 2010, com índice e imagem aberta. Trazem data de nascimento, cidade natal, pais e lugar do enterro. Gente do interior que morreu em hospital da capital aparece aí | Conta grátis. Passo a passo: [óbitos recentes de Natal](#natal-óbitos-recentes-de-2010-com-a-cidade-natal) | testado em 30/12/2026: um óbito de agosto de 2010 lido na imagem |
+| [Livros da Arquidiocese de Natal](https://eap.bl.uk/project/EAP505/search), Biblioteca Britânica, projeto EAP505 | 44 livros de igreja fotografados, de cinco paróquias, de 1778 a 1900. Serve quando o FamilySearch não tem o livro ou a foto de lá está ruim | Grátis, sem conta. Pede verificação humana, que é a pessoa quem faz. [Lugares e anos](#biblioteca-britânica-os-livros-de-cinco-paróquias-até-1900) | catálogo lido em 31/12/2026; as fotos dos livros, não abrimos. Dica de [Mp455](https://github.com/Mp455), na issue [1055](https://github.com/jotage0410/genealogia-brasil/issues/1055) |
 
 ### Goianinha: casamentos de 1823 a 1855
 É o item 23 do mesmo filme, o 008162722. Tem gente de Brejinho, Serra de São Bento e arredores. Em boa parte dele, o casamento diz os pais dos dois noivos, e isso sobe uma geração antes dos batismos de 1853. A busca por nome deixa passar: aqui vale ler em ordem.
@@ -66,6 +67,22 @@ Veja aqui antes de abrir o livro ou de concluir que a pessoa não casou ali. Tud
 Exemplo inventado: Rita Curió foi batizada em Brejinho em 1892. Quem procura nos livros de Goianinha não acha. Ela está no filme que o site chama de "Natal".
 
 *Engana* o vigário com o mesmo sobrenome da família: ele assina todas as páginas e enche a busca. Visto em 28/12/2026. No livro chamado "Natal" foram abertas três páginas, e o óbito em Santo Antônio foi visto só no catálogo.
+
+### Biblioteca Britânica: os livros de cinco paróquias, até 1900
+| Paróquia | Batismos | Casamentos | Óbitos |
+|---|---|---|---|
+| Natal, Nossa Senhora da Apresentação | 1778 a 1900. Faltam 1807 a 1826, 1881 a 1884, 1888 a 1891 e 1893 a 1897 | 1816 a 1899. Faltam 1883 a 1891 | 1820 a 1883. Faltam 1847 a 1853 |
+| Angicos | 1839 a 1862 | 1844 a 1898 | 1844 a 1878 |
+| Canguaretama (Vila Flor) | 1855 a 1860 | 1851 a 1870 | |
+| Goianinha | 1860 a 1867 | | 1817 a 1852 |
+| Santana do Matos | 1830 a 1836 e 1850 a 1852 | | 1837 a 1866 |
+
+1. Abra a [lista do projeto](https://eap.bl.uk/project/EAP505/search). São cinco páginas, em inglês: *Baptism* é batismo, *Marriage* é casamento, *Death* ou *Burial* é óbito.
+2. Escolha pelo lugar e pelo ano do título, abra e folheie. A busca lê a ficha do livro, e não o nome das pessoas.
+
+Exemplo inventado: Bento Jatobá casou com Rita Curió em Natal por volta de 1895. O livro é o "Marriage Register. Book No. 7. [1891-1899]".
+
+*Engana* o título "[1870-1782]": a descrição diz 1870 a 1872. Os anos são os dos títulos, e pode haver outras falhas dentro dos livros. São Gonçalo do Amarante e Macaíba não estão lá. Dica de [Mp455](https://github.com/Mp455), na issue [1055](https://github.com/jotage0410/genealogia-brasil/issues/1055).
 
 ### Santo Antônio: livros do cartório só na busca de Imagens
 O catálogo não mostra os livros do cartório de Santo Antônio, e parece que não há nada online. Há: óbitos de 1949 a 2014 (livros C-08 a C-15, sem 1998 a 2004), casamentos de 1949 a 1954 e alguns nascimentos. Serve para quem viveu em Santo Antônio e arredores, como Lagoa d'Anta, que foi do município até 1962. Conta grátis.

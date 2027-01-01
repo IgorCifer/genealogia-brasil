@@ -72,6 +72,8 @@ Exemplo inventado: "Jatob" traz 400 nomes, e "Rita" com "Jatob" dá zero. Com o 
 
 *Engana* porque o índice troca o sexo e arredonda a idade de alguns, e zero num ano pode ser grafia: tente outra e o ano seguinte. No teste, a página do livro não dizia a cidade de origem. Testado em 30/12/2026 com um sobrenome italiano comum: sem ano, a lista não passou da letra G; com ano, vieram de 1 a 5 nomes; e o casal estava na ficha do pai do marido. No mesmo dia, repetindo só a busca, "Bianc" deu 108 páginas sem ano e 6 com 1897. Dica de [rafaelperoco](https://github.com/rafaelperoco), na issue [786](https://github.com/jotage0410/genealogia-brasil/issues/786).
 
+**Na nacionalidade, escreva só o começo da palavra.** O livro tem `PORTUGUESA`, `PORTUGUEZA`, `PORTUGUEZ` e `PORT.`, e a palavra inteira perde boa parte das famílias. Escreva `PORT`, `ITAL` ou `BRA`. Para espanhol, faça duas buscas, `ESP` e `HESP`: o campo lê do começo, e uma não traz a outra. Pelo endereço: `https://www.museudaimigracao.org.br/acervo/registro-de-matricula?nome=&sobrenome=PEDAÇO&nacionalidade=PORT&chegada=ANO`. Exemplo inventado: com `PORTUGUESA`, Bento Jatobá dá zero; com `PORT`, ele aparece como `PORTUGUEZA`. *Engana* porque o filho nascido aqui está como brasileiro e some do filtro: abra a ficha de um dos pais. Testado em 31/12/2026 com um sobrenome comum: `PORTUGUESA` trouxe 183 registros, `PORTUGUEZA`, 280, e `PORT`, 653. Em 01/01/2027, um sobrenome espanhol, em 1896, deu 321 com `HESP` e zero com `ESP`. Dica de [leoporto15](https://github.com/leoporto15), na issue [1178](https://github.com/jotage0410/genealogia-brasil/issues/1178).
+
 **A ficha do filho veio quase vazia? Abra a do chefe.** Profissão, filiação e quem trouxe a família costumam estar só na ficha dele.
 1. Nos **Registros relacionados**, veja quem está como CHEFE, com o número de ordem 1.
 2. Procure o nome dele na lista e clique em **Ver Mais**. A página leva uns 15 segundos.
@@ -103,7 +105,20 @@ Serve quando a família lembra o nome do navio e não a data, quando ela não ap
 
 **Exemplo inventado:** a família Jatobá só lembra "vapor Aurora". A busca dá três viagens. Na segunda, Bento aparece com a mulher e dois filhos, sem cidade. No fim do mesmo PDF está o resto: Vila do Ipê, fazenda Curió, estação Boa Vista.
 
-**Quando engana:** de 1924 a 1930 quase só há lista de navio japonês. O nome do navio pode estar com outra grafia. Último domicílio não é lugar de nascimento. A fazenda é o destino previsto, e a família podia sair logo. Não achar não prova que ela não veio nele. Testado em 30/12/2026, com navios dos anos 1890 e 1920.
+**Quando engana:** de 1924 a 1930 quase só há lista de navio japonês. O nome do navio pode estar com outra grafia: ache [pela data](#navio-para-santos-ache-a-lista-pela-data-e-não-pelo-nome). Último domicílio não é lugar de nascimento. A fazenda é o destino previsto, e a família podia sair logo. Não achar não prova que ela não veio nele. Testado em 30/12/2026, com navios dos anos 1890 e 1920.
+
+### Navio para Santos: ache a lista pela data, e não pelo nome
+Serve quando a matrícula da Hospedaria dá o vapor e o dia, mas a busca pelo nome do vapor não traz aquela viagem.
+
+1. Nas [listas de passageiros](https://www.museudaimigracao.org.br/acervo/passageiros), deixe o navio vazio e preencha dia, mês e ano, **sem zero na frente**: 1 e 7, e não 01 e 07. Pelo endereço: `https://www.museudaimigracao.org.br/acervo/passageiros?navio=&periodo_ano=&periodo_ano2=&dia=1&mes=7&ano=1895`.
+2. Vem o navio daquele dia, com a grafia que o site usa. Não veio? Busque só o ano, com `periodo_ano=1895&periodo_ano2=1895`, e passe as páginas com `&page=2`, `&page=3`. São dez listas por página, fora da ordem de data.
+3. Abra o PDF. Cada porto de embarque tem capa e folhas próprias. Veja nas capas quais são e leia as do porto da sua família.
+4. Nas folhas de Lisboa, a coluna "Naturalidade ou último domicílio" traz a vila. A linha do chefe diz o nome, e as de baixo repetem com aspas.
+5. Na matrícula, o PDF da página não mostra o chefe que a ficha indica? Abra o arquivo de número seguinte.
+
+Exemplo inventado: a matrícula de Bento Jatobá diz vapor "Sabiaa", 3 de março de 1896. Pelo nome só vêm outros anos. Com o navio vazio e o dia 3, mês 3, ano 1896, vem o "Sabiá", e a folha de Lisboa diz "Vila do Ipê".
+
+*Engana* porque o PDF pode não ter todos os portos em que o navio parou: a família do teste não estava em nenhuma folha. Não achar não prova que ela não veio nele. Testado em 31/12/2026, com um vapor de 1895: o dia trouxe uma lista só, a certa, com uma letra diferente no nome. O arquivo de número seguinte foi visto em um livro só. Dica de [lucasalmeida80](https://github.com/lucasalmeida80), na issue [1103](https://github.com/jotage0410/genealogia-brasil/issues/1103).
 
 ### A estação da fazenda não existe mais: os relatórios da Sorocabana
 A lista do navio ou a Hospedaria diz só o nome da estação. O relatório de 1923 da Estrada de Ferro Sorocabana lista as estações com ramal, quilômetro e altitude: pelas vizinhas, dá para achar a cidade.
@@ -313,6 +328,18 @@ Quem votava em outro lugar e pedia para votar na capital saía no Diário Oficia
 
 Testado em 31/12/2026: procurei duas pessoas e achei as duas, em editais dos anos 1960 e 1970, com pai e mãe conferidos na imagem. Uma delas não aparecia com parte do nome entre aspas, e apareceu sem aspas. Só vi editais da capital.
 
+### Diário Oficial: no interior, busque a cidade pequena e leia a página
+Serve quando o nome da pessoa dá zero. O programa que leu o jornal erra muito nome de gente, e o nome da cidade se repete e costuma sair certo.
+
+1. Na [Imprensa Oficial](https://www.imprensaoficial.com.br), em **Busca por Palavra**, escreva só o nome da cidade pequena e escolha a década.
+2. Abra o PDF da página, um por vez. Ele tem texto por baixo da imagem.
+3. Com Ctrl+F, procure os sobrenomes da família, inteiros e sem as últimas letras. Depois leia a imagem.
+4. Repita com o sobrenome de solteira da mãe. Em lista de nomes, os irmãos podem sair em sequência.
+
+Exemplo inventado: `Bento Jatobá` dá zero. `Vila do Cedro`, na década certa, traz uma lista de moradores com "Bento Jatoba".
+
+*Engana* a cidade com nome de santo ou de rua, que traz páginas demais. O trecho que a busca mostra quase nunca é o da pessoa, e nome igual ainda pede outra prova. Testado em 31/12/2026: saíram papéis que a busca pelo nome não trazia. Dica de [leoporto15](https://github.com/leoporto15), na issue [1171](https://github.com/jotage0410/genealogia-brasil/issues/1171).
+
 ### Capital: declarações de óbito de 1996, um volume por dia
 Serve quando a imagem do cartório está trancada e você sabe o dia da morte. A folha do Serviço Funerário traz pais, estado civil, filhos, hospital e cemitério. É o mesmo tipo de volume que a tabela descreve para 2021, e também não entra na busca de texto.
 
@@ -336,6 +363,23 @@ São formulários de óbito do estado, com foto, na coleção "Brasil, São Paul
 Exemplo inventado: Rita Curió morava em Minas e não está nos óbitos de lá. A busca por São Paulo traz o formulário, com a rua dela em Minas e os pais.
 
 *Engana* porque o índice trocou a cidade do óbito, e o título do rolo trazia outra: vale o que está no papel. Cônjuge e filhos não estavam no formulário: isso se vê na certidão. Testado em 30/12/2026 com um só, dos anos 1980, que abriu de casa. Dica de [stormofsteel](https://github.com/stormofsteel), na issue [670](https://github.com/jotage0410/genealogia-brasil/issues/670).
+
+### Piracicaba: notas de falecimento e um dicionário de moradores
+Serve para subir uma geração a partir de quem morreu há pouco, sem esperar a certidão. Os três sites são grátis e abrem sem login.
+
+| Site | O que traz |
+|---|---|
+| [Histórias de Nassif](https://historiasdenassif.com.br/) | Notas de falecimento, com idade, pais, cônjuge e filhos, e entrevistas com moradores antigos |
+| [Pirapop](https://pirapop.com.br/) | Notas de falecimento, uma página por mês |
+| [Dicionário de Piracicabanos](https://www.ihgp.org.br/wp-content/uploads/2023/07/Dicionario_dos_Piracicabanos.pdf), do Instituto Histórico, em PDF | Verbetes de moradores e comerciantes, com datas, cônjuge e filhos |
+
+1. Num buscador, escreva o nome completo e `Piracicaba`.
+2. No primeiro site, use `https://historiasdenassif.com.br/?s=SOBRENOME`. No Pirapop, abra a página do mês e use Ctrl+F.
+3. Procure no dicionário o sobrenome dos pais.
+
+Exemplo inventado: a nota de Rita Curió diz que ela era filha de Bento Jatobá. O verbete de Bento traz o ano em que nasceu e a mulher.
+
+*Engana:* a nota tem erro de digitação e é pista, não certidão. Ela cita filhos vivos: **não anote nem pesquise quem está vivo.** Testado em 31/12/2026: as pessoas procuradas vieram nas notas, com os pais. Vimos notas de 2024 e 2026 e um mês só do Pirapop; não sabemos se elas cobrem todos os óbitos. Dica de [fooabobabar](https://github.com/fooabobabar), na issue [1007](https://github.com/jotage0410/genealogia-brasil/issues/1007).
 
 ## Presencial
 

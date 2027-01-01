@@ -110,6 +110,15 @@ Exemplo inventado: Quirino Jatobá morreu solteiro. O inventário lista cinco so
 
 *Engana* porque o título e o ano no catálogo podem estar errados: uma divisão de terras de 1900 estava guardada como habilitação de casamento de 1881 a 1899. Testado em 27/12/2026, num inventário de 1913 do interior de Minas. Dica de [rodrigoleonessa](https://github.com/rodrigoleonessa), no [PR 64](https://github.com/jotage0410/genealogia-brasil/pull/64).
 
+### Sem inventário na família? Leia o de quem emprestava dinheiro
+Padre e comerciante costumavam emprestar na vila. O inventário deles lista quem devia, e mostra quem vivia ali e quando.
+
+1. Procure os inventários da vila e escolha o de quem tinha loja ou emprestava.
+2. Vá direto às "dívidas ativas", que é o que deviam ao morto.
+3. Leia depois os recibos e as letras, que são promessas de pagamento. Passe todos os nomes pela sua lista.
+
+Exemplo inventado: Bento Jatobá aparece devendo 50$000 em 1867. Estava vivo e tinha negócio na vila. *Engana* porque a lista não diz os pais, e nome parecido pode ser outra pessoa. Testado em 31/12/2026: as 184 fotos de um inventário de 1868 traziam dezenas de moradores. Dica de [felipefjo](https://github.com/felipefjo), na issue [1128](https://github.com/jotage0410/genealogia-brasil/issues/1128).
+
 ## Portugal e Angola, o que veio junto com a herança
 
 Se a família tinha vínculos com Portugal, vale procurar um **processo de imposto sucessório** em Lisboa, mesmo que a morte tenha ocorrido em Angola. Para provar quem herdava, a família podia juntar traslados, cópias de assentos feitas a partir dos livros.
@@ -262,6 +271,8 @@ Exemplo inventado: não há batismo de Bento Jatobá. Na divisão da Fazenda Boa
 *Engana* a mulher citada, que pode ser a segunda, e não a mãe dos filhos. Só aparece quem tinha parte na terra: filho que falta ali pode ser filho assim mesmo. A transcrição erra sobrenome, então confira na imagem.
 
 Testado em 30/12/2026 em um processo só, do século 19, da Zona da Mata de Minas: a petição e o mandado, lidos na imagem, deram o pai de vários irmãos. As escrituras, lidas na transcrição, deram o nome da primeira mulher. Dica de [nicolasbicalho](https://github.com/nicolasbicalho), na issue [783](https://github.com/jotage0410/genealogia-brasil/issues/783).
+
+**O edital também saía no jornal.** Ele chamava os donos ausentes e pode dar os pais de uma mulher casada. Quem inscrevia a terra no Registro Torrens, de 1890 em diante, dava os nomes dos vizinhos e dos moradores. [Como achar no jornal de Minas](../fontes/minas-gerais.md#jornal-minas-gerais-os-editais-de-terra-com-herdeiros-vizinhos-e-moradores). Em outros estados, não testamos: tente o diário oficial de lá.
 
 ### Como o dono adquiriu a terra
 Registro de terras não é só nome de sítio. A frase "havida por..." muitas vezes diz o parentesco: "herança de seu falecido pai", "meação por morte do marido", "por cabeça de sua mulher, no inventário do sogro".

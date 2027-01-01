@@ -120,6 +120,13 @@ Exemplo inventado: Bento Jatobá, 30 anos, entrou no Rio Grande do Sul em 20 de 
 
 A lista prova a chegada, não o nascimento, e a que lemos não dizia a cidade. Abra poucos PDFs por vez, no navegador. Testado em 29/12/2026, com uma família: nomes iguais, e uma idade com um ano de diferença. Dica de [Avila237](https://github.com/Avila237).
 
+**Chegou em 1893?** O FamilySearch tem listas do porto do Rio no [filme 004109383](https://www.familysearch.org/pt/search/film/004109383), dos [Registros de imigrantes, 1808 a 1922](https://www.familysearch.org/pt/search/catalog/379918). Trazem navio, dia, procedência, nome, estado civil e nação. É só imagem, com conta grátis.
+1. Vá à imagem 362 e siga pela data de chegada. O trecho lido vai de 24 de março a maio de 1893. O catálogo tem 72 filmes.
+2. Comece pela data do passaporte e leia os navios das semanas seguintes.
+3. Confirme o navio no jornal, na coluna "Entradas no dia" da *Gazeta de Notícias*, pelo [PDF da edição](09-jornais.md#a-edição-também-existe-em-pdf-por-endereço). O código é 103730, e em 1893 a edição 86 é a de 28 de março.
+
+Exemplo inventado: Bento Jatobá tirou passaporte no começo de abril e aparece em maio, num vapor vindo de Lisboa. *Engana* porque falta a idade de muita gente, e a aldeia nunca aparece. Nome igual não basta: compare os vizinhos da lista com os passaportes do mesmo distrito. Testado em dezembro de 2026, na imagem. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [1060](https://github.com/jotage0410/genealogia-brasil/issues/1060).
+
 ### O imigrante trocou de nome? Ache o casamento pelo sogro
 Serve para quando a família só conhece o nome abrasileirado, e a busca por ele não traz o casamento. No papel, o noivo pode estar com o nome de origem, árabe por exemplo. O nome do pai da noiva não mudou.
 
@@ -244,6 +251,7 @@ O seu país não está na tabela, ou você quer mais sites? Veja [Europa: onde p
 | Alemanha | [Renânia do Norte-Vestfália](#alemanha-renânia-do-norte-vestfália), registro civil com foto. [Hesse Renano](#alemanha-hesse-renano-da-aldeia-ao-livro-da-igreja), lista de imigrantes e livros de igreja. Mosela e Sarre: [listas de quem emigrou](#alemanha-mosela-e-sarre-listas-de-quem-emigrou). Região de Trier: [índices dos livros de famílias](#alemanha-região-de-trier-os-índices-dos-livros-de-famílias-das-aldeias). Para o resto, [comece pela religião da família](#alemanha-o-resto-do-país). Já estava no Brasil? [Matrícula no consulado](#alemanha-ele-se-inscreveu-no-consulado) |
 | Holanda | [Open Archives](#holanda-quem-morreu-no-porto-antes-de-embarcar): óbito de emigrante que morreu no porto. [Alemães anotados na fronteira](#holanda-alemães-anotados-na-fronteira-de-1823-a-1828), de 1823 a 1828 |
 | França | [FranceArchives](#frança-uma-busca-só-em-muitos-arquivos), uma busca por nome em muitos arquivos |
+| Inglaterra | [FreeREG](#inglaterra-o-batismo-no-freereg-sem-conta), batismos, casamentos e enterros transcritos, sem conta |
 | Polônia | [Geneteka e GenBaza](#polônia-do-índice-ao-livro), índices e livros da Mazóvia. Outras regiões: [três impérios, três arquivos](#polônia-e-ucrânia-que-império-era) |
 | Hungria | [Aldeias alemãs do Bakony](#hungria-aldeias-alemãs-do-bakony-em-veszprém), livros de igreja. Mapas, jornais, anuários e papéis de arquivo: [Hungaricana](https://library.hungaricana.hu/hu/), na [lista](../fontes/lista.md) |
 | Ucrânia | [Que império era](#polônia-e-ucrânia-que-império-era). Achou dois livros do mesmo ato? [Veja a diferença](06-leitura-de-documentos.md#quando-há-dois-livros-do-mesmo-ato) |
@@ -368,6 +376,17 @@ Exemplo inventado: Bento, lavrador, filho de Joaquim Jatobá e Rita Curió, da R
 
 *Engana* porque a data é a do julgamento, e não a da viagem, e muita ficha não tem imagem. Só entra rapaz em idade de recrutamento. Testado em 29/12/2026, em Monção: um processo de 1896 deu os pais e a freguesia, e os mesmos pais estavam no casamento de uma irmã em São Paulo. Dica de [oprprfbio](https://github.com/oprprfbio), na issue [551](https://github.com/jotage0410/genealogia-brasil/issues/551).
 
+### Portugal: o soldado, nos livros de matrícula do GERMIL
+Serve quando a família só sabe que ele veio de Portugal e foi soldado. O [GERMIL](https://ahmgermil-exercito.defesa.gov.pt/), do Arquivo Histórico Militar, em Lisboa, tem fichas tiradas dos livros de matrícula de 1763 a 1908. É grátis, sem cadastro e sem código. A ficha é um resumo, sem a foto do livro.
+
+1. Escreva o nome e clique na lupa. Abriu com aviso de erro? Feche o aviso e siga.
+2. Clique em **Ver registo**. A ficha pode trazer o ano de nascimento, a localidade, a altura, os olhos e o cabelo, e às vezes o pai e a mãe.
+3. Veja as fichas vizinhas do mesmo livro, no **Plano de classificação**. Se muitas são da mesma região, foi ali que o grupo se alistou.
+
+Exemplo inventado: a ficha de Bento Jatobá diz a aldeia onde nasceu e que era filho de Tomé Jatobá.
+
+*Engana* porque a busca simples acha o soldado pelo nome dele, e não pelo do pai. O mesmo homem pode ter uma ficha por livro, com a terra diferente, e algumas listas só dizem nome e posto. Testado em 31/12/2026: um sobrenome comum trouxe 3.379 resultados; a ficha aberta tinha localidade e sinais, sem os pais, e outras tinham os pais. Dica de [leoporto15](https://github.com/leoporto15), na issue [1173](https://github.com/jotage0410/genealogia-brasil/issues/1173).
+
 ### Portugal: o livro de batismo tem anos quase vazios
 Serve quando a pessoa não está no livro da freguesia, e o padre deixou anos sem escrever.
 
@@ -383,6 +402,14 @@ Exemplo inventado: Bento Jatobá nasceu em 1884 e não tem batismo. A lista de 1
 Testado em 28/12/2026 em um livro de uma freguesia de Portugal, do fim do século 19, lido na imagem: quatro anos estavam quase vazios e cinco tinham a lista. A pessoa procurada não estava nela, e não pedimos nenhum registro à conservatória. Dica de [eloynunes](https://github.com/eloynunes), no [PR 156](https://github.com/jotage0410/genealogia-brasil/pull/156).
 
 **As datas do catálogo não contam os buracos.** Um livro descrito como 1730 a 1776 pulava nove anos no meio, dentro da mesma imagem. Confira o ano folha a folha antes de dizer que a pessoa não foi batizada ali. Há também livro que está no catálogo e não tem foto nenhuma. Exemplo inventado: Bento Jatobá nasceu em 1750, e o livro vai de 1748 direto a 1757. O que falta é o ano, e não o Bento. E abra a janela: a idade dita no Brasil pode errar em cinco anos. Testado em 29/12/2026, em livros de uma freguesia do distrito de Bragança. Dica de [armand1m](https://github.com/armand1m).
+
+**O batismo pode estar no livro de muitos anos depois.** Vale para os livros de 1860 a 1911, um por ano. Quando o padre esquecia um batismo, a pessoa, já adulta, pedia ao bispo que o registro fosse aberto. Ele entra no livro do ano do **pedido**. Procure quando os irmãos estão na freguesia e só a pessoa falta.
+1. Leia o índice do fim do livro do ano certo, e as margens: pode haver nota que manda para o assento de outro ano.
+2. Não há nota? Veja os livros de quando a pessoa tinha de 15 a 30 anos, antes de casar ou viajar. O assento atrasado é bem mais comprido e fala em ordem e justificação.
+3. Comece pela última página: o visto do arcipreste às vezes cita o número dos assentos atrasados.
+4. A lista do [tombo.pt](https://tombo.pt) pode parar antes do fim. No [Digitarq](https://digitarq.arquivos.pt), abra um livro e clique no nome da série, à esquerda: aparecem todos.
+
+Exemplo inventado: Bento Jatobá falta no livro de 1868, onde estão os irmãos. O registro dele é o último do livro de 1889. *Engana* porque foi feito de memória: confira pais, avós e padrinhos com os batismos dos irmãos. Testado em 30/12/2026, numa freguesia do interior: ao menos quatro registros assim em dois livros seguidos, e a lista do Tombo parava em 1889, com o Digitarq indo até 1911. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [1057](https://github.com/jotage0410/genealogia-brasil/issues/1057).
 
 **O mesmo livro em dois arquivos.** Muitas freguesias têm livros num arquivo distrital (código `PT/AD...`) e outros na Torre do Tombo (código `PT/TT/PRQ/...`), com o mesmo final de código e anos diferentes. No Digitarq, busque a freguesia nos dois e junte os anos. Um livro só pode guardar mais de cem anos de casamentos, e o de batismos pode começar muito depois. Exemplo inventado: Vila do Cedro tem no arquivo distrital casamentos de 1706 a 1858 num livro de 448 imagens, e batismos só de 1873 em diante; na Torre do Tombo, o mesmo final de código traz 1753 a 1911. *Engana* porque o site de um arquivo não avisa que o outro tem mais anos. Testado em 28/12/2026 em duas freguesias do Norte: nos casamentos dos anos 1660 já vinham os pais dos noivos. Dica de [helommr](https://github.com/helommr), no [PR 165](https://github.com/jotage0410/genealogia-brasil/pull/165).
 
@@ -499,6 +526,14 @@ Exemplo inventado: "Bento Jatobá, 20 anos, solteiro, de Barcelos, para a Bahia"
 
 *Engana* porque quem viajou antes dos passaportes guardados não aparece. E casal com nome comum pode ser outro: veja se ele ainda batizava filhos lá quando o seu já estava no Brasil. Testado em 28/12/2026: a busca trouxe 44 fichas de passaporte de um sobrenome em uma freguesia, de 1889 em diante, e li na imagem um casamento e batismos, em livros de 1826 a 1833. Dica de [jefterxavier](https://github.com/jefterxavier).
 
+**Veio do distrito da Guarda?** Tente antes a busca por nome do [Passaportes Portugueses](https://passaportes.genea.pt/), mais abaixo. Não veio nada? Folheie os Termos de Identidade do Governo Civil, no Digitarq: são 50 livros, de 1879 a 1907, com falhas. Trazem destino, dia, idade, altura, ofício, pais e freguesia. Grátis, sem conta, só imagem.
+1. Abra um [livro da série](https://digitarq.arquivos.pt/fileViewer/18f92d16ddeb465285836481ea54fb9a), o 8, de 1891 a 1893, e clique no nome dela, à esquerda, para ver todos os anos. O código é `PT/ADGRD/ACD/GC/H-HD/007`.
+2. Cada imagem é uma pessoa, em ordem de data. De agosto de 1898 em diante, leia só as ímpares: as pares são o verso.
+3. Olhe o meio da página: nome, pais e freguesia. O sobrenome do viajante muitas vezes falta, então procure pelos pais.
+4. Confira o concelho: há freguesias de mesmo nome em concelhos diferentes.
+
+Há também o Registo de Passaportes, `H-HD/005`: 1871 a 1874, 1906 a 1920 e 1925 a 1937. Exemplo inventado: Bento Jatobá aparece só como "Bento Luiz, filho de João Jatobá", para o Rio de Janeiro. *Engana* porque é a licença, e não o embarque, e mulher e filhos podem estar só nas observações, à esquerda. Faltam partes de 1888, 1899 e 1901. Testado em 30 e 31/12/2026: os livros 8 a 24, de 1891 a 1900, foram lidos, e quatro registros procurados estavam lá. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [1059](https://github.com/jotage0410/genealogia-brasil/issues/1059).
+
 **Veio do distrito de Coimbra?** Os processos de passaporte estão no texto completo do FamilySearch, com login grátis. Os que lemos têm de 10 a 12 folhas: pedido, cópia do batismo, sinais físicos, registro criminal, licença do marido ou do pai e, às vezes, carta da família.
 1. No [texto completo](https://www.familysearch.org/pt/search/full-text), busque o sobrenome raro entre aspas, com o sinal de mais: `+"Alves Jatobá"`. Não filtre por país. Com o filtro de Portugal, a nossa busca zerou.
 2. Troque a grafia. A leitura automática erra letra parecida, e o escrivão usava formas antigas, como Joze, Thereza e Simoens.
@@ -603,6 +638,19 @@ Serve para ler um batismo ou casamento cujo livro sumiu ou não tem imagem. A pa
 Exemplo inventado: o livro de casamentos do Ipê não está na internet, mas o processo do padre Bento Curió copia o casamento dos avós dele, com as testemunhas.
 
 *Engana* porque a transcrição troca nomes, e a cópia antiga também erra: numa delas, a data não batia com a do livro. O processo pode estar guardado sob outra freguesia do mesmo santo. Testado em 31/12/2026, numa freguesia do Minho, com um processo lido na imagem. Dica de [fornalhacriativa](https://github.com/fornalhacriativa).
+
+### Portugal: só o nome dos pais, sem a freguesia, no texto completo
+Serve quando o papel do Brasil dá os pais do emigrante, mas só diz "natural de Portugal". A busca lê os livros de batismo e os processos de padre que têm transcrição.
+
+1. Copie do casamento, ou do nascimento de um filho, o nome completo do pai e da mãe do emigrante.
+2. No [texto completo](https://www.familysearch.org/pt/search/full-text), com conta grátis, busque o mais raro dos dois, entre aspas e com `+`: `+"Curió Pitanga"`. Não ponha lugar.
+3. Não veio? Tire o segundo nome de batismo e teste a grafia antiga, como Jozefa e Araujo.
+4. Abra o resultado, ponha `?view=fullText` no fim do endereço e leia na página qual é a freguesia. O título do catálogo pode dizer outra.
+5. Com a freguesia, busque os nomes dos pais e dos avós. Apareceu "Processos de habilitação sacerdotal"? Um tio ou irmão quis ser padre. [Folheie o processo inteiro](#portugal-o-processo-de-padre-copia-assento-de-livro-perdido).
+
+Exemplo inventado: Bento Jatobá casa no Rio como filho de Antonio Jatobá e Maria Curió Pitanga. A busca traz o batismo dele no Minho. A dos avós traz o processo do tio, Anselmo, com o casamento dos avós copiado.
+
+*Engana* porque o batismo quase nunca diz que a pessoa emigrou: o que liga os dois lados são os nomes completos dos pais e a idade, e com nomes comuns isso não basta. O mesmo nome passa de pai para neto. Nem todo livro tem transcrição, e a busca às vezes mostra zero ou erro: recarregue. Testado em 31/12/2026 com uma família do Minho: o nome da mãe levou ao batismo, lido na imagem, e o dos avós, a dois processos do século 19. Fora de Braga, não testamos. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [1121](https://github.com/jotage0410/genealogia-brasil/issues/1121).
 
 ### Portugal: dois homens com o mesmo nome, separados pelo neto padre
 Serve quando há dois homens com o mesmo nome no lugar, ou quando o óbito parece trocar o nome da mulher. O processo do neto traz os quatro avós e testemunhas da terra deles.
@@ -1989,6 +2037,19 @@ O livro sumiu? Isso não livra a família de provar a inscrição: foi o que dec
 
 Testado em 28/12/2026: três letras inteiras do índice de Porto Alegre, lidas na imagem. Os nomes procurados não estavam lá. Os outros consulados e o pedido do livro original, não testamos. Dica de [jefterxavier](https://github.com/jefterxavier).
 
+### Inglaterra: o batismo no FreeREG, sem conta
+O [FreeREG](https://www.freereg.org.uk/search_queries/new) é uma base de transcrições de livros de igreja, feita por voluntários. Serve quando a busca do FamilySearch não traz o batismo do inglês que veio para o Brasil. A ficha dá os pais, o ofício do pai e, às vezes, o sobrenome de solteira da mãe. Grátis, sem conta e sem a foto do livro.
+
+1. Em "Surname", ponha só o sobrenome. Em "First year" e "Last year", um intervalo folgado.
+2. Em "County", escolha o condado. Em "Record type", marque "Baptism". Clique em "Search".
+3. A mesma linha traz dois nomes? É a mesma criança, e o segundo leva o sobrenome do outro lado da família, em geral o da mãe.
+4. Clique em "View" e anote os pais e o ofício ("Father occupation"). Abra também os irmãos: a mãe igual confirma o casal, mesmo quando o pai muda de ofício.
+5. Clique no nome da igreja: a página mostra quantos registros há por década.
+
+Exemplo inventado: "Bento ASHDOWN / Bento REED", 1825, filho de John Ashdown, açougueiro, e Mary Reed. Em 1830, a irmã Rita tem os mesmos pais, e ele já é professor.
+
+*Engana* porque é transcrição, com letra trocada, e há igreja com décadas quase vazias: zero não prova nada. Confira no livro antes de dar como provado. Testado em 31/12/2026, em Suffolk: só com o sobrenome, o condado e os anos de 1822 a 1840 vieram 231 resultados, e o batismo de 1825 estava lá. Dica de [gustoleao](https://github.com/gustoleao), na issue [1169](https://github.com/jotage0410/genealogia-brasil/issues/1169).
+
 ### Holanda: quem morreu no porto, antes de embarcar
 Muito alemão vinha para o Brasil por um porto holandês. Se alguém morria ali, ou no navio ainda parado, o óbito podia ficar no registro civil holandês. Serve quando a família chega aqui com o pai ou a mãe **sozinho com filhos pequenos** e ninguém sabe o porquê.
 
@@ -2342,6 +2403,14 @@ Até o fim da Primeira Guerra Mundial (1918), o território da Síria e do Líba
 - **Lá fora:** há poucos registros digitalizados abertos em comparação à Europa. Depois de descobrir a aldeia (*qarya*) e a confissão religiosa nos papéis brasileiros, o caminho costuma ser a paróquia local, os registros civis (*ikhraj qayd* no Líbano) via consulado ou pesquisador local.
 
 Escrito por [brunomartinsmv](https://github.com/brunomartinsmv), no [PR 27](https://github.com/jotage0410/genealogia-brasil/pull/27). Em 27/12/2026 ele viu quais endereços abrem. **Ninguém fez ainda uma busca com nome aqui.** Se você fizer, conte o que deu.
+
+**A cidade é Antioquia?** Ela foi síria até 1939 e hoje é Antakya, na Turquia. Por isso o papel daqui pode dizer Síria ou Turquia.
+1. Procure o casamento na igreja, no Brasil, da pessoa e dos irmãos. Ele pode dizer a cidade do batismo, quando o civil só diz Síria.
+2. Teste as grafias Antiochia, Antioquia, Antakia e Antakya.
+3. Veja os proclamas nos jornais, a Catedral Ortodoxa Antioquina de São Paulo e a Sociedade União Antiochina, de 1925.
+4. Para saber que arquivos existem, em Istambul e em São Paulo, abra os [slides de uma aula](https://cms-z-assets.familysearch.org/f2/ce/97da8bcfa4469a014ea43cc5b060/presentation-slides-from-rubble-to-roots-mapping-genealogical-data-and-cultural-heritage-in-post-earthquake-antioch.pdf) sobre essas famílias, em inglês, grátis, ou a [reportagem em português](https://revistapesquisa.fapesp.br/terremotos-na-turquia-impactaram-trajetoria-de-pesquisador-brasileiro/). Não são base de nomes.
+
+Exemplo inventado: o civil diz que Salim Jatobá é sírio; o casamento do irmão, na igreja, diz que foi batizado em Antiochia. *Engana* a palavra "antioquino", que é também o nome da igreja e não prova a cidade. Os arquivos das igrejas de lá estavam inacessíveis depois do terremoto de 2023. Testado em 31/12/2026 num caso: um casamento católico dos anos 1930 disse a cidade, e o civil não. A catedral e a sociedade, não testamos. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [1061](https://github.com/jotage0410/genealogia-brasil/issues/1061).
 
 ### Europa: em que arquivo está o papel
 Serve quando você sabe a cidade ou a região, mas não que arquivo guarda os papéis de lá. O [Archives Portal Europe](https://www.archivesportaleurope.net/) junta os catálogos de arquivos de [mais de 30 países](https://digitalorientalist.com/2024/01/30/archives-portal-europe-an-invaluable-tool-for-digital-archival-research/), grátis e sem cadastro. Ele mostra a descrição do papel e leva ao site do arquivo.

@@ -16,10 +16,10 @@ Antes de mexer em qualquer coisa, `python3 ferramentas/copia.py guardar`. Se nad
 4. Passe os nomes novos pelos papéis antigos: `python3 ferramentas/nomes.py texto minha-familia --so "NOME"`. Achado de passagem que está em "ver" é trabalho quase pronto.
 5. Veja que linhas de `metodos/01-caminhos.md` ainda não foram feitas em cada ramo. Com dez buscas ou mais no diário, `python3 ferramentas/buscas.py placar` mostra que caminho está rendendo nesta família. `python3 ferramentas/geracoes.py` mostra em quem cada linha parou.
 
-Responda em uma tela:
+Responda em uma tela. Tire o que a pessoa já disse que não quer, em "Como combinamos", no dossiê: sem gasto com certidão, a parte **Você pede** some.
 
 - **Eu faço agora**: até três, em ordem, com o motivo. Comece pela primeira se a pessoa disse "continua".
-- **Você abre**: códigos, imagens em centro FamilySearch, com endereço e o que procurar.
+- **Você abre**: códigos, imagens em centro FamilySearch, com endereço e o que procurar. São muitos? Junte num pedido só, por site (`metodos/23-rodadas-e-economia.md`).
 - **Você pergunta**: duas ou três perguntas para o parente mais velho de cada lado. Diga quem ainda não foi ouvido.
 - **Você pede**: certidão ou processo, com livro e folha, e quanto custa se souber.
 - **Espera o seu sim**: quantos itens em `PENDENTE-DE-OK.md`, e o que `python3 ferramentas/lancar.py` mostra como achado que ainda não foi para o FamilySearch. O que mudou depois de lançado vem primeiro.

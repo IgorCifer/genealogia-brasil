@@ -9,6 +9,7 @@ Quem conferiu e quando: brunomartinsmv, dezembro de 2026. O recenseamento de 192
 | [Arquivo Público do Estado do Rio de Janeiro (APERJ)](https://www.aperj.rj.gov.br) | Acervos do governo estadual/provincial (Niterói e interior fluminense), polícias políticas, terras e fundos privados | Grátis. Lembre que o APERJ cobre a antiga Província/Estado do Rio; papéis da antiga Corte e Distrito Federal costumam estar no Arquivo Nacional ou no AGCRJ | endereço abriu em 27/12/2026; falta busca de controle |
 | [SIAN, Arquivo Nacional](https://sian.an.gov.br) | Entrada de estrangeiros (1875 a 1987), processos de naturalização, patentes, sesmarias e fundos federais e da Corte | Grátis, exige cadastro simples no site. Veja também o guia [imigrantes](../metodos/11-imigrantes.md) | endereço abriu em 27/12/2026; pede cadastro/verificação |
 | [Hospedaria da Ilha das Flores](https://www.familysearch.org/pt/search/catalog/379918), no FamilySearch, filme 4109539 | Entrada e saída de quem dormiu na hospedaria de imigrantes do Rio. São três livros no mesmo filme. O segundo acaba na imagem 362, com entradas que parecem de 1917 ou 1918. O terceiro começa na imagem 370, com saídas de janeiro de 1920, antes do que diz o catálogo | Conta grátis. Folheie pela imagem, sem contar com a busca por nome. Exemplo inventado: Bento Jatobá chegou em março de 1919. Nenhum dos três livros parece cobrir esse mês, então não o achar ali não quer dizer nada. Quem tinha parente à espera não dormia lá e não aparece | imagens 362, 363, 366, 367 e 370 a 382 vistas a olho em 28/12/2026. As folhas de janeiro de 1920 estão rasgadas e trazem quase só famílias do Nordeste. O resto não foi lido. Dica de [eloynunes](https://github.com/eloynunes), no [PR 156](https://github.com/jotage0410/genealogia-brasil/pull/156) |
+| [Registros de imigrantes, 1808 a 1922](https://www.familysearch.org/pt/search/catalog/379918), no FamilySearch, filme 004109383 | Lista de quem entrou no porto do Rio, navio por navio, também de quem não passou pela hospedaria. O trecho lido vai de 24 de março a maio de 1893 | Conta grátis, só imagem. [Como usar](../metodos/11-imigrantes.md#navio-achar-a-lista-do-porto-do-rio-pela-data-de-1895-a-1898) | lido na imagem em dezembro de 2026. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [1060](https://github.com/jotage0410/genealogia-brasil/issues/1060) |
 | [Bases de Dados do Arquivo Nacional](https://www.gov.br/arquivonacional/pt-br/servicos/bases-de-dados/bases) | Acervo Judiciário do Rio (inventários, casamentos, coleção "Escravos"), Ofícios de Notas do Rio e "Movimentação de Portugueses no Brasil" (1808 a 1842, 64 mil registros) | Grátis, mas algumas bases ficam intermitentemente fora do ar. Se uma base não abrir, volte outro dia e anote no diário de buscas | página de lista abriu em 27/12/2026; falta controle individual nas bases |
 | FamilySearch, Igreja Católica (1616 a 2017) e Registro Civil do Rio de Janeiro (1804 a 2013) | Batismos, casamentos, óbitos paroquiais e livros de cartório da capital e de municípios fluminenses | Conta grátis no navegador ([Pesquisar no FamilySearch](https://www.familysearch.org/pt/search/)). Na capital, muitos cartórios antigos foram divididos em circunscrições (1ª a 14ª); busque também por freguesia (Candelária, Sacramento, Santana, São José, Glória, Engenho Velho, Inhaúma, Campo Grande) | exige login no navegador; não testado aqui |
 | [Hemeroteca Digital Brasileira](https://memoria.bn.gov.br/hdb/uf.aspx), Biblioteca Nacional | A maior coleção de jornais do país: *Jornal do Commercio*, *Gazeta de Notícias*, *Correio da Manhã*, *O Paiz*, *Diário do Rio de Janeiro* e folhas do interior (Campos, Niterói, Petrópolis, Vassouras, Barra Mansa) | Grátis no navegador; pede código de verificação ao abrir páginas. Jornais do Rio publicavam atos do governo imperial e federal para o Brasil inteiro | usado em pesquisas anteriores; exige navegador e código |
@@ -85,6 +86,20 @@ Serve para achar um nascimento na capital quando a busca por nome dá zero. São
 *Engana* de quatro jeitos. Dentro da letra, a ordem é a do registro, não a alfabética: leia até o fim. O "v" de verso é um sinal pequeno e parece número; como as folhas sobem, a linha de cima e a de baixo tiram a dúvida. Os mesmos anos podem aparecer em dois volumes. E há índice com cadeado: na 6ª, na 8ª e na 10ª, cinco volumes de anos entre 1898 e 1909 mostraram "imagem com restrição" já na primeira imagem. Quem nasceu há menos de 110 anos e não tem óbito conta como vivo: não pesquise.
 
 Testado em 30/12/2026 na 8ª: o índice "1906, Ago-1908, Fev" trouxe um nascimento que a busca por nome não mostrava, e o termo foi lido no livro. Também na 8ª, parte do índice de 1904 abriu; ali o nome procurado não estava. Das outras circunscrições, só vi os títulos, em 31/12/2026. Cascadura e Olaria não mostram índice de nascimento. Há também índices de casamento e de óbito nas 13, que não testei. Dica de [raffasoares-a11y](https://github.com/raffasoares-a11y).
+
+### Cidade do Rio, freguesia de Santa Rita: dois índices de igreja
+Dão o livro e a folha em minutos, sem ler centenas de páginas. Conta grátis no FamilySearch, só imagem, sem busca por nome.
+
+| Índice | Onde | Como está |
+|---|---|---|
+| Casamentos, 1803 a 1850 | [filme 004004096](https://www.familysearch.org/pt/search/film/004004096), item 3 | Datilografado, por ano e primeiro nome do noivo, com noiva, data, livro e folha |
+| Batismos, século 18 ao 19, livros 2 a 13 | [filme 004626446](https://www.familysearch.org/pt/search/film/004626446), item 2 | À mão, por nome da criança e, dentro dele, o do pai. O catálogo diz 1751 a 1765, mas vai até o século 19. A primeira imagem está fechada: comece pelas seguintes |
+
+**Faltou uma página no índice de casamentos? Leia pelo verso.** Algumas folhas foram puladas na filmagem. Amplie a página da esquerda da imagem seguinte, que parece em branco: o texto do outro lado aparece fraco e ao contrário. Espelhe a foto num editor de imagem para ler.
+
+Exemplo inventado: Bento Jatobá casou em 1830, e a página da letra B não está lá. Na imagem seguinte, o verso mostra o nome dele ao contrário, com a data e a folha.
+
+*Engana* porque quem casou ou batizou ali com licença de outra freguesia pode ter o termo só na freguesia de casa: dois casos assim não estavam no índice. Testado em 30/12/2026: partes dos dois índices e as folhas puladas de vários anos, lidas na imagem. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [1058](https://github.com/jotage0410/genealogia-brasil/issues/1058).
 
 ### Petrópolis: os livros do site são dos outros distritos
 Serve para não concluir que a pessoa "não nasceu em Petrópolis". Na lista de nascimentos de 1899 a 1912, em Imagens, no FamilySearch, não achamos nenhum livro do 1º distrito, o Centro.
@@ -170,7 +185,30 @@ Serve para achar um óbito que a busca por nome não traz, sem folhear o livro i
 
 Exemplo inventado: Bento Jatobá morreu em 1931. No índice de 1931, letra B, está "folha 40".
 
-*Engana* porque a cidade tem outros cartórios, e a mesma letra pode continuar depois de outra. Há também um "Índice de Óbitos 1889-1988", datilografado, com parte das imagens fechada. Visto em 28/12/2026 na letra J de três índices; o nome procurado não estava, e falta testar com um óbito que se sabe estar lá. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [198](https://github.com/jotage0410/genealogia-brasil/issues/198).
+**Parte dos índices não abre de casa.** Visto um por um em 31/12/2026, com conta grátis: abrem os de março de 1930 a abril de 1935 e o de julho de 1945 a outubro de 1946. Os oito de abril de 1935 a março de 1945 estão restritos. Nesses anos:
+1. Use a busca por nome da coleção. Um óbito de 1943 abriu na imagem por esse caminho.
+2. Tente o próprio livro de óbitos. O de 1935 a 1936 abriu, mesmo com o índice fechado.
+3. Para ler os índices fechados, vá a um [centro do FamilySearch](https://www.familysearch.org/pt/centers/locator). Isso não testamos.
+
+Num caso conferido, do índice ao livro, a imagem ficava poucos números depois do número da folha. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [1062](https://github.com/jotage0410/genealogia-brasil/issues/1062).
+
+*Engana* porque a cidade tem outros cartórios, [como o de Icaraí](#são-gonçalo-e-icaraí-outros-óbitos-de-quem-morava-em-niterói), e a mesma letra pode continuar depois de outra. Há também um "Índice de Óbitos 1889-1988", datilografado, com parte das imagens fechada. Visto em 28/12/2026 na letra J de três índices; o nome procurado não estava, e falta testar com um óbito que se sabe estar lá. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [198](https://github.com/jotage0410/genealogia-brasil/issues/198).
+
+### São Gonçalo e Icaraí: outros óbitos de quem morava em Niterói
+Quem morava em Niterói pode ter morrido em São Gonçalo, ou estar no cartório de Icaraí, e não no que se chama "Niterói". Tudo na [coleção do registro civil do Rio de Janeiro](https://www.familysearch.org/search/collection/1582573), com conta grátis, só em imagem.
+
+| Cartório | O que há |
+|---|---|
+| São Gonçalo > São Gonçalo | Índices de óbitos pela letra do primeiro nome. Abrem de casa os de 1918 a 1939, 1923 a 1933, 1933 a 1945 e 1945 a 1977. O de 1941 a 1947 é restrito |
+| Niterói > Icaraí | Livros de óbitos de 1897 a 1984, sem índice à parte. Alguns abrem e outros são restritos. Na lista, vêm depois dos nascimentos: role até o fim |
+
+1. No índice do período, vá à letra do primeiro nome. José, João e Joaquim ficam separados do resto do J.
+2. Leia o pé da página: "continua na página tal" manda para bem mais adiante.
+3. Anote o livro e a folha e abra o livro de óbitos do período.
+
+Exemplo inventado: Bento Jatobá morreu em 1932. No índice de 1923 a 1933, letra B, ele está no livro 14, folha 40.
+
+*Engana* o caderno de 1918 a 1939, que junta vários livros: cada letra aparece várias vezes. Testado em 31/12/2026: uma letra inteira lida nos índices abertos, de 1930 a 1954, sem seguir até o livro de óbitos. Em Icaraí, de sete livros de 1930 a 1948, dois abriram, três eram restritos e dois não carregaram. Os cartórios de Alcântara, Itaipu e Segundo Distrito, não abrimos. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [1075](https://github.com/jotage0410/genealogia-brasil/issues/1075).
 
 ### Niterói: batismos de 1854 a 1859, com índice em cada folha
 Serve para família livre de Niterói e arredores. É um livro da igreja de São João Batista. Traz os pais e, em muitos assentos, os avós e de onde eram. Tem também batismos feitos em São Gonçalo e copiados depois.

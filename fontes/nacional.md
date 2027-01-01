@@ -276,9 +276,22 @@ Lista própria em [metodos/11-imigrantes.md](../metodos/11-imigrantes.md).
 | Quem | O que oferece | Situação |
 |---|---|---|
 | [Colégio Brasileiro de Genealogia](https://cbg.org.br) | A melhor [lista de links](https://cbg.org.br/links-uteis) que achamos, com cemitérios de dezenas de cidades | conferido |
-| [ASBRAP](https://www.asbrap.org.br) | Associação de pesquisadores, revista | conferido |
+| [ASBRAP](https://www.asbrap.org.br) | Associação de pesquisadores. Revista desde 1994, com os artigos em PDF, grátis: [como achar](#asbrap-o-artigo-em-pdf-e-o-endereço-que-mudou) | conferido |
 | [Projeto Compartilhar](http://www.projetocompartilhar.org/) | Inventários e testamentos transcritos, São Paulo e Minas | conferido |
 | [IHGB](https://www.ihgb.org.br) | Revista desde 1839, arquivo | conferido |
+
+### ASBRAP: o artigo em PDF, e o endereço que mudou
+A revista publica estudos de família, muitos de Minas e de São Paulo. Os bons dizem de onde saiu cada passo: arquivo, códice, auto e página. Serve para ver se alguém já estudou a família e para pegar o número do inventário antes de pedir a cópia. Grátis, sem login.
+
+1. Num buscador, escreva o sobrenome, o nome antigo da cidade e `ASBRAP`.
+2. O link deu erro 404? No endereço, troque `/artigos/` por `/revista/artigos/` e abra de novo.
+3. Ou abra o [acervo da revista](https://www.asbrap.org.br/index.php?mpg=09.00.00), clique no número e em "ler o artigo em PDF".
+4. No PDF, use Ctrl+F com o sobrenome, as formas antigas e o nome do lugar. Leia as notas de rodapé: é nelas que está o arquivo.
+5. Abra o papel citado no FamilySearch, ou peça ao arquivo, antes de contar como provado.
+
+Exemplo inventado: o buscador mostra `asbrap.org.br/artigos/rev99_jatoba.pdf`, que dá 404. Em `asbrap.org.br/revista/artigos/rev99_jatoba.pdf` o artigo abre, e a nota diz "inventário de Gaspar Jatobá, códice 12, auto 345, 1º ofício, 1790".
+
+*Engana* porque é estudo, e não registro: "provavelmente" é pista. Num artigo, a data de abertura do inventário não era a do processo. Testado em 31/12/2026 e 01/01/2027 com dois artigos, dos números 26 e 27: os dois abriram no endereço novo, e dois papéis citados estavam no FamilySearch. Dica de [gustoleao](https://github.com/gustoleao), na issue [1212](https://github.com/jotage0410/genealogia-brasil/issues/1212).
 
 ## Donos de fábrica e oficina em 1920
 

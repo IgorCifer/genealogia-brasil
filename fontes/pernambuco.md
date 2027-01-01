@@ -201,6 +201,9 @@ Lidos ou folheados por [Lucasilva999](https://github.com/Lucasilva999) de 23 a 2
 | Brejão | 4145522: casamentos de 1914 a 1921 (item 7) e de mai/1922 a abr/1925 (item 11) |
 | Jupi | 4145700: óbitos, em livros de 1934 a 1956. 4145701: óbitos de 1979 a 1996 (itens 6 e 7). 103444479: nascimentos de 1937 a 1939, com parte das imagens em cadeado |
 | Angelim | 4145557: óbitos, em livros de 1934 a 1940 |
+| Taquaritinga do Norte | 004146316: casamentos de nov/1948 a jan/1953 (item 5) e óbitos de jan/1951 a jul/1954 (item 11, com o título errado: veja abaixo) |
+
+**Taquaritinga do Norte, óbitos com título de casamentos.** No [filme 004146316](https://www.familysearch.org/pt/search/film/004146316), o site chama o item 11 de "Registros de casamento dez 1950-jun 1954". A placa da primeira imagem diz "ÓBITOS 11", e os termos são de óbito. Para casamento, abra o item 5; 34 das 124 imagens dele têm cadeado. Exemplo inventado: o casamento de Bento Jatobá, em 1952, se procura no item 5. *Engana* a busca de texto completo, que pode mostrar esses óbitos como casamento. Testado em 29/12/2026: imagens 1, 5 e 253 do item 11 e uma do item 5, lidas a olho. Dica de [raphaellins1994](https://github.com/raphaellins1994), na issue [1126](https://github.com/jotage0410/genealogia-brasil/issues/1126).
 
 Óbito recente cita filhos e declarantes que podem estar vivos: esses dados não se guardam.
 
