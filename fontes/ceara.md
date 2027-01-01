@@ -290,6 +290,29 @@ Exemplo inventado: Bento Jatobá e Rita Curió casaram em 1880, e o livro não d
 
 Testado em 31/12/2026, de casa, com conta grátis: lemos na imagem a mesma freguesia em nove livros, de 1880 a 1914, e vieram quatro casais procurados. Um quinto, de perto de 1915, não apareceu. Dos livros antes de 1880 e depois de 1921, só vimos o nome na lista.
 
+### Justificações e provisões: quando o noivo vinha de fora ou não tinha o batismo
+Quem vinha de outra paróquia, ou não achava o próprio batismo, levava testemunhas à Igreja. Esses processos costumam dizer os pais e o lugar de origem, quando o casamento não diz. Estão nos mesmos filmes das licenças, acima.
+
+| O que é | Anos | Número do filme | Item |
+|---|---|---|---|
+| Justificação de solteiro | 1861 a 1877 | 004815773 | 2 |
+| Justificação de solteiro | 1891 | 004815773 | 10 |
+| Justificação de casamento | 1880 a 1924 | 004815773 | 7 |
+| Justificação de batismo | cerca de 1863 a 1879 | 004815773 | 9 |
+| Justificação de batismo | desde 1891 | 004815773 | 8 |
+| Provisões e proclamas | 1875 a 1893 | 004815773 | 17 |
+| Justificações | 1886 | 004815774 | 1 |
+
+1. Abra o filme pelo número e entre no item, como nos passos 1 e 2 das licenças. Abra as páginas sem cadeado.
+2. Estes livros correm por data, e não por freguesia. Ache o mês do casamento e leia também os dois ou três meses de antes.
+3. Clique em **Transcrição** para ler ao lado da imagem. Ela ajuda a achar o ponto, mas erra muito: confira na folha.
+
+Exemplo inventado: Bento Jatobá casou no Ceará em 1870, e o livro não diz de onde ele veio. Na justificação de solteiro, duas testemunhas contam que é filho de Gaspar Jatobá e natural da Vila do Ipê.
+
+*Engana* porque só aparece quem precisou de licença ou de testemunha: não achar não prova nada. O livro de provisões traz só o casal e a freguesia, sem os pais. Há páginas com cadeado.
+
+Testado em 31/12/2026, de casa, com conta grátis: abrimos ao menos uma página de cada um desses livros e lemos três meses das provisões de 1891. Quem procurávamos não estava.
+
 ## Paróquias da Diocese de Sobral
 
 A [Diocese de Sobral](https://diocesedesobral.com.br/regioes-episcopais/araras/) informa a data de criação, o endereço e os canais de contato das paróquias. A consulta é gratuita e abriu sem cadastro ou código. A data de criação ajuda a descobrir qual paróquia atendia uma localidade na época de um batismo ou casamento.
