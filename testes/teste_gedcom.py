@@ -341,6 +341,34 @@ class Gedcom(unittest.TestCase):
         gedcom.importar(arq, para_nomes=csv_out, hoje=HOJE)
         self.assertEqual({x["nome"] for x in nomes.ler(csv_out)}, {"Bento Jatobá"})  # Rita pode ter nascido em 1920
 
+    def test_prefixo_da_data_fora_do_padrao_continua_duvida(self):
+        for ged, certo in (
+            ("Abt. 1850", (1850, None, "por volta de 1850")),
+            ("circa 1850", (1850, None, "por volta de 1850")),
+            ("c. 1850", (1850, None, "por volta de 1850")),
+            ("Bef. 12 MAY 1850", (1850, None, "antes de 12/05/1850")),
+            ("before 1850", (1850, None, "antes de 1850")),
+            ("Aft. 1910", (1910, None, "depois de 1910")),
+            ("after MAY 1910", (1910, None, "depois de maio de 1910")),
+            ("depois de 1910", (1910, None, "depois de 1910")),
+            ("Bet. 1910-1930", (1930, None, "entre 1910 e 1930")),
+            ("Between 1910 and 1930", (1930, None, "entre 1910 e 1930")),
+            ("entre 1910 e 1930", (1930, None, "entre 1910 e 1930")),
+            # no padrão, e sem dúvida nenhuma, continua igual
+            ("BET 12 MAY 1910 AND 3 JUN 1930", (1930, None, "entre 1910 e 1930")),
+            ("CAL 1850", (1850, None, "por volta de 1850")),
+            ("12 MAY 1850", (1850, "12/05/1850", "12/05/1850")),
+        ):
+            with self.subTest(ged=ged):
+                self.assertEqual(gedcom.parse_data_ged(ged), certo)
+        for data in ("Aft. 1910", "after 1910", "Between 1910 and 1930", "depois de 1910"):
+            with self.subTest(data=data):
+                arq, csv_out = self.pasta / "prefixo.ged", self.pasta / "prefixo.csv"
+                csv_out.unlink(missing_ok=True)
+                arq.write_text(f"0 HEAD\n0 @I1@ INDI\n1 NAME Rita /Curió/\n1 BIRT\n2 DATE {data}\n0 @I2@ INDI\n1 NAME Bento /Jatobá/\n1 BIRT\n2 DATE Bef. 1850\n0 TRLR\n", "utf-8")
+                gedcom.importar(arq, para_nomes=csv_out, hoje=HOJE)
+                self.assertEqual({x["nome"] for x in nomes.ler(csv_out)}, {"Bento Jatobá"})  # Rita pode ter nascido em 1925
+
     def test_importar_olha_netos_de_quem_nao_tem_data(self):
         ged = """0 HEAD
 0 @I1@ INDI
