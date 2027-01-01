@@ -873,6 +873,31 @@ Serve quando o papel só dá os dois sobrenomes da pessoa, e não os pais.
 
 **Quando engana:** dois sobrenomes comuns dão muitos casais. O índice tem falhas, então "só um casal" não é prova. Primos também podem ter os mesmos dois sobrenomes. Testado em 30/12/2026, com uma vila de Granada: um processo militar deu os pais, e o casamento de um irmão deu os avós.
 
+### Espanha: Granada, o livro de entradas do Real Hospicio, de 1754 a 1757
+Serve para achar quem some dos livros da igreja na velhice. O Real Hospicio era a casa de assistência da cidade. Cada linha traz nome, lugar de nascimento, estado civil e idade, com gente da cidade e dos povoados em volta. Às vezes diz os pais, com quem a pessoa foi casada e o dia em que saiu ou morreu.
+
+1. Com a conta grátis, procure o sobrenome dentro da pasta. Troque só a palavra do meio: `https://www.familysearch.org/pt/search/full-text/results?q.surname=SOBRENOME&q.groupName=005149878`.
+2. Ou abra a [pasta em grade](https://www.familysearch.org/pt/search/film/005149878). As imagens 3 a 24 são um índice por letra, e os assentos começam na 25.
+3. Olhe o sinal ao lado do número: a cruz aparece em quem morreu, e a bolinha em quem saiu.
+4. Leia a linha inteira na imagem. A transcrição pode grudar a linha de baixo na da pessoa.
+5. Com a idade e o povoado, procure o batismo.
+
+**Exemplo inventado:** Bento Ipê, natural de um povoado perto de Granada, viúvo, entra com 80 anos em 1755. O batismo deve estar por volta de 1675, no livro daquele povoado.
+
+**Quando engana:** o nome da mulher ou dos pais pode ficar em branco, e aí o nome sozinho não prova quem é. Idade de velho costuma ser arredondada. Sem sinal ao lado do número, o livro não conta o fim. Testado em 31/12/2026: a folha de rosto, o índice e uma página de assentos abriram de casa.
+
+### Espanha: provas de nobreza de outra família contam quem morava no povoado
+Serve para achar gente comum, que não era nobre, em anos em que o livro da igreja não abre. Para dar um hábito de Santiago, Alcántara ou Calatrava, a ordem mandava gente ao povoado do candidato. Ela ouvia moradores, com a idade de cada um, e copiava listas antigas de imposto, com os nomes de quem mandava na câmara.
+
+1. Na busca por texto do FamilySearch, junte o sobrenome e o povoado: `https://www.familysearch.org/pt/search/full-text/results?count=100&q.surname=SOBRENOME&q.text=%2BPOVOADO%20%2BSOBRENOME`.
+2. Nos resultados, olhe os que dizem "Nobility Records", "Genealogies" ou "Order Of Chivalry".
+3. Abra a folha e leia também as vizinhas. As testemunhas vêm numeradas, e as listas vêm depois delas.
+4. Anote a idade da testemunha, se ela sabe assinar e o cargo de cada um em cada ano. Quem tinha 70 anos em 1720 nasceu por volta de 1650.
+
+**Exemplo inventado:** Bento Ipê é a quarta testemunha no processo de um conde, em 1720. Diz que nasceu no povoado e tem 65 anos. O batismo deve estar por volta de 1655.
+
+**Quando engana:** a nobreza é do candidato, não da testemunha. Cargo e sobrenome iguais não provam parentesco. As listas copiadas trazem só os cargos e a família do processo, e não todos os moradores. Testado em 31/12/2026, num processo de 1724 que copia listas de 1596 a 1716, lido na imagem.
+
 ### Espanha: a caderneta do emigrante, guardada em casa
 A *Cartera de identidad del emigrante* era uma caderneta pequena da Dirección General de Emigración, que a família pode chamar de "passaporte do avô". Num papel só, ela dá as datas e as cidades para pedir as certidões na Espanha.
 
