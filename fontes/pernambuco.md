@@ -13,6 +13,7 @@ Quem conferiu e quando: brunomartinsmv, dezembro de 2026. Endereços verificados
 | [Hemeroteca Digital Brasileira](https://memoria.bn.gov.br/hdb/uf.aspx), Biblioteca Nacional | Destaque para o *Diario de Pernambuco* (o jornal em circulação mais antigo da América Latina, desde 1825), além de folhas de Olinda, Goiana, Caruaru, Garanhuns e Petrolina | Grátis no navegador; pede código de verificação ao abrir páginas. O *Diario de Pernambuco* noticiava óbitos, editais, navios e negócios de todo o Nordeste, não só de Pernambuco | usado em pesquisas anteriores; exige navegador e código |
 | [*Diario de Pernambuco* no Internet Archive](https://archive.org/search?query=identifier%3ADiarioDePernambuco_PE*) | **36.890 edições, de 1825 a 1959**: cerca de 3.000 por década entre 1830 e 1949, menos nos anos 1820 (410) e 1950 (1.471) | Grátis, sem login e **sem código de verificação**, com texto automático que dá para procurar e baixar. Passo a passo em [Diario de Pernambuco no Internet Archive](#diario-de-pernambuco-no-internet-archive-sem-código-de-verificação) | em 29/12/2026 contei as edições por década e li trechos de 11 edições no texto automático; não conferi na imagem |
 | [*Diario de Pernambuco* na Universidade da Flórida](https://ufdc.ufl.edu/title-sets/AA00011611) | 27.863 edições, dos anos 1820 aos 1920, com busca no texto do jornal | **Grátis, sem login e sem código de verificação.** Bom para começar, antes da Hemeroteca. [Passo a passo](#diario-de-pernambuco-na-universidade-da-flórida-sem-código-de-verificação) | testado em 29/12/2026: "engenho Massangana" trouxe 53 edições, e um nome inventado, nenhuma. *Engana:* zero ali não prova ausência |
+| [*Diario da Manhã*, do Recife](https://acervo.cepe.com.br/colecao-do-jornal-diario-da-manha-1927-1985) e [jornais do Recife do século 19](https://acervo.cepe.com.br/colecao-jornais-seculo-xix-recife), no acervo da CEPE, a imprensa oficial do estado | *Diario da Manhã* de 1927 a 1950 e de 1964 a 1985, uma pasta por ano; na outra coleção, jornais pequenos do Recife no século 19 | Grátis, sem login, com busca por palavra. [Passo a passo](#diario-da-manhã-do-recife-no-acervo-da-cepe) | testado em 31/12/2026: uma palavra comum trouxe 1.360 páginas em 1928; um nome inventado, zero |
 | [Projeto Resgate (Capitania de Pernambuco)](https://resgate.bn.gov.br), BN / AHU | Documentos coloniais do Arquivo Histórico Ultramarino: sesmarias, patentes, requerimentos, devassas e listas de moradores | Grátis no navegador; pode pedir verificação humana. Como Pernambuco foi capitania-mãe de boa parte do Nordeste, traz também papéis antigos de Alagoas, Paraíba, Rio Grande do Norte e Ceará | conferido em 26/12/2026; falta controle |
 | [Portal do TJPE](https://www.tjpe.jus.br) | Consulta processual, Diário de Justiça Eletrônico e informações do Memorial da Justiça de Pernambuco | Grátis no navegador para editais e informações sobre acervo judicial histórico | endereço abriu em 27/12/2026; falta busca de controle |
 | [Digitarq, Inquisição de Lisboa](https://digitarq.arquivos.pt) | Processos da visitação do Santo Ofício a Pernambuco e Itamaracá (1593 a 1595) e processos posteriores de cristãos-novos | Grátis, sem login. Passo a passo em [Inquisição](../metodos/18-inquisicao.md) | testado em [18-inquisicao.md](../metodos/18-inquisicao.md) |
@@ -82,6 +83,29 @@ A Universidade da Flórida pôs na internet as edições antigas do *Diario de P
 - **Em "Images", a página pode vir em branco.** Em "Zoomable" ela abriu.
 
 **O que testei, em 29/12/2026:** "engenho Massangana", 53 edições; um nome inventado, zero; e uma edição de 1843 aberta na imagem. Dica de [olucasfarias](https://github.com/olucasfarias), no [PR 619](https://github.com/jotage0410/genealogia-brasil/pull/619).
+
+### Listas do Diario de Pernambuco que trazem gente comum
+Estas saem com o nome completo e às vezes com o do pai:
+
+- **Eleitores do Recife**, em 1899, 1903 e 1904: número, nome, idade, pai, estado civil, ofício e lugar. **"Filho de outro" quer dizer pai com o mesmo nome**, e não pai desconhecido.
+- **Exames das escolas**, em novembro e dezembro: alunos por classe, inclusive de escola pública e noturna. Procure o nome de cada filho: irmãos podem sair na mesma nota.
+- **Crianças matriculadas** em instituição de caridade: nome, idade em meses e bairro.
+
+**Exemplo inventado:** "Bento Jatobá Curió, 38 annos, filho de outro, casado, artista, Torre". O pai também se chamava Bento Jatobá Curió.
+
+*Engana* porque há muita gente com o mesmo nome, e as notas de escola não trazem os pais: junte mais de um sinal antes de ligar. O texto automático erra muito, e zero não descarta. Testado em 31/12/2026 no site da Flórida: li na imagem duas listas de eleitores, uma de matrículas e três notas de escola, de 1899 a 1922.
+
+## Diario da Manhã, do Recife, no acervo da CEPE
+Serve para o Recife depois de 1926, onde a coleção da Flórida já acabou. Além de notícia, traz proclamas de casamento, aniversários, falecimentos e as decisões das **caixas de aposentadoria**, com o nome do associado, da esposa e dos filhos.
+
+1. Abra a [coleção](https://acervo.cepe.com.br/colecao-do-jornal-diario-da-manha-1927-1985) e escolha o ano.
+2. No leitor, escreva o nome **entre aspas** na caixa de pesquisa. A lista ao lado mostra em que edição ele aparece.
+3. Vá de uma ocorrência a outra pelas setas e leia na imagem.
+4. Repita com a grafia da época (Moysés, Luiz) e só com os dois últimos sobrenomes.
+
+**Exemplo inventado:** "Jatobá Curió", em 1936, leva à lista de uma caixa: "Bento Jatobá Curió, associado, Rita, esposa, e filhos".
+
+*Engana* porque faltam os anos de 1949 e de 1951 a 1963, e edições soltas dos outros; nome partido no fim da linha some da busca; e o jornal cita gente que pode estar viva, cujos dados não se guardam. Testado em 31/12/2026, em edições de 1927 a 1950: a palavra "Recife" trouxe 1.360 páginas em 1928, um nome inventado deu zero, e um nome conhecido apareceu e foi lido na imagem.
 
 ## Presencial
 
