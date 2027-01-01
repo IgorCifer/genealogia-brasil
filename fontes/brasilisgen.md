@@ -84,7 +84,7 @@ Exemplo inventado: o índice de inventários da cidade de Rita Curió não abre.
 | Lavras da Mangabeira | inventários (índice, relação ou livro) (1742 a 1903), processos de inventário ou testamento (1847 a 1925), terras (1856), livros e textos sobre o lugar |
 | Limoeiro do Norte | batismos, casamentos, óbitos, Guarda Nacional (1883 a 1887), livros e textos sobre o lugar |
 | Maranguape | inventários (índice, relação ou livro), processos de inventário ou testamento (1874 a 1917), terras (1854 a 1858), casamentos, Guarda Nacional, eleitores e censo (1875 a 1895), livros e textos sobre o lugar |
-| Massapê | nascimentos (1913 a 1926), casamentos (1900 a 1931), óbitos (1904 a 1933) |
+| Massapê | nascimentos (1906 a 1926), casamentos (1900 a 1931), óbitos (1904, 1905 e 1930 a 1933). [Os anos que faltam](#massapê-os-anos-que-as-fotos-cobrem-de-verdade) |
 | Milagres | inventários (índice, relação ou livro) (1811 a 1939), notas e escrituras (1878 a 1890), outros documentos |
 | Missão Velha | terras (1854 a 1857), batismos (1773 a 1838), casamentos (1881 a 1901), outros documentos (1748 a 1818) |
 | Mombaça | inventários (índice, relação ou livro) (1768 a 1897), terras (1855 a 1858), livros e textos sobre o lugar |
@@ -157,6 +157,23 @@ A [pasta](https://drive.google.com/embeddedfolderview?id=1UczLJzRedl3XrCOpePJ-1C
 Exemplo inventado: Rita Curió morreu em 1912. Pelo nome da pasta, você desistiria. O óbito está entre as últimas trinta fotos.
 
 *Engana* porque a tinta está fraca em 1877 a 1880 e em 1894 a 1896, e muito apagada de 1886 a 1892. Nesses anos muito adulto tem só o primeiro nome, e não achar ali vale pouco. Há umas dez fotos repetidas. Testado em 31/12/2026, sem login: as 204 fotos foram vistas na tela.
+
+### Massapê: os anos que as fotos cobrem de verdade
+Serve para saber onde o "não achei" não vale. A [pasta](https://drive.google.com/drive/folders/1-MAv2jpglBCLs5ILLEAlCVACFUfpBWez) tem fotos do cartório de Massapê, e os nomes das pastas prometem mais anos do que há dentro.
+
+| Livros | O que há nas fotos |
+|---|---|
+| Óbitos, pasta "1904 a 1933" | só de setembro de 1904 a maio de 1905 e de fevereiro de 1930 a fevereiro de 1933 |
+| Casamentos, 1908 a 1924 | atos 610 a 884, sem os 625, 629 a 633, 669, 709 a 711 e 753 |
+| Nascimentos | folhas soltas de 1906 a 1921; depois, termos 1 a 369, de abril de 1921 a outubro de 1926 |
+
+1. Abra a pasta do tipo de registro. Nos óbitos, contando as fotos do zero, as de 13 a 68 são de 1930 a 1933, e as de 69 a 80, de 1904 e 1905.
+2. Nos nascimentos, procure também o adulto: de 1918 a 1922, muita gente nascida entre 1880 e 1905 se registrou, e o termo traz os pais e os quatro avós.
+3. Morreu entre junho de 1905 e janeiro de 1930? Ali não há livro. Procure o óbito na igreja ou peça ao cartório.
+
+Exemplo inventado: Bento Jatobá nasceu em 1894 e não tem batismo achado. Em 1920 ele se registrou no cartório, e ali estão os pais e os avós.
+
+*Engana* porque há folhas rasgadas, cobertas, repetidas e fora de ordem. Testado em 31/12/2026: as 558 fotos de 1904 a 1933 dessas pastas foram lidas uma vez só, com ajuda de IA, e pode faltar nome. Os casamentos de 1900 a 1911 e de 1924 a 1931, em outras duas pastas, não foram abertos. Dica de [MagnusIIIBR](https://github.com/MagnusIIIBR).
 
 ## Outros estados
 "Do estado" é a pasta de documentos gerais. Depois vêm as cidades.
