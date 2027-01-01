@@ -1722,7 +1722,7 @@ def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=Fa
         if not p.get('vivo') and not any(lug):
             sem_lugar.append(f'{p["pos"]} {p["nome"]}')
     if lugares and sem_lugar:  # o Mapa só lê os campos de lugar, não o texto da história
-        avisos.append(f'sem lugar no nascimento, na morte e nos fatos, ficam fora do Mapa ({len(sem_lugar)}): ' + '; '.join(sem_lugar))
+        avisos.append(f'sem lugar no nascimento, na morte e nos fatos, ficam fora do Mapa ({len(sem_lugar)}): ' + '; '.join(sem_lugar[:15]) + (f' e mais {len(sem_lugar) - 15}' if len(sem_lugar) > 15 else ''))
     for x in [y for p in pessoas for k in DENTRO for z in p.get(k) or [] for y in cada(z)] + [y for x in parentes for y in cada(x)]:
         avisos += [f'{x["nome"]}: documento citado não existe: {s}' for s in lista(x.get('docs')) if s not in slugs]
         avisos += [f'{x["nome"]}: lugar sem ficha: {s}' for s in ((x.get(k) or {}).get('lugar') for k in ('nasc', 'morte', 'casamento')) if s and s not in ls]
