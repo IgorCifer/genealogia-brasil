@@ -110,6 +110,62 @@ Exemplo inventado. Bento Jatobá morreu em Angola. No processo de Lisboa, a cóp
 
 Em pesquisa do século XX, encontramos traslados de Angola num processo de Lisboa 3. A [notícia do arquivo de 2015](https://publicacoes.sgmf.gov.pt/Arquivo/Newsletters/Newsletter_37_Jul-Set_15.htm) registra a digitalização de Lisboa 9A e Lisboa 13. A cobertura varia por serviço. Em 27/12/2026 o catálogo não respondeu ao novo teste. Se só achar a descrição, confira os [serviços e preços do arquivo](https://www.sgmf.gov.pt/conhecer-o-arquivo/) antes de pedir cópias. Dica de [carloshbcabral](https://github.com/carloshbcabral), no [PR 39](https://github.com/jotage0410/genealogia-brasil/pull/39).
 
+## Portugal: papéis de antes dos livros de igreja, no Minho
+Servem quando o livro de batismos ainda não existia, sumiu ou não está na internet. Os quatro abrem sem login e mostram a imagem. Em todos, abra uma página por vez, com pausa: os sites recusam pedidos seguidos.
+
+### Livro de notas do tabelião, séculos 17 e 18
+É onde o tabelião copiava as escrituras: venda, empréstimo, doação, procuração, testamento e patrimônio de padre. A escritura costuma dizer de quem a pessoa é filha, se os pais estão vivos, onde mora e que terra tem.
+
+1. No [Digitarq](https://digitarq.arquivos.pt), busque `Cartório Notarial` e o concelho. Cada ofício de tabelião é um fundo, com um código, como `PT/ADVCT/CNAVV06`.
+2. Busque esse código com limite de anos no endereço, do jeito explicado em [imigrantes](11-imigrantes.md#portugal-a-dispensa-de-primos-em-braga-e-o-inventário-em-viana). A ficha mostra se o livro tem imagem.
+3. Escolha o ano por um fato que você já conhece: ordenação do filho padre, morte, casamento.
+4. Leia só os títulos. No livro que abri, cada escritura começa com um: o tipo, o nome e a freguesia.
+5. Tem padre na família? Procure "patrimônio", os bens que davam ao rapaz para ele poder se ordenar.
+6. Leia também as testemunhas, no fim. Às vezes vêm com o pai e o lugar.
+
+Exemplo inventado: na "Escritura de patrimônio de Bento Jatobá, da freguesia do Ipê", um tio dá um campo ao sobrinho, "filho legítimo de Simão Jatobá, já defunto, e de sua mulher Rita Curió".
+
+*Engana* porque o catálogo não traz o nome das partes: buscar por nome dá zero. O livro que abri não tinha índice, e o alto rasgado de algumas páginas leva o título junto. A família também podia ir ao tabelião de outro concelho. Testado em 31/12/2026: em Arcos de Valdevez, o catálogo mostrou 54 livros de 1673 a 1769, 52 com imagem. Folheei cerca de 50 páginas de um deles.
+
+### Matrículas de ordens de Braga, 1505 a 1648
+São as listas de quem recebia ordens da Igreja, com pai, mãe e freguesia. Irmãos às vezes aparecem no mesmo dia.
+
+1. No [Arquivo Distrital de Braga](https://pesquisa.adb.uminho.pt), abra a ficha pelo número: `https://pesquisa.adb.uminho.pt/viewer?id=1741240`. É o livro de 1541 a 1549, bom para começar, porque a letra é melhor em boa parte dele.
+2. Os outros: 1741234 (1505 a 1513), 1741236 (1514 a 1522), 1741237 (1523 a 1528), 1741238 (1529 a 1533) e 1741239 (1534 a 1541).
+3. Leia a abertura do caderno, com a data e a cidade. Há cerimônia feita longe, só com gente de lá.
+4. Em cada item, olhe três coisas: o pai, a mãe e a freguesia.
+5. Achou um? Leia o resto do caderno e os anos seguintes, atrás dos irmãos. A mesma pessoa pode voltar meses depois, num grau acima.
+
+Exemplo inventado: "Bento, filho de Simão Jatobá e de Rita Curió sua mulher, da freguesia de Santa Maria do Ipê".
+
+*Engana* de vários jeitos. Só entram homens que receberam ordens. O ordenado costuma vir só com o primeiro nome, e a idade em geral não aparece. "dº" costuma ser Diogo: compare com um nome por extenso do mesmo escrivão. "De conjugato genitus et conjugata" quer dizer filho de homem casado e mulher casada, fora do casamento, e aí os pais podem ficar sem nome. No livro de 1514 a 1522, parte do Alto Minho ia numa lista à parte, e só achei uma. Testado em 31/12/2026: li os livros de 1523 a 1533 numa passada só, quase todo o de 1541 a 1549 e boa parte do de 1534 a 1541. Achei irmãos ordenados no mesmo dia.
+
+### Tombo de igreja, por volta de 1510 a 1560
+É a lista das terras de uma igreja ou de um mosteiro, com os vizinhos de cada lado. Mostra quem tinha casa e terra ali, e se um sobrenome já existia na freguesia.
+
+1. No [Arquivo Distrital de Braga](https://pesquisa.adb.uminho.pt), busque `tombo` com o nome da freguesia, e depois com o do concelho. Há freguesias que hoje são do distrito de Viana.
+2. Leia os vizinhos: "do norte com herdade de Fulano".
+3. Há dois tombos da mesma igreja? Ache a mesma terra nos dois. O segundo diz "herdeiros de Fulano" quando ele já morreu.
+4. Veja também o das freguesias vizinhas e o dos mosteiros, que podiam ter terra na sua.
+
+Exemplo inventado: o tombo de 1520 traz o "casal de João Jatobá", e o de 1545 diz que a mesma terra é "dos herdeiros de João Jatobá". Ele morreu entre os dois.
+
+*Engana* porque muita gente levava o nome de onde morava: "Bento da Ribeira" pode não ser sobrenome. Terra com o mesmo nome não prova parentesco. Testado em 31/12/2026, em quatro cadernos, com a imagem inteira.
+
+### Escritura guardada no arquivo do nobre ou do mosteiro
+A escritura podia ficar com quem recebeu a terra ou o direito, e não num fundo com o nome da freguesia. Um tipo comum é a cedência do **padroado**, o direito de escolher o padre de uma igreja.
+
+1. Descubra quem mandava na região: visconde, conde, mosteiro ou comenda. A Corografia Portugueza, de 1706, costuma dizer.
+2. No [Digitarq](https://digitarq.arquivos.pt), procure o arquivo dessa família ou desse mosteiro, e não o seu sobrenome.
+3. Olhe as margens: no livro que abri, alguém anotou o nome da igreja ao lado de várias escrituras.
+4. Leia o começo de cada uma, onde estão os nomes, a morada e o parentesco.
+
+Para o Alto Minho, um começo é o "Livro das confirmações dos padroados do Visconde", dos viscondes de Vila Nova de Cerveira, código `PT/TT/VNC/C/1501`, na Torre do Tombo.
+
+Exemplo inventado: "Simão Jatobá, sapateiro, e Rita Curió, sua mulher, moradores na aldeia do Ipê", cedem ao mosteiro o que tinham numa igreja, em 1538.
+
+*Engana* porque a descrição do catálogo não traz quem assinou: busca vazia não prova nada. Há escritura que para no meio, e letra de 1500 pede leitura ampliada. Testado em 31/12/2026: as escrituras que li nesse livro são das décadas de 1520 e 1530. Não li o livro inteiro. Dica de [fornalhacriativa](https://github.com/fornalhacriativa).
+
 ## Testamento
 O índice costuma dar livro e folha. A data final é, muitas vezes, a da morte: separa homônimos. Leia quem é testamenteiro e quem ganha lembrança. Afilhado e sobrinho aparecem ali.
 
