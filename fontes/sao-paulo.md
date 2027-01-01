@@ -545,6 +545,23 @@ Exemplo inventado: Bento Jatobá foi batizado na capela de Coronel Macedo em 191
 
 *Engana* porque o título pode trazer outra cidade: no filme 8158782, o item 4 aparece como Itapeva, e o catálogo diz Coronel Macedo, 1928 a 1933. Testado em 30/12/2026, com um batismo lido na imagem. Dica de [stormofsteel](https://github.com/stormofsteel), na issue [668](https://github.com/jotage0410/genealogia-brasil/issues/668).
 
+### Itapeva, a antiga Faxina: livros da igreja com o nome de outra cidade
+
+No FamilySearch, dois livros da igreja de Itapeva da Faxina aparecem com outro lugar. Quem filtra por Itapeva não os vê, e pode achar que se perderam.
+
+| O que é | Anos | Lugar que aparece no título |
+|---|---|---|
+| Casamentos, filme 004634168, item 6 | janeiro de 1796 a fevereiro de 1816 | Itapevi |
+| Batismos | maio de 1798 a março de 1804 | Fartura |
+
+1. Na [busca de texto completo](https://www.familysearch.org/pt/search/full-text), procure o nome sem pôr a cidade.
+2. Apareceu Itapevi ou Fartura antes de 1830? Abra e leia como o padre chama a vila.
+3. Para buscar só no livro de casamentos, ponha `q.groupName=004634168` no endereço da busca, com os nove algarismos.
+
+Exemplo inventado: Bento Jatobá casou na Faxina em 1805. Com o lugar "Itapeva", nada. Sem o lugar, aparece em "Itapevi".
+
+*Engana* porque o catálogo pode ser corrigido, e os livros mais novos de Itapevi e de Fartura são mesmo dessas cidades. Testado em 01/01/2027: no de casamentos, li na imagem registros de 1804 e 1805; no de batismos, só a transcrição automática. Não conferi outros livros.
+
 ## Cuidados daqui
 
 - **Cartões de imigração de São Paulo (1902 a 1980) no FamilySearch:** a busca esconde boa parte dos nomes, e muitas imagens estão restritas. Zero ali não descarta chegada por Santos; use a matrícula da Hospedaria no Museu da Imigração. Em alguns filmes a imagem abre a partir de um cartão já ligado à árvore, e a família está nas imagens ao lado: [como usar](../metodos/11-imigrantes.md#cartões-de-são-paulo-quando-a-imagem-abre-a-família-está-ao-lado).
