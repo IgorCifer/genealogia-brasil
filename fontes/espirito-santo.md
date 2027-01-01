@@ -10,6 +10,7 @@ Quem testou e quando: [maissaber-dev](https://github.com/maissaber-dev), em 29/1
 | [Projeto Imigrantes](https://imigrantes.es.gov.br/) | Famílias de imigrantes | Veja o [passo a passo](../metodos/11-imigrantes.md#espírito-santo-a-ficha-diz-a-comuna-e-o-zero-pode-ser-falso) | está no guia de imigrantes |
 | FamilySearch, coleção "Brazil, Espirito Santo, Civil Registration, 1850-2020" | Registros de cartório com busca por nome. O site dizia ter mais de 5,2 milhões | Pede login. Na [busca de registros](https://www.familysearch.org/pt/search/record/results), ponha o nome e o lugar "Espírito Santo, Brasil", e confira o nome da coleção no resultado | em 29/12/2026 a busca pelo estado trouxe registros; uma busca de casamento de 1959 a 1964 deu zero. Dica de [armand1m](https://github.com/armand1m). |
 | [Catálogo de Registros Civis do Arquivo Público](https://ape.es.gov.br/media/PDF/Acervo/Fundos_Publicos/catalogo_registros-civis.pdf), na página de [fundos públicos](https://ape.es.gov.br/fundos-documentais-publicos) | Lista das caixas de nascimento, casamento e óbito guardadas lá, por cidade e distrito. Nas três cidades testadas, os anos vão de 1929 a 1975, com buracos | Grátis, sem login. PDF de 22 páginas com texto pesquisável. Lista livros, não pessoas: veja o [passo a passo](#livro-de-cartório-com-cadeado-ache-a-caixa-e-peça-ao-arquivo-público) | em 31/12/2026 busquei São Mateus, Linhares e Colatina; numa caixa de São Mateus, cidade, anos e número batem com o FamilySearch. Dica de [armand1m](https://github.com/armand1m). |
+| [Endereços dos cartórios](https://www.tjes.jus.br/corregedoria/relacao-dos-servicos-notariais-e-registrais/), lista da Corregedoria do Tribunal de Justiça | Os cartórios de hoje, por comarca: o que cada um faz, endereço, telefone e e-mail. Versão de 16/01/2026 | Grátis, sem login. PDF com texto pesquisável. Veja o [passo a passo](#contatos-dos-cartórios-do-espírito-santo) | em 01/01/2027, texto lido com `pdftotext`: 60 comarcas |
 | [Biblioteca do Arquivo Público](https://ape.es.gov.br/acervo-biblioteca-maria-stella-de-novaes), catálogo em PDF, e a [biblioteca digital](https://biblioteca.ape.es.gov.br/) | Livros sobre famílias, lugares e a imigração do século 19 em diante, que não aparecem na busca de registro civil. Na digital há obras para ler na tela | Grátis, sem código. Procure o sobrenome no PDF, na parte dos livros, e depois o nome do córrego, do bairro ou do distrito. Repita na digital. Livro só em papel se lê na sala, em Vitória: escreva antes para `faleconosco@ape.es.gov.br`. Exemplo inventado: "Curió" dá zero, e o nome do córrego onde a família morou traz um livro sobre o lugar | testado em 31/12/2026: um sobrenome trouxe vários livros no PDF e zero na digital. *Engana:* ao copiar o texto do PDF, autor e título podem sair desalinhados. Dica de [pedropuppim](https://github.com/pedropuppim), na issue [1124](https://github.com/jotage0410/genealogia-brasil/issues/1124) |
 | [Dicionário Histórico Fotográfico Capixaba](https://dicionariofotograficocapixaba.blogspot.com/), blog | Fotógrafos do estado, dos séculos 19 e 20. Serve se um antepassado foi retratista | Grátis. Procure o sobrenome na busca do blog | testado em 31/12/2026: uma página trazia nascimento, morte e casamento. *Engana:* usa também depoimento de família; confira as datas em documento |
 
@@ -58,3 +59,19 @@ Não testado: a resposta do Arquivo ao pedido.
 
 ---
 Não ponha nome de família, código de ficha nem imagem de documento.
+
+## Contatos dos cartórios do Espírito Santo
+Serve para saber a quem escrever antes de pedir uma busca ou uma certidão, quando a cidade tem mais de um cartório.
+
+1. Abra a [relação da Corregedoria](https://www.tjes.jus.br/corregedoria/relacao-dos-servicos-notariais-e-registrais/) e clique em **Endereços – Serviços Notariais e Registrais**. É um PDF.
+2. Procure com Ctrl+F por `Comarca de` e o nome da cidade.
+3. Em cada cartório, leia a linha **Atribuições**. Nascimento, casamento e óbito ficam onde está escrito "Registro Civil das Pessoas Naturais".
+4. Veja no nome se ele é da sede, de uma zona ou de um distrito, e copie o telefone e o e-mail.
+
+Exemplo inventado: a família só sabe que Bento Jatobá morreu em Vila Velha. A lista mostra cinco cartórios de registro civil ali: sede, Ibes, Argolas, Barra do Jucu e São Torquato. Sem o bairro, a pergunta vai para os cinco.
+
+*Engana:*
+- A lista é por **comarca**, que pode juntar municípios. O cartório de Sooretama está em "Comarca de Linhares". Não achou a cidade? Procure o nome dela no PDF inteiro.
+- Mostra só o contato de hoje. Não diz desde que ano há livros, nem quem ficou com os de cartório fechado: para isso, veja a [Justiça Aberta](nacional.md#justiça-aberta-para-onde-foi-o-livro-do-cartório-que-fechou).
+
+Testado em 01/01/2027, na versão de 16/01/2026: o texto do PDF abriu pesquisável, e os contatos de quatro comarcas estavam lá. Escrevemos para cartórios de quatro comarcas; no mesmo dia, nenhum e-mail tinha voltado com erro e ainda não havia resposta.
