@@ -250,6 +250,17 @@ Exemplo inventado: `+"Barra"` num livro de óbitos traz "barra de ferro", "Barra
 
 Testado em 29/12/2026: a palavra curta somada a um sobrenome devolveu oito resultados, e **os oito** eram a coluna vertebral — "neoplasia coluna", "coluna cervical", "fratura de coluna". Com o nome por extenso, a mesma busca deu zero, que era a resposta verdadeira. Dica de [araujogbs](https://github.com/araujogbs), no [PR 200](https://github.com/jotage0410/genealogia-brasil/pull/200).
 
+### O casal que não existe: o "marido" é o padre que assina
+
+A busca `+"Gaspar Ipê" +Brígida` olha a página inteira, e não cada assento. Se o pároco tem o nome do pai que você procura, ele aparece "junto" de qualquer mulher da página com o nome da mãe. Parece um casal, e pode virar dias de pesquisa. Antes de anotar:
+
+1. Abra a página. O trecho na lista de resultados não basta.
+2. Veja se os dois nomes estão no **mesmo assento**, ligados por "filho de" ou "e de sua mulher".
+3. Leia quem assina. O nome do pai está ali, com "o Vigário", "o Reitor" ou "o Abade"? É o padre.
+4. Abra mais duas páginas do mesmo livro, de outros meses. O nome volta no pé dos assentos? É ele que assina.
+
+Exemplo inventado: a busca traz três páginas de uma freguesia, todas com "Gaspar Ipê" e "Brígida Sabiá". Gaspar era o reitor, e Brígida era mulher de Bento Jatobá. *Engana:* o pai de verdade pode ter o mesmo nome do padre. Descarte o casal falso, e não o nome. Testado em 01/01/2027, pela transcrição automática, em três páginas de uma freguesia do norte de Portugal: nas três, o "marido" era o reitor que assinava. Dica de [ParksLorna](https://github.com/ParksLorna).
+
 ### Texto completo: uma cidade só pelo endereço, e o teste do Silva
 
 O painel de filtros do texto completo deixa escolher o lugar e o século do livro. O filtro também funciona escrito no endereço. Assim, para repetir a busca com outro sobrenome ou em outra cidade, basta trocar uma palavra.
