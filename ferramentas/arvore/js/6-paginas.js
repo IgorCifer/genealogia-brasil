@@ -33,7 +33,7 @@ const pagina = (() => {
   const FORMA = [.52, 4.2], TIRA = .74; // tira muito comprida é cortada: enquadra() escolhe o pedaço com escrita
   const forma = d => foto(d) ? Math.max(FORMA[0], Math.min(FORMA[1], proporcao(d))) : TIRA;
   /* A caixa vem sem a foto. Quem põe é olha(), quando ela chega perto da tela. --l e --a: lados de um papel de área 1. */
-  const papel = (d, classe = '') => { const p = forma(d), at = `style="--p:${n2(p)};--l:${n2(Math.sqrt(p))};--a:${n2(1 / Math.sqrt(p))}"`; return foto(d) ? `<span class="pap ${classe}" data-foto="${esc(d.slug)}" ${at}></span>` : `<span class="pap pap-t ${classe}" aria-hidden="true" ${at}><i>${esc(tipoNome(d.tipo))}</i>${d.transcricao ? `<span${d.transcricao.length < 130 ? ' class="curto"' : ''}>${T(d.transcricao.slice(0, 420))}</span>` : '<em>Ainda sem foto e sem texto</em>'}</span>`; };
+  const papel = (d, classe = '') => { const p = forma(d), at = `style="--p:${n2(p)};--l:${n2(Math.sqrt(p))};--a:${n2(1 / Math.sqrt(p))}"`; return foto(d) ? `<span class="pap ${classe}" data-foto="${esc(d.slug)}" ${at}></span>` : `<span class="pap pap-t ${classe}" aria-hidden="true" ${at}><i>${esc(tipoNome(d.tipo))}</i>${d.transcricao ? `<span${d.transcricao.length < 130 ? ' class="curto"' : ''}>${T(d.transcricao.slice(0, 420))}</span>` : (d.explicacao ? `<span class="diz">${T(d.explicacao.length > 260 ? d.explicacao.slice(0, 260).replace(/\s+\S*$/, '') + '…' : d.explicacao)}</span>` : '<em>Ainda sem foto e sem texto</em>')}</span>`; };
 
   /* Miniatura cortada mostra o pedaço com mais escrita, e não o canto vazio do papel */
   const lupa = document.createElement('canvas').getContext('2d', { willReadFrequently: true }), cortes = new Map();
@@ -206,7 +206,7 @@ const pagDocumentos = PAGINAS.documentos = (() => {
   const de = h => { const t = document.createElement('template'); t.innerHTML = h; return [...t.content.children]; };
   function oQueTem() { // quantos dá para ver, quantos dá para ler e quantos ainda não têm nada
     const f = todos.filter(foto).length, t = todos.filter(d => !foto(d) && d.transcricao).length, s = todos.length - f - t;
-    if (f === todos.length) return 'Toque em um para ver de perto.'; if (t === todos.length) return 'Ainda sem foto, mas dá para ler o texto.'; if (s === todos.length) return 'Ainda sem foto e sem texto.';
+    if (f === todos.length) return 'Toque em um para ver de perto.'; if (t === todos.length) return 'Ainda sem foto, mas dá para ler o texto.'; if (s === todos.length) return todos.every(d => d.explicacao) ? 'Ainda sem foto e sem texto. Toque para ler o resumo.' : 'Ainda sem foto e sem texto.';
     return [f && `${f} com foto`, t && `${t} só com o texto`, s && `${s} ainda sem ${f && t ? 'um nem outro' : 'foto e sem texto'}`].filter(Boolean).join(', ').replace(/, ([^,]+)$/, ' e $1') + '.';
   }
   function monta() {
