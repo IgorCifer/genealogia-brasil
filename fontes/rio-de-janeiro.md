@@ -226,6 +226,23 @@ Exemplo inventado: a margem do nascimento de Rita Curió, no distrito de Vassour
 
 **Batismos: o livro "1930 a 1950" é de outra paróquia.** Na lista de Paracambi há um item com esses anos (filme 004594563, item 29), mas as páginas são de Santo Antônio de Jacutinga, da região de [Nova Iguaçu](https://biblioteca.ibge.gov.br/visualizacao/dtb/riodejaneiro/novaiguacu.pdf), e acabam em abril de 1931 ([veja abaixo](#baixada-fluminense-até-que-ano-vão-os-batismos)). Os batismos de Paracambi que foram vistos param por volta de dezembro de 1927. Leia o começo de um assento antes de folhear: ele diz a paróquia. Exemplo inventado: Rita Curió nasceu em Paracambi em 1940 e não está nesse livro. Isso não prova nada: pergunte na paróquia. Vistos os itens 1, 3 e 29 em 29/12/2026. A lista do site pode mudar. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [229](https://github.com/jotage0410/genealogia-brasil/issues/229).
 
+### Barra do Piraí e Piraí: no FamilySearch só há cartório
+Serve para não gastar tempo procurando no site um batismo de antes de 1889 que não está lá, e para saber a quem pedir. No catálogo, as duas cidades só têm registro civil ([Piraí](https://www.familysearch.org/pt/search/catalog/results?q.place=Brazil%2C%20Rio%20de%20Janeiro%2C%20Pira%C3%AD), [Barra do Piraí](https://www.familysearch.org/pt/search/catalog/results?q.place=Brazil%2C%20Rio%20de%20Janeiro%2C%20Barra%20do%20Pira%C3%AD)). As vizinhas têm livros de igreja, filmados no Arquivo Diocesano de Valença:
+
+| Cidade | O que o catálogo lista |
+|---|---|
+| [Vassouras, Nossa Senhora da Conceição](https://www.familysearch.org/pt/search/catalog/koha:336458) | 1788 a 1922. Batismos de 1853 a 1902, com falhas, no filme 004005394; casamentos de escravos, de 1821 a 1888, no 004005396 |
+| [Valença, Nossa Senhora da Glória](https://www.familysearch.org/pt/search/catalog/koha:336328) | 1807 a 1939. Batismos de 1836 a 1880 no filme 004005389, com livro à parte para os filhos livres de mães escravizadas, de 1871 a 1880 |
+
+1. Veja o ano. A freguesia de São Benedito da Barra do Piraí é de 3 de novembro de 1885 ([IBGE](https://cidades.ibge.gov.br/brasil/rj/barra-do-pirai/historico)). Antes disso, comece por Sant'Ana, em Piraí.
+2. O município é de 1890, com terras de Piraí, Vassouras e Valença. Procure também nas duas vizinhas.
+3. Na busca de registros, ponha o sobrenome do pai ou da mãe e o número do filme: `https://www.familysearch.org/pt/search/record/results?q.surname=SOBRENOME&q.filmNumber=004005389`.
+4. Não apareceu? Pergunte à paróquia de Sant'Ana, em Piraí, e à cúria da [Diocese de Barra do Piraí-Volta Redonda](https://www.diocesevr.com.br/) onde estão os livros.
+
+Exemplo inventado: um casamento de fora do Estado diz que Bento Jatobá, nascido em 1868, era "natural de Barra do Pirahy". A igreja de São Benedito ainda não existia: o pedido vai para Piraí.
+
+*Engana* em dois pontos. A busca de texto completo dá zero nos filmes 004005389 e 004005394 até para sobrenome que o índice mostra: esse zero não vale. E no filme de Vassouras, na busca que fiz, o índice só mostrou batismos de 1889 em diante, embora o catálogo liste de 1873 a 1888: esses anos, folheie. Visto em 31/12/2026. Não testei o pedido à paróquia nem à cúria. Dica de [LeAlencar](https://github.com/LeAlencar).
+
 ### Baixada Fluminense: até que ano vão os batismos
 Serve para não gastar tempo procurando no FamilySearch um batismo que só está na paróquia ou na cúria.
 
