@@ -39,6 +39,10 @@ ENTRE_ANOS = re.compile(
     r"\bentre\b[^,.;]*?(?<!\d)(\d{4})(?!\d)[^,.;]*?(?:\s+(?:e|a)\s+|\s*[-\u2013]\s*)[^,.;]*?(?<!\d)(\d{4})(?!\d)",
     re.I,
 )
+# O ano faz parte: em "12/05/1901, registrado após 1950", a data continua sendo 1901
+APOS = re.compile(r"\b(?:ap[óo]s|a\s+partir\s+de)\b[^,.;]*?(?<!\d)(\d{4})(?!\d)", re.I)
+OU_ANOS = re.compile(r"(?<!\d)(\d{4})\s+ou\s+(?:\d{1,2}/){0,2}(\d{4})(?!\d)", re.I)
+DECADA = re.compile(r"\bd[ée]cada\s+de\s+(\d{3}0)(?!\d)", re.I)
 CL_MORTE = re.compile(r"[,;]?\s*\b(?:morr|falec|óbito|obito)", re.I)
 SEP_RESUMO = re.compile(r"\s+(?:a|até|-|\u2013)\s+(?=(?:cerca|por volta|aprox|prov[áa]vel|antes de|depois de|entre|\d{4}))", re.I)
 
@@ -86,7 +90,7 @@ def _pedaco_anos(texto_anos, tipo):
 
 
 def _limites_data(bloco, texto_anos="", tipo="nasc"):
-    """Devolve (ano, aprox, dt, ano_min, ano_max) respeitando 'antes de', 'depois de' e 'entre A e B'."""
+    """Devolve (ano, aprox, dt, ano_min, ano_max) respeitando 'antes de', 'depois de', 'após', 'entre A e B', 'A ou B' e 'década de A'."""
     ano, aprox, dt = _ano_e_aprox(bloco, texto_anos, tipo)
     if ano is None:
         return None, False, None, None, None
@@ -101,8 +105,12 @@ def _limites_data(bloco, texto_anos="", tipo="nasc"):
     if m_entre:
         a1, a2 = int(m_entre.group(1)), int(m_entre.group(2))
         return ano, True, dt, min(a1, a2), max(a1, a2)
+    faixas = [sorted(map(int, m.groups())) for m in OU_ANOS.finditer(txt)] + [(int(m[1]), int(m[1]) + 9) for m in DECADA.finditer(txt)]
+    dita = next(((de, ate) for de, ate in faixas if de <= ano <= ate), None)
+    if dita:
+        return ano, True, dt, *dita
     tem_antes = bool(ANTES_DE.search(txt))
-    tem_depois = bool(DEPOIS_DE.search(txt))
+    tem_depois = bool(DEPOIS_DE.search(txt)) or any(int(m[1]) == ano for m in APOS.finditer(txt))
     if tem_antes and not tem_depois:
         return ano, True, dt, None, ano
     if tem_depois and not tem_antes:
