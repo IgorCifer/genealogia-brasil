@@ -110,6 +110,22 @@ class Planilha(unittest.TestCase):
         self.assertIn("Bento Jatobá (nasceu 12/03/1880, morreu 01/07/1950)", s)
         self.assertNotIn("não entendi", s)
 
+    def test_quem_casou_duas_vezes(self):
+        def casas(casamento):
+            self.tabela.write_text(f'nome;sexo;nascimento;casamento;morte;cônjuge\nBento Jatobá;M;1850;"{casamento}";1920;"Rita Curió; Ana Ipê"\n', "utf-8")
+            pessoas, avisos = planilha.entender(planilha.ler_csv(self.tabela))
+            _, familias, _ = planilha.gedcom.parse_gedcom(planilha.em_gedcom(pessoas)[0])
+            return [(f["casamento"] or {}).get("ano") for f in familias.values()], avisos
+
+        self.assertEqual(casas("1880; 12/05/1895"), ([1880, 1895], []))
+        self.assertEqual(casas("; 1895"), ([None, 1895], []))
+        self.assertEqual(casas(""), ([None, None], []))
+        for casamento in ("1880", "1880; 1895; 1901"):
+            anos, avisos = casas(casamento)
+            self.assertEqual(anos, [None, None], casamento)
+            self.assertIn("linha 2: são 2 cônjuges", avisos[0], casamento)
+        self.assertIn('data de casamento "ontem", ficou em branco', casas("1880; ontem")[1][0])
+
     def test_o_modelo_abre_como_planilha_e_volta(self):
         x = self.pasta / "modelo.xlsx"
         self.roda("modelo", x)
