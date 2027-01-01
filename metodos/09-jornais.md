@@ -160,6 +160,35 @@ Exemplo inventado: o convite para a missa de Bento Jatobá é assinado pela viú
 
 **Não testei** o passo a passo inteiro. O que já foi usado neste guia é que agradecimentos, missas e convites rendem mais que notícia. Dica de [virgiliojr94](https://github.com/virgiliojr94), no [PR 112](https://github.com/jotage0410/genealogia-brasil/pull/112).
 
+## Aviso de falecimento em jornal alemão
+Serve para achar a aldeia de origem, o ano da viagem, o nome de solteira e os irmãos de quem morreu numa colônia alemã. A família mandava o aviso (*Todesanzeige und Danksagung*) ao jornal, e ele costuma dizer mais que o óbito. Para o Rio Grande do Sul, comece pelo Acervo Benno Lermen, grátis: o endereço está em [Rio Grande do Sul](../fontes/rio-grande-do-sul.md).
+
+1. O acervo é uma lista em ordem alfabética: abra a letra do sobrenome. A mulher está pelo nome de **casada**, com o de solteira depois: "Jatobá, Anna, geb. Curió". Tente as grafias alemãs do prenome: João é Johann, Pedro é Peter, Isabel é Elisabeth.
+2. Leia na imagem e copie: dia da morte, nascimento, aldeia, ano da viagem, ano do casamento, a conta de filhos, netos e irmãos, e quem assina.
+3. Desconfie da conta de anos. *Im 81. Lebensjahre* é no 81º ano de vida: tinha **80** anos.
+4. **Faça a conta dos irmãos.** O aviso diz "deixa 1 irmão e 3 irmãs". Com avisos de dois ou três irmãos, de anos diferentes, veja se a sua lista dá o mesmo número de vivos em cada data.
+5. Abra também os avisos dos irmãos, do marido e dos genros. A aldeia que falta num pode estar no outro.
+
+| No aviso | Quer dizer |
+|---|---|
+| geb. antes de sobrenome (*geborene*) | nascida: é o sobrenome de solteira |
+| geb. antes de data (*geboren*) | nasceu em |
+| verw., Wwe. | viúvo ou viúva; viúva |
+| d. M., ds. Mts. | deste mês |
+| ds. Js., lf. J. | deste ano |
+| hinterläßt | deixa |
+| gingen im Tode voraus | morreram antes |
+| Geschwister | irmãos, homens e mulheres |
+| Enkel, Urenkel | netos, bisnetos |
+| Schwiegersohn | genro |
+| Vetter | primo, e às vezes qualquer parente |
+
+Exemplo inventado: Rosa Jatobá, morta em 1914, "deixa 6 irmãos". Bento Jatobá, em outubro de 1926, "deixa 1 irmão e 3 irmãs". A lista da família tem sete filhos, e um dos filhos homens morreu em 1925. Em 1914, sem Rosa, sobram seis. Em 1926, sem Rosa, sem o de 1925 e sem Bento, sobram quatro. As duas contas fecham.
+
+*Engana* porque quem dá as datas é a família, de memória. Comparados com registros e com o trabalho de um genealogista, alguns avisos tinham um dia de diferença na morte ou um ano no nascimento, e num deles o ano da viagem estava errado por oito. A aldeia pode vir escrita de ouvido. Alguns recortes não trazem o jornal nem a data: anote isso ao lado da citação. Há homônimo até da mesma aldeia: confira o nome da mulher. A conta de irmãos **reforça o grupo, não prova os pais**, e pode deixar de fora quem ficou na Europa. Recente, o aviso cita gente viva: essa não se guarda nem se pesquisa.
+
+Testado em 31/12/2026: cerca de 180 recortes lidos na imagem, de 1883 a 1941. A conta de irmãos foi testada numa família só, de sete irmãos: três avisos, um de 1914 e dois de 1926, deram o número certo.
+
 ## Lista de votantes: a idade e o pai, nos anos 1870
 Serve para achar o pai de um homem adulto e para ver se havia outro com o mesmo nome na paróquia. A [lei de 20 de outubro de 1875](https://www2.camara.leg.br/legin/fed/decret/1824-1899/decreto-2675-20-outubro-1875-549763-publicacaooriginal-65281-pl.html) mandava pôr na lista idade, estado civil, profissão, se sabia ler, **filiação**, domicílio e renda, e publicar no jornal, se houvesse no município.
 
