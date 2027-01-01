@@ -85,7 +85,36 @@ Serve para achar um nascimento na capital quando a busca por nome dá zero. São
 
 *Engana* de quatro jeitos. Dentro da letra, a ordem é a do registro, não a alfabética: leia até o fim. O "v" de verso é um sinal pequeno e parece número; como as folhas sobem, a linha de cima e a de baixo tiram a dúvida. Os mesmos anos podem aparecer em dois volumes. E há índice com cadeado: na 6ª, na 8ª e na 10ª, cinco volumes de anos entre 1898 e 1909 mostraram "imagem com restrição" já na primeira imagem. Quem nasceu há menos de 110 anos e não tem óbito conta como vivo: não pesquise.
 
-Testado em 30/12/2026 na 8ª: o índice "1906, Ago-1908, Fev" trouxe um nascimento que a busca por nome não mostrava, e o termo foi lido no livro. Também na 8ª, parte do índice de 1904 abriu; ali o nome procurado não estava. Das outras circunscrições, só vi os títulos, em 31/12/2026. Cascadura e Olaria não mostram índice de nascimento. Há também índices de casamento e de óbito nas 13, que não testei. Dica de [raffasoares-a11y](https://github.com/raffasoares-a11y).
+Testado em 30/12/2026 na 8ª: o índice "1906, Ago-1908, Fev" trouxe um nascimento que a busca por nome não mostrava, e o termo foi lido no livro. Também na 8ª, parte do índice de 1904 abriu; ali o nome procurado não estava. Das outras circunscrições, só vi os títulos, em 31/12/2026. Cascadura e Olaria não mostram índice de nascimento. Há também [índices de casamento](#cidade-do-rio-os-índices-de-casamento-dos-cartórios) e de óbito nas 13; os de óbito não testei. Dica de [raffasoares-a11y](https://github.com/raffasoares-a11y).
+
+### Cidade do Rio: os índices de casamento dos cartórios
+Serve para achar um casamento na capital quando a busca por nome dá zero. São cadernos pelo **primeiro nome do noivo**, com o livro e a folha. O título é "Índice de Matrimônios", no meio dos livros de cada circunscrição.
+
+| Circunscrição | O que cobre, pelo título (há falhas no meio) | Volumes |
+|---|---|---|
+| 1ª | 1889 a janeiro de 1951 | 74 |
+| 2ª | 1889 a março de 1951 | 145 |
+| 3ª | 1840 a 1933 | 5 |
+| 4ª | 1889 a setembro de 1950 | 55 |
+| 5ª | 1889 a abril de 1951 | 106 |
+| 6ª | 1889 a 1940 num volume só, e mais dez de meses soltos | 11 |
+| 7ª | 1881 a março de 1951 | 13 |
+| 8ª | 1889 a setembro de 1923 | 9 |
+| 9ª | só setembro de 1938 a janeiro de 1939 | 1 |
+| 10ª | 1889 a janeiro de 1951. O primeiro volume vai até 1914 | 7 |
+| 11ª | 1890 a 1921, num volume só | 1 |
+| 12ª | 1890 a 1898 e 1912 a 1917 | 11 |
+| 13ª | 1889 a 1925 | 6 |
+
+1. Não sabe a circunscrição? Comece pelas que têm poucos volumes: 3ª, 6ª, 7ª, 8ª, 10ª, 11ª e 13ª. Um caderno só pode cobrir vinte ou trinta anos.
+2. Abra a [coleção do registro civil do Rio, por cidade](https://www.familysearch.org/pt/search/image/index?owc=https://www.familysearch.org/service/cds/recapi/collections/1582573/waypoints&cc=1582573). Escolha Rio de Janeiro, a circunscrição e o "Índice de Matrimônios" do ano. A lista abre sem conta; a imagem pede conta grátis.
+3. Vá ao primeiro nome do noivo. Nome muito comum tem páginas só dele: na 11ª, os Antonios são as seis primeiras imagens; num volume da 1ª, há uma aba recortada para eles.
+4. Dentro do nome, a ordem é a dos livros, que é a do tempo, e não a do sobrenome. Leia até o fim.
+5. Anote o livro e a folha, volte à lista e abra os "Matrimônios" desse livro.
+
+Exemplo inventado: Bento Jatobá casou por volta de 1908, não se sabe onde. No caderno da 10ª, de 1889 a 1914, entre os Bentos, está "Bento Jatobá, livro B 14, folha 40". São poucos cadernos até chegar ali, e não dezenas.
+
+*Engana* de quatro jeitos. No caderno da 11ª só há o noivo: a noiva e a data ficam para o livro. Nome comum pede o livro para confirmar. O mesmo caderno pode juntar livros muito mais novos do que o título diz, com gente que pode estar viva: não copie. E há volume com cadeado no meio de outros que abrem: tente o seguinte. Testado em 01/01/2027: vi os títulos das 13, li os Antonios todos da 11ª, mais de 500 nomes, e os de um volume de 1905 da 1ª. A letra é boa de ler. O casamento que eu procurava não estava em nenhum dos dois, então o caminho do caderno até o livro ainda não foi testado. Dica de [rarf](https://github.com/rarf).
 
 ### Cidade do Rio, freguesia de Santa Rita: dois índices de igreja
 Dão o livro e a folha em minutos, sem ler centenas de páginas. Conta grátis no FamilySearch, só imagem, sem busca por nome.
