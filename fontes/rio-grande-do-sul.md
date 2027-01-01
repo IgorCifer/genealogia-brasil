@@ -16,6 +16,7 @@ Quem conferiu e quando: brunomartinsmv, dezembro de 2026. Os passo a passo com d
 | [Caminhos de Lomba Grande](https://caminhosdelombagrande.com.br/blog), site de história local | Lomba Grande, distrito de Novo Hamburgo que foi de São Leopoldo: lista de cerca de 120 povoadores alemães de 1824 a 1849 e artigos sobre famílias, alguns com aviso de morte traduzido | Grátis, sem conta. [Passo a passo](#lomba-grande-os-povoadores-alemães-de-1824-a-1849) | testado em 28/12/2026: vários sobrenomes já conhecidos no lugar estavam na lista |
 | Recenseamento de 1920, donos de terra do RS, na Biblioteca do IBGE: volumes [1](https://biblioteca.ibge.gov.br/visualizacao/livros/liv16383_v1.pdf) (de Alegrete a Erechim), [2](https://biblioteca.ibge.gov.br/visualizacao/livros/liv16383_v2.pdf) (de Estrela a Passo Fundo), [3](https://biblioteca.ibge.gov.br/visualizacao/livros/liv16383_v3.pdf) (de Pelotas a São João do Montenegro) e [4](https://biblioteca.ibge.gov.br/visualizacao/livros/liv16383_v4.pdf) (de São José do Norte a Viamão) | Nome do dono e da localidade, por município | Grátis, sem login. PDF com texto: use Ctrl+F só com o sobrenome. O nome e a localidade podem sair separados no texto, então confira na página | testado em 28/12/2026: voltaram sobrenomes esperados em Guaporé, no volume 2. Em 29/12/2026, de uma página lida na imagem vieram 13 de 23 nomes no volume 3 e 17 de 22 no 4. O 4 também está no [Internet Archive](https://archive.org/details/recenseamento1920rs4), com texto melhor: 21 de 22 |
 | FamilySearch, livros das colônias italianas da Serra | Guaporé: "Registros de migração", 1886 a 1888, e "Registros de colonização", de 1891 em diante. Veranópolis: nascimentos de 1889 a 1895 | Conta grátis. [Passo a passo](#colônias-italianas-chegada-lote-e-os-quatro-avós) | testado em 28/12/2026: voltaram duas famílias inteiras já conhecidas |
+| [Cadastro de lotes da Colônia de Santa Cruz](https://www.familysearch.org/search/catalog/1183806), do Arquivo Histórico do RS, no FamilySearch | Uma folha por lote, de 1876 a 1880: dono, família com idades, religião, porto, navio e ano da chegada, primeiro dono, vizinhos e valor da casa | Conta grátis. [Passo a passo](#santa-cruz-do-sul-o-cadastro-dos-lotes-com-a-família-e-o-navio) | testado em 01/01/2027: mais de 40 folhas lidas, com famílias já conhecidas |
 | [Donos de lotes da colônia Santa Maria da Soledade, c. 1860](https://colonias.heuser.pro.br/proprietarios-de-santa-maria-da-soledade/), site de colônias de Heuser | Transcrição da planta da Sociedade Montravel, Silveiro e Cia (parte da colônia é hoje São Vendelino): distrito, número do lote, dono, viúva, fração do lote e nacionalidade presumida | Grátis, sem conta. Baixe o PDF, procure o sobrenome e anote o **distrito** junto com o lote, porque a numeração se repete em cada um. Exemplo inventado: "Distrito Coelho, 90, Bento Jatobá, 1/2" é metade do lote 90. *Engana:* não traz idade, aldeia nem família, e a nacionalidade é suposição de quem transcreveu. O site supõe que o original seja o códice C313 do AHRS: peça lá para conferir | PDF lido inteiro em 28/12/2026, e a busca por sobrenome funcionou; os mapas do site estão na linha abaixo. Dica de [henriquedpl](https://github.com/henriquedpl), no [PR 129](https://github.com/jotage0410/genealogia-brasil/pull/129) |
 | [Colônias de imigrantes RS/SC (geoColony)](https://colonias.heuser.pro.br/), site de Carlos A. Heuser | Lotes coloniais sobre o mapa de hoje, com busca pelo sobrenome do dono: 24.961 lotes do RS, 15.871 deles com dono. Serra italiana (Alfredo Chaves, Antônio Prado, Bento Gonçalves, Caxias, Garibaldi, Guaporé), Silveira Martins, Santa Cruz, São Leopoldo e outras. A ficha traz linha, número do lote, área, preço, anos e a fonte de onde o nome foi copiado | Grátis, sem conta. [Passo a passo](#colônias-do-rs-achar-o-lote-e-os-vizinhos-no-mapa) | testado em 30/12/2026: três donos já conhecidos por registro voltaram com o mesmo número de lote |
 | [Guarda Nacional da Vacaria, 1873 e 1874](https://historiavacaria.blogspot.com/2014/05/listas-da-guarda-nacional-de-vacaria.html), blog Primórdios de Vacaria | Transcrição de 814 homens: quarteirão, estado civil, profissão e idade. A [ficha militar de 1864](https://historiavacaria.blogspot.com/2014/07/ficha-militar-guarda-nacional-relacao.html) traz também o **nome do pai** | Grátis, sem conta. São quatro partes: siga pelas postagens seguintes e use Ctrl+F em cada uma. Exemplo inventado: "Bento Jatobá, casado, criador, 40 anos" nasceu por volta de 1834. Procure-o na ficha de 1864 e só aceite o pai se a idade e o quarteirão ou a mulher também baterem. *Engana:* Bueno está como Boeno, Rodrigues às vezes como Roiz, e as famílias repetiam nomes. O blog cita o AHRS, onde está o original | lido em 28/12/2026: as quatro partes inteiras e a ficha de 1864 em parte. Dica de [henriquedpl](https://github.com/henriquedpl), no [PR 130](https://github.com/jotage0410/genealogia-brasil/pull/130) |
@@ -227,6 +228,42 @@ Exemplo inventado: o batismo diz que Bento Jatobá morava no lote 90. Na linha, 
 - Consulte à mão. O site tem limite de consultas por minuto.
 
 Testado em 30/12/2026: na Serra, li quatro linhas inteiras, lote por lote. Três donos já conhecidos por registro civil voltaram com o mesmo número, um deles com uma letra trocada. Quatro famílias de uma página do livro da colônia também bateram no número do lote. Na parte alemã, só vi que a busca por um sobrenome comum devolve nomes. Dica de [GeSalla27](https://github.com/GeSalla27).
+
+### Santa Cruz do Sul: o cadastro dos lotes, com a família e o navio
+Entre 1876 e 1880 a colônia fez uma folha para cada lote. Ela diz quem morava ali com idade e religião, de que porto, em que navio e ano a família veio, quem recebeu a terra primeiro e de quem eram os lotes vizinhos.
+
+1. Procure primeiro pelo sobrenome. Com a conta do FamilySearch aberta, troque `Sobrenome` neste endereço: `https://www.familysearch.org/pt/search/full-text/results?q.groupName=008019303&q.text=%2BSobrenome`.
+2. Veio zero? Folheie a linha onde a família morava. Não sabe qual é? Tente o [mapa dos lotes](#colônias-do-rs-achar-o-lote-e-os-vizinhos-no-mapa), que busca pelo sobrenome; sem ele, folheie uma linha de cada vez. Abra o [filme 008019303](https://www.familysearch.org/search/film/008019303?cat=1183806), fique nas miniaturas e digite o número da imagem. A imagem 1 está fechada. São 2.339 imagens, e a colônia de Santa Cruz vai da 731 à 1320:
+
+| Linha | Imagens |
+|---|---|
+| Linha Dona Josefa | 733 até depois da 850 |
+| Linha André, ou Andréa | perto da 875 |
+| Linha das Nove Colônias | perto da 898 |
+| Linha da Serra | perto da 950 |
+| Linha Santa Cruz | perto da 965 até perto da 1144 |
+| Bom Jesus | perto da 1145 até a 1167 |
+| Vila Teresa, hoje Vera Cruz | 1168 a 1192 |
+| Linha Ferraz | 1193 até perto da 1260 |
+| Entrada do Rio Pardinho | perto da 1260 até a 1319 |
+
+3. Para ir mais rápido, abra uma imagem a cada três. Em **Confrontação** estão os donos dos lotes de cada lado. Achou o nome ali? Abra a folha daquele lote para os passos seguintes.
+4. Leia **Esclarecimentos**: ali está a quem o lote foi dado, em que dia, e por quem passou. Pai que já tinha morrido pode aparecer só nesse trecho.
+5. Leia **Observações de pessoa**: o porto, o navio, o ano e às vezes um casamento, uma morte ou o nome do pai.
+6. Com o navio e o ano, vá à lista de [colonos chegados a Porto Alegre](#colonos-chegados-a-porto-alegre-de-1857-a-1863). Com a idade dos filhos nascidos aqui, vá aos [batismos de Santa Cruz](#santa-cruz-do-sul-batismos-que-dizem-os-quatro-avós), que vão de 1860 a 1877.
+
+Exemplo inventado: lote 90, folha de 1879, "Rosa Jatobá, viuva, 50; Pedro, 18; Anna, 15. Chegou de Antuerpia em 1861. Este prazo foi distribuido a Bento Jatobá. Este falleceo, tocando á viuva". Bento morreu antes do dia da folha, e Rosa nasceu por volta de 1829.
+
+*Engana* de várias formas:
+- O título no catálogo fala em Nova Petrópolis. O mesmo filme tem Monte Alverne, Santo Ângelo e outras colônias.
+- A idade é a do ano da folha. Onde o formulário diz "na data da distribuição", o escrivão costuma ter riscado.
+- Porto, navio e ano foram contados muitos anos depois. Numa família, a folha dizia 1860, e a lista do navio, 1861. Vale a lista.
+- O navio é o do dono. A mulher pode ter vindo em outro.
+- Filho pequeno pode faltar, e quem já tinha casado e saído não aparece.
+- Boa Vista, Sinimbu, João Alves e Paredão não apareceram na parte que folheei. Não achar ali não quer dizer que a família não estava na colônia.
+- Algumas imagens aparecem fechadas, como a 732 e a 1192.
+
+Testado em 01/01/2027: mais de 40 folhas lidas na imagem. Famílias já conhecidas pela igreja voltaram com nomes e idades que batem. Os limites com "perto de" vieram de amostra. Na busca por texto, sete de quinze sobrenomes deram zero, e a leitura automática erra muito em letra de mão.
 
 ### Colônias italianas: chegada, lote e os quatro avós
 Serve para família da Serra Gaúcha. Tudo no FamilySearch, com conta grátis.
