@@ -259,6 +259,16 @@ Exemplo inventado: você procura Jacinto, nascido por volta de 1840. Em 60 image
 
 *Engana* porque há muitos meninos com o mesmo nome (confira sempre os pais no assento), o nome é pequeno numa tela cheia e passa batido (releia a tela antes de avançar), e "não vi" não prova que não está. Testado em 29/12/2026, num livro de batismos português do começo do século 19, no [Digitarq](https://digitarq.arquivos.pt): 60 imagens vistas em 12 telas, e o assento procurado apareceu, confirmado pelos nomes dos pais. Dica de [erickrusty](https://github.com/erickrusty), no [PR 642](https://github.com/jotage0410/genealogia-brasil/pull/642).
 
+**Uma página por foto? O texto muda de lado.** Nos livros portugueses do [Digitarq](https://digitarq.arquivos.pt), cada foto pode trazer uma página só. Na página da direita, o texto fica no meio da imagem; na da esquerda, fica encostado à esquerda. Quem corta a tira sempre no mesmo lugar perde metade do livro, e página cheia parece página em branco.
+
+1. Em cada foto, ache onde o texto começa e corte a partir dali.
+2. O nome está colado na costura e a tira não se lê? Corte o bloco de texto inteiro e amplie.
+3. Antes de pular as "em branco", abra duas ou três e confira.
+
+Exemplo inventado: num livro de 48 fotos, as tiras de 24 saem vazias. Você abre a foto 2 e lá está o fim do casamento de Bento Jatobá, que começou na foto 1.
+
+*Engana* porque a borda preta do filme parece tinta para um programa: conte como texto só a parte clara com letras. Testado em 01/01/2027, em três livros de casamento de 1860 a 1862, 48 fotos: com o corte fixo, páginas cheias passaram por vazias; com o bloco inteiro, os 13 casamentos foram lidos. Dica de [rarf](https://github.com/rarf).
+
 ## Quando há dois livros do mesmo ato
 
 Uma cópia enviada a outra repartição pode resumir o registro. Se faltar o nome do pai, procure o livro da própria igreja. Os números dos assentos podem mudar de uma versão para outra.
