@@ -265,9 +265,23 @@ Alguns tribunais e estados têm o acervo com busca por palavra. Procure:
 - recurso trabalhista, com o nome do empregado e da empresa;
 - homenagem de centenário: conte 100 anos do nascimento.
 
-Boletim Eleitoral, 1946 a 1952: lista de eleitores excluídos por morte, com a data.
+Boletim Eleitoral, 1946 a 1954: lista de eleitores excluídos por morte e de eleitores que mudaram de cidade. A data é a da decisão, não a da morte: veja [como ler](#eleitor-falecido-e-eleitor-transferido).
 
 Edital recente cita gente viva. Guarde só a parte dos pais.
+
+### Eleitor falecido e eleitor transferido
+Quando um eleitor morria ou se mudava, o tribunal eleitoral cancelava o título e publicava o nome no diário oficial. Serve para dois buracos comuns: o óbito que não aparece e o parente que "foi embora" e sumiu dos livros.
+
+1. No acervo do diário oficial do estado, busque entre aspas e sem acento: "eleitor falecido", "eleitores falecidos", "exclusao por falecimento" e "transferencia de domicilio". Busque também o nome inteiro.
+2. Abra o mês e procure o número da **zona** da cidade. A sede podia ser em outro município, e a zona podia mudar de número quando um município novo ganhava a dele.
+3. Anote o número do processo e siga nos meses seguintes. O mesmo nome sai na pauta, às vezes num pedido de documento, e só depois na decisão.
+4. Leia a imagem. A leitura automática come nomes, e pode pular justamente o primeiro.
+
+Exemplo: "N. 10.001, eleitor falecido, Bento Jatobá" na pauta de dezembro de 1951, e a exclusão em outubro de 1952. Bento morreu **até** dezembro de 1951. O óbito se procura dali para trás. Já "transferência para a zona de Ipê Novo, São Paulo, da eleitora Rita Curió" manda procurar o óbito dela, e o casamento dos filhos, naquela cidade paulista.
+
+Engana porque a data é a do tribunal. Num caso conferido com o jornal da cidade, o título caiu 16 meses depois da morte. O ato não diz idade nem pais, e muitos dizem só "fulano e outros": sozinho, é pista, e zero não prova que a pessoa estava viva.
+
+Testado em janeiro de 2027 no [acervo do Tribunal de Justiça da Bahia](https://acervo.tjba.jus.br/ConsultaWeb/). Ali, quase todos os nomes saem entre 1946 e meados de 1954. Outros estados não foram testados.
 
 ### Contrato social: o antepassado que teve negócio
 O homem que a família lembra como "tinha uma loja", "mexia com gado" ou "tinha serraria" pode não estar em livro de igreja nem de cartório, mas estar no diário oficial. Antes de a empresa existir, o contrato social era arquivado na Junta Comercial, e o pedido saía publicado na seção de atos do comércio, com o **nome inteiro de cada sócio**, o capital, o ramo e a **cidade da sede**.
