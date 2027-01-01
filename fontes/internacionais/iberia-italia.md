@@ -86,6 +86,26 @@ Nos arquivos distritais de Portugal, um livro catalogado na série "Registos de 
 Exemplo inventado: procura-se o casamento de Bento Jatobá, por volta de 1720. A série de casamentos tem o livro 0005, de 1726 a 1769, e o 0004, sem datas na descrição. O 0004 tem 900 imagens: batismos até a imagem 760 e casamentos de 1715 a 1726 no fim. O casamento estava na imagem 832.
 
 Testado em 31/12/2026, num livro de uma paróquia do Arquivo Distrital de Beja, em https://digitarq.arquivos.pt/. Foi um livro só: em outras paróquias o rótulo pode estar certo. Dica de [knorrium](https://github.com/knorrium).
+### Registos paroquiais de Leiria: restritos no FamilySearch, abertos no Tombo.pt
+
+**O que é.** Muitos livros paroquiais recentes (fim do século XIX até cerca de 1911) do distrito de Leiria aparecem no FamilySearch (coleção "Portugal, Leiria, Catholic Church Records"), mas com a imagem **restrita** — o site mostra "View these images at a FamilySearch Center". Isso trava a pesquisa on-line.
+
+**Para que serve.** Os mesmos livros, do Arquivo Distrital de Leiria, estão **abertos e de graça** no portal nacional **Tombo.pt** e no visor **DigitArq** ([digitarq.arquivos.pt](https://digitarq.arquivos.pt)), em licença CC BY-SA 4.0 e sem login. Serve para ler batismos, casamentos e óbitos quando o FamilySearch bloqueia a imagem. Vale testar o mesmo caminho nos outros arquivos distritais que usam DigitArq.
+
+**Como usar.**
+1. No [Tombo.pt](https://tombo.pt/), abra a freguesia (ex.: `tombo.pt/pt/f/mgr01` = Marinha Grande).
+2. Na página da freguesia, vá à seção do tipo de registo ("Batismos" / "Birth records").
+3. Escolha o ano — o link abre o visor DigitArq com as imagens do livro.
+4. Na margem esquerda de cada assento vêm o **nome** do batizado e o **lugar**; use isso para varrer o livro depressa.
+
+**Exemplo (inventado).** Procurar o batismo de 1905 de um "Joaquim", do lugar "Ordem", na freguesia de Vieira de Leiria: abra `tombo.pt/pt/f/mgr02` → Batismos de 1905 → varra as margens procurando "=Joaquim=" e "Ordem".
+
+**O que testei.** Em 31/12/2026, abri um livro de batismos de 1909 da Marinha Grande no Tombo.pt/DigitArq (que no FamilySearch estava com a imagem restrita) e li os assentos na íntegra, de graça.
+
+**Quando engana.**
+- O **número da imagem não é o número do assento**: o ficheiro costuma juntar o original e o duplicado em ordem embaralhada.
+- O **"concelho" muda no tempo** — a Marinha Grande só virou concelho em 1917; antes era concelho de Leiria. Um registo brasileiro antigo pode citar o concelho da época, não o atual.
+- A favor: os batismos portugueses costumam nomear os **quatro avós** do batizado — ótimo para subir duas gerações de uma vez.
 
 ## Fontes e créditos
 
