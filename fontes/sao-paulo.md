@@ -452,6 +452,23 @@ O [catálogo do FamilySearch](https://www.familysearch.org/pt/search/catalog/346
 
 Lista do catálogo lida em 29/12/2026. Não pedimos nada à diocese nem abrimos a revista ou o livro de 1662. Dica de [rafaelss95](https://github.com/rafaelss95), no [PR 634](https://github.com/jotage0410/genealogia-brasil/pull/634).
 
+### Ibiúna (antiga Una): o padre anotava a origem da família
+
+Serve para conferir a memória de uma antepassada indígena, quando a família passou por Una na primeira metade do século 19. Nos registros que lemos, de 1836 a 1842, o mesmo padre escreve depois dos nomes: "pessoas brancas", "semibrancos", "pardos" ou "Indios". Como ele marcava as outras famílias, ali a palavra e o silêncio pesam.
+
+Os livros são os da paróquia de Nossa Senhora das Dores, no FamilySearch: batismos de 1827 a 1840 e de 1840 a 1849 (este no filme 004624519, item 3) e óbitos de 1824 a 1861. Conta grátis, e abriram de casa.
+
+1. Na [busca de texto completo](https://www.familysearch.org/pt/search/full-text), escreva o sobrenome e a palavra, cada um com `+`: `+Jatobá +Indios`. Troque depois por `+pardos` e `+brancas`.
+2. Abra a imagem e leia o registro inteiro. A palavra vem depois dos nomes dos pais, ou do morto e da mulher.
+3. Leia também os vizinhos da mesma página. O padre anotava todo mundo? Então a falta da palavra quer dizer alguma coisa. Não anotava ninguém? Não quer dizer nada.
+4. Não achou pela busca? Folheie o livro: a máquina erra nomes.
+
+**Exemplo inventado:** a família conta que Rita Curió era indígena. O batismo do irmão dela, em 1838, diz "filho de Simão Curió e sua mulher Joana, Indios". O da vizinha, na mesma página, diz "pardos".
+
+**Quando engana:** a palavra é do padre, e não da família. "Brancas" não prova que não houve antepassado indígena, e só vale para aquele casal. O costume mudava com o padre: nas páginas que lemos de Una em 1870 e de São Roque em 1846, nenhuma pessoa livre tem a origem anotada.
+
+Testado em 01/01/2027: três registros lidos na imagem, um batismo de 1841 e dois óbitos, de 1836 e 1842. Não lemos os livros inteiros. Dica de [dantaspg](https://github.com/dantaspg).
+
 ### Dispensas de casamento: comece pelo nome do noivo
 
 Serve quando os noivos eram parentes, ou quando o assento do casamento não diz o bastante. O processo pode trazer a árvore dos dois até o antepassado em comum.
