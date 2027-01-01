@@ -323,6 +323,15 @@ class Indice(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 self.roda(self.PAGINA, "--anos", ruim)
 
+    def test_busca_com_acento_ou_minuscula(self):
+        for termo in ("JATOBA", "jatoba", "Jatobá", "JATOBÁ", r"jatob[áa]\b", r"\bbento\s+jatob."):
+            saida = self.roda(self.PAGINA, "--busca", termo)
+            self.assertIn("BENTO JATOBA", saida, termo)
+            self.assertNotIn("SIMAO IMBUIA", saida, termo)
+        saida = self.roda(self.PAGINA, "--busca", "vila", "--sem", "Curió")
+        self.assertIn("SIMAO IMBUIA", saida)
+        self.assertNotIn("BENTO JATOBA", saida, "o --sem também vale com acento e minúscula")
+
 
 class TabelaDeMunicipios(unittest.TestCase):
     def test_fato_antes_do_primeiro_codigo_diz_qual_e(self):
