@@ -35,6 +35,19 @@ Serve quando o livro de casamentos da freguesia se perdeu e um mesmo homem apare
 
 *Engana* quando só o filho mais novo traz a nota de legitimação e o mais velho continua como natural (ou de mãe já falecida), quando a costura engole o ano da nota, ou no caso raro de duas irmãs homônimas que casaram em sequência com o mesmo viúvo com dispensa de afinidade. Testado em 30/12/2026, em dois batismos oitocentistas e um duplo casamento lidos na imagem, numa freguesia cujo livro de casamentos de quase quarenta anos se perdera.
 
+### Nota de casamento na margem do batismo: a criança é a mesma pessoa que casou
+Serve quando você tem um batismo com o nome certo e os pais certos, mas falta provar que aquela criança é a pessoa adulta que você segue, e não uma homônima. Serve também quando o livro de casamentos daquele ano não está na internet. Completa o [caminho 115](01-caminhos.md), que fala da margem do registro de cartório.
+
+1. Ache o batismo no livro da paróquia. Abra a imagem e olhe a página inteira, não só o texto do assento.
+2. Olhe as duas margens. Em livros do século XX, o padre podia voltar ao batismo quando a pessoa casava e escrever, em outra letra e muitas vezes na diagonal: *"Casou-se nesta paróquia a (dia) de (mês) de (ano) com (nome)"*. Às vezes a nota diz que casou em outra paróquia, com a data.
+3. O nome do cônjuge na nota bate com o que você já sabe? Então a criança do batismo é a sua pessoa. Anote a data e a paróquia do casamento e procure esse casamento na igreja e no cartório.
+4. Não confie na transcrição automática para a nota. Letra pequena e torta sai truncada ou colada no assento vizinho. Quem lê a margem é você, na imagem.
+5. Guarde o recorte do assento com a margem na mesma imagem.
+
+**Exemplo inventado:** Rita Curió, filha de Bento Curió, foi batizada em 1915. Na margem, em outra letra: *"Casou-se nesta paróquia a 5 de maio de 1934 com Gaspar Jatobá"*. A Rita que morreu em outro estado era casada com Gaspar Jatobá: é a mesma. E o casamento foi em 1934, ano que o livro de casamentos on-line não cobre.
+
+*Engana* quando o padre não anotava: margem vazia não quer dizer que a pessoa não casou. A nota traz só o nome do cônjuge, sem os pais dele. Ela fica entre dois assentos, então confira de qual batismo é. E o livro pode ser cópia, sem as notas do original. Testado em 31/12/2026, num livro de batismos de 1912 a 1916 de uma paróquia do sul de Minas: a nota estava na margem do batismo procurado, e a transcrição automática do FamilySearch trouxe só o começo dela, sem o nome do cônjuge.
+
 ## Abreviações e palavras
 
 | No papel | Quer dizer |

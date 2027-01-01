@@ -10,7 +10,7 @@ Os caminhos de 72 em diante estão na ordem em que chegaram. Esta tabela junta t
 | O que você procura | Caminhos |
 |---|---|
 | **Óbito** que não aparece, ou sem data | 46, 47, 51, 55, 56, 76, 93, 112, 115, 118, 131, 139, 146, 147 |
-| **Casamento** que não aparece | 7, 36, 113, 115, 118, 119, 132, 140, 143, 147, 151, 155, 160, 165 |
+| **Casamento** que não aparece | 7, 36, 113, 115, 118, 119, 132, 140, 143, 147, 151, 155, 160, 165, 169 |
 | **Nascimento ou batismo** que não aparece | 57, 58, 111, 133, 138, 141, 153, 154, 159, 163, 166 |
 | Não sei quem são **os pais** | 10, 11, 14, 42, 45, 88, 111, 124, 125, 148, 149, 168, 169 |
 | **Casamento** que não aparece | 7, 36, 113, 115, 118, 119, 132, 140, 143, 147, 151, 155, 160, 165, 169 |
@@ -19,7 +19,7 @@ Os caminhos de 72 em diante estão na ordem em que chegaram. Esta tabela junta t
 | **Viúvo**, viúva, segundo casamento | 7, 149 |
 | **Padrinho**, testemunha, compadre, vizinho | 13, 34, 37, 43, 84, 86, 88, 121, 139, 145 |
 | **Mulher** que muda de nome | 9, 44, 60, 160 |
-| Dois com **o mesmo nome** | 29, 38, 39, 59, 85, 86, 87, 110, 135 |
+| Dois com **o mesmo nome** | 29, 38, 39, 59, 85, 86, 87, 110, 135, 169 |
 | **Nome escrito errado** ou trocado | 5, 43, 54, 82, 85, 116, 133, 144, 148, 153, 161, 165 |
 | **Data ou idade** que não bate | 32, 57, 66, 91, 104, 129, 146, 169 |
 | De que **cidade** ele era | 45, 48, 80, 100, 103, 107, 114, 132, 136, 142, 159, 162 |
@@ -246,5 +246,6 @@ Tem uma ideia nova? Leia antes os caminhos da linha dela: o mesmo pode estar esc
 
 169. O filme é longo, o livro não tem índice por nome e o visor só anda página a página? Em vez de folhear, calcular em que imagem está o ano que você quer. Ache **dois pontos conhecidos**, isto é, duas imagens cujo ano você **leu dentro do próprio ato**; divida a diferença de imagens pela diferença de anos para saber quantas imagens o filme gasta por ano; multiplique pela distância até o ano que você procura, e some. Digite o número na caixa de imagem e confira o ano no ato. Errou? Ande de 20 em 20 para o lado certo: cada tentativa vira um ponto conhecido novo e a conta melhora. Exemplo: um filme de 3.288 imagens, com óbitos de 1866 a 1918; você lê 1884 na imagem 2107 e já tinha visto 1908 na 2921, o que dá 814 imagens para 24 anos, ou 34 por ano; para chegar a 1894 some dez anos a partir de 1884, ou seja 2107 mais 340, a imagem 2447. Confira a conta num terceiro ponto: 1918 cairia na 3250, e o filme tem 3.288, então bate. *Engana*: **nunca use um índice como ponto de referência** — ele pode estar no começo ou no fim do período que cobre, e você erra uma década inteira; use só imagens em que leu o ano dentro do ato. O filme também pode juntar séries diferentes (casamentos numa ponta, óbitos na outra), e aí a conta só vale dentro de uma série; e ano de epidemia tem muito mais páginas que os vizinhos.
 169. A matrícula da Hospedaria de São Paulo é de muito depois da chegada e não tem vapor? Não é a chegada ao país: é gente que já morava aqui e passou de novo pela Hospedaria. Ler no fim da ficha onde morava e há quanto tempo, e começar a busca no cartório e na paróquia daquele lugar, a partir daquele ano. Passo a passo em [São Paulo](../fontes/sao-paulo.md#hospedaria-a-família-inteira-na-ficha). Testado em 31/12/2026, só no índice. Dica de [Medawarjv](https://github.com/Medawarjv).
+169. Achou um batismo com o nome e os pais certos, mas não sabe se é a mesma pessoa que casou anos depois? Ler a margem do batismo na imagem: o padre podia anotar ali "casou-se nesta paróquia a tal dia com fulano". O nome do cônjuge prova quem é, e a data serve quando o livro de casamentos daquele ano não está on-line. Passo a passo em [leitura de documentos](06-leitura-de-documentos.md#nota-de-casamento-na-margem-do-batismo-a-criança-é-a-mesma-pessoa-que-casou).
 
 Descobriu outro? Entra aqui, com o próximo número. Ponha o número também na tabela [Achar pelo assunto](#achar-pelo-assunto).
