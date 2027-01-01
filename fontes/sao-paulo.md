@@ -212,6 +212,22 @@ Serve para quem nasceu ou casou em Pitangueiras no fim do século 19. Na igreja 
 Testado em 31/12/2026: busca de texto nos filmes 004633102, 004633103, 004633110 e 004633111, e imagens abertas de casa nos batismos de 1874 a 1895 e nos casamentos de 1890 a 1895. O filme 004633104 só vi no catálogo. Dica de [LeAlencar](https://github.com/LeAlencar).
 
 
+### Avaí: o livro que guarda a capela de Tibiriçá
+
+Serve para quem casou na igreja em Tibiriçá, hoje distrito de Bauru, e não aparece nos livros de Bauru. Pelo menos parte dos casamentos da capela está no livro de Avaí, cidade vizinha que saiu de Bauru em 1919. O catálogo do FamilySearch diz só "Avaí".
+
+1. Com a conta grátis aberta, abra o filme 004632019 e escolha o item 13, casamentos de 1924 a 1935. São 211 imagens.
+2. Para pular de ano, escreva o número da imagem. A 30 é do fim de 1925, e a 148, do começo de 1932.
+3. Procure "Tibiriçá" no começo de cada termo e leia o nome dos noivos.
+4. Não achou? Siga para os livros da igreja de Bauru e para o cartório.
+
+**Exemplo inventado:** Bento Jatobá e Rita Curió moravam em Tibiriçá e casaram em 1930. Nos livros de Bauru não há nada. O casamento está no de Avaí, e o padre escreveu que foi na capela de Tibiriçá.
+
+**Quando engana:** não sei se todos os casamentos da capela foram para esse livro, nem onde estão os batismos. Não achar ali não quer dizer que não casaram.
+
+Testado em 01/01/2027: li na imagem um casamento da capela, de 1932, e a transcrição automática de novembro de 1925 a junho de 1926. O resto do livro não folheei.
+
+
 ### Cerquilho: o livro que aparece como Tupã
 
 Serve para achar família que trabalhou nas fazendas da região de Tietê antes de ir para a capital ou para o ABC. Na busca de texto completo, o livro de batismos da igreja de São José de Cerquilho de 1914 a 1925 tem o título errado: "São José, Tupã". Quem filtra por Cerquilho não vê o livro, e quem lê "Tupã" passa direto.
