@@ -340,6 +340,20 @@ O catálogo de Pratinha não tem livro de casamentos de 1897 a 1913, nem óbitos
 - O Livro 01 de casamentos e óbitos de Pratinha (DGS 4324999) e os batismos de 1933 a 1946 (DGS 4324943, 4324959 e 4324968) estavam com imagens restritas quando foram consultados. Imagem restrita se vê num centro do FamilySearch, se lá abrir.
 
 Catálogo conferido em 30/12/2026, pelos dados públicos dos três registros. As restrições e a ordem das imagens vêm de consultas feitas em 29/12/2026, com a conta aberta. Os livros que não foram abertos estão aqui só como aparecem no catálogo.
+
+### Nova Ponte e Ponte Nova: duas cidades que se confundem
+Nova Ponte fica no Triângulo Mineiro e [se chamou São Miguel da Ponte Nova até 1923](https://biblioteca.ibge.gov.br/visualizacao/dtb/minasgerais/novaponte.pdf). Ponte Nova é outra cidade, na Zona da Mata, a centenas de quilômetros. Papel que diz "Ponte Nova" pode ser das duas.
+
+1. Veja onde os pais casaram e onde nasceram os irmãos. Foi em Sacramento, Araguari, Uberlândia ou perto? Comece por Nova Ponte.
+2. Use o nome da época. Até 17/12/1938 Nova Ponte era distrito de Sacramento. A outra margem do rio, São Sebastião da Ponte Nova, era de Monte Carmelo.
+3. Nova Ponte tem um só cartório de registro civil. Não está lá? Aí sim, vá a Ponte Nova.
+4. No FamilySearch, em Imagens, quem escreve "Nova Ponte" recebe Ponte Nova como primeira opção. Escolha a segunda.
+5. Os livros de batismo de Nova Ponte estão no filme 004005153. São cinco, de 1870 a 1875 e de 1884 a fevereiro de 1915. O de 1899 a 1908 traz também batismos da capela de São Sebastião da Ponte Nova.
+
+**Exemplo inventado:** a identidade de Rita Curió diz Ponte Nova, 1930. Os pais casaram em Araguari. O registro dela aparece em Nova Ponte.
+
+*Engana:* a pessoa pode ser mesmo de Ponte Nova. Só o registro de nascimento decide. Em 31/12/2026 li a história no IBGE, o cartório na [lista oficial](https://transparencia.registrocivil.org.br/cartorios) e parte do livro de 1899 a 1908. A troca é provável num caso que vi, ainda sem o nascimento na mão.
+
 ### Campo Belo: inventários no FamilySearch
 Em [Imagens, Campo Belo](https://www.familysearch.org/pt/records/images/search-results?place=3053608), havia 1.222 volumes, com livros da igreja e muitos inventários e arrolamentos soltos. Serve para achar filhos, genros e idades quando o batismo não traz os pais.
 
