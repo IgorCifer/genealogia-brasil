@@ -127,6 +127,18 @@ Serve para o Recife depois de 1926, onde a coleção da Flórida já acabou. Al�
 
 **Memorial da Justiça de Pernambuco (TJPE)**, no Recife. Reúne processos judiciais históricos, inventários e testamentos recolhidos de comarcas antigas. Segundo [notícia de 19/11/2009](https://oabpe.org.br/cgj-pe-recebe-acervo-de-registro-civil-digitalizado/), recebeu também cópia digital do registro civil do estado, de 1889 a 2005, feita pela Sociedade Genealógica de Utah. Pode ajudar quando a imagem tem cadeado no FamilySearch. Só li a notícia, em 28/12/2026: não testei o acesso nem sei se a consulta continua. Pergunte antes de ir.
 
+### Recife: certidão narrativa de sepultamento (Emlurb)
+
+A [certidão narrativa de óbito da Emlurb](https://conecta.recife.pe.gov.br/servico/251) reúne informações dos sepultamentos em cemitérios municipais do Recife. Pode indicar a data do sepultamento e a referência do óbito civil (cartório, livro, folha e termo). O portal não informa os anos cobertos por cada cemitério.
+
+1. No portal, abra **Solicitar emissão de certidão narrativa de óbito** e confira **Requisitos para Acessar o Serviço**, **Valor** e **Forma de Prestação de Serviço**.
+2. Confirme o cemitério e a data de sepultamento. Com uma data aproximada, pergunte primeiro à Gerência de Necrópoles se há livro para aquele intervalo. A [Deliberação 009/2023 da Prefeitura do Recife](https://transparencia.recife.pe.gov.br/uploads/pdf/cgai%20emlurb-assinado-assinado_b8a5572747df7ed0c8062904d4fd17e3.pdf#page=2) explica que os registros são organizados por cemitério e data.
+3. Para solicitar a certidão, o portal orienta a comparecer à Gerência de Necrópoles com documento de identificação, nome da pessoa falecida e data do sepultamento. O atendimento é presencial e há taxa. Use o cartório, livro, folha e termo que vierem para localizar o registro civil.
+
+**Exemplo inventado:** a família de Bento Jatobá só sabe que ele foi sepultado em um cemitério municipal na primeira quinzena de maio de 1912. Confirma se há livro para o cemitério naquele mês e procura precisar a data. Com a certidão narrativa em mãos, leva a referência do assento ao cartório.
+
+**Conferência em 01/01/2027:** li a ficha do serviço e a deliberação. Não consultei um livro nem solicitei certidão. Sem cemitério e data precisos, o atendimento pode não localizar o sepultamento. A ausência de resultado não prova que o óbito não foi registrado.
+
 ## Igreja
 
 A Diocese de Olinda foi criada em **1676** (mesmo ano do Rio de Janeiro) e cobriu durante séculos Pernambuco, Alagoas, Paraíba, Rio Grande do Norte e Ceará (até os desmembramentos de Fortaleza em 1854, Paraíba em 1892 e Maceió em 1900). Em 1918 passou a **Arquidiocese de Olinda e Recife** ([arquidioceseolindarecife.org](https://www.arquidioceseolindarecife.org), endereço abriu em 27/12/2026).
