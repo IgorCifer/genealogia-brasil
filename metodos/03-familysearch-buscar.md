@@ -267,6 +267,17 @@ Exemplo inventado: Curió em Minas traz centenas de folhas. Com a cidade e o sé
 
 *Engana:* a cidade é a do título do livro, e o título pode estar errado. Livro sem texto não entra na conta. Nas minhas tentativas, o filtro de década só deu erro. "Faça sua busca novamente" também é erro: repita a página ou tire o século. Testado em 31/12/2026, em oito cidades de Minas e de São Paulo: numa delas, um sobrenome deu zero e Silva deu 67. Dica de [LeAlencar](https://github.com/LeAlencar).
 
+### O título do resultado diz outra cidade: abra mesmo assim
+Serve para não descartar o papel certo por causa do rótulo. No texto completo, o título do resultado pode trazer o nome de outro lugar.
+
+1. Abra o resultado, mesmo que o título diga outra cidade.
+2. Leia o lugar dentro do próprio termo e o título que aparece no visualizador, que pode ser diferente do título da lista.
+3. Anote o número do grupo de imagens e o item. Os itens vizinhos costumam ser do mesmo cartório.
+
+Exemplo: nascimentos do cartório de Urucu, em Alagoas (filme 004090409), saem na busca como "Bebedouro, Maceió". No visualizador, o título é o nome de hoje da cidade.
+
+*Engana:* o título do visualizador também pode errar. Vale o que está escrito no termo. Testado em 31/12/2026, nos livros de nascimento de 1907 a 1926 desse filme, itens 17 a 19. Outros itens do mesmo filme saíram com o título certo.
+
 ### O nome antigo do distrito: onde achá-lo, e o que mais ele entrega
 
 A regra de cima manda buscar pelo nome antigo. Veja como descobrir esse nome e o que mais ele mostra.
