@@ -360,24 +360,25 @@ async function testa(b, arq, [tela, width, height]) {
   // morte com "antes de", "entre" ou "depois de" e o ano preenchido é um limite, e não a morte certa
   const limMorte = await p.evaluate(() => {
     const { vidaDe, frase } = datas.confere(), a = t => t == null ? '-' : Math.floor(t), l = [], ditos = [];
-    for (const [i, [ano, texto]] of [[1921, 'antes de 1921'], [1921, 'foi sepultada antes de 1921'], [1921, 'entre 1910 e 1921'], [1915, 'depois de 1915'], [1921, '1921']].entries()) {
+    for (const [i, [ano, texto]] of [[1921, 'antes de 1921'], [1921, 'foi sepultada antes de 1921'], [1921, 'entre 1910 e 1921'], [1915, 'depois de 1915'], [1921, '1921'], [1920, '1920 ou 1925'], [1920, 'foi sepultada na década de 1920'], [1915, 'após 1915']].entries()) {
       const pos = 999901 + i; PES.set(pos, { pos, nome: 'Simão Teste', nasc: { ano: 1859, texto: '1859' }, morte: { ano, texto } }); try { const v = vidaDe(pos); l.push([a(v.morte), a(v.baixo), a(v.alto)].join(' ')); ditos.push(frase(v, false)); } finally { PES.delete(pos); }
     }
     return { l: l.join(', '), ditos };
   });
-  ok(limMorte.l === '- - 1921, - - 1921, - 1910 1921, - 1915 -, 1921 - -', `datas: morte com limite foi lida errado: ${limMorte.l}`);
+  ok(limMorte.l === '- - 1921, - - 1921, - 1910 1921, - 1915 -, 1921 - -, - 1920 1925, - 1920 1929, - 1915 -', `datas: morte com limite foi lida errado: ${limMorte.l}`);
   ok(/1921 já tinha morrido/.test(limMorte.ditos[0]) && /1910/.test(limMorte.ditos[2]) && /1921/.test(limMorte.ditos[2]) && /1915/.test(limMorte.ditos[3]), `datas: a frase não diz o limite da morte: ${limMorte.ditos.join(' | ')}`);
   // nascimento com "antes de", "entre" ou "depois de" também é um limite: a certeza só começa no último ano possível, e Ano a ano diz a dúvida
   const limNasc = await p.evaluate(() => {
     const { vidaDe, frase, noAno } = datas.confere(), a = t => t == null ? '-' : Math.floor(t), l = [], ditos = [];
-    for (const [i, [ano, texto, anos]] of [[1870, 'antes de 1870', '1870 a 1920'], [1870, 'batizada antes de 1870', 'batizada em 1870, morreu em 1920'], [1885, 'entre 1880 e 1885'], [null, 'antes de 1870'], [1870, 'depois de 1870'], [1870, '1870']].entries()) {
+    for (const [i, [ano, texto, anos]] of [[1870, 'antes de 1870', '1870 a 1920'], [1870, 'batizada antes de 1870', 'batizada em 1870, morreu em 1920'], [1885, 'entre 1880 e 1885'], [null, 'antes de 1870'], [1870, 'depois de 1870'], [1870, '1870'], [1880, '1880 ou 1885'], [1880, 'década de 1880'], [1870, 'após 1870']].entries()) {
       const pos = 999911 + i; PES.set(pos, { pos, nome: 'Simão Teste', anos, nasc: { ano, texto }, morte: { ano: 1920, texto: '1920' } }); try { const v = vidaDe(pos); l.push([a(v.nasc), a(v.t0), a(v.de), noAno(v, a(v.t0)) || '-'].join(' ')); ditos.push(frase(v, false)); } finally { PES.delete(pos); }
     }
-    const pos = 999921, x = { pos, nome: 'Simão Teste', nasc: { ano: 1870, texto: 'antes de 12/11/1870' } }; PES.set(pos, x); D.pessoas.push(x); try { const e = eventos().find(e => e.gente.includes(pos)); return { l: l.join(', '), ditos, ano: [e.data, e.obs].join('|') }; } finally { D.pessoas.pop(); PES.delete(pos); }
+    const pos = 999921, doAno = nasc => { const x = { pos, nome: 'Simão Teste', nasc }; PES.set(pos, x); D.pessoas.push(x); try { const e = eventos().find(e => e.gente.includes(pos)); return [e.data, e.obs].join('|'); } finally { D.pessoas.pop(); PES.delete(pos); } };
+    return { l: l.join(', '), ditos, ano: [{ ano: 1870, texto: 'antes de 12/11/1870' }, { ano: 1880, texto: '12/05/1880 ou 12/05/1885' }, { ano: 1880, texto: 'década de 1880' }, { ano: 1880, texto: '12/05/1880' }].map(doAno).join(', ') };
   });
-  ok(limNasc.l === '- 1845 1870 talvez, - 1845 1870 talvez, - 1880 1885 talvez, - 1845 1870 talvez, - 1870 1920 talvez, 1870 1870 1870 certo', `datas: nascimento com limite foi lido errado: ${limNasc.l}`);
-  ok(limNasc.ditos.join('|') === 'Nasceu antes de 1870.|Nasceu antes de 1870.|Nasceu entre 1880 e 1885.|Nasceu antes de 1870.|Nasceu depois de 1870.|', `datas: a frase não diz o limite do nascimento: ${limNasc.ditos.join(' | ')}`);
-  ok(limNasc.ano === '|antes de 12/11/1870', `ano a ano: nascimento com limite saiu como data certa: ${limNasc.ano}`);
+  ok(limNasc.l === '- 1845 1870 talvez, - 1845 1870 talvez, - 1880 1885 talvez, - 1845 1870 talvez, - 1870 1920 talvez, 1870 1870 1870 certo, - 1880 1885 talvez, - 1880 1889 talvez, - 1870 1920 talvez', `datas: nascimento com limite foi lido errado: ${limNasc.l}`);
+  ok(limNasc.ditos.join('|') === 'Nasceu antes de 1870.|Nasceu antes de 1870.|Nasceu entre 1880 e 1885.|Nasceu antes de 1870.|Nasceu depois de 1870.||Nasceu em 1880 ou 1885.|Nasceu na década de 1880.|Nasceu após 1870.', `datas: a frase não diz o limite do nascimento: ${limNasc.ditos.join(' | ')}`);
+  ok(limNasc.ano === '|antes de 12/11/1870, |12/05/1880 ou 12/05/1885, |década de 1880, 12/05/1880|', `ano a ano: nascimento com limite saiu como data certa: ${limNasc.ano}`);
   // com --com-vivos, quem está vivo tem a ficha inteira e conta como vivo hoje. Com "Esconder vivos", volta a ter só o nome trocado e a família
   if (await p.evaluate(() => !!FAM.com_vivos)) {
     const inteira = await p.evaluate(() => {
