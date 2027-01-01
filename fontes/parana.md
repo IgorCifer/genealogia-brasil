@@ -112,6 +112,16 @@ Exemplo inventado: Bento Jatobá foi batizado em Castro em 1855. O livro não es
 
 *Engana* porque o filme vizinho pode ser de outra cidade: leia na folha o nome da vila. Testado em 29/12/2026: no `005702147`, os assentos dizem "Matriz desta Villa de Castro" e citam bairros de lá, e a busca por um nome de mãe trouxe batismos que li na imagem. Dos outros dois números só vi o catálogo, não abri. Algumas imagens do começo do livro são restritas. Dica de [otavioxfran](https://github.com/otavioxfran), no [PR 449](https://github.com/jotage0410/genealogia-brasil/pull/449).
 
+**Piraí do Sul: livros de igreja que aparecem como "Piraí, Rio de Janeiro".** Serve para quem procura batismo ou casamento em Piraí do Sul e não acha os livros com o nome certo. Serve também para quem é do sul fluminense não tomar por seu um registro do Paraná.
+
+1. Na busca por texto do FamilySearch, procure o nome sem marcar o Paraná. O livro vem com o título "Piraí, Rio de Janeiro", entre 1860 e 1926.
+2. Abra a folha e clique em **Informações**, do lado direito. Leia a coleção e o guardião: é isso que vale, e não o título da busca.
+3. Para procurar dentro de uma pasta já conferida, prenda a busca ao número dela: `https://www.familysearch.org/pt/search/full-text/results?q.givenName=Rita&q.groupName=005700499&count=100`.
+
+Exemplo inventado: Bento Ipê, de Piraí, no Rio, parece estar num batismo de 1890. O painel diz "Paraná" e diocese de Ponta Grossa. É outro Bento.
+
+*Engana* porque só uma pasta foi conferida, a `005700499`: nas outras com o mesmo título, olhe o painel antes. Pode haver também livro do Piraí fluminense com o título certo. Testado em 31/12/2026.
+
 ### Inventários de arquivos nos anais da ANPUH
 
 Os anais dos simpósios [V](https://www.snh2011.anpuh.org/resources/anais/anpuhnacional/ANPUH.S05.pdf) e [VI](https://www.snh2011.anpuh.org/resources/anais/anpuhnacional/ANPUH.S06.pdf) da ANPUH incluem inventários de arquivos municipais e eclesiásticos do Paraná. Abra os PDFs integrais. Busque o município, a paróquia ou a cúria. Confira as tabelas até o fim do artigo e anote o nome da série, o item, as datas e a página impressa.
