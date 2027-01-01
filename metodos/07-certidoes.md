@@ -277,6 +277,22 @@ Exemplo inventado: Bento Jatobá morreu em 1931, mas o óbito só foi registrado
 
 O que testamos, em 29/12/2026, no FamilySearch: um óbito registrado mais de 50 anos depois, lido na imagem, com a cidade de nascimento no exterior e correções do nome por ordem judicial; e um casamento achado em dois livros, em que só o original tinha as anotações. É um caso de cada. O pedido do processo ao fórum e a busca no lugar de origem **ainda não foram feitos**. Dica de [Avila237](https://github.com/Avila237).
 
+## Óbito dos pais não aparece? Procure o filho que casou tarde
+
+Muito casal viveu junto por décadas e só foi ao cartório já velho. Desde 1917 o termo traz a data de nascimento ou de morte dos pais dos noivos ([tabela](#o-que-o-escrivão-era-obrigado-a-escrever)). Quando o óbito não aparece, o casamento de um filho pode dar o dia, o mês e o ano.
+
+1. Liste **todos** os filhos do casal, não só o seu antepassado.
+2. No texto completo do FamilySearch, procure o nome da mãe ou do pai nos casamentos civis da cidade, até uns 30 anos depois do último papel em que aparecem vivos.
+3. Abra a imagem e leia o trecho dos pais: "ambos falecidos, ele em..., ela no dia...".
+4. Procure o óbito nessa data, e no mesmo dia do ano anterior e do seguinte.
+5. Compare com o último papel em que a pessoa está viva.
+
+**Exemplo inventado:** Rita Jatobá casa em 1951, aos 50 anos, com o pai dos filhos dela. O termo diz que a mãe, Ana Curió, morreu em 11 de maio de 1938.
+
+**Testado** em 01/01/2027, num casamento de 1951 do Rio Grande do Sul, lido na imagem: trouxe a data da morte do pai e da mãe da noiva.
+
+**Quando engana:** a data costuma vir de memória. No teste, a do pai estava errada por um ano e um dia, conferida com o óbito dele. O óbito da mãe não foi achado. Sem o óbito, a data fica provável. O termo também pode listar os filhos do casal: quem pode estar vivo não se publica.
+
 ## Óbito de "solteiro", mas "casado só na igreja"
 O óbito diz "solteiro" e, mais abaixo, "casado que era só eclesiasticamente com Fulana"? Um dos dois pode ter tido um casamento civil antes. Até a [Lei 6.515, de 1977](https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6515-26-dezembro-1977-366540-publicacaooriginal-1-pl.html), quem se separava ficava **desquitado**: a sociedade do casal acabava, mas o casamento só se dissolvia com a morte ([Lei 3.071, de 1916, art. 315](https://www2.camara.leg.br/legin/fed/lei/1910-1919/lei-3071-1-janeiro-1916-397989-publicacaooriginal-1-pl.html)). Não dava para casar de novo no cartório, e muita gente casava só na igreja. Leis lidas em 30/12/2026.
 
