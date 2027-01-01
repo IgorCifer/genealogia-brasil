@@ -344,7 +344,7 @@ Exemplo inventado: Rita Curió morreu em 1912. Pelo nome da pasta, você desisti
 - **Cabo Frio:** batismos (1675 a 1733), casamentos (1675 a 1733), óbitos (1678 a 1733), outros documentos (1900 a 1925), livros e textos sobre o lugar
 - **Cambuci:** batismos (1872 a 1894), casamentos (1878 a 1889), outros documentos (1949)
 - **Campos dos Goytacazes:** processos de inventário ou testamento (1721 a 1938), batismos (1720 a 1899), casamentos (1743 a 1900), óbitos, notas e escrituras (1841 a 1861), sesmarias (1798 a 1801), outros documentos (1823 a 1928), livros e textos sobre o lugar
-- **Cantagalo:** batismos (1833 a 1902), casamentos (1850 a 1957), óbitos (1780 a 1889)
+- **Cantagalo:** batismos (1833 a 1902), casamentos (1850 a 1957), óbitos (1780 a 1889). O índice de batismos e o de casamentos têm aqui só uma letra de cada: o [completo está em outro site](rio-de-janeiro.md#cantagalo-o-índice-da-igreja-letra-por-letra-e-três-filmes-que-são-da-capital)
 - **Carapebus:** óbitos, eleitores e censo (1887 a 1888), livros e textos sobre o lugar
 - **Conceição de Macabu:** óbitos, livros e textos sobre o lugar
 - **Itaboraí:** livros e textos sobre o lugar

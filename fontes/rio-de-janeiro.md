@@ -300,6 +300,27 @@ Exemplo inventado: Rita Curió nasceu em Nova Iguaçu em 1942. O batismo dela n�
 
 *Engana* porque a lista pode crescer, e porque o batismo pode ter sido feito em outra cidade ou anos depois. Visto em 29/12/2026: abri a lista das três cidades e, no item 28 e no 29, uma folha do começo ou do meio e uma do fim. Os outros anos são os dos títulos. Dica de [rodrigoleonessa](https://github.com/rodrigoleonessa).
 
+### Cantagalo: o índice da igreja, letra por letra, e três filmes que são da capital
+Serve para achar o livro e a folha antes de abrir as imagens, e para não ler o livro errado. A igreja é a do Santíssimo Sacramento. A [página de fontes do Rio](http://www.marcopolo.pro.br/genealogia1/paginas/fontprim_rj.shtml), no site Genealogia Fluminense, tem um PDF por letra, grátis e sem login: batizados (1833 a 1902), casamentos (1850 a 1957), óbitos e papéis de casamento.
+
+1. Na página, desça até Cantagalo, Santíssimo Sacramento, e escolha o tipo.
+2. Nos batizados, abra a letra do primeiro nome do **pai**. Nos casamentos, a do **noivo**.
+3. Procure com Ctrl+F e anote livro e folha.
+
+Exemplo inventado: para o batizado de Rita Curió, filha de Bento Curió, abra a letra B, e não a R.
+
+**Três filmes que não são de lá.** A cidade do Rio também teve uma igreja do Santíssimo Sacramento, e estes grupos aparecem em Cantagalo na [busca de Imagens](https://www.familysearch.org/pt/records/images/search-results?place=3054373) do FamilySearch:
+
+| Filme | O que é |
+|---|---|
+| 004001482, item 4 | batizados da cidade do Rio, setembro de 1872 a abril de 1874 |
+| 004004084, item 1 | batizados de filhos de mulheres escravizadas, cidade do Rio, 1872 a 1887 |
+| 004626359, item 2 | justificações da Câmara Eclesiástica do Rio, 1871 a 1940 |
+
+Na dúvida, leia o termo de abertura, na primeira imagem do livro: a cidade e a data estão no fim. Nos assentos, "natural desta Corte" quer dizer cidade do Rio.
+
+*Engana* de dois jeitos. A cópia desse índice no [BrasilisGen](brasilisgen.md) traz só uma letra de cada tipo, e zero nela não prova nada. E outros grupos da mesma lista do FamilySearch podem ser mesmo de Cantagalo: não abri os de casamento. Testado em 31/12/2026: a página listou 23 PDFs de batizados e 21 de casamentos. Baixei quatro, e o texto deles pode ser buscado. No filme 004001482 li o termo de abertura e três folhas; nos outros dois, uma imagem de cada. Dica de [rodrigoleonessa](https://github.com/rodrigoleonessa).
+
 ## Presencial
 
 **Arquivo Nacional**, na Praça da República, Rio de Janeiro ([gov.br/arquivonacional/pt-br](https://www.gov.br/arquivonacional/pt-br), página abriu em 27/12/2026). Guarda inventários antigos da Corte, livros de notas da capital, processos de estrangeiros e registros de entrada no porto do Rio.
