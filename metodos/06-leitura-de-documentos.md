@@ -283,6 +283,15 @@ Serve quando o ano está manchado, ou quando a cópia datilografada e o manuscri
 
 Exemplo inventado: o casamento de Bento Jatobá e Rita Curió foi numa segunda, 12 de fevereiro. A cópia diz 1789, e a letra pode ser 1787. Em 1789 o dia 12 caiu numa quinta. Em 1787, numa segunda. O ano é 1787.
 
+**Folhinha ou calendário sem o ano?** Calendário de armazém, de paróquia ou de cooperativa às vezes conta a história de uma fazenda ou de uma família, e a foto corta o ano. Dá para achar pela grade dos dias:
+
+1. Veja em que coluna caiu o dia 1º de janeiro.
+2. Veja um dia de **março**: ele separa o ano bissexto do comum.
+3. Rode os dois: `python3 ferramentas/datas.py semana terça 01/01 --de 1990 --ate 2020` e `python3 ferramentas/datas.py semana domingo 02/03 --de 1990 --ate 2020`. O ano é o que está nas duas listas.
+4. Apareceu a Páscoa ou outra festa que muda de dia? Use para confirmar.
+
+Exemplo inventado: a folhinha da Fazenda Jatobá tem 1º de janeiro na terça e 2 de março no domingo. Entre 1990 e 2020, só 2008 serve. O texto foi escrito muito depois dos fatos: vale como lembrança impressa, e não como registro. Testado em 01/01/2027, em um calendário.
+
 *Engana* de três jeitos:
 - **O mesmo dia volta.** 12 de fevereiro também foi segunda em 1781 e em 1798. A conta escolhe entre anos próximos, não acha o ano sozinha.
 - **O escrivão errava.** Nenhum ano bateu? Releia o dia e o mês. Não invente um ano.
