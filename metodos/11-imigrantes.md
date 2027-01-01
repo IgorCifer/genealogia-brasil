@@ -557,6 +557,48 @@ Exemplo inventado: a ficha diz "Inquirição de genere de Anselmo Jatobá, 1740,
 
 *Engana* de quatro jeitos. O sobrenome abreviado na petição ("Glz", "Frz", "Roiz") só se confirma na comissão ou nas testemunhas. O padre pode usar um sobrenome que não é o do pai nem o da mãe. Ter processo não quer dizer que ele se ordenou. E o processo prova os avós dele: que o seu antepassado era irmão, quem prova é outro papel. Testado em 30/12/2026, em duas freguesias do Minho, com cerca de vinte processos de 1689 a 1826: o número da ficha levou à pasta certa. Alguns foram lidos por dentro; na maioria, só a petição. Dica de [fornalhacriativa](https://github.com/fornalhacriativa).
 
+### Portugal: o registro brasileiro deu a invocação da igreja, não o nome da terra
+Serve quando um casamento ou um óbito no Brasil diz de que freguesia o português veio, você procura esse
+nome no mapa de Portugal e ele não existe — ou existe longe dali. Muitos registros brasileiros não escrevem
+o topônimo: escrevem a **invocação** da igreja, o santo ou a Senhora a quem a paróquia é dedicada. "Nossa
+Senhora da Penha de França", "Nossa Senhora dos Remédios", "Santo Antônio": isso é o nome da igreja, e a
+terra tem outro.
+
+Pior, a mesma invocação se repete em ilhas e províncias diferentes. Quem busca só pelo nome da igreja cai
+na freguesia errada, às vezes a 1.500 km da certa, e perde semanas nos livros de outra gente.
+
+1. No registro brasileiro, separe as duas coisas: o que é **invocação** ("Nossa Senhora de…", "São…",
+   "Santa…", "Espírito Santo", "Divino…") e o que é **lugar** (a ilha, o concelho, a província, o bispado).
+   O lugar é o que restringe; a invocação, sozinha, não.
+2. Com a ilha ou a região em mãos, ache a freguesia pela invocação no
+   [catálogo de paróquias da diocese](https://gcatholic.org/churches/local/angr0), que lista cada igreja com
+   a terra onde fica. Serve qualquer diocese; essa é a de Angra, dos Açores. Ou busque a invocação com o nome
+   da ilha, entre aspas, num buscador.
+3. Confira pelo outro lado: a freguesia que você achou tem mesmo essa igreja como padroeira, e existia no
+   ano do registro? Pergunte também se não há outra com a mesma invocação na mesma ilha.
+4. Só então procure o batismo, com o nome da **terra**, nos livros daquele concelho.
+
+**Exemplo inventado:** o casamento de Bento Jatobá em 1876, no Brasil, diz que ele foi batizado "na
+freguesia de Nossa Senhora do Cedro, Ilha de São Jorge". Não há nenhuma terra chamada Cedro em São Jorge.
+No catálogo da diocese, a igreja de Nossa Senhora do Cedro fica na freguesia da Ribeira Funda, concelho da
+Calheta. É nos livros da Ribeira Funda que está o batismo, e não em nenhum lugar chamado Cedro.
+
+**O que testei, em 31/12/2026:** um casamento de 1876 no interior do Rio de Janeiro diz que o noivo
+português nasceu e foi batizado "na freguesia de Nossa Senhora da Penha de França, Ilha de São Miguel". Não
+existe freguesia com esse nome em São Miguel. A igreja de Nossa Senhora da Penha de França da ilha fica na
+freguesia da **Água Retorta**, concelho da **Povoação**, na ponta leste — e não em Ponta Delgada, que é onde
+eu tinha começado a procurar, por ser a cidade grande da ilha. Conferi em duas fontes: o catálogo gcatholic,
+que lista a igreja como paróquia da Água Retorta, e a descrição oficial da freguesia no
+[portal dos Açores](https://www.azores.gov.pt/Gra/srrn-cets-en/conteudos/livres/Parish+of+%C3%81gua+Retorta.htm),
+que dá Nossa Senhora da Penha de França como padroeira. Não cheguei a abrir os livros de batismo da
+freguesia.
+
+**Quando engana:** a mesma invocação está em muitos lugares — Penha de França existe também em Lisboa, no
+Posto Santo, na Terceira, e na Madeira. Sem a ilha ou o concelho, achar uma igreja com o nome certo não
+prova nada. A invocação pode ter mudado, ou a igreja pode ter sido capela de outra freguesia no ano do
+registro: veja [toponímia e desmembramentos](19-toponimia-e-desmembramentos.md). E o catálogo da diocese
+mostra a paróquia de hoje, não a de 1850.
+
 ### Açores: a família já montada e o passaporte
 Serve quando o papel do Brasil diz só a ilha, ou quando a foto do livro não abre.
 
