@@ -1742,6 +1742,22 @@ Serve quando a família veio do Hunsrück, do Mosela, da região de Trier ou do 
 
 Testado em 30/12/2026. Nas listas, abrimos os cinco PDFs e lemos o começo e o fim do índice; nas páginas que conferimos, o número do índice é o mesmo da página do PDF. Na MigraBase, `Brasilien` trouxe 15 registros e `%Brasilien%` trouxe 2.184; `Simmern` deu zero e `%Simmern%` deu 27. Não vimos os papéis em Koblenz. Dica de [Avila237](https://github.com/Avila237).
 
+### Alemanha: é a mesma família? Conte as pessoas
+Serve quando a lista de chegada do Brasil só traz o nome do chefe e quantas pessoas vieram, e o nome é comum. É o caso das páginas de 1857 dos [colonos chegados a Porto Alegre](../fontes/rio-grande-do-sul.md#colonos-chegados-a-porto-alegre-de-1857-a-1863). O resumo do pedido para emigrar, nas listas alemãs, diz quem eram essas pessoas.
+
+1. Ache o pedido do casal nas listas [do Mosela e do Sarre](#alemanha-mosela-e-sarre-listas-de-quem-emigrou) ou nas [cinco listas para o Brasil](#alemanha-reno-mosela-e-sarre-cinco-listas-só-de-quem-foi-para-o-brasil). Procure também pelo sobrenome de solteira da mulher.
+2. Conte: o casal, mais os filhos, mais quem foi junto. Compare com o número da chegada, poucos meses depois.
+3. Nas páginas de 1857 há colunas por sexo e faixa de idade. Ponha cada filho na coluna dele, com a idade que tinha no dia da chegada.
+4. Leia as observações da linha. Algumas marcam que alguém nasceu ou morreu na viagem.
+5. A conta não fecha? Falta um: veja se há marca de morte e se um filho nascido depois, no Brasil, ganhou o mesmo nome. Sobra um: pode ser bebê nascido no mar, sobrinho ou criança de vizinho que viajou com eles.
+6. Olhe quem mais saiu da aldeia, e das aldeias ao lado, no mesmo mês. Podem ter vindo no mesmo navio: confira o nome dele em cada linha ou na observação.
+
+**Exemplo inventado:** em fevereiro, Benedikt Curiomann e Rita Jatobach pedem para sair com quatro filhos: 12, 10 e 5 anos, e um de três meses. Em julho a lista de Porto Alegre diz "Bento Curiomann, 5", com um rapaz e duas meninas, e uma morte na viagem. Os três cabem nas colunas de idade. Falta o bebê.
+
+*Engana* de três jeitos. A conta que fecha é pista forte, não prova: o parentesco ainda precisa de um registro do Brasil, como o batismo de um neto, com o nome dos avós. As faixas de idade da chegada erram para os adultos. E a lista não diz o nome de quem morreu: escreva "deve ser", até achar um papel que diga.
+
+Testado em 31/12/2026, com pedidos de 1857 e uma folha de chegada do mesmo ano: em sete famílias a conta fechou. Em duas delas, só com a nota da viagem: uma de morte e uma de nascimento. Alguns adultos apareciam mais novos do que eram. Lemos a folha na imagem; os pedidos, só no resumo publicado.
+
 ### Alemanha: o resto do país
 Antes da unificação alemã (1871), o registro no Brasil frequentemente diz apenas "Prússia", "Hesse", "Baviera", "Pomerânia", "Hannover" ou "Alemanha". O registro civil alemão (*Standesamt*) começou em **1874** na Prússia e em **1876** no Império Alemão inteiro; antes disso, a fonte principal é a igreja.
 
