@@ -57,15 +57,16 @@ Serve para achar o dia da morte de quem morreu há pouco tempo e pedir a segunda
 
 1. Busque o nome completo do falecido.
 2. Abra a ficha e copie da anotação o cartório, o livro, a folha e o termo.
-3. Busque só o sobrenome da família, com o primeiro nome da mãe. Podem aparecer os irmãos. Compare os pais de cada ficha pelo sobrenome, porque o nome deles muda de uma para outra.
+3. Busque só o sobrenome da família, com o primeiro nome da mãe. Podem aparecer os irmãos. O nome dos pais pode mudar uma letra de uma ficha para outra: compare pai, mãe e lugar juntos.
 4. Confira a data com outro papel.
 
 Quando o pai aparece, ele também serve de busca: sobrenome mais o primeiro nome do pai acha os filhos dele, inclusive os de outra união. No endereço, para ficar só nesta coleção: `q.surname=Jatoba&q.fatherGivenName=Bento&f.collectionId=5000754`. Só o nome do pai, sem nome nenhum do falecido, o site recusa. Testado em 31/12/2026: vieram três filhos de um mesmo pai, um deles falecido em cidade sem livro filmado. A lista mistura outros pais de mesmo primeiro nome: leia o nome inteiro em cada ficha.
+
 **Não achou pelo nome dele? Busque o pai como se fosse o falecido, com a mãe no campo do cônjuge** (o [caminho 154](../metodos/01-caminhos.md), preso a esta coleção): `familysearch.org/pt/search/record/results?q.givenName=PAI&q.surname=SOBRENOME&q.spouseGivenName=MÃE&f.collectionId=5000754`. Vêm linhas "Father", com "Filhos: Fulano". Depois troque: a mãe como principal e o pai como cônjuge. Acha o óbito que a busca pelo próprio nome não mostrou, e às vezes um filho que a família não tinha contado. Exemplo inventado: "Joaquim Jatobá" dá zero ali; "Bento Jatobá", cônjuge "Rita", mostra "Father, filhos: Joaquim", e a ficha dele traz cartório, livro, folha e termo. Testado em 31/12/2026: vieram óbitos que a busca pelo nome próprio não tinha mostrado, e um filho que faltava na lista da família; com casais mais antigos, a primeira página não trouxe ninguém. Engana porque mistura casais de mesmo nome: confira o nome inteiro dos dois e o nascimento. É resumo sem imagem, então peça a certidão com o livro e a folha.
 
 **Exemplo inventado:** sobrenome "Jatobá", mãe "Benta". Aparecem três irmãos, cada um com o seu cartório.
 
-**Quando engana:** não tem imagem, o pai quase nunca aparece e o nome da mãe vem com erro. Quando o pai aparece, o nome dele vem com erro tão grande quanto o da mãe, e **muda de ficha para ficha entre os próprios irmãos**: num grupo de três, o mesmo pai estava escrito de três jeitos, trocando uma letra no meio do nome em cada uma. Por isso, ao juntar irmãos por esta coleção, compare os pais **pelo sobrenome**, nunca pelo nome inteiro, senão três irmãos viram três famílias. Testado em 31/12/2026, num grupo de três irmãos com óbito entre 2015 e 2017, mesmo estado e mesma mãe. Às vezes falta o dia da morte, ou o sexo vem trocado. Muita gente não está nela. A ficha pode citar gente viva: use só para quem já morreu. Testado em 30/12/2026, com cinco pessoas: uma data bateu com outro papel oficial, e outra ficou dois dias antes.
+**Quando engana:** não tem imagem, o pai quase nunca aparece e o nome da mãe vem com erro. Quando o pai aparece, o nome dele vem com erro tão grande quanto o da mãe, e **muda de ficha para ficha entre os próprios irmãos**: num grupo de três, o mesmo pai estava escrito de três jeitos, trocando uma letra no meio do nome em cada uma. Por isso, uma letra diferente no nome do pai não separa irmãos. E sobrenome igual, sozinho, não junta: confira também a mãe, o lugar e as datas. Testado em 31/12/2026, num grupo de três irmãos com óbito entre 2015 e 2017, mesmo estado e mesma mãe. Às vezes falta o dia da morte, ou o sexo vem trocado. Muita gente não está nela. A ficha pode citar gente viva: use só para quem já morreu. Testado em 30/12/2026, com cinco pessoas: uma data bateu com outro papel oficial, e outra ficou dois dias antes.
 
 **A cidade do óbito pode estar errada.** Ela vem do cadastro do cartório, e o cadastro pode estar trocado. Não descarte um parente só porque a cidade não bate, nem conclua que a família era de lá.
 
@@ -76,6 +77,7 @@ Quando o pai aparece, ele também serve de busca: sobrenome mais o primeiro nome
 **Exemplo inventado:** a ficha de Rita Jatobá diz uma cidade de Minas, e a família diz que ela morreu em São Paulo. O CNPJ é de um cartório paulista: a cidade da ficha não serve para descartar.
 
 **Quando engana:** o CNPJ também não prova a cidade, porque pode haver cartórios misturados. Quem resolve é a certidão. Testado em 31/12/2026: três óbitos de "Onça de Pitangui, Minas Gerais" traziam o CNPJ 50.717.529/0001-07, que no cadastro é do cartório de Santa Rosa de Viterbo, SP, e os termos não seguiam a ordem dos anos. Não sei quantas cidades têm o problema.
+
 **O lugar na busca e o cartório podem divergir.** Comparar os dois campos ajuda a localizar o cartório antes de pagar por uma segunda via.
 
 1. Copie o lugar exibido na busca. Abra a ficha e leia a anotação do cartório.
@@ -105,7 +107,7 @@ Serve para quem teve parente servidor civil federal, como professor de universid
 1. Na página, escolha a origem "Pensionistas_SIAPE", o ano de 2020 e o mês de janeiro, e baixe.
 2. Abra o arquivo que termina em "Cadastro". São uns 300 mil nomes: peça ao Claude para procurar só o da sua família.
 3. Procure o servidor na coluna `NOME_INSTITUIDOR_PENSAO`, em maiúsculas e sem acento. Confira o órgão e a data.
-4. Baixe o mês mais novo. A viúva sumiu? Baixe um mês do meio e vá dividindo, até achar o último em que ela aparece. Bastam uns nove arquivos.
+4. Só siga se a família já sabe que a viúva morreu: gente viva não se pesquisa. Baixe o mês mais novo. Ela ainda está lá? Pare. Sumiu? Baixe um mês do meio e vá dividindo, até achar o último em que ela aparece. Bastam uns nove arquivos.
 5. Peça a certidão de óbito dela por volta desse mês.
 
 **Exemplo inventado:** Bento Jatobá, professor de uma universidade federal, morreu em 2012. A lista de janeiro de 2020 mostra Rita Curió, viúva dele, com pensão desde o dia da morte. Ela aparece até agosto de 2021. O óbito dela se procura a partir de julho de 2021.

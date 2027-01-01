@@ -223,6 +223,7 @@ Serve para achar o pai ou a mãe de um homem adulto quando não há batismo. Os 
 **Exemplo inventado:** `+"Jatobá" +"Peçanha"` traz Simão Jatobá, 20 anos, filho de Bento Jatobá.
 
 **O que testei, em 31/12/2026:** só a cadeia de Peçanha, de 1909 a 1914; veio um preso com o nome do pai. *Engana:* um dos conjuntos se chama "Registros escolares" e é livro de presos. Muitos têm só um dos pais, e a letra pode ser fraca.
+
 ### Patos de Minas: os inventários estavam no fórum
 A comarca de Patos de Minas não aparece no Acervo Minas Justiça, no Raízes de Minas nem na pasta do Tribunal. O zero ali não quer dizer que não houve inventário. Um [estudo de 2018](https://revistas.unipam.edu.br/index.php/revistaalpha/article/download/4906/2633/15655) usou inventários e processos do século 19 guardados no Arquivo do Fórum Olímpio Borges, na cidade.
 
@@ -494,6 +495,7 @@ Dois cadernos escritos à mão, com os batizados de Ouro Preto separados pela le
 **Quando engana:** Ouro Preto tem mais de uma matriz, e a lista não disse de qual é. Não achar ali não prova que a criança não foi batizada na cidade. Algumas imagens têm cadeado.
 
 Testado em 31/12/2026 por [gustoleao](https://github.com/gustoleao): abriu os dois itens em casa e leu na imagem uma letra, nos anos 1920 e 1930. Os batizados daqueles anos estavam lá, com os pais. A pessoa procurada não apareceu. Falta uma busca por alguém que se sabe que está no livro.
+
 ### Porteirinha: os batismos de 1882 a 1903
 
 O livro abre de casa, com conta grátis, e tem índice. Serve para achar os filhos de um casal do norte de Minas sem folhear. Na época, Porteirinha se chamava **Nossa Senhora da Conceição de Jatobá** e era distrito de Grão Mogol. O livro está no filme 004016080, item 3 ([catálogo](https://www.familysearch.org/pt/search/catalog/koha:387482)).

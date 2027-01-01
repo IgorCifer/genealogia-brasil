@@ -55,6 +55,7 @@ Exemplo inventado: Rita Curió nasceu em 1930, termo 4000, mas o livro de 1930 a
 Exemplo inventado: a identidade de Rita Curió diz livro 9-B, folha 200, termo 5.400. Um talão traz, no livro 9-B, o termo 5.200 na folha 100, e outro, o 5.300 na 150. São dois termos por folha: o 5.400 cai na 200.
 
 *Engana* de vários jeitos. Outro cartório pode ter livro com o mesmo número: confira também a data. A leitura automática erra nome e número, e zero não descarta. Há talão com restrição: nesse caso, tente o PDF no SIAN. A conta dá um cartório provável, não prova: só a certidão confirma. Testado em 31/12/2026, com um livro de nascimentos de 1934 e 1935: um termo lido na imagem e dois na leitura automática caíram no mesmo passo. Ainda não há certidão que confirme.
+
 ### Cidade do Rio: os índices de nascimento dos cartórios
 Serve para achar um nascimento na capital quando a busca por nome dá zero. São cadernos à mão, por **primeiro nome**, com o pai e a folha. Estão entre os livros de cada circunscrição, e a busca do site pode não trazer quem está neles.
 
@@ -81,7 +82,7 @@ Serve para achar um nascimento na capital quando a busca por nome dá zero. São
 
 **Exemplo inventado:** Rita Curió nasceu em 1908 e dá zero na busca. No índice, letra R, está "Rita, filha de Bento Curió, folha 21v". O rosto diz "livro 40, março a maio de 1908". Abra os nascimentos desses meses, no verso da folha 21.
 
-*Engana* de quatro jeitos. Dentro da letra, a ordem é a do registro, não a alfabética: leia até o fim. O "v" de verso é um sinal pequeno e parece número; como as folhas sobem, a linha de cima e a de baixo tiram a dúvida. Os mesmos anos podem aparecer em dois volumes. E há índice com cadeado: na 6ª, na 8ª e na 10ª, cinco volumes de anos entre 1898 e 1909 mostraram "imagem com restrição" já na primeira imagem. Quem nasceu há menos de cem anos pode estar vivo: não pesquise.
+*Engana* de quatro jeitos. Dentro da letra, a ordem é a do registro, não a alfabética: leia até o fim. O "v" de verso é um sinal pequeno e parece número; como as folhas sobem, a linha de cima e a de baixo tiram a dúvida. Os mesmos anos podem aparecer em dois volumes. E há índice com cadeado: na 6ª, na 8ª e na 10ª, cinco volumes de anos entre 1898 e 1909 mostraram "imagem com restrição" já na primeira imagem. Quem nasceu há menos de 110 anos e não tem óbito conta como vivo: não pesquise.
 
 Testado em 30/12/2026 na 8ª: o índice "1906, Ago-1908, Fev" trouxe um nascimento que a busca por nome não mostrava, e o termo foi lido no livro. Também na 8ª, parte do índice de 1904 abriu; ali o nome procurado não estava. Das outras circunscrições, só vi os títulos, em 31/12/2026. Cascadura e Olaria não mostram índice de nascimento. Há também índices de casamento e de óbito nas 13, que não testei. Dica de [raffasoares-a11y](https://github.com/raffasoares-a11y).
 
@@ -241,7 +242,7 @@ Serve para não gastar tempo procurando no site um batismo de antes de 1889 que 
 
 Exemplo inventado: um casamento de fora do Estado diz que Bento Jatobá, nascido em 1868, era "natural de Barra do Pirahy". A igreja de São Benedito ainda não existia: o pedido vai para Piraí.
 
-*Engana* em dois pontos. A busca de texto completo dá zero nos filmes 004005389 e 004005394 até para sobrenome que o índice mostra: esse zero não vale. E no filme de Vassouras, na busca que fiz, o índice só mostrou batismos de 1889 em diante, embora o catálogo liste de 1873 a 1888: esses anos, folheie. Visto em 31/12/2026. Não testei o pedido à paróquia nem à cúria. Dica de [LeAlencar](https://github.com/LeAlencar).
+*Engana* em três pontos. Livro de igreja com o título "Piraí, Rio de Janeiro" pode ser de [Piraí do Sul, no Paraná](parana.md#igreja). A busca de texto completo dá zero nos filmes 004005389 e 004005394 até para sobrenome que o índice mostra: esse zero não vale. E no filme de Vassouras, na busca que fiz, o índice só mostrou batismos de 1889 em diante, embora o catálogo liste de 1873 a 1888: esses anos, folheie. Visto em 31/12/2026. Não testei o pedido à paróquia nem à cúria. Dica de [LeAlencar](https://github.com/LeAlencar).
 
 ### Baixada Fluminense: até que ano vão os batismos
 Serve para não gastar tempo procurando no FamilySearch um batismo que só está na paróquia ou na cúria.

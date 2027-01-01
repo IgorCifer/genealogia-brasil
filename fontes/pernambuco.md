@@ -68,10 +68,10 @@ Eles dizem o volume e os anos, quase nunca o nome das pessoas. Servem para chega
 ### Passaportes antigos: pessoas que seguiram viagem
 Os registros de passaportes podem servir para investigar a passagem de uma família por Pernambuco antes de se estabelecer em outra província. No [Catálogo dos Registros](https://www.acervo.arquivopublico.pe.gov.br/index.php/catalogo-dos-registros-pdf), do Arquivo Público Estadual Jordão Emerenciano, abra o PDF e procure **Registros de Passaportes**, páginas 17 e 18.
 
-- R.P. 1 – Passaportes de Pessoas (antigo R.A. 2.1): volume R.P. 1/2, de 1793 a 1830; R.P. 1/3, de 1830 a 1840; R.P. 1/4 e 1/5, de 1858 a 1863 e 1865; R.P. 1/6, de 1865 a 1868.
-- R.P. 2 – Passaportes de Embarcações (antigo R.A. 2.2): série diferente. R.P. 2/7 cobre 1827 a 1830 e R.P. 2/8 cobre 1838 a 1851. Não há volume intermediário indicado no catálogo.
+- R.P. 1, Passaportes de Pessoas (antigo R.A. 2.1): volume R.P. 1/2, de 1793 a 1830; R.P. 1/3, de 1830 a 1840; R.P. 1/4 e 1/5, de 1858 a 1863 e 1865; R.P. 1/6, de 1865 a 1868.
+- R.P. 2, Passaportes de Embarcações (antigo R.A. 2.2): série diferente. R.P. 2/7 cobre 1827 a 1830 e R.P. 2/8 cobre 1838 a 1851. Não há volume intermediário indicado no catálogo.
 
-O projeto acadêmico [Trânsitos no Brasil Imperial](https://www.tbrasilimperial.com/projecto-3), na seção **Documentos Digitalizados**, indica cinco livros de passaportes de Pernambuco digitalizados, com acesso por link externo. A página **Banco de dados** não indexa esses cinco livros nominalmente. Escolha o volume pela referência do catálogo, examine os nomes e datas e anote a folha. Se não conseguir abrir, peça orientação ao arquivo com os códigos novo e antigo.
+O projeto acadêmico [Trânsitos no Brasil Imperial](https://www.tbrasilimperial.com/projecto-3), na seção **Documentos Digitalizados**, indica cinco livros de passaportes de Pernambuco digitalizados, com acesso por link externo. A busca por nome, na página **Banco de dados**, não inclui esses cinco livros. Escolha o volume pela referência do catálogo, examine os nomes e datas e anote a folha. Se não conseguir abrir, peça orientação ao arquivo com os códigos novo e antigo.
 
 Exemplo inventado: Bento Jatobá teria deixado o Recife em 1833. Procure primeiro no R.P. 1/3, não no R.P. 2/8, que começa em 1838.
 

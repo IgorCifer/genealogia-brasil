@@ -54,7 +54,7 @@ Exemplo inventado: se Bento Jatobá aparece num juramento e num título de natur
 Testado em 30/12/2026: foram localizadas referências de juramento, título e requerimento; o original ainda não foi consultado. Os índices podem duplicar o mesmo ato e não demonstram filiação por si sós.
 
 ### Londrina: o jazigo no mapa dos cemitérios
-O [Buscador ACESF](https://geo.londrina.pr.gov.br/portal/apps/webappviewer/index.html?id=3a3a3d326b6c40ea8b52ec248451456b), da prefeitura, acha a sepultura pelo nome e mostra no mapa. É grátis e não pede conta. São umas 91 mil fichas de quatro cemitérios: São Pedro, Padre Anchieta, João XXIII e Jardim da Saudade. Cada ficha tem o nome, a data do sepultamento, a quadra, o jazigo e o concessionário, que é o responsável pelo jazigo e pode ser da família. Muitos jazigos têm foto.
+O [Buscador ACESF](https://geo.londrina.pr.gov.br/portal/apps/webappviewer/index.html?id=3a3a3d326b6c40ea8b52ec248451456b), da prefeitura, acha a sepultura pelo nome e mostra no mapa. É grátis e não pede conta. São umas 91 mil fichas de quatro cemitérios: São Pedro, Padre Anchieta, João XXIII e Jardim da Saudade. Cada ficha tem o nome, a data do sepultamento, a quadra, o jazigo e o concessionário, que é o responsável pelo jazigo e pode ser da família. Ele pode estar vivo: não guarde o nome dele. Muitos jazigos têm foto.
 
 1. Escreva parte do nome na barra de cima, **sem acento e sem cedilha**: `JOAO`, `CONCEICAO`. Escolha uma sugestão.
 2. Clique no ponto vermelho. A seta da janela passa pelas outras fichas do mesmo jazigo: anote todo mundo, porque costuma ser a mesma família. A foto fica na janela com anexo.
@@ -120,7 +120,7 @@ Exemplo inventado: Bento Jatobá foi batizado em Castro em 1855. O livro não es
 
 Exemplo inventado: Bento Ipê, de Piraí, no Rio, parece estar num batismo de 1890. O painel diz "Paraná" e diocese de Ponta Grossa. É outro Bento.
 
-*Engana* porque só uma pasta foi conferida, a `005700499`: nas outras com o mesmo título, olhe o painel antes. Pode haver também livro do Piraí fluminense com o título certo. Testado em 31/12/2026.
+*Engana* porque só uma pasta foi conferida, a `005700499`: nas outras com o mesmo título, olhe o painel antes. No catálogo, o Piraí fluminense [só tem cartório](rio-de-janeiro.md#barra-do-piraí-e-piraí-no-familysearch-só-há-cartório). Testado em 31/12/2026.
 
 ### Inventários de arquivos nos anais da ANPUH
 

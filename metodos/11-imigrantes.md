@@ -615,6 +615,7 @@ Serve quando há dois homens com o mesmo nome no lugar, ou quando o óbito parec
 Exemplo inventado: José Curió morre "viúvo de Ana Bicudo". O filho Bento, que morava em outra freguesia, casou lá como filho de José Curió e Ana Tico. O processo do neto confirma Ana Tico. O José que morreu não é o marido da Ana Bicudo que se procurava.
 
 *Engana* porque o sobrenome da mulher mudava de um papel para outro. Não separe os dois só por isso: compare os filhos e as datas. Testado em 31/12/2026, num caso do Minho, com óbito, casamento e processo lidos na imagem. Dica de [fornalhacriativa](https://github.com/fornalhacriativa).
+
 ### Portugal: o registro brasileiro deu a invocação da igreja, não o nome da terra
 Serve quando um casamento ou um óbito no Brasil diz de que freguesia o português veio, você procura esse
 nome no mapa de Portugal e ele não existe — ou existe longe dali. Muitos registros brasileiros não escrevem
@@ -1870,7 +1871,7 @@ Serve quando a família veio do Hunsrück, do Mosela, da região de Trier ou do 
 | [Trier](https://www.wgff.de/koblenz/download/PDFBrasilien-04.pdf) | 34 |
 | [Sarre](https://www.wgff.de/koblenz/download/PDFBrasilien-05.pdf) | 55 |
 
-1. Vá direto às últimas páginas: ali está o *Namensregister*, o índice de sobrenomes. Os arquivos têm **zero caracteres de texto** (imagem pura de manuscrito), então Ctrl+F não funciona.
+1. Vá direto às últimas páginas: ali está o *Namensregister*, o índice de sobrenomes. Ctrl+F não funciona, porque a página é uma foto.
 2. O número ao lado do sobrenome é a página. `16×2` quer dizer que ele aparece duas vezes na página 16.
 3. Na página, `*` é nascimento, `geb.` vem antes do sobrenome de solteira, `ledig` é solteiro e `J. alt` é a idade. Anote também a **profissão** e o **dia exato** de nascimento: dois homônimos da mesma aldeia podem sair no mesmo mês com uma ou duas letras trocadas.
 4. Leia a aldeia inteira. Irmãos e vizinhos saíam em anos próximos.
@@ -1878,7 +1879,7 @@ Serve quando a família veio do Hunsrück, do Mosela, da região de Trier ou do 
 **2. A MigraBase.** A [busca](https://www.wgff-migrabase.de/suchen.php) junta 105 mil registros de emigrantes, para vários países.
 
 1. Escolha o campo, escreva a palavra **entre dois sinais de porcentagem** e clique em *Suchen*: `%Simmern%`. Sem eles, o site só mostra o campo que for igual ao que você escreveu.
-2. Não há campo de destino. Escolha *alle Felder* (todos os campos) e escreva `%Brasilien%`. Na segunda linha, com *und*, ponha o sobrenome. *(Se consultar por script ou URL, o seletor `ddSuchExt1` usa código numérico: `0` = vazio, `1` = `und`/AND, `2` = `oder`/OR, `3` = `und nicht`, `4` = `oder nicht`. Mandar a palavra `"AND"` faz o servidor ignorar o segundo filtro sem avisar.)*
+2. Não há campo de destino. Escolha *alle Felder* (todos os campos) e escreva `%Brasilien%`. Na segunda linha, com *und*, ponha o sobrenome. Para o Claude: no endereço da busca, essa ligação é um número. `ddSuchExt1=1` é *und* (e), e `2` é *oder* (ou). Com a palavra `AND`, o site ignora a segunda linha sem avisar.
 3. Clique no **i** ao lado do nome. A ficha pode trazer o casamento, os pais de cada um, o destino e o livro de onde o dado saiu.
 
 **Exemplo inventado:** o óbito de Bento Curiomann diz só "Prússia". No índice da lista de Simmern, Curiomann está na página 12. Ali aparece "1846 Curiomann Benedikt, com mulher e 2 filhos", debaixo do nome da aldeia. Com a aldeia, procure o batismo dele no livro da igreja.
@@ -1970,9 +1971,9 @@ Uma certidão brasileira diz a cidade e a profissão do imigrante? O anuário de
 O consulado alemão mantinha um livro com os alemães que moravam na região, a **matrícula consular** (*Konsulatsmatrikel*). Serve para achar o imigrante já no Brasil e para quem pensa em cidadania. Pela [página oficial alemã](https://brasil.diplo.de/br-de/service/staatsangehoerigkeit/konsulatsmatrikel/2600664), quem emigrou antes de 1904 perdia a cidadania depois de 10 anos fora, e a inscrição evitava isso.
 
 1. Abra a [página oficial](https://brasil.diplo.de/br-de/service/staatsangehoerigkeit/konsulatsmatrikel/2600664). Ela traz os índices de nomes de Porto Alegre, Joinville, Rio de Janeiro, Santos, São Paulo, Recife, Belém e Juiz de Fora. Grátis e sem login.
-2. Escolha o consulado da região. Belém, Joinville, Juiz de Fora, Recife e Rio de Janeiro vêm em planilha (`.xlsx`, texto pesquisável; confira sempre a **primeira linha** antes de ignorar cabeçalhos, pois há planilha que começa direto num registro válido). Porto Alegre, Santos e São Paulo vêm em PDF. O de Porto Alegre, de 1873 a 1941, são quatro, por letra: A-F, G-K, L-R e S-Z.
-3. **Nenhum dos sete PDFs oficiais tem texto embutido (`0` caracteres por página em todas as 187 páginas).** Nunca declare "zero" por busca de texto em PDF. Leia a faixa alfabética na imagem (dentro de cada letra os nomes seguem a ordem dos volumes, não o alfabeto) e faça recortes em **240 a 300 DPI até a borda direita**, para não cortar o número da matrícula nem confundir cursiva Kurrent (`n` após vogal com trema, `-h` vs `-ch`, curva do `u` vs trema em `o`). Quando um número estiver riscado, confira a sequência numérica das linhas vizinhas. Alguns índices (como Santos) trazem o local de nascimento (*Geburtsort*), que descarta homônimos na hora; outros (como Porto Alegre e São Paulo) trazem só nome e número, exigindo conferência no *invenio*.
-4. Achou? Anote o volume (*Bd.*) e a página (*S.*) ou o número (*N.º*). O índice só dá o nome: os dados ficam no livro original. A mesma página leva ao *invenio*, a busca do arquivo alemão, sem cadastro, que inclui também Bahia, São Francisco do Sul e Rio Grande do Sul. Essa busca, não testamos.
+2. Escolha o consulado da região. Belém, Joinville, Juiz de Fora, Recife e Rio de Janeiro vêm em planilha: abra e procure o sobrenome com Ctrl+F. A primeira linha pode já ser um nome, e não o título. Porto Alegre, Santos e São Paulo vêm em PDF. O de Porto Alegre, de 1873 a 1941, são quatro, por letra: A-F, G-K, L-R e S-Z.
+3. **Nos PDFs, Ctrl+F não funciona: é foto de letra de mão.** São sete arquivos. Leia a letra inteira, porque dentro dela os nomes seguem a ordem dos volumes, não o alfabeto. Amplie bem e vá até a borda direita, onde fica o número da matrícula. Número riscado? Veja a sequência nas linhas vizinhas. O de Santos traz o lugar de nascimento (*Geburtsort*), que separa quem tem o mesmo nome. Os de Porto Alegre e São Paulo só trazem nome e número: confira no *invenio*.
+4. Achou? Anote o volume (*Bd.*) e a página (*S.*) ou o número (*N.º*). Quase todo índice só dá o nome: os dados ficam no livro original. A mesma página leva ao *invenio*, a busca do arquivo alemão, sem cadastro, que inclui também Bahia, São Francisco do Sul e Rio Grande do Sul. Essa busca, não testamos.
 
 Exemplo inventado: Bento Jatobá procura o bisavô Karl Kurió e lê toda a letra K, porque Kurió pode vir antes de Kaiser. Acha "Kurió, Karl, Bd. II, S. 40". Em Santos, vê dois "Karl Kurió" e descarta os dois pelo *Geburtsort*.
 

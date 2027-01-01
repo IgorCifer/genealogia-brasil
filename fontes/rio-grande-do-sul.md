@@ -141,6 +141,18 @@ Exemplo inventado: a família de Bento Jatobá está na lista da Protector, e a 
 
 *Engana* porque estar na lista não prova o embarque. Muitos solteiros da Protector têm só o sobrenome, e há tiras coladas e manchas. Não achei ali a lista do bergantim Carolina, da mesma época. Testado em 31/12/2026: as listas foram lidas na imagem, menos algumas linhas cobertas ou manchadas. Dica de [bruschu](https://github.com/bruschu).
 
+### Dezembro de 1825: a lista do brigue-escuna Galvão, do Rio a Porto Alegre
+Antes de chegarem a São Leopoldo, muitos colonos trocaram de navio no Rio. Para a leva do brigue-escuna Galvão, há uma relação nominal acompanhada de um aviso de 28 de novembro de 1825 e de um certificado de embarque de 3 de dezembro.
+
+1. Abra o [filme 008019303](https://www.familysearch.org/search/film/008019303?cat=1148361), com a conta aberta. Catálogo 1148361, imagens 2165 a 2174 (as imagens são numeradas no visor; o microfilme impresso tem outra numeração).
+2. Leia o aviso, percorra a relação de famílias e confira o certificado da imagem 2174. Este atesta 218 colonos embarcados com destino a Porto Alegre.
+3. Leia as observações finais e as notas junto aos nomes: há pessoas listadas que não embarcaram. Anote os nomes de todo o grupo, sem confundir o número individual com o número da família.
+4. Compare com o registro de chegada a São Leopoldo (AHRS, códice C-333), inclusive as outras famílias da leva, e com o manifesto do navio que atravessou o Atlântico.
+
+Exemplo inventado: Bento Jatobá consta na lista de transporte com Rita Curió e dois filhos. A anotação final informa que a família ficou no Rio. A relação, sozinha, não prova que chegaram ao Sul.
+
+*Engana:* a relação não é o manifesto transatlântico. O certificado da data de embarque não comprova o dia em que o navio partiu nem o dia em que chegou. Os totais das relações e do certificado podem não coincidir; um cabeçalho de chegada à colônia que atribui a leva a certo navio pode não valer para cada família. Testado em 31/12/2026: as folhas 2165 a 2174 foram examinadas, inclusive o certificado e os controles de famílias listadas e excluídas. O trecho cobre este traslado, não todos os transportes de 1825.
+
 ### Chegada a São Leopoldo: quem veio no mesmo grupo
 Dá o dia da chegada à colônia e quem veio junto, até cunhado e enteado com outro sobrenome.
 
@@ -152,18 +164,6 @@ Dá o dia da chegada à colônia e quem veio junto, até cunhado e enteado com o
 Exemplo inventado: Bento Jatobá, de 11 anos, não aparece como chefe de família. Está na casa de Gaspar Sabiá, com a palavra "enteado".
 
 *Engana:* muita folha está sem idade e sem país. Os nomes foram aportuguesados: Paul virou Paulo, e Georg, Jorge. O dia é o do registro na colônia, não o da saída da Europa. Não vi índice por nome, e as outras imagens não foram lidas. Testado em 28/12/2026: os nomes de uma carta de passageiros de janeiro de 1826 voltaram nas folhas do dia 15. Dica de [bruschu](https://github.com/bruschu), no [PR 179](https://github.com/jotage0410/genealogia-brasil/pull/179).
-
-### 1825: o traslado do Rio de Janeiro a Porto Alegre
-Antes de chegarem a São Leopoldo, muitos colonos trocaram de navio no Rio. Para a leva do brigue-escuna Galvão, há uma relação nominal acompanhada de um aviso de 28 de novembro de 1825 e de um certificado de embarque de 3 de dezembro.
-
-1. Abra o [filme 008019303](https://www.familysearch.org/search/film/008019303?cat=1148361), com a conta aberta. Catálogo 1148361, imagens 2165 a 2174 (as imagens são numeradas no visor; o microfilme impresso tem outra numeração).
-2. Leia o aviso, percorra a relação de famílias e confira o certificado da imagem 2174. Este atesta 218 colonos embarcados com destino a Porto Alegre.
-3. Leia as observações finais e as notas junto aos nomes: há pessoas listadas que não embarcaram. Anote os nomes de todo o grupo, sem confundir o número individual com o número da família.
-4. Compare com o registro de chegada a São Leopoldo (AHRS, códice C-333), inclusive as outras famílias da leva, e com o manifesto do navio que atravessou o Atlântico.
-
-Exemplo inventado: Bento Jatobá consta na lista de transporte com Rita Curió e dois filhos. A anotação final informa que a família ficou no Rio. A relação, sozinha, não prova que chegaram ao Sul.
-
-*Engana:* a relação não é o manifesto transatlântico. O certificado da data de embarque não comprova o dia em que o navio partiu nem o dia em que chegou. Os totais das relações e do certificado podem não coincidir; um cabeçalho de chegada à colônia que atribui a leva a certo navio pode não valer para cada família. Testado em 31/12/2026: as folhas 2165 a 2174 foram examinadas, inclusive o certificado e os controles de famílias listadas e excluídas. O trecho cobre este traslado, não todos os transportes de 1825.
 
 ### Colonos de São Leopoldo em 1848, casa por casa
 Mostra a família inteira muito antes do registro civil, com quem veio da Europa e quem nasceu no Brasil.
@@ -347,6 +347,7 @@ Os casamentos de 1945 e 1946 e os óbitos de 1967 podem estar em um grupo ou no 
 Exemplo inventado: o casamento de Bento Jatobá, de 1941, diz que o pai nasceu em Santa Cruz do Sul em 3 de maio de 1870. Você vai direto a esse mês nos [batismos de lá](#santa-cruz-do-sul-batismos-que-dizem-os-quatro-avós).
 
 *Engana* de quatro jeitos. O casamento no cartório pode vir vinte anos depois do primeiro filho (caminho 140): não achou perto do nascimento, siga em frente no livro. A nota de morte pode ser de outro cartório, sem dizer qual. O [catálogo](https://www.familysearch.org/pt/search/catalog/koha:1285878) não mostra livro de igreja: batismo e casamento religioso, peça à paróquia ou à diocese. E os livros recentes citam gente viva: esses dados não se usam. Lido na imagem em 30 e 31/12/2026: quatro casamentos, de 1940 e 1942, e quatro óbitos, de 1950 a 1999. Três casamentos dizem o nascimento de pais dos dois lados; no outro, os pais da noiva têm "datas ignoradas". De pai já morto, pode vir só o dia da morte, ou nem isso. Os anos de cada item vêm do catálogo; não folheei todos.
+
 ### Barão: óbitos de 1929 a 1940 num livro com o título "Bagé"
 No FamilySearch, coleção *Brasil, Rio Grande do Sul, Registro Civil, 1810-2022*, há um livro chamado "Obito: Bagé. Registros de óbito maio de 1929–abril de 1940", com 204 imagens. Os assentos não são de Bagé: são do cartório de Barão, no Vale do Caí, que era então distrito de Montenegro. Cobre Linha Francesa e arredores. Cada óbito dá idade, estado civil, os pais (vivos ou falecidos), quem declarou e o cemitério.
 
@@ -967,7 +968,7 @@ A busca por nome falha muito em Jaguarão: o índice do site foi feito por compu
 | Habilitações de casamento | 1890 a 1934 | [segundo catálogo](https://www.familysearch.org/pt/search/catalog/olib:2039494) |
 | Óbitos, livros 1 a 10 e 42 a 54 | 1929 a 1939 e 1964 a 1976 | segundo catálogo, um grupo por livro |
 
-Os sete primeiros filmes estão no [primeiro catálogo](https://www.familysearch.org/pt/search/catalog/koha:638106). **Os óbitos de 1939 a 1964 não estão no site:** para esses anos, peça ao cartório.
+Os filmes 004092641 a 004092646 estão no [primeiro catálogo](https://www.familysearch.org/pt/search/catalog/koha:638106). **Os óbitos de 1939 a 1964 não estão no site:** para esses anos, peça ao cartório.
 
 1. **Livros da cidade até 1921:** abra o filme e veja a grade de miniaturas. Os cadeados separam um livro do outro. O índice fica no **fim** de cada livro, pelo **primeiro nome**, com o número do termo. Digite o número na caixa "Imagem" para pular direto.
 2. **Livros do 2º distrito** (filme 004092646): aqui o índice fica no **começo** do livro. Quem nasceu, casou ou morreu na campanha está nestes livros, e não nos da cidade.

@@ -10,7 +10,7 @@ Guia curto, de 26/12/2026. O arquivo da Arquidiocese de Belém foi indicado por 
 | [Almanak do Pará de 1868](https://archive.org/details/almanak-do-para-para-o-anno-bissexto) e [de 1869](https://archive.org/details/almanach-do-para-de-1869), Internet Archive | Quem tinha cargo, comércio ou ofício na província | Leitura direta e busca por palavra, grátis | pesquisado |
 | Jornais do Pará, na [Hemeroteca](https://memoria.bn.gov.br/hdb/uf.aspx) | Os títulos que usamos estão na [lista](lista.md#jornais) | Busca por palavra. Pede código de verificação | pesquisado |
 
-### Bonito — índices de casamento
+### Bonito: índices de casamento
 
 O [catálogo do registro civil de Bonito, Pará](https://www.familysearch.org/pt/search/catalog/koha:697026) reúne casamentos de 1934 a 1955 e óbitos de 1923 a 1993. A consulta é gratuita, com conta do FamilySearch. O acesso varia por imagem. O índice manuscrito pode dar o número do termo e a folha para pedir uma certidão mesmo quando a busca pelo nome não encontra o casal.
 

@@ -168,6 +168,7 @@ Serve para família que passou pelo café da região de Ribeirão Preto e só ap
 - As primeiras imagens dos livros de casamento de Cravinhos aparecem com restrição. São poucas, no começo.
 
 Testado em 31/12/2026: busca de texto nos filmes 004618128, 004618131, 004618132, 004618133 e 004618134, e leitura folha por folha de cerca de 150 imagens dos casamentos de Cravinhos, de 1898 a 1906. Os casamentos que li dizem os pais dos noivos. Dica de [LeAlencar](https://github.com/LeAlencar).
+
 ### Jaboticabal: o livro que guarda a capela de Pitangueiras
 
 Serve para quem nasceu ou casou em Pitangueiras no fim do século 19. Na igreja de lá, os casamentos que estão no FamilySearch começam em 1902 e os batismos em 1904. Antes, o lugar era uma capela, e o padre anotava no livro de Jaboticabal.
@@ -193,6 +194,7 @@ Serve para quem nasceu ou casou em Pitangueiras no fim do século 19. Na igreja 
 - Frase longa às vezes devolve "Faça sua busca novamente". Use menos palavras.
 
 Testado em 31/12/2026: busca de texto nos filmes 004633102, 004633103, 004633110 e 004633111, e imagens abertas de casa nos batismos de 1874 a 1895 e nos casamentos de 1890 a 1895. O filme 004633104 só vi no catálogo. Dica de [LeAlencar](https://github.com/LeAlencar).
+
 ### Cerquilho: o livro que aparece como Tupã
 
 Serve para achar família que trabalhou nas fazendas da região de Tietê antes de ir para a capital ou para o ABC. Na busca de texto completo, o livro de batismos da igreja de São José de Cerquilho de 1914 a 1925 tem o título errado: "São José, Tupã". Quem filtra por Cerquilho não vê o livro, e quem lê "Tupã" passa direto.

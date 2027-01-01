@@ -189,6 +189,7 @@ Serve quando a foto está nítida, mas a letra é tão deitada que nem você nem
 *Engana* porque endireitar não recupera tinta apagada nem verso que vazou, e a imagem mexida pode fazer uma letra parecer outra. Confira sempre na foto original e guarde as duas. Foto torta é outro problema: se são as linhas que sobem ou descem, gire a foto antes.
 
 Testado em 31/12/2026, em um só assento, de um livro de casamentos do Nordeste dos anos 1920, com a letra deitada uns 45 graus para a esquerda: os pais dos noivos, que não se liam, apareceram.
+
 ## Tinta apagada: divida a foto pelo fundo dela
 Serve para página amarelada ou de tinta fraca, quando aumentar o contraste deixa tudo cinza. A conta compara cada ponto com o papel em volta dele: o papel fica branco, com mancha ou sem, e o traço escurece.
 
@@ -302,14 +303,14 @@ Exemplo inventado: em um casamento de 1815, o padre escreve `filia legitima defu
 Testado em 29/12/2026: em assentos latinos de casamento e batismo de 1806 a 1816 lidos na imagem, a assinatura original no pé da página reunificou uma variante de sobrenome tratada antes como homônimo distinto, e a fórmula no singular apontou corretamente a mãe viva. Dica de [joaoschlickmann](https://github.com/joaoschlickmann), no [PR 409](https://github.com/jotage0410/genealogia-brasil/pull/409).
 
 ### Nome da casa, `b.` (*Bauerschaft*), aspas de repetição e recasamento
-Serve ao ler livros paroquiais tabulares do Brasil (fim do século 19) e registros rurais europeus (séculos 18 e 19, especialmente Alemanha e Luxemburgo). Resolve falsas fusões de casais, falsos sobrenomes de solteira e datas copiadas da linha errada.
+Serve para ler livros de igreja feitos em tabela, no Brasil do fim do século 19, e livros da Alemanha e de Luxemburgo dos séculos 18 e 19. Evita juntar dois casais num só, inventar sobrenome de solteira e copiar a data da linha errada.
 
-1. **Aspas de repetição (`"`) em livros tabulares:** em batismos em tabela, colunas como capela, data e celebrante repetem o valor de cima com aspas. Nunca transcreva uma linha isolada; leia para cima até o assento-cabeçalho que define a data e o lugar.
-2. **Nomes de casa (`nat.`, `gnt.`, `modò`, `sive`):** no noroeste da Europa rural, o homem que casava com a herdeira de um sítio passava a usar o nome da propriedade. Anote as duas formas (`nat.` = nascido, `gnt.`/`genannt` = chamado, `modò`/`sive` = agora ou também) e só funda as identidades quando um assento trouxer as duas juntas, como no batismo do primeiro filho. Se na mesma paróquia e década surgirem grafias quase iguais (uma letra a mais no início, um `i` com ou sem ponto), trate como famílias separadas até prova em contrário.
+1. **Aspas de repetição (`"`) em livros tabulares:** em batismos em tabela, colunas como capela, data e celebrante repetem o valor de cima com aspas. Nunca transcreva uma linha isolada; suba até a linha que traz a data e o lugar por escrito.
+2. **Nomes de casa (`nat.`, `gnt.`, `modò`, `sive`):** no noroeste da Europa rural, o homem que casava com a herdeira de um sítio passava a usar o nome da propriedade. Anote as duas formas (`nat.` = nascido, `gnt.`/`genannt` = chamado, `modò` = agora, `sive` = ou) e só junte as duas pessoas quando um registro trouxer os dois nomes, como no batismo do primeiro filho. Se na mesma paróquia e década surgirem grafias quase iguais (uma letra a mais no início, um `i` com ou sem ponto), trate como famílias separadas até prova em contrário.
 3. **`b.` (*Bauerschaft*) não é sobrenome de solteira:** em livros alemães, um `b.` isolado diante de um topônimo na coluna de moradia costuma abreviar o distrito rural (*Bauerschaft*), e não *geb.*/*geborene*. Confira sempre o cabeçalho da coluna antes de atribuir sobrenome de solteira.
 4. **Cópia não é segunda prova:** o livro paroquial original e a cópia enviada à autoridade são **o mesmo ato**, não duas provas independentes; as divergências entre eles só indicam qual letra conferir na imagem.
 5. **Data-limite de óbito por recasamento:** se o livro de óbitos do ano estimado faltar no arquivo, leia os casamentos dos 2 a 4 anos seguintes. A menção `vidua de [nome]` no recasamento da viúva prova que o marido já havia morrido antes daquela data.
-6. **Controle de ~2 meses entre batismos:** em varreduras rápidas de paróquias grandes, nunca atribua ao mesmo casal dois batismos com apenas cerca de dois meses de intervalo sem conferir os nomes de ambos os pais nas duas imagens.
+6. **Dois batismos com uns dois meses de diferença:** antes de dar os dois ao mesmo casal, confira o nome do pai e da mãe nas duas imagens.
 
 **Exemplo inventado:** em 1779, o batismo do primeiro filho escreve `Bento Jatobá sive Ipê` e `Rita Curió sive Sabiá`, ligando os sobrenomes alternados entre o casamento anterior e a geração seguinte. Em 1822, `b. Pedreira` na coluna de moradia indica o distrito rural da família, e não sobrenome de solteira de Rita.
 
