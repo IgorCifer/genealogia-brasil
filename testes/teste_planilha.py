@@ -94,6 +94,14 @@ class Planilha(unittest.TestCase):
         self.tabela.write_text("nome;sexo;nascimento;morte;pai;mãe\nBento Jatobá;M;1850;1900;Simão Jatobá;Maria de Jesus\nRita Curió;F;1855;1910;Lucas Curió;Maria de Jesus\n", "utf-8")
         self.assertIn("São duas?", self.roda("ver", self.tabela, "--raiz", "Bento Jatobá"))
 
+    def test_decada_a_partir_de_e_talvez(self):
+        for texto, quer in (("década de 1910", "BET 1910 AND 1919"), ("na década de 1910", "BET 1910 AND 1919"), ("anos 1910", "BET 1910 AND 1919"), ("a partir de 1915", "AFT 1915"),
+                            ("talvez 1880", "ABT 1880"), ("1880 mais ou menos", "ABT 1880"), ("acho que 1880", "ABT 1880"), ("1880 (?)", "ABT 1880"), ("1880?", "ABT 1880"), ("antes de 1880, talvez", "BEF 1880"), ("1880", "1880")):
+            self.assertEqual(planilha.data_ged(texto), (quer, True), texto)
+        for nasceu in ("década de 1910", "a partir de 1915"):
+            self.tabela.write_text(f"nome;sexo;nascimento;lugar de nascimento\nRita Curió;F;{nasceu};Vila do Ipê\n", "utf-8")
+            self.assertIn("Rita Curió (pode estar viva", self.roda("ver", self.tabela), nasceu)
+
     def test_outra_raiz(self):
         self.assertTrue(self.roda("ver", self.tabela, "--raiz", "Bento Jatobá").startswith("Bento Jatobá"))
         with self.assertRaises(SystemExit):
