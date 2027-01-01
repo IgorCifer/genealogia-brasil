@@ -224,12 +224,22 @@ class Gedcom(unittest.TestCase):
             ("ABT 1859", "ABT 1921", "cerca de 1859, morreu por volta de 1921", ("ABT 1859", "ABT 1921")),
             # antes de 12 de novembro de 1921 ainda pode ser em 1921
             ("1859", "BEF 12 NOV 1921", "nasceu em 1859, morreu antes de 1922", ("1859", "BEF 1922")),
+            ("BEF 1870", "1921", "nasceu antes de 1870, morreu em 1921", ("BEF 1870", "1921")),
+            ("BEF 12 NOV 1870", "", "nasceu antes de 1871", ("BEF 1871", "")),
+            ("AFT 1870", "1921", "nasceu depois de 1870, morreu em 1921", ("AFT 1870", "1921")),
+            ("1859", "AFT 1915", "nasceu em 1859, morreu depois de 1915", ("1859", "AFT 1915")),
+            # depois de 12 de novembro de 1915 ainda pode ser em 1915
+            ("ABT 1859", "AFT 12 NOV 1915", "cerca de 1859, morreu depois de 1914", ("ABT 1859", "AFT 1914")),
+            ("BET 1880 AND 1885", "", "nasceu entre 1880 e 1885", ("BET 1880 AND 1885", "")),
+            ("BET 1880 AND 1885", "BET 1910 AND 1920", "nasceu entre 1880 e 1885, morreu entre 1910 e 1920", ("BET 1880 AND 1885", "BET 1910 AND 1920")),
         ):
             pessoa = {"sexo": "M", "nasc": evento("BIRT", nasc), "morte": evento("DEAT", morte)}
             self.assertEqual(gedcom._anos_resumo(pessoa), resumo)
             self.assertEqual(gedcom._anos_para_ged(resumo), (*volta, False), resumo)
         batizada = {"sexo": "F", "nasc": evento("CHR", "ABT 1859"), "morte": evento("DEAT", "BEF 1921")}
         self.assertEqual(gedcom._anos_resumo(batizada), "batizada por volta de 1859, morreu antes de 1921")
+        batizado = {"sexo": "M", "nasc": evento("CHR", "AFT 1859"), "morte": evento("DEAT", "1921")}
+        self.assertEqual(gedcom._anos_resumo(batizado), "batizado depois de 1859, morreu em 1921")
 
     def test_decodificar_ansel(self):
         bruto = b"0 HEAD\n1 CHAR ANSEL\n0 @I1@ INDI\n1 NAME Jo\xe4ao /Curi\xe2o/\n0 TRLR\n"

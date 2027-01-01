@@ -251,7 +251,11 @@ def _anos_para_ged(texto_anos):
             return f"{p}{dg}" if dg else ""
         return f"{p}{data_str}"
 
-    n_ged, m_ged, sem_data = "", "", False
+    def entre(verbos):
+        m = re.search(rf"\b(?:{verbos})\s+entre\s+(\d{{4}})\s+e\s+(\d{{4}})\b", low)
+        return f"BET {m.group(1)} AND {m.group(2)}" if m else ""
+
+    n_ged, m_ged, sem_data = entre("nasceu|nascid[oa]|batizad[oa]"), entre("morreu|faleceu|já falecid[oa]"), False
     m_n = re.search(
         r"\b(?:nasceu|nascid[oa]|batizad[oa])\s+(?:em\s+)?((?:(?:por volta|cerca|antes|depois)\s+de\s+|após\s+|c\.\s+)?)((?:\d{1,2}/)?(?:\d{1,2}/)?\d{4})\b",
         low,
@@ -264,7 +268,7 @@ def _anos_para_ged(texto_anos):
     )
     if m_m:
         m_ged = formatar_parte(m_m.group(1), m_m.group(2))
-    elif re.search(r"\b(?:morreu|faleceu|já falecid[oa])\b", low):
+    elif not m_ged and re.search(r"\b(?:morreu|faleceu|já falecid[oa])\b", low):
         sem_data = True
 
     if not n_ged and not sem_data:  # "cerca de 1859", sozinho ou antes de ", morreu antes de 1921"
@@ -473,23 +477,34 @@ def _verbo_evento(ev, sexo):
     return verbo and verbo + ("a" if sexo == "F" else "o")
 
 
+def _ano_em_duvida(ev):
+    """ "antes de 1921", "depois de 1915", "entre 1910 e 1920" ou "por volta de 1859", só com o ano. Data certa: ""."""
+    texto, ano = str(ev.get("texto") or ""), ev.get("ano")
+    if re.fullmatch(r"entre \d{4} e \d{4}", texto):
+        return texto
+    m = re.match(r"(antes de|depois de|por volta de) (.+)", texto)
+    if not m or not ano:
+        return ""
+    if m[2] != str(ano):  # "antes de 12/11/1921" pode ser em 1921: só com o ano, o certo é "antes de 1922". "Depois de", ao contrário
+        ano += {"antes de": 1, "depois de": -1}.get(m[1], 0)
+    return f"{m[1]} {ano}"
+
+
 def _anos_resumo(p):
     """O texto embaixo do nome. Data em dúvida continua em dúvida: "cerca de 1859, morreu antes de 1921"."""
     nasc, morte = p.get("nasc") or {}, p.get("morte") or {}
     n = nasc.get("ano")
     m = morte.get("ano") if _tem_obito_confirmado(morte) else None
-    cerca = str(nasc.get("texto") or "").startswith("por volta de ")
-    duvida = re.match(r"(antes de|por volta de) (.+)", str(morte.get("texto") or "")) if m else None
+    nasceu, morreu = _ano_em_duvida(nasc), _ano_em_duvida(morte)
+    cerca = nasceu.startswith("por volta de ")
     batismo = nasc.get("tag") in ("CHR", "BAPM")
-    if n and m and not duvida and not batismo:
+    if n and m and not morreu and not batismo and (cerca or not nasceu):
         return f"{'cerca de ' if cerca else ''}{n} a {m}"
-    if duvida and duvida.group(1) == "antes de" and duvida.group(2) != str(m):
-        m += 1  # "antes de 12/11/1921" pode ser em 1921: só com o ano, o certo é "antes de 1922"
-    if batismo:
-        inicio = f"{_verbo_evento(nasc, p['sexo'])} {'por volta de' if cerca else 'em'} {n}"
+    if cerca and not batismo:
+        inicio = f"cerca de {n}"
     else:
-        inicio = f"{'cerca de' if cerca else 'nasceu em'} {n}"
-    fim = f"morreu {duvida.group(1) if duvida else 'em'} {m}"
+        inicio = f"{_verbo_evento(nasc, p['sexo']) if batismo else 'nasceu'} {nasceu or f'em {n}'}"
+    fim = f"morreu {morreu or f'em {m}'}"
     return ", ".join(texto for ano, texto in ((n, inicio), (m, fim)) if ano) or None
 
 
