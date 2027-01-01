@@ -282,6 +282,29 @@ Exemplo inventado: um casamento de fora do Estado diz que Bento Jatobá, nascido
 
 *Engana* em três pontos. Livro de igreja com o título "Piraí, Rio de Janeiro" pode ser de [Piraí do Sul, no Paraná](parana.md#igreja). A busca de texto completo dá zero nos filmes 004005389 e 004005394 até para sobrenome que o índice mostra: esse zero não vale. E no filme de Vassouras, na busca que fiz, o índice só mostrou batismos de 1889 em diante, embora o catálogo liste de 1873 a 1888: esses anos, folheie. Visto em 31/12/2026. Não testei o pedido à paróquia nem à cúria. Dica de [LeAlencar](https://github.com/LeAlencar).
 
+### Magé, Guapimirim e São João de Meriti: quais livros do cartório abrem de casa
+
+Serve para saber, antes de procurar, o que dá para ler em casa nessas três cidades, e para não tomar livro fechado por "não achei". Tudo na [coleção do registro civil do Rio de Janeiro](https://www.familysearch.org/search/collection/1582573), com conta grátis, só em imagem. Guapimirim foi distrito de Magé até 1990 e tem pasta própria.
+
+| Cidade e livro | Como estava |
+|---|---|
+| Magé, índice de nascimentos de abril de 1928 a dezembro de 1934, 30 imagens | abre |
+| Magé, índices de nascimentos de 1928 a 1931 e de 1928 a 1932 | restritos |
+| Magé, nascimentos de 1929 a 1934 e de 1930 a 1938 | restritos |
+| Magé, índices de casamentos de 1933 a 1939 e de 1940 a 1947 | restritos |
+| Guapimirim, índice de nascimentos de 1930 a 1934 | restrito |
+| São João de Meriti, casamentos de maio a julho e de julho a setembro de 1949 | abrem |
+| São João de Meriti, casamentos de outubro de 1935 a novembro de 1936 | restrito |
+
+1. Entre na conta, abra a coleção e escolha folhear as imagens. Depois a cidade e o livro.
+2. O índice de nascimentos de Magé que abre está pela **letra do primeiro nome**, não pelo sobrenome.
+3. Apareceu "Image Restricted" no lugar da página? Anote o livro como não lido e siga para outro.
+4. Nos casamentos de Meriti, o painel "Image Index", embaixo da imagem, traz os noivos e os pais dos dois de cada página: dá para varrer o livro sem ler a letra à mão.
+
+Exemplo inventado: Rita Curió nasceu em Magé em 1933. Comece pela letra R do índice que abre; se ela não estiver lá, ainda pode estar nos livros restritos.
+
+*Engana* de três jeitos. A restrição muda com o tempo, e restrito não quer dizer que o nome não está no livro. **Sem entrar na conta, a busca por nome devolve zero falso**, com um aviso de login fácil de não ver. E, no índice de Magé, a encadernação corta a primeira letra de alguns nomes. Visto um por um em 01/01/2027, com conta grátis: no índice de Magé li duas letras na imagem, e em Meriti folheei parte dos dois livros de 1949. Nos restritos, abri e vi o aviso. Os demais livros dessas cidades não foram testados.
+
 ### Baixada Fluminense: até que ano vão os batismos
 Serve para não gastar tempo procurando no FamilySearch um batismo que só está na paróquia ou na cúria.
 
