@@ -12,7 +12,7 @@ Os caminhos de 72 em diante estão na ordem em que chegaram. Esta tabela junta t
 | **Óbito** que não aparece, ou sem data | 46, 47, 51, 55, 56, 76, 93, 112, 115, 118, 131, 139, 146, 147 |
 | **Casamento** que não aparece | 7, 36, 113, 115, 118, 119, 132, 140, 143, 147, 151, 155, 160, 165 |
 | **Nascimento ou batismo** que não aparece | 57, 58, 111, 133, 138, 141, 153, 154, 159, 163, 166 |
-| Não sei quem são **os pais** | 10, 11, 14, 42, 45, 88, 111, 124, 125, 148, 149, 168 |
+| Não sei quem são **os pais** | 10, 11, 14, 42, 45, 88, 111, 124, 125, 148, 149, 168, 169 |
 | **Viúvo**, viúva, segundo casamento | 7, 149 |
 | **Padrinho**, testemunha, compadre, vizinho | 13, 34, 37, 43, 84, 86, 88, 121, 139, 145 |
 | **Mulher** que muda de nome | 9, 44, 60, 160 |
@@ -25,7 +25,7 @@ Os caminhos de 72 em diante estão na ordem em que chegaram. Esta tabela junta t
 | Livro **fechado** ou imagem que não abre | 46, 75, 96, 99, 101, 126, 138 |
 | Anos **sem livro** nenhum | 2, 72, 90, 130, 136 |
 | **Imigrante**, qualquer país | 95, 114, 116, 117, 137, 152, 155, 156, 158, 159, 162, 167 |
-| Veio de **Portugal**, Açores ou Madeira | 76, 96, 97, 98, 105 |
+| Veio de **Portugal**, Açores ou Madeira | 76, 96, 97, 98, 105, 169 |
 | Veio da **Itália** | 121, 151, 164, 168 |
 | Veio da **Espanha** | 106, 123 |
 | **Pessoa escravizada** ou liberta | 78, 89, 114 |
@@ -233,5 +233,6 @@ Tem uma ideia nova? Leia antes os caminhos da linha dela: o mesmo pode estar esc
 167. **Hungria: carta com a árvore, guardada no papel de quem recebeu.** Muita gente mandou a árvore da família por carta a um padre ou professor. A carta fica no arquivo do destinatário, e não no do remetente. No [catálogo da biblioteca da abadia de Pannonhalma](https://corvina.monguz.hu/WebPac.phfkdb/CorvinaWeb), que tem versão em inglês, procure o nome do destinatário em *Tárgyszó* (assunto) e abra o que estiver como *Levelek* (cartas). Anote o titular e a cota, que na visão MARC estão nos campos 700 e 949, e peça a cópia à biblioteca. Exemplo inventado: Rita Curió escreveu ao professor Bento Jatobá; procure por Bento. *Engana:* o catálogo mostra que há cartas, e não o que vem dentro delas. Testado em 30/12/2026: a busca achou uma coleção de cartas; se a árvore está junto, só a biblioteca confirma.
 
 168. O casamento italiano diz que o noivo era *figlio di ignoti* ou *esposto*? Não procure os pais pelo sobrenome, que foi dado pelo hospital. Abra o maço de anexos do casamento (*Matrimoni, allegati*) e leia todos os papéis: a certidão do hospital dos expostos traz a matrícula e o dia certo do nascimento, e o pedido de proclama mostra a vila onde ele morou antes, quase sempre a da família de criação. Com a matrícula, peça a ficha ao arquivo da província. Exemplo inventado: a árvore dava 1868 para Bento Jatobá, e a certidão do hospital diz 5 de abril de 1866. Passo a passo em [imigrantes](11-imigrantes.md#itália-o-noivo-era-exposto-e-a-certidão-do-hospital-está-nos-anexos-do-casamento). Testado em 30/12/2026, num casamento de 1890 da província de Rovigo.
+169. O antepassado é do século 16 ou 17 e nenhum papel diz quem era o pai? Comparar **duas listas de irmãos**: a que ele, o filho ou o neto deu numa petição, testamento ou dispensa, e a dos filhos de um casal na terra de origem. Vale quando um dos irmãos tem um dado raro nas duas, como o nome do marido, e entra como provável. Passo a passo em [prova](02-prova.md#nenhum-papel-diz-quem-é-o-pai-compare-duas-listas-de-irmãos). Testado em 31/12/2026.
 
 Descobriu outro? Entra aqui, com o próximo número. Ponha o número também na tabela [Achar pelo assunto](#achar-pelo-assunto).

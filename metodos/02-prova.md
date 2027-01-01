@@ -120,6 +120,21 @@ Um registro só dá o nome dos pais uma vez, e o escrivão erra: repete o nome d
 
 **Quando engana:** nome de devoção, como "Maria das Dores", repete-se em muitas famílias; sem o lugar ou outro dado, dois casais iguais podem ser dois casais. E nenhum papel junta os irmãos: que são irmãos é conclusão sua, e fica dito assim. Testado em 29/12/2026, num caso, na Paraíba, com os quatro registros lidos na imagem. Dica de [dantba](https://github.com/dantba).
 
+### Nenhum papel diz quem é o pai? Compare duas listas de irmãos
+Serve para antepassado antigo, dos séculos 16 e 17, que mudou de terra: aqui não sobrou o nome do pai dele, e lá a genealogia da família não conta que ele existiu.
+
+1. **Ache a lista daqui.** Procure um papel em que ele, um filho ou um neto diga quem eram os irmãos ou os tios: petição para provar nobreza ou serviços, testamento, dispensa de casamento, processo de padre, habilitação. O papel do neto vale tanto quanto o dele.
+2. **Ache a lista de lá.** Na terra de origem, procure casais com o mesmo sobrenome e anote os filhos: testamentos, morgados e capelas (veja o [Vinculum](../fontes/lista.md)), nobiliários, estudos que copiam documentos.
+3. **Ponha as duas lado a lado**, com o cônjuge e a terra de cada irmão.
+4. **Só nomes iguais não bastam.** Procure pelo menos um irmão com um dado raro nas duas, como o nome completo do marido.
+5. **Escreva como "provável"** e diga por quê: "nenhum papel lido traz o nome do pai; as duas listas de irmãos combinam".
+
+**Exemplo inventado:** em 1570, na Vila do Cedro, Bento Jatobá pede que reconheçam a nobreza dele. Diz que o pai, Simão, era irmão de Gaspar, de Tomé e de Clara, mulher de Afonso Pitanga da Serra. Não diz quem era o avô. Na ilha de onde vieram, um livro antigo dá a Inácio Jatobá os filhos Gaspar, Tomé e Clara, casada com Afonso Pitanga da Serra, e não fala em Simão. O marido de Clara é o dado raro: Inácio é o pai provável de Simão.
+
+**Quando engana:** quem pedia nobreza tinha interesse em escolher a família, então a lista dele não vale sozinha. Gaspar, Tomé e Clara existem em toda casa: sem o dado raro, são só três nomes comuns. Um nobiliário pode ter copiado o outro, e aí é uma lista só. E o silêncio do livro de lá sobre o seu antepassado é uma dúvida que fica anotada.
+
+*Testado* em 31/12/2026, em um caso do século 16, entre São Paulo e a Ilha da Madeira. As duas listas foram lidas em estudos que citam os documentos, e não nos originais.
+
 ## Para não trocar de pessoa
 Todos com família inventada.
 
