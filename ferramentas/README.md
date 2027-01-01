@@ -1,6 +1,6 @@
 # Ferramentas
 
-Python 3.9 ou mais novo, sem instalar nada. No Windows, troque `python3` por `py`. O Claude roda sozinho quando precisa.
+Python 3.9 ou mais novo, sem instalar nada (a única exceção está marcada na tabela). No Windows, troque `python3` por `py`. O Claude roda sozinho quando precisa.
 
 **Windows, se não houver Python ainda.** O `python` que já vem no menu Iniciar costuma ser só um atalho para a Microsoft Store, e não roda nada. Instale de verdade com `winget install --id Python.Python.3.13 --source winget --scope user`. O `--source winget` não é enfeite: em alguns computadores a loja da Microsoft falha com `0x8a15005e: O certificado do servidor não correspondeu a nenhum dos valores esperados`, por causa de antivírus ou proxy, e o comando morre antes de instalar. Com `--source winget` ele passa. O `--scope user` instala sem pedir administrador. Testado em 31/12/2026, num Windows 11 Home. Dica de [ferrazrafael2003-art](https://github.com/ferrazrafael2003-art).
 
@@ -11,6 +11,7 @@ Python 3.9 ou mais novo, sem instalar nada. No Windows, troque `python3` por `py
 | `pdf_texto.py` | Tira o texto de um PDF (todo ou com `--de`/`--ate`) ou de uma foto avulsa. Com `--ocr`, lê PDF que é foto (e `--sem-cortar` evita partir páginas largas ao meio) |
 | `abreviaturas.py` | Escreve por extenso as abreviaturas do escrivão: "M.el f.o leg.mo" vira "M[anu]el f[ilh]o leg[íti]mo", com o completado entre colchetes |
 | `desinclinar.html` | Põe em pé a letra muito inclinada. Abra no navegador, escolha a foto e mexa até dar para ler. Salva uma cópia, sem internet |
+| `tinta_que_atravessa.py` | Separa a tinta da página da tinta que atravessou do outro lado da folha, usando a foto vizinha. **Único que precisa de dois pacotes**, `opencv-python-headless` e `numpy`; o começo do arquivo diz como rodar |
 | `nomes.py` | A lista de nomes da família: monta, anota formas novas e diz **quem dela aparece** em um papel, livro ou índice |
 | `circulo.py` | **Quem anda em volta da família**: padrinho, testemunha e vizinho que se repetem nos papéis, mesmo com outra grafia ou só na transcrição, e ainda não têm lugar na árvore. Costumam ser tios e cunhados |
 | `arquivos.py` | Dá nome e pasta aos papéis, faz o índice, acha repetidos e mostra os papéis de cada pessoa |
