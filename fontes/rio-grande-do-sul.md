@@ -731,6 +731,14 @@ Exemplo inventado: o texto diz "folha 30, 2 de maio de 1753, Rita, filha de Bent
 
 O livro de casamentos de 1748 a 1777 também tem a primeira imagem fechada e as outras que testamos abertas. No de óbitos que começa em 1748, abriram as duas páginas que procuramos. Um dos óbitos dizia de quem a pessoa era viúva.
 
+**Batismos de 1759 a 1769, já em texto.** O [Segundo Livro de Batismos de Viamão](https://www.scribd.com/document/436678947/Segundo-Livro-de-Batismos-Viamao) está transcrito no Scribd, pelo Projeto Resgate de Fontes Paroquiais. São cerca de 500 batismos numerados: folha, data, criança, pais, avós, a terra de cada um e padrinhos. Serve para achar os avós de quem nasceu em Viamão ou em Porto Alegre naqueles anos, quando fugiram para lá famílias de Rio Grande.
+
+1. Abra o endereço e role a página até o fim, para o texto carregar. Abriu sem conta.
+2. Procure com Ctrl+F, na grafia de hoje. Tente também sem o último sobrenome: o padre pode ter escrito só o primeiro. Anote a folha.
+3. No FamilySearch, abra o filme 004637173, item 5. A frente da folha N fica perto da imagem N + 4. Leia o registro na imagem.
+
+Exemplo inventado: "F.30; Rita, filha de Bento Jatobá e de Rita Curió". Procure perto da imagem 34. *Engana* porque o fim do item 5 tem folhas de outra época, muito roídas: quem olha só as últimas imagens acha que 1765 não está ali. Há datas fora de ordem na transcrição, e a busca por nome do FamilySearch não mostrou o batismo que testei. Testado em 31/12/2026: um batismo de 1765 achado no texto e lido na imagem, com pais, avós e padrinhos iguais. Dica de [bruschu](https://github.com/bruschu).
+
 **Batismos de 1782 a 1799, já em texto.** O [Quarto Livro de Batismos de Viamão](https://archive.org/details/quarto-livro-de-batismos-viamao-2) está transcrito no Internet Archive, grátis e sem conta: folha, criança, pais, avós, a terra de cada um e padrinhos.
 
 1. Em "Full text", procure o sobrenome na grafia de hoje: "Manuel", "Isabel". Anote a folha. "V" é o verso.
