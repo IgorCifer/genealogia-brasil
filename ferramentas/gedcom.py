@@ -95,6 +95,15 @@ def _converter_ansel(texto):
 
 
 TIPO_NOME = {"married": "casad", "maiden": "solteir"}
+# A dúvida da data fora do padrão: com o ponto da abreviatura, por extenso ou em português
+PREFIXOS_GED = (
+    ("ABT", r"ABT|ABOUT|CIRCA|CA|C|CERCA DE|POR VOLTA DE"),
+    ("EST", r"EST|ESTIMATED"),
+    ("CAL", r"CAL|CALCULATED"),
+    ("BEF", r"BEF|BEFORE|ANTES DE"),
+    ("AFT", r"AFT|AFTER|DEPOIS DE|AP[ÓO]S"),
+    ("BET", r"BET|BETWEEN|ENTRE"),
+)
 
 
 def _limpar_nome_ged(valor):
@@ -110,7 +119,9 @@ def parse_data_ged(texto):
     if not raw:
         return None, None, ""
     up = raw.upper()
-    m_bet = re.match(r"^(?:BET\s+.*?(\d{4}).*?AND|FROM\s+.*?(\d{4}).*?TO)\s+.*?(\d{4})", up)
+    for padrao, formas in PREFIXOS_GED:
+        up = re.sub(rf"^(?:{formas})\b\.?\s*(?=\w)", f"{padrao} ", up)
+    m_bet = re.match(r"^(?:BET\s+.*?(\d{4}).*?(?:AND|\bE\b)|FROM\s+.*?(\d{4}).*?TO)\s+.*?(\d{4})", up)
     if m_bet:
         a1, a2 = int(m_bet.group(1) or m_bet.group(2)), int(m_bet.group(3))
         return max(a1, a2), None, f"entre {a1} e {a2}"
