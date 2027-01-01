@@ -16,6 +16,7 @@ Exemplo inventado: falta o batismo de Rita Curió. No resumo do inventário de S
 
 **Quando engana**
 - Os anos são os do nome do arquivo e juntam do mais antigo ao mais novo. Pode haver anos faltando no meio, e o nome pode estar errado.
+- **"Óbitos" sem anos era cemitério, e não livro.** Em 14 cidades, o que há é índice de sepulturas, lista de sepultados ou foto de lápide. Macuco e Uberaba apareciam também com "batismos", por causa de um cemitério chamado São João **Batista**. Em 01/01/2027 abrimos as pastas das 14 e corrigimos a linha de cada uma. Lápide dá o nome, as datas e às vezes o cônjuge. Quase nunca dá os pais, e a mais antiga pode não se ler. Dica de [rarf](https://github.com/rarf).
 - Índice e relação não são o processo. A transcrição de Mombaça troca anos, como 1976 por 1876, e o texto automático do índice de Tauá junta linhas vizinhas.
 - Cidade fora da lista não prova que não haja documento: só foi fotografado o que alguém levou para lá.
 - Há papéis recentes, que podem citar gente viva. Não copie dado de quem está vivo.
@@ -171,7 +172,7 @@ Exemplo inventado: Rita Curió morreu em 1912. Pelo nome da pasta, você desisti
 - **Palmeira dos Índios:** eleitores e censo (1876 a 1880), livros e textos sobre o lugar
 - **Pão de Açúcar:** terras (1857 a 1858)
 - **Penedo:** batismos (1855 a 1902)
-- **Quebrangulo:** óbitos, eleitores e censo (1854)
+- **Quebrangulo:** 308 fotos do cemitério municipal, eleitores e censo (1854)
 - **Santana do Ipanema:** terras (1856 a 1859), eleitores e censo (1847 a 1879)
 - **Traipu:** eleitores e censo (1880)
 - **Viçosa:** notas e escrituras (1870 a 1872)
@@ -219,7 +220,7 @@ Exemplo inventado: Rita Curió morreu em 1912. Pelo nome da pasta, você desisti
 - **Itapemirim:** eleitores e censo (1834)
 - **Santa Teresa:** livros e textos sobre o lugar
 - **São Pedro de Itabapoana:** eleitores e censo (1878)
-- **Vitória:** óbitos, eleitores e censo (1886 a 1887)
+- **Vitória:** lista de óbitos do cemitério de Santo Antônio, eleitores e censo (1886 a 1887)
 
 ### Goiás
 **Do estado:** só livro; nenhuma pasta de cidade com arquivo.
@@ -271,7 +272,7 @@ Exemplo inventado: Rita Curió morreu em 1912. Pelo nome da pasta, você desisti
 - **Serro:** inventários (índice, relação ou livro) (1805 a 1844), processos de inventário ou testamento (1829), outros documentos (1743 a 1747)
 - **Tiros:** óbitos (1913 a 1941)
 - **Tombos:** notas e escrituras (1849 a 1856), outros documentos (1856 a 1857)
-- **Uberaba:** batismos, óbitos
+- **Uberaba:** índices de sepulturas de três cemitérios (Paineiras, Medalha Milagrosa e São João Batista)
 - **Viçosa:** batismos (1813 a 1928)
 
 ### Pará
@@ -279,7 +280,7 @@ Exemplo inventado: Rita Curió morreu em 1912. Pelo nome da pasta, você desisti
 
 - **Belém:** livros e textos sobre o lugar
 - **Benevides:** livros e textos sobre o lugar
-- **Bragança:** óbitos, livros e textos sobre o lugar
+- **Bragança:** lista de sepultados do cemitério Santa Rosa de Lima, livros e textos sobre o lugar
 - **Cametá:** livros e textos sobre o lugar
 - **Marapanim:** outros documentos (1898)
 
@@ -343,15 +344,15 @@ Exemplo inventado: Rita Curió morreu em 1912. Pelo nome da pasta, você desisti
 - **Bom Jardim:** batismos
 - **Cabo Frio:** batismos (1675 a 1733), casamentos (1675 a 1733), óbitos (1678 a 1733), outros documentos (1900 a 1925), livros e textos sobre o lugar
 - **Cambuci:** batismos (1872 a 1894), casamentos (1878 a 1889), outros documentos (1949)
-- **Campos dos Goytacazes:** processos de inventário ou testamento (1721 a 1938), batismos (1720 a 1899), casamentos (1743 a 1900), óbitos, notas e escrituras (1841 a 1861), sesmarias (1798 a 1801), outros documentos (1823 a 1928), livros e textos sobre o lugar
+- **Campos dos Goytacazes:** processos de inventário ou testamento (1721 a 1938), batismos (1720 a 1899), casamentos (1743 a 1900), sepultamentos do cemitério de Morro do Coco (1875 a 1888), notas e escrituras (1841 a 1861), sesmarias (1798 a 1801), outros documentos (1823 a 1928), livros e textos sobre o lugar
 - **Cantagalo:** batismos (1833 a 1902), casamentos (1850 a 1957), óbitos (1780 a 1889)
-- **Carapebus:** óbitos, eleitores e censo (1887 a 1888), livros e textos sobre o lugar
-- **Conceição de Macabu:** óbitos, livros e textos sobre o lugar
+- **Carapebus:** 36 fotos do cemitério, eleitores e censo (1887 a 1888), livros e textos sobre o lugar
+- **Conceição de Macabu:** lista de sepultados da Capelinha do Amparo, com pai, mãe e cônjuge (cerca de 390 linhas), 63 fotos de três cemitérios, livros e textos sobre o lugar
 - **Itaboraí:** livros e textos sobre o lugar
 - **Itaperuna:** outros documentos, livros e textos sobre o lugar
 - **Laje do Muriaé:** batismos (1872 a 1891), casamentos (1887 a 1892), livros e textos sobre o lugar
-- **Macaé:** batismos, casamentos, óbitos, outros documentos, livros e textos sobre o lugar
-- **Macuco:** batismos, óbitos
+- **Macaé:** batismos, casamentos e óbitos da freguesia das Neves, lista de sepultados do cemitério do Santana, 108 fotos dos cemitérios do Rosário e do Santíssimo Sacramento, outros documentos, livros e textos sobre o lugar
+- **Macuco:** 122 fotos do cemitério São João Batista
 - **Natividade:** batismos (1845 a 1907), casamentos (1851 a 1893), óbitos (1850 a 1911), outros documentos
 - **Niterói:** livros e textos sobre o lugar
 - **Nova Friburgo:** outros documentos, livros e textos sobre o lugar
@@ -368,7 +369,7 @@ Exemplo inventado: Rita Curió morreu em 1912. Pelo nome da pasta, você desisti
 - **Sapucaia:** batismos (1856 a 1893), casamentos (1885 a 1898), óbitos (1855 a 1904)
 - **Saquarema:** batismos (1858 a 1925)
 - **Teresópolis:** livros e textos sobre o lugar
-- **Trajano de Moraes:** óbitos
+- **Trajano de Moraes:** 86 fotos do cemitério de São Francisco de Paula
 
 ### Rio Grande do Norte
 **Do estado:** sesmarias (1600 a 1831).
@@ -388,8 +389,8 @@ Exemplo inventado: Rita Curió morreu em 1912. Pelo nome da pasta, você desisti
 
 - **Ijuí:** outros documentos (1891 a 1920)
 - **Pelotas:** livros e textos sobre o lugar
-- **Porto Alegre:** óbitos
-- **Santa Cruz do Sul:** óbitos
+- **Porto Alegre:** lista de sepultados nos cemitérios da comunidade São José
+- **Santa Cruz do Sul:** relação de lápides do antigo cemitério evangélico de Alto Linha Santa Cruz
 - **São Leopoldo:** livros e textos sobre o lugar
 - **São Lourenço do Sul:** livros e textos sobre o lugar
 
@@ -412,13 +413,13 @@ Exemplo inventado: Rita Curió morreu em 1912. Pelo nome da pasta, você desisti
 - **Campinas:** batismos (1869 a 1933), casamentos (1864 a 1920), óbitos (1864 a 1941)
 - **Guaratinguetá:** casamentos (1785 a 1798), livros e textos sobre o lugar
 - **Jacareí:** outros documentos (1775 a 1814)
-- **Ourinhos:** óbitos
+- **Ourinhos:** índice de sepulturas do cemitério municipal
 - **Ribeirão Preto:** livros e textos sobre o lugar
 - **Rio Claro:** livros e textos sobre o lugar
-- **Santos:** óbitos, livros e textos sobre o lugar
+- **Santos:** índices de sepulturas de três cemitérios (Areia Branca, Filosofia e Paquetá), livros e textos sobre o lugar
 - **São José do Barreiro:** livros e textos sobre o lugar
 - **São Paulo:** inventários (índice, relação ou livro), eleitores e censo (1765 a 1883), livros e textos sobre o lugar
-- **Sorocaba:** óbitos
+- **Sorocaba:** índices de sepulturas de quatro cemitérios (Aparecida, Consolação, Saudade e Santo Antônio)
 
 ### Sergipe
 **Do estado:** donos de terra em 1920.
