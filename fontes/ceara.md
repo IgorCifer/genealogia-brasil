@@ -321,6 +321,19 @@ Exemplo inventado: Bento Jatobá casou em 1910 na capela do Junco. O termo está
 
 *Engana* porque a leitura automática erra muito nesses dois livros: zero não prova nada. E o título não cobre todos os anos que estão dentro: há termos de 1907 no livro de 1902 a 1905, e de 1902 no de 1909 a 1917. Testado em 30/12/2026: mais de 20 páginas de casamento abertas pela transcrição, com termos de 1902 a 1916. O casamento procurado não apareceu, e não se sabe se todos os anos estão completos. Do cartório de Caririaçu, um registro foi lido na imagem. Dica de [stormofsteel](https://github.com/stormofsteel), na issue [864](https://github.com/jotage0410/genealogia-brasil/issues/864).
 
+## Crateús: livros da paróquia, e casamentos só a partir de 1847
+Serve para quem procura batismo, casamento ou óbito antigo da paróquia Senhor do Bonfim de Crateús. O [catálogo](https://www.familysearch.org/pt/search/catalog/koha:1174398) "Registros paroquiais, 1834-1958" tem 5 filmes: batismos desde 1834 (filme 004816030), casamentos desde abril de 1847 (004816033) e óbitos de 1835 a 1852 e depois (004816034). **Antes de abril de 1847 não há livro de casamento de Crateús no FamilySearch.**
+
+1. Aberto pelo número do filme, tudo aparece com cadeado. Abra uma imagem qualquer do filme pelo índice ou pela [busca de Imagens](https://www.familysearch.org/pt/records/images/), com conta grátis.
+2. No painel **Informações**, use "Voltar ao item anterior" e "Ir para o próximo item". Cada livro abre como um item. Os casamentos de abril de 1847 a agosto de 1867 são o item 4 do filme 004816033, com 242 imagens.
+3. A primeira imagem do item tem cadeado? Digite um número maior no campo **Imagem**: as seguintes abrem.
+4. O nome dos noivos está na margem de cada termo. Leia a margem primeiro e o termo só quando o nome bater.
+5. O casamento é de antes de 1847? Procure o batismo do primeiro filho do casal, que costuma dar o nome dos avós. Veja também os casamentos de 1843 e 1844 no [BrasilisGen](brasilisgen.md#ceará) e os livros das paróquias vizinhas.
+
+Exemplo inventado: Bento Jatobá casou em Crateús por volta de 1842. Nos casamentos ele não aparece, porque o livro começa em 1847. O batismo do filho, de 1845, está nos batismos de 1834 a 1852 e dá os avós dos dois lados.
+
+*Engana* porque dois padres escreviam no mesmo livro, o vigário e o coadjutor, e as datas vão e voltam algumas páginas. Há páginas fotografadas duas vezes: as imagens 48 e 49 do item 4 são iguais. Esses livros não estão no índice, então é preciso folhear. Testado em 31/12/2026, com conta grátis, em casa: lidos os nomes da margem das imagens 4 a 49 do item 4, de abril de 1847 a novembro de 1851, com uns 9 termos por imagem. Dica de [gabrielmarrocos](https://github.com/gabrielmarrocos).
+
 ## Cuidados daqui
 
 - **O nome da cidade sai torto no índice.** Já vimos "Acaracu", "Acara - u" e até "Nicara - ú" para Acaraú. Deu zero com o lugar? Tire o lugar, ou procure por um pedaço do nome. O zero pode ser falso: em 12/2026, um prenome raro buscado com o lugar "Acaraú" deu zero, e a pessoa estava em dois nascimentos de lá, como mãe. Ela só apareceu na busca pelo marido, sem lugar.
