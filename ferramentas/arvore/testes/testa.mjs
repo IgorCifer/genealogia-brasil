@@ -44,6 +44,7 @@ if (!paginas.length) {
   muda('pessoas.json', d => {
     const um = d.pessoas.find(p => p.pos === 1), mae = d.pessoas.find(p => p.pos === 3), outro_lado = [{ pos: 2, nome: 'Hugo Cedro', sexo: 'M', vivo: true }, { pos: 4, nome: 'Abel Cedro', sexo: 'M', anos: '1925 a 1990', nota: 'Era ferreiro.' }, { pos: 5, nome: 'Rute Peroba', sexo: 'F', anos: '1930 a 2001' }];
     (um.irmaos ||= []).push({ nome: 'Davi Sabiá Cedro', sexo: 'M', vivo: true, lado: 'mae', par: 'Hugo Cedro', outro_lado }); (mae.pares ||= []).push({ nome: 'Hugo Cedro', sexo: 'M', vivo: true });
+    (um.pares ||= []).push({ nome: 'Ivo Umburana', sexo: 'M' }); (um.filhos ||= []).push({ nome: 'Nina Umburana', sexo: 'F', par: 'Ivo Umburana' });
     Object.assign(um, { nasc: '12/05/1984, em Curitiba', anos: 'nasceu em 1984', outros_nomes: ['Beija-flor Inventada'], historia: ['Marina guarda as fotos da família.'] });
     // o nome de casada: da mãe, que está viva, e de uma avó, que já morreu
     mae.outros_nomes = ['Lúcia Quaresmeira (de casada, desde 1981)', 'Pintassilga']; d.pessoas.find(p => p.pos === 5).outros_nomes = ['Dalva Quaresmeira (de casada, desde 1956)', 'Dalwa Ipê'];
@@ -565,8 +566,32 @@ async function testa(b, arq, [tela, width, height]) {
   else {
     const NOME = 'Ubirajara Testador', acha = () => p.evaluate(nm => { const x = [...GENTE.values()].find(x => x.nome === nm); return x && { id: x.id, vivo: x.vivo, nasc: x.nasc?.ano ?? null, anos: x.anos || null, ficha: JSON.stringify(x), guardado: Object.keys(localStorage).filter(k => k.includes('anotados')).map(k => localStorage.getItem(k)).join('') }; }, NOME);
     const de = await p.evaluate(() => { const l = [...GENTE.values()].filter(x => !x.mesmo && !x.vivo && x.nivel !== 'pista' && x.pos && paisDe(x.id).length === 2); return l.at(-1)?.id || 'p1'; }), quantos = await p.evaluate(() => GENTE.size);
+    if (vivosDe[arq]) {
+      await p.evaluate(() => adicionar.abre({ de: 'p1' })); await quando(() => $('#anota')?.open && $('#anota').dataset.tela === 'como');
+      const registrados = await p.evaluate(() => {
+        const cena = $('#anota .ligA'), cartoes = inicio => [...cena.querySelectorAll('.noA')].filter(n => n.dataset.chave.startsWith(inicio + '-'));
+        return {
+          irmaos: cartoes('irmao').length === irmaosDo('p1').length,
+          pares: cartoes('par').length === unioesDe('p1').filter(u => u.par).length && cartoes('par').some(n => n.textContent.includes('Ivo Umburana')),
+          filhos: cartoes('filho').length === filhosDe('p1').length && cartoes('filho').some(n => n.textContent.includes('Nina Umburana')),
+          vagas: ['irmao', 'par', 'filho'].every(q => !!cena.querySelector(`[data-como=${q}]`))
+        };
+      });
+      ok(Object.values(registrados).every(Boolean), `parentes existentes na cena: ${JSON.stringify(registrados)}`);
+      await p.keyboard.press('Escape'); await quando(() => !$('#anota').open);
+    }
     const comeca = async vida => { // o caminho de quem usa: o botão "+", de quem é parente, o que é dele, o nome e se está vivo
       await abreMais('bMais'); await quando(() => $('#anota')?.open && !!$('#anotaQ')); await escreve('#anotaQ', await p.evaluate(id => nomeDe(id), de)); await p.evaluate(id => ($(`#anotaL [data-id="${id}"]`) || $('#anotaL .op')).click(), de); await quando(() => $('#anota').dataset.tela === 'como');
+      const geometria = () => p.evaluate(() => {
+        const cena = $('#anota .ligA'), botao = cena.querySelector('[data-como=par]'), texto = botao?.querySelector('span'), c = cena.getBoundingClientRect(), b = botao?.getBoundingClientRect(), t = texto?.getBoundingClientRect();
+        return !!b && !!t && b.left >= c.left - 1 && b.right <= c.right + 1 && t.left >= b.left - 1 && t.right <= b.right + 1;
+      });
+      ok(await geometria(), 'o cartão “Marido ou mulher” ou o texto saiu da largura da cena');
+      if (cel) {
+        await p.setViewportSize({ width: 320, height }); await esp(100);
+        ok(await geometria(), 'o cartão “Marido ou mulher” ou o texto saiu da largura da cena ao estreitar a janela');
+        await p.setViewportSize({ width, height }); await esp(100);
+      }
       await p.evaluate(() => $('#anota [data-como=irmao]').click()); await quando(() => !!$('#anotaN')); await escreve('#anotaN', NOME); await p.evaluate(() => $('#anota [data-sexo=M]').click()); await p.evaluate(() => $('#anota .peA .forte').click()); await quando(() => ['vida', 'datas'].includes($('#anota').dataset.tela));
       if (vida === 'vivo') await p.evaluate(() => { if ($('#anota').dataset.tela === 'datas') $('#anota [data-faz=vida]').click(); }); else await p.evaluate(() => $('#anota [data-vida=morto]')?.click());
     };
