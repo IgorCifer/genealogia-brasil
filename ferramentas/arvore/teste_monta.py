@@ -238,6 +238,8 @@ class Exemplo(Base):
     def test_com_vivos_e_sem_vivos_juntos_nao_vale(self):
         with self.assertRaises(SystemExit), contextlib.redirect_stdout(io.StringIO()):
             monta.main([str(self.dados), str(self.fotos), str(self.pasta / 'x.html'), '--sem-vivos', '--com-vivos'])
+        with self.assertRaisesRegex(ValueError, 'sem_vivos e com_vivos'):
+            monta.monta(self.dados, self.fotos, sem_vivos=True, com_vivos=True)
 
     def test_sem_vivos_tira_os_nomes_do_arquivo(self):
         saida = self.pasta / 'sem.html'

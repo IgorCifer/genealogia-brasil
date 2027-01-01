@@ -901,19 +901,25 @@ async function testaRetrato(b) {
   const pasta = path.join(tmp, 'retrato'), arq = pasta + '.html', ok = (cond, oque) => { feitas++; if (!cond) falhas.push(`retrato: ${oque}`); }; fs.mkdirSync(path.join(pasta, 'fotos'), { recursive: true });
   const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAADAAAAAgCAIAAADbtmxLAAAANUlEQVR42u3OMQ0AAAzDsCIZfyiFNRLTLku5I6czJx1tGiAgICAgICAgICAgICAgICCgT9ACzqQYW+mQU1AAAAAASUVORK5CYII=', 'base64');
   for (const [i, n] of ['casal.png', 'festa.png'].entries()) fs.writeFileSync(path.join(pasta, 'fotos', n), Buffer.concat([png, Buffer.from([i])])); // um byte depois do fim: são dois arquivos diferentes
-  const x = (pos, nome, anos, o = {}) => ({ pos, nome, sexo: pos % 2 ? 'F' : 'M', anos, nivel: 'certo', ...o }), pessoas = [{ pos: 1, nome: 'Marina Ipê Buriti', sexo: 'F', vivo: true }, x(2, 'Bento Buriti', '1900 a 1970', { retrato: { foto: 'casal.png', corte: [0, 0, .5], por: 'A Marina disse quem é.' } }), x(3, 'Joana Angico', '1904 a 1980', { retrato: { foto: 'festa.png', corte: [.5, 0, .5] } })];
+  const c = await b.newContext({ viewport: { width: 1440, height: 860 }, reducedMotion: 'reduce', offline: !servidor }), p = await c.newPage();
+  const verde = await p.evaluate(() => {
+    const t = document.createElement('canvas'), g = t.getContext('2d'); t.width = 24; t.height = 32;
+    g.fillStyle = '#00ff00'; g.fillRect(0, 0, t.width, t.height); return t.toDataURL().split(',')[1];
+  });
+  fs.writeFileSync(path.join(pasta, 'fotos', 'perfil.png'), Buffer.from(verde, 'base64'));
+  const x = (pos, nome, anos, o = {}) => ({ pos, nome, sexo: pos % 2 ? 'F' : 'M', anos, nivel: 'certo', ...o }), pessoas = [{ pos: 1, nome: 'Marina Ipê Buriti', sexo: 'F', vivo: true, retrato: 'perfil.png' }, x(2, 'Bento Buriti', '1900 a 1970', { retrato: { foto: 'casal.png', corte: [0, 0, .5], por: 'A Marina disse quem é.' } }), x(3, 'Joana Angico', '1904 a 1980', { retrato: { foto: 'festa.png', corte: [.5, 0, .5] } })];
   const documentos = [{ slug: 'casal', titulo: 'Retrato antigo', tipo: 'foto', ano: 1905, foto: 'casal.png', papeis: [{ pos: 2, papel: 'na foto' }] }, { slug: 'festa', titulo: 'Festa na roça', tipo: 'foto', ano: 1960, foto: 'festa.png', transcricao: 'Marina Ipê Buriti no colo da mãe.', papeis: [{ pos: 3, papel: 'na foto' }] }];
   for (const [n, d] of [['pessoas', { pessoas }], ['familia', { titulo: 'Família Buriti' }], ['documentos', { documentos }], ['lugares', { lugares: [] }]]) fs.writeFileSync(path.join(pasta, n + '.json'), JSON.stringify(d));
-  execFileSync(process.env.PYTHON || 'python3', ['-B', path.join(FERRA, 'monta.py'), pasta, path.join(pasta, 'fotos'), arq], { stdio: ['ignore', 'ignore', 'inherit'] }); paginas.push(arq);
-  const c = await b.newContext({ viewport: { width: 1440, height: 860 }, reducedMotion: 'reduce', offline: !servidor }), p = await c.newPage(); await abre(p, arq); await p.waitForTimeout(500);
+  execFileSync(process.env.PYTHON || 'python3', ['-B', path.join(FERRA, 'monta.py'), pasta, path.join(pasta, 'fotos'), arq, '--com-vivos'], { stdio: ['ignore', 'ignore', 'inherit'] }); paginas.push(arq);
+  await abre(p, arq); await p.waitForTimeout(500);
   const olha = sem => p.evaluate(async sem => {
-    const e = ms => new Promise(f => setTimeout(f, ms)), cor = async f => { const i = await createImageBitmap(f), t = document.createElement('canvas'); t.width = i.width; t.height = i.height; const g = t.getContext('2d'); g.drawImage(i, 0, 0); const d = g.getImageData(0, 0, t.width, t.height).data; let r = 0, a = 0; for (let k = 0; k < d.length; k += 4) { if (d[k] > 170 && d[k + 1] < 60 && d[k + 2] < 60) r++; if (d[k] < 60 && d[k + 1] < 60 && d[k + 2] > 170) a++; } return [r > 200, a > 200]; };
-    modo('arvore'); await e(700); const r = { cartao: [2, 3].map(q => !!$(`#svgArvore .cel[data-pos="${q}"] image`)?.getAttribute('href')?.startsWith('data:image/jpeg')), ficha: [], ret: '' };
-    for (const q of [2, 3]) { abrePessoa(q); await e(300); const i = $('.retP img', painel); r.ficha.push(!!i && i.naturalHeight > i.naturalWidth); if (q === 2) r.ret = $('.retP', painel)?.textContent; } fechaPainel(); await e(300);
+    const e = ms => new Promise(f => setTimeout(f, ms)), cor = async f => { const i = await createImageBitmap(f), t = document.createElement('canvas'); t.width = i.width; t.height = i.height; const g = t.getContext('2d'); g.drawImage(i, 0, 0); const d = g.getImageData(0, 0, t.width, t.height).data; let r = 0, a = 0, v = 0; for (let k = 0; k < d.length; k += 4) { if (d[k] > 170 && d[k + 1] < 60 && d[k + 2] < 60) r++; if (d[k] < 60 && d[k + 1] < 60 && d[k + 2] > 170) a++; if (d[k] < 60 && d[k + 1] > 230 && d[k + 2] < 60) v++; } return [r > 200, a > 200, v > 200]; };
+    modo('arvore'); await e(700); const r = { cartao: [1, 2, 3].map(q => !!$(`#svgArvore .cel[data-pos="${q}"] image`)?.getAttribute('href')?.startsWith('data:image/jpeg')), ficha: [], ret: '' };
+    for (const q of [1, 2, 3]) { abrePessoa(q); const i = $('.retP img', painel); if (i) await i.decode(); r.ficha.push(!!i && i.naturalHeight > i.naturalWidth); if (q === 2) r.ret = $('.retP', painel)?.textContent; } fechaPainel(); await e(300);
     r.salva = await cor((await imagem.faz({ sem })).arquivo); return r;
   }, sem);
-  const a = await olha(false), s = await olha(true); ok(JSON.stringify([a.cartao, a.ficha, a.salva]) === '[[true,true],[true,true],[true,true]]' && a.ret === 'A Marina disse quem é.', `com os nomes à mostra: ${JSON.stringify(a)}`); ok(s.cartao[1] && s.salva.join() === 'true,false', `a imagem salva sem os vivos: ${JSON.stringify(s)}`);
-  await p.evaluate(() => $('#bVivos').click()); await p.waitForTimeout(400); const v = await olha(true); ok(JSON.stringify([v.cartao, v.ficha, v.salva]) === '[[true,false],[true,false],[true,false]]' && !v.ret.includes('Marina'), `com os vivos escondidos: ${JSON.stringify(v)}`);
+  const a = await olha(false), s = await olha(true); ok(JSON.stringify([a.cartao, a.ficha, a.salva]) === '[[true,true,true],[true,true,true],[true,true,true]]' && a.ret === 'A Marina disse quem é.', `com os nomes à mostra: ${JSON.stringify(a)}`); ok(s.cartao[0] && s.cartao[2] && s.salva.join() === 'true,false,false', `a imagem salva sem os vivos: ${JSON.stringify(s)}`);
+  await p.evaluate(() => $('#bVivos').click()); await p.waitForTimeout(400); const v = await olha(true); ok(JSON.stringify([v.cartao, v.ficha, v.salva]) === '[[false,true,false],[false,true,false],[true,false,false]]' && !v.ret.includes('Marina'), `com os vivos escondidos: ${JSON.stringify(v)}`);
   ok(await p.evaluate(() => { abrePessoa(2); $('.retP [data-doc]', painel).click(); return visor.open && visor.dataset.slug === 'casal'; }), 'o retrato não abre a foto de onde saiu'); await c.close();
 }
 
