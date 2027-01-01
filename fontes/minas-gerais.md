@@ -251,7 +251,8 @@ Serve para famílias da Zona da Mata, também espanhóis e italianos. Os livros 
 1. Busque o nome na coleção [Minas Gerais, Registro Civil](https://www.familysearch.org/search/collection/3479702), com o lugar "Cataguases". Vêm noivos, pais e testemunhas, mesmo dos filmes com cadeado, como os casamentos de 1905 a 1919.
 2. Anote o número do filme e da imagem que o índice mostra.
 3. Com esse número, veja a imagem num [centro do FamilySearch](https://www.familysearch.org/pt/centers/locator) ou peça a certidão de inteiro teor ao cartório.
-4. Para batismos, tente os livros de São Sebastião de Leopoldina, na coleção da igreja de Minas. Abrem em casa e trazem gente de Cataguases.
+4. Para batismos, tente os livros de São Sebastião de Leopoldina, na coleção da igreja de Minas. Abrem em casa e trazem gente de Cataguases. Alguns filmes aparecem com o nome "Cataguases" e são de Leopoldina, como o 004640627, batismos de 1852 a 1889 ([catálogo](https://www.familysearch.org/pt/search/catalog/koha:345430)): confira o nome da freguesia no assento. De cerca de 1872 a outubro de 1878 não vimos livro seguido, e há páginas com cadeado.
+5. Não achou? Peça o batismo na paróquia. A [Cúria de Leopoldina](https://dioceseleopoldina.com.br/curia-diocesana/) avisa que não guarda batismos nem casamentos: eles são consultados na secretaria de cada paróquia. Lido em 31/12/2026; não fizemos o pedido.
 
 Exemplo inventado: a busca por Bento Jatobá em Cataguases traz o casamento de 1910 com Rita Curió, os pais dos dois e o número da imagem.
 
@@ -347,6 +348,17 @@ Visto em 30/12/2026: na lista há inventários de 1903, 1904 e 1914. Não abri n
 A Diocese de Mariana foi criada em **1745** (junto com São Paulo) e cobriu quase toda Minas Gerais colonial, exceto o norte/nordeste (que dependeu da Bahia/Pernambuco) e o Triângulo Mineiro (ligado a Goiás e São Paulo em diferentes períodos). Depois surgiram Diamantina (**1854**), Pouso Alegre (**1900**), Uberaba (**1907**), Campanha (**1907**), Belo Horizonte (**1921**) e Juiz de Fora (**1924**).
 
 O **Arquivo Eclesiástico da Arquidiocese de Mariana (AEAM)** ([arqmariana.com.br/arquidiocese/arquivo](https://arqmariana.com.br/arquidiocese/arquivo), endereço abriu em 27/12/2026) guarda livros paroquiais, processos matrimoniais (dispensas de parentesco), habilitações de genere (ordenação de padres) e devassas eclesiásticas dos séculos 18 e 19.
+
+**A página do AEAM diz que livros existem, paróquia por paróquia.** Serve para saber, antes de telefonar ou viajar, se há livro que o FamilySearch não mostra.
+
+1. Abra a [página do arquivo](https://arqmariana.com.br/arquidiocese/arquivo) e desça até "Relação de Livros Paroquiais".
+2. Aperte Ctrl+F e escreva o nome de hoje da cidade. Não veio? Tente o nome antigo: ele aparece entre parênteses.
+3. Anote o tipo de livro, os anos e a observação ("fora de ordem", "com lacunas").
+4. Peça a busca, ou marque a visita, pelo telefone que está na própria página.
+
+Exemplo inventado: no FamilySearch, a paróquia de Bento Jatobá só tem batismos. A lista do arquivo mostra também um livro de casamentos de 1890 a 1905. É esse livro que você pede.
+
+*Engana:* a lista não mostra a imagem nem os nomes de dentro do livro. As paróquias que passaram a outra diocese, como as de Leopoldina, em geral não estão ali: procure na própria paróquia. Testado em 31/12/2026: a lista tinha 769 linhas; procuramos por lugar, e uma paróquia que no catálogo do FamilySearch só tinha batismos apareceu também com dois livros de casamentos. Não fizemos o pedido.
 
 **Diocese de Pouso Alegre (sul de Minas):** os livros das paróquias dela que estão no FamilySearch aparecem em Imagens com o guardião **"Arquivo Diocesano de Pouso Alegre"**. Para ver só esses livros, filtre a busca de Imagens pelo guardião ([como fazer](../metodos/03-familysearch-buscar.md#quem-guarda-o-livro-o-filtro-por-guardião)). Visto em 28/12/2026, com a conta logada, num município da diocese: o próprio site gerou o endereço com esse filtro. Não contei os livros nem as paróquias. Dica de [felipera11](https://github.com/felipera11), no [PR 150](https://github.com/jotage0410/genealogia-brasil/pull/150).
 
