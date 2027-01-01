@@ -191,7 +191,16 @@ Exemplo inventado: Rita Curió morreu em 1912. Pelo nome da pasta, você desisti
 - **Feira de Santana:** inventários (índice, relação ou livro)
 - **Ilhéus:** livros e textos sobre o lugar
 - **Itajuípe:** livros e textos sobre o lugar
-- **Jacobina:** batismos (1814 a 1920), casamentos (1814 a 1930), óbitos (1814 a 1870)
+- **Jacobina:** 20 livros da matriz de Santo Antônio, em fotos, sem transcrição nem índice. Os anos **não** são seguidos:
+  - Batismos: 1814 a 1818, 1818 a 1836, maio de 1834 a janeiro de 1841 (com salto de abril de 1838 a junho de 1840), 1872 a janeiro de 1875, junho de 1884 a agosto de 1886, agosto de 1886 a novembro de 1888, 1917 a 1920. Não há de 1842 a 1871, de 1875 a 1883, de 1889 a 1916, nem depois de 1920.
+  - Casamentos: 1814 a 1825, junho de 1825 a novembro de 1835, 1841 a março de 1859, 1872 a 1877, 1877 a 1883, 1883 a 1889, 1889 a 1892, 1896 a 1915, 1915 a 1925, 1926 a maio de 1930. Não há de dezembro de 1835 a 1840, nem de abril de 1859 a 1871.
+  - **O livro de batismos "1834 a 1841" é de outra paróquia.** O termo de abertura diz "Matriz velha de Santo Antonio da Jacobina", e os assentos falam em "Jacobina Velha" e tratam a "Jacobina Nova" como outro lugar. Não achou ali alguém da vila? Isso não prova nada: os batismos da vila nesses anos não estão no acervo.
+  - O livro de casamentos "1825 a 1842" só tem foto até a folha 106, de 22 de novembro de 1835. Em 1828, de junho a novembro, a tinta quase sumiu.
+  - Óbitos: 1814 a 1826, 1826 a 1858, 1872 a junho de 1881.
+  - A pasta de óbitos "1870" engana: o livro vai de janeiro de 1872 a 15 de junho de 1881. Na de casamentos "1841 a 1859", as fotos 124 a 135 são de outro livro, de 1815 a 1824.
+  - O livro de casamentos "1889 a 1896" só foi fotografado até a folha 39v, de fevereiro de 1892. O "1916 a 1925" começa em 1915.
+  - Folhas sem foto: batismos de 1834, 80v a 81; de 1872, 23v a 24 e 29v a 30; de 1884, 27v a 28 e 96v a 97; casamentos de 1825, 23v a 24, 97v a 98 e da 106v em diante; de 1841, 85v a 86; de 1872, 41v a 42; de 1896, 148v a 149 (julho de 1911); de 1926, 52v a 53 (outubro a dezembro de 1928); óbitos de 1872, 15v a 16, 60v a 61 e 83v a 84. No de batismos de 1917, as folhas 198 a 206 estão rasgadas.
+  - Vários livros têm carimbo da Cúria de Bonfim: para o que falta, pergunte lá e na paróquia. Testado em 31/12/2026: os livros de 1872 em diante, o de batismos de 1834 e os de casamentos de 1825 e 1841 foram lidos página a página. Os outros não foram abertos, e os anos deles são os do nome da pasta.
 - **Santo Amaro:** inventários (índice, relação ou livro), livros e textos sobre o lugar
 - **Serrinha:** livros e textos sobre o lugar
 
