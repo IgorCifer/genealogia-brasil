@@ -804,6 +804,13 @@ class Privacidade(unittest.TestCase):
         self.importa(ged, para_nomes=csv)  # de novo: não dobra
         self.assertEqual(len(nomes.ler(csv)), 2)
 
+    def test_importar_de_novo_com_a_mae_nao_repete_o_filho(self):
+        gente = "0 HEAD\n" + "".join(f"0 @I{i}@ INDI\n1 NAME {n}\n1 DEAT Y\n{liga}\n" for i, n, liga in ((1, "Simão /Jatobá/", "1 FAMS @F1@"), (2, "Rita /Curió/", "1 FAMS @F1@"), (3, "Tomé /Jatobá/", "1 FAMC @F1@")))
+        csv = self.pasta / "nomes.csv"
+        for mae in ("", "1 WIFE @I2@\n"):
+            self.importa(f"{gente}0 @F1@ FAM\n1 HUSB @I1@\n{mae}1 CHIL @I3@\n0 TRLR\n", para_nomes=csv)
+        self.assertEqual([x["pais"] for x in nomes.ler(csv) if x["nome"] == "Tomé Jatobá"], ["Simão Jatobá|Rita Curió"])
+
     def test_le_utf16(self):
         csv = self.pasta / "nomes.csv"
         self.importa("0 HEAD\n0 @I1@ INDI\n1 NAME Inácio /Curió/\n1 DEAT Y\n0 TRLR\n".encode("utf-16"), para_nomes=csv)

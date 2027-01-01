@@ -349,21 +349,32 @@ def pode_estar_viva(nasceu, morreu):
     return not regras.ano_de(morreu) and ultimo is not None and ultimo > HOJE - VIVO
 
 
+def falta_nos_pais(a, b):
+    """Quem está nos pais de b e não está nos de a."""
+    tem = {limpo(x) for x in partes(a["pais"])}
+    return [x for x in partes(b["pais"]) if limpo(x) not in tem]
+
+
 def mesma(a, b):
     """É a mesma linha da lista? Pai e filho com o mesmo nome são duas."""
     if limpo(a["nome"]) != limpo(b["nome"]):
         return False
     if "posição" in a["onde"] and "posição" in b["onde"]:
         return a["onde"] == b["onde"]
-    for c in ("nasceu", "pais"):
-        if a[c] and b[c] and limpo(a[c]) != limpo(b[c]):
-            return False
+    if a["nasceu"] and b["nasceu"] and limpo(a["nasceu"]) != limpo(b["nasceu"]):
+        return False
+    if falta_nos_pais(a, b) and falta_nos_pais(b, a):  # só o pai, e depois o pai e a mãe: é a mesma pessoa
+        return False
     return (a["tipo"] == "não é") == (b["tipo"] == "não é")
 
 
 def completar(velha, nova):
-    """Só preenche o que está vazio e soma formas. Não troca nem apaga."""
+    """Só preenche o que está vazio, soma formas e põe o pai ou a mãe que faltava. Não troca nem apaga."""
     mudou = False
+    mais = falta_nos_pais(velha, nova)
+    if mais and not falta_nos_pais(nova, velha):  # se um dos pais é outro, fica o que estava
+        velha["pais"] = "|".join(partes(velha["pais"]) + mais)
+        mudou = True
     for c in ("outras_formas", "lugares"):
         tem = {limpo(x) for x in partes(velha[c])} | {limpo(velha["nome"])}
         mais = [x for x in partes(nova[c]) if limpo(x) not in tem]
