@@ -55,6 +55,35 @@ Exemplo inventado: Rita Curió nasceu em 1930, termo 4000, mas o livro de 1930 a
 Exemplo inventado: a identidade de Rita Curió diz livro 9-B, folha 200, termo 5.400. Um talão traz, no livro 9-B, o termo 5.200 na folha 100, e outro, o 5.300 na 150. São dois termos por folha: o 5.400 cai na 200.
 
 *Engana* de vários jeitos. Outro cartório pode ter livro com o mesmo número: confira também a data. A leitura automática erra nome e número, e zero não descarta. Há talão com restrição: nesse caso, tente o PDF no SIAN. A conta dá um cartório provável, não prova: só a certidão confirma. Testado em 31/12/2026, com um livro de nascimentos de 1934 e 1935: um termo lido na imagem e dois na leitura automática caíram no mesmo passo. Ainda não há certidão que confirme.
+### Cidade do Rio: os índices de nascimento dos cartórios
+Serve para achar um nascimento na capital quando a busca por nome dá zero. São cadernos à mão, por **primeiro nome**, com o pai e a folha. Estão entre os livros de cada circunscrição, e a busca do site pode não trazer quem está neles.
+
+| Circunscrição | Índices de nascimento, pelo título (há falhas no meio) |
+|---|---|
+| 1ª | outubro de 1903 a julho de 1929 |
+| 2ª | 1889 a julho de 1930 |
+| 3ª | 1889 a 1943 |
+| 4ª e 5ª | 1889 a março de 1931 |
+| 6ª | 1891 a 1907 e dezembro de 1923 a janeiro de 1929 |
+| 7ª | 1910 a abril de 1925 e outubro de 1930 a janeiro de 1931 |
+| 8ª | 1889 a junho de 1923 |
+| 9ª | só janeiro a abril de 1925 |
+| 10ª | 1889 a fevereiro de 1931 |
+| 11ª | 1889 a outubro de 1923 |
+| 12ª | 1889 a abril de 1923 |
+| 13ª | 1889 a maio de 1925 |
+
+1. Abra a [coleção do registro civil do Rio, por cidade](https://www.familysearch.org/pt/search/image/index?owc=https://www.familysearch.org/service/cds/recapi/collections/1582573/waypoints&cc=1582573). Escolha Rio de Janeiro e a circunscrição. A lista abre sem conta; a imagem pede conta grátis.
+2. Não sabe a circunscrição? Veja qual aparece no registro de um irmão ou no endereço da família na época.
+3. Abra o "Índice de Nascimentos" que cobre o ano. Um volume pode juntar vários índices pequenos, um para cada livro. A folha de rosto de cada um diz o número do livro e as datas: anote.
+4. Vá à letra do **primeiro nome** e procure pelo **pai**. A criança está sem sobrenome.
+5. Anote a folha. Volte à lista, abra o livro "Nascimentos" das mesmas datas e vá até ela.
+
+**Exemplo inventado:** Rita Curió nasceu em 1908 e dá zero na busca. No índice, letra R, está "Rita, filha de Bento Curió, folha 21v". O rosto diz "livro 40, março a maio de 1908". Abra os nascimentos desses meses, no verso da folha 21.
+
+*Engana* de quatro jeitos. Dentro da letra, a ordem é a do registro, não a alfabética: leia até o fim. O "v" de verso é um sinal pequeno e parece número; como as folhas sobem, a linha de cima e a de baixo tiram a dúvida. Os mesmos anos podem aparecer em dois volumes. E há índice com cadeado: na 6ª, na 8ª e na 10ª, cinco volumes de anos entre 1898 e 1909 mostraram "imagem com restrição" já na primeira imagem. Quem nasceu há menos de cem anos pode estar vivo: não pesquise.
+
+Testado em 30/12/2026 na 8ª: o índice "1906, Ago-1908, Fev" trouxe um nascimento que a busca por nome não mostrava, e o termo foi lido no livro. Também na 8ª, parte do índice de 1904 abriu; ali o nome procurado não estava. Das outras circunscrições, só vi os títulos, em 31/12/2026. Cascadura e Olaria não mostram índice de nascimento. Há também índices de casamento e de óbito nas 13, que não testei. Dica de [raffasoares-a11y](https://github.com/raffasoares-a11y).
 
 ### Petrópolis: os livros do site são dos outros distritos
 Serve para não concluir que a pessoa "não nasceu em Petrópolis". Na lista de nascimentos de 1899 a 1912, em Imagens, no FamilySearch, não achamos nenhum livro do 1º distrito, o Centro.
