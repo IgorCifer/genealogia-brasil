@@ -207,6 +207,9 @@ class Provas:
         for x in por["avos"]:  # o registro de nascimento diz os quatro
             lado = re.search("matern|patern", nomes.limpo(x["papel"]))
             deles = [y for y in por["pais"] if lado and mulher(y) == (lado[0] == "matern")]
+            de = re.search(r"\bd[ao] (noiv[ao])\b", nomes.limpo(x["papel"]))
+            if de:  # no casamento há dois pais: "avô paterno da noiva" é pai do pai dela, e não do pai do noivo
+                deles = [y for y in deles if re.search(rf"\bd[ao] {de[1]}\b", nomes.limpo(y["papel"]))]
             r += [(y, x) for y in deles if len(deles) == 1]
         cabeca = por["dono"] or ([] if por["pais"] else por[""])  # "o falecido" e "filha", "chefe da família" e "filho"
         return r + [(y, x) for x in cabeca for y in por["filho"] if len(cabeca) == 1]

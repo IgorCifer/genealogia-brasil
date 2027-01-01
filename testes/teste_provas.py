@@ -81,6 +81,17 @@ class QuemOPapelLiga(Base):
         self.assertEqual(self.liga({"testemunha": 4, "pai de Bento": 8, "pai de Rita": 16}), {(4, 8)})
         self.assertEqual(self.liga({"a registrada": "Alice Jatobá", "pai": 4, "mãe": 5, "avô paterno": 8, "avó paterna": 9, "avô materno": 16}), {(None, 4), (None, 5), (4, 8), (4, 9), (5, 16)})
 
+    def test_casamento_com_os_avos_dos_dois_noivos(self):
+        casal = {"o noivo": 4, "a noiva": 5, "pai do noivo": 8, "mãe do noivo": 9, "pai da noiva": 10, "mãe da noiva": 11}
+        avos = {"avô paterno do noivo": 16, "avó materna do noivo": 19, "avô paterno da noiva": 20, "avó materna da noiva": 23}
+        pessoas = FAMILIA + [gente(p, n) for p, n in ((10, "Tomé Curió"), (11, "Ana Sabiá"), (19, "Inês Bem-te-vi"), (20, "Lauro Curió"), (23, "Rosa Sabiá"))]
+        pais = {(4, 8), (4, 9), (5, 10), (5, 11)}
+        self.assertEqual(self.liga({**casal, **avos}, pessoas), pais | {(8, 16), (9, 19), (10, 20), (11, 23)})
+        # sem dizer de qual dos noivos, continua sem ligar: há dois pais no papel
+        self.assertEqual(self.liga({**casal, "avô paterno": 16}, pessoas), pais)
+        # o pai da noiva não está no papel: o avô dela não vai para o pai do noivo
+        self.assertEqual(self.liga({"o noivo": 4, "a noiva": 5, "pai do noivo": 8, "avô paterno da noiva": 20}, pessoas), {(4, 8)})
+
     def test_estar_no_mesmo_papel_nao_basta(self):
         for papeis in ({"testemunha": 8, "padrinho": 4}, {"o batizado": 4, "pai da madrinha": 8}, {"quem escreve": 8, "quem recebe": 4}, {"o inventariado": 16, "a inventariada": 9, "filho": 4}):
             self.assertEqual({x for x in self.liga(papeis) if x[0] == 4}, set(), papeis)
