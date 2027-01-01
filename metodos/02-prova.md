@@ -120,6 +120,18 @@ Um registro só dá o nome dos pais uma vez, e o escrivão erra: repete o nome d
 
 **Quando engana:** nome de devoção, como "Maria das Dores", repete-se em muitas famílias; sem o lugar ou outro dado, dois casais iguais podem ser dois casais. E nenhum papel junta os irmãos: que são irmãos é conclusão sua, e fica dito assim. Testado em 29/12/2026, num caso, na Paraíba, com os quatro registros lidos na imagem. Dica de [dantba](https://github.com/dantba).
 
+### "Sua mãe" em vez de "sua mulher": pode ser filho fora do casamento
+Serve para não inventar um segundo casamento, nem um homônimo, quando o mesmo homem aparece com outra mulher. Em alguns livros antigos, o padre escreve "filho de Fulano e de sua mulher Beltrana" para pais casados, e "de Fulano e de sua mãe Beltrana" quando não eram.
+
+1. Leia a frase na imagem, e não só o índice, que costuma pôr os dois como casal.
+2. Veja como o mesmo padre escreve os outros assentos do livro.
+3. Procure "natural" ou "ilegítima" nos irmãos.
+4. Compare as testemunhas com a família já conhecida.
+
+**Exemplo inventado:** o índice dá Bento Jatobá casado com Rita Curió e com Ana Sabiá. Na imagem, Rita é "sua mulher" e Ana é "sua mãe", isto é, mãe da noiva.
+
+**Quando engana:** o costume muda de padre para padre, e "sua mãe" também pode ser só jeito de escrever. É sinal, não prova. Testado em 01/01/2027, em dois casamentos de Sorocaba, de 1749 e 1750, do mesmo vigário. Dica de [ParksLorna](https://github.com/ParksLorna).
+
 ### Nenhum papel diz quem é o pai? Compare duas listas de irmãos
 Serve para antepassado antigo, dos séculos 16 e 17, que mudou de terra: aqui não sobrou o nome do pai dele, e lá a genealogia da família não conta que ele existiu.
 
