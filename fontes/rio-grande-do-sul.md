@@ -840,6 +840,19 @@ Exemplo inventado: Bento Jatobá batizou um filho no Rosário em 1852. A irmã R
 
 *Engana* porque a transcrição erra: zero na busca não prova ausência. "Faça sua busca novamente" é erro do site, não é zero. Testado em 29/12/2026: abri os cinco livros. No de 1850 a 1856 do Rosário, folheei quase todas as margens. No da Matriz, li cerca de 25 das 347 imagens. Nos de escravizados, só páginas de amostra. Dica de [bruschu](https://github.com/bruschu).
 
+### Porto Alegre: irmãos da Santa Casa, com idade e pais
+Serve para achar os pais e a idade de um homem de Porto Alegre, no século 19, quando o batismo não aparece. A lista resume a entrada na irmandade da Santa Casa, de 1825 a 1871, de 196 homens que o livro identifica como descendentes de açorianos. Vai da página 36 à 54 do livro *Raízes açorianas no Rio Grande do Sul/Brasil* (Véra Lucia Maciel Barroso, org., 2024).
+
+1. Abra o [PDF](https://chcsantacasa.org.br/wp-content/uploads/2025/07/30.-Raizes-Acorianas-no-Rio-Grande-do-Sul.pdf), grátis e sem conta. São 20 MB.
+2. Vá à página 36, que explica as abreviaturas: "n." é nasceu em, "f." é filho de, "c/c" é casado com e "j." é juramento em.
+3. Procure pelo último sobrenome, que é a ordem da lista. Procure também com Ctrl+F pelo nome do pai: irmãos podem ter usado sobrenomes diferentes.
+4. Tire a idade do ano do juramento. Dá o nascimento, com um ano ou mais de folga.
+5. Com os pais e o ano, procure o batismo e o inventário dos pais.
+
+Exemplo inventado: "Jatobá, Bento Curió, n. RS, 40 a., f. José Jatobá e Rita Curió, j. 11/12/1850" dá os pais e o nascimento perto de 1810.
+
+*Engana* porque só está ali quem era da irmandade e foi identificado como descendente de açorianos: os outros irmãos ficaram de fora. A lista não diz qual antepassado veio das ilhas. É resumo, não o livro original, e a idade é a que a pessoa disse. Testado em 31/12/2026: conferi um nome com o inventário dos pais, já lido, e pais e idade bateram. Dica de [bruschu](https://github.com/bruschu).
+
 ### Litoral norte: livros originais da igreja, abertos no site da Diocese de Osório
 Serve para família de Santo Antônio da Patrulha, Osório (antiga Conceição do Arroio), Torres e vizinhança. É a foto do livro, com a letra do padre. Ajuda quando o FamilySearch só tem cópia datilografada ou a folha está ilegível.
 
