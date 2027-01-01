@@ -380,3 +380,11 @@ Exemplo inventado: o Ancestry mostra "Rita Curió, Spouse: Bento Jatobá, Child:
 3. O Claude procura o papel em outra fonte.
 
 Exemplo inventado: uma árvore no Geni diz os pais de Bento Jatobá. A pessoa lê os nomes, e o Claude procura o batismo no FamilySearch. *Engana* porque termos mudam: confira a data. Lidos em 29/12/2026; do MyHeritage, só as seções 3 e 5. Dica de [AndreeBurlamaqui](https://github.com/AndreeBurlamaqui), no [PR 565](https://github.com/jotage0410/genealogia-brasil/pull/565).
+
+**MyHeritage: ligar o filho à mãe que já está na árvore, sem criar pessoa repetida.** Serve quando o filho foi posto só com o pai e depois se descobre que a mãe já tem ficha. O site mostra "meio-irmão" por causa disso. Quem clica é a pessoa; o Claude só explica:
+1. Na árvore, clique no filho. Vá em **Mais** > **Remova a conexão**, escolha o pai e confirme.
+2. No mesmo filho, vá em **Mais** > **Conecte a pessoa existente** > **Conecte a uma mãe**.
+3. Escreva o nome da mãe, escolha na lista e confirme. Se ela já é casada com o pai na árvore, o filho volta ligado aos dois.
+4. Anote o total de pessoas da árvore antes e depois: tem que ser o mesmo.
+
+Exemplo inventado: Rita Curió estava só com o pai, Bento Jatobá. A mãe, Olívia, já era mulher de Bento na árvore. Solta de Bento e ligada a Olívia, Rita ficou filha do casal, e "meia-irmã" virou "irmã". *Engana:* o quadro "Adic. mãe" e a tela "Gerenciar pais" criam uma pessoa nova, com o mesmo nome. Com o pai ainda ligado, "Conecte a pessoa existente" só oferece mãe adotiva. E se o casal não estiver ligado entre si, o pai pode não voltar: confira. Testado em 31/12/2026, em quatro filhos de uma árvore; do lado do pai, não foi testado. Dica de [rckmath](https://github.com/rckmath).
