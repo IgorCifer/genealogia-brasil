@@ -71,6 +71,7 @@ function vidaDe(n, c) { // "Nasce a filha Rita" e "Morre o pai" são de outra pe
 const htmlVida = l => l.length ? `<ol class="vidaP" style="--n:${l.length}">${l.map(x => `<li class="${x.oco ? 'oco' : ''}${x.fim ? ' fim' : ''}"><b>${x.ano || '?'}</b><span>${T(x.verbo)}</span>${x.diz.filter(Boolean).map(q => `<small>${T(q)}</small>`).join('')}</li>`).join('')}</ol>` : '';
 
 /* ---------- A família, um casamento de cada vez ---------- */
+const notaSangue = (a, b) => { const r = eramParentes(a, b); return r ? `<p class="notaP sangueP">${T(r.diz)}${r.firme ? '' : ' Falta provar um dos passos.'}</p>` : ''; };
 function htmlFamilia(n, c) {
   const pais = n.pais.filter(ve), falta = [], pos = n.pos;
   if (pos && n.nivel !== 'pista') for (const q of [2 * pos, 2 * pos + 1]) if (!FORA.has(q) && !(PES.has(q) && (estado.pistas || !ePista(q)))) falta.push(q);
@@ -80,7 +81,7 @@ function htmlFamilia(n, c) {
   h += us.map(u => {
     const fs = u.filhos.filter(ve), quando = [u.ano ? 'em ' + u.ano : '', lugarNome(u.lugar) ? 'em ' + lugarNome(u.lugar) : ''].filter(Boolean).join(', '), num = casou > 1 && u.ordem && numeroUniao(u);
     const tit = !u.par ? (us.length > 1 ? 'Outros filhos' : 'Filhos') : num ? `${num}${quando && ', ' + quando}` : !u.casados ? 'Teve filhos com' : quando ? `Casou ${quando}, com` : 'Casou com';
-    return `<div class="uniaoP${u.par ? '' : ' soP'}"><h4>${T(tit)}</h4>${u.par ? linhaGente(u.par) : `<p class="notaP">Não se sabe quem é ${porSexo(n, 'a mãe', 'o pai')}.</p>`}${fs.length ? `<div class="filhosP" role="group" aria-label="${fs.length > 1 ? 'Filhos' : 'Filho ou filha'}">${u.par ? `<p>${plu(fs.length, porSexo(noDe(fs[0]), 'filho', 'filha'), 'filhos')}</p>` : ''}${comeco(fs, 6, (q, cls) => linhaGente(q, '', { cls }), `Ver os ${fs.length} filhos`)}</div>` : ''}</div>`;
+    return `<div class="uniaoP${u.par ? '' : ' soP'}"><h4>${T(tit)}</h4>${u.par ? linhaGente(u.par) + notaSangue(n.id, u.par) : `<p class="notaP">Não se sabe quem é ${porSexo(n, 'a mãe', 'o pai')}.</p>`}${fs.length ? `<div class="filhosP" role="group" aria-label="${fs.length > 1 ? 'Filhos' : 'Filho ou filha'}">${u.par ? `<p>${plu(fs.length, porSexo(noDe(fs[0]), 'filho', 'filha'), 'filhos')}</p>` : ''}${comeco(fs, 6, (q, cls) => linhaGente(q, '', { cls }), `Ver os ${fs.length} filhos`)}</div>` : ''}</div>`;
   }).join('');
   const ir = irmaosDo(n.id).filter(x => ve(x.id)), dito = x => { const r = fichaDe(x.id).rel; return [r || '', x.meio ? `só por parte de ${x.meio === 'pai' ? 'pai' : 'mãe'}` : ''].filter(Boolean).join(', '); };
   if (ir.length) h += `<div class="irmaosP"><h4>${ir.length > 1 ? 'Irmãos' : porSexo(noDe(ir[0].id), 'Irmão', 'Irmã')}</h4>${comeco(ir, 4, (x, cls) => linhaGente(x.id, dito(x), { cls }), `Ver os ${ir.length} irmãos`)}</div>`;

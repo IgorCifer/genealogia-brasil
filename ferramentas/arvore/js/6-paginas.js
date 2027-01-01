@@ -113,6 +113,7 @@ const contas = (() => {
 /* ==================== Resumo ==================== */
 PAGINAS.resumo = (() => {
   const sec = $('#aba-resumo'), { ANT, gente, quando } = contas;
+  sec.addEventListener('click', e => { const b = e.target.closest('[data-gente]'); if (b) { e.preventDefault(); abreGente(b.dataset.gente); } });
   let texto = '';
   const deQuem = n => n.pos ? parentesco(n.pos).replace(/\. São \d+ gerações acima$/, '') : maiuscula(relacaoCom(n.id)) + daRaiz();
   const ponto = (n, cl = '') => `<i class="pt t${n.ramo ?? 0} ${cl}" data-g="${esc(n.id)}"></i>`;
@@ -133,6 +134,19 @@ PAGINAS.resumo = (() => {
     const l = RAMOS_SIM.map(r => { const q = q0.filter(x => ramo(x) === r), g = Math.max(...q.map(ger)); return { r, n: q.length, g, topo: q.filter(x => ger(x) === g) }; }).filter(x => x.n); if (!l.length) return '';
     return `<ul class="rsR">${l.map(x => `<li class="t${x.r}"><h3><i></i>${esc(RAMOS[x.r].nome)}</h3><p>${maiuscula(RAMOS[x.r].de)}. ${plu(x.n, 'antepassado', 'antepassados')}, até os ${GRUPO[x.g - 1] || 'mais antigos'}.</p>${x.topo.slice(0, 2).map(q => pagina.pessoa(q)).join('')}${x.topo.length > 2 ? `<p class="mais">e mais ${x.topo.length - 2} nesta altura</p>` : ''}</li>`).join('')}</ul>`;
   }
+  /* Quando a família se cruza: casamento entre parentes, dois irmãos com duas irmãs, e quem casou com dois irmãos. Vale para antepassado e para parente de lado */
+  const elosG = l => l.map(id => { const n = noDe(id); return `<a href="#" class="lk" ${n.pos ? `data-abre="${n.pos}"` : `data-gente="${esc(n.id)}"`}>${T(nomeDe(id))}</a>`; }), eE = l => l.length > 1 ? `${l.slice(0, -1).join(', ')} e ${l.at(-1)}` : l[0] || '';
+  function cruzamentos() {
+    const some = id => { const n = noDe(id); return !n || !(estado.pistas || n.nivel !== 'pista') || n.vivo && estado.esconder; }, casais = new Map(), sangue = [], trocas = [], dois = [], cartao = (t, l) => `<li><h4>${t}</h4>${l.filter(Boolean).map(x => `<p>${x}</p>`).join('')}</li>`;
+    for (const n of GENTE.values()) if (!n.mesmo && !some(n.id)) for (const u of unioesDe(n.id)) if (u.par && !some(u.par)) { const p = noDe(u.par).id; casais.set([n.id, p].sort().join(), n.sexo === 'F' ? [p, n.id] : [n.id, p]); }
+    const l = [...casais.values()], irmaos = new Map(), eIrmao = (a, b) => { if (!irmaos.has(a)) irmaos.set(a, new Set(irmaosDo(a).map(x => x.id))); return irmaos.get(a).has(b); };
+    for (const [a, b] of l) { const r = eramParentes(a, b); if (r) sangue.push(cartao(eE(elosG([a, b])), [T(r.diz), r.comum.length && `${r.comum.length > 1 ? 'O casal de quem os dois descendem' : 'De quem os dois descendem'}: ${eE(elosG(r.comum))}.`, r.firme ? '' : 'Falta provar um dos passos.'])); }
+    l.forEach(([a, b], i) => { for (const [c, d] of l.slice(i + 1)) if (new Set([a, b, c, d]).size === 4) { const [x, y] = eIrmao(a, c) && eIrmao(b, d) ? [[a, c], [b, d]] : eIrmao(a, d) && eIrmao(b, c) ? [[a, d], [b, c]] : []; if (x) { const q = z => porSexo2(z, 'irmãos', 'irmãs'); trocas.push(cartao(`${eE(elosG([a, b]))}, ${eE(elosG([c, d]))}`, [`${eE(x.map(z => T(nomeDe(z))))} eram ${q(x)}, e ${eE(y.map(z => T(nomeDe(z))))} também eram ${q(y)}. Os filhos dos dois casais são primos pelos dois lados.`])); } } });
+    for (const n of GENTE.values()) if (!n.mesmo && !some(n.id)) { const ps = unioesDe(n.id).map(u => u.par && noDe(u.par).id).filter(p => p && !some(p)); ps.forEach((p, i) => { for (const q of ps.slice(i + 1)) if (eIrmao(p, q)) dois.push(cartao(elosG([n.id])[0], [`Formou família com ${eE(elosG([p, q]))}, que eram ${porSexo2([p, q], 'irmãos', 'irmãs')}.`])); }); }
+    const tudo = [...sangue, ...trocas, ...dois]; if (!tudo.length) return '';
+    return `<section class="rs" id="cruzaR"><h3>Quando a família se cruza</h3><p class="rsL">${eE([sangue.length && plu(sangue.length, 'casal que já era parente', 'casais que já eram parentes'), trocas.length && plu(trocas.length, 'par de irmãos casado com outro par de irmãos', 'pares de irmãos casados com outros pares de irmãos'), dois.length && plu(dois.length, 'pessoa que formou família com dois irmãos ou irmãs', 'pessoas que formaram família com dois irmãos ou irmãs')].filter(Boolean))}. Era comum onde as famílias moravam perto. Em casamento entre parentes, a Igreja pedia uma licença, a dispensa: o processo pode dizer quem são os avós dos dois.</p><ul class="rsX">${tudo.join('')}</ul></section>`;
+  }
+  const porSexo2 = (l, m, f) => l.every(id => noDe(id).sexo === 'F') ? f : m;
   function origens() {
     const r = resumoOrigens(), l = [...r.estados, ...r.paises]; if (!l.length) return '';
     const est = r.estados.filter(x => x.codigo !== 'BR'), fora = r.paises.map(x => esc(x.nome)), la = fora.length > 3 ? `${fora.length} países` : fora.join(', ').replace(/, ([^,]+)$/, ' e $1'), tit = est.length ? plu(est.length, 'estado do Brasil', 'estados do Brasil') + (la ? ` e, de fora, ${la}` : '') : la && `De fora do Brasil: ${la}`;
@@ -178,7 +192,7 @@ PAGINAS.resumo = (() => {
     const tM = maiores(todos, ev), tN = nomes(todos); texto = [`*${semLinks(tituloFam())}*\n${frase.replace(/\u00a0/g, ' ')}.`, [...r.estados, ...r.paises].length && `De onde viemos: ${[...r.estados, ...r.paises].map(x => `${x.nome} (${x.total})`).join(', ')}.`, texto, 'O que se sabe vem ' + papeis + '.'].filter(Boolean).join('\n\n');
     sec.innerHTML = `<div class="pg rsP"><header class="rsC"><h2>${frase}</h2><p>${semRaiz() ? 'Uma pessoa viva' : esc(primeiro(1))}, ${plu(ant, 'antepassado', 'antepassados')}${de ? ` e ${plu(de, 'parente', 'parentes')} de lado: irmãos, tios e primos` : ''}. O que se sabe vem ${docs.length ? `de <a href="#" class="lk" data-ir="documentos">${plu(docs.length, 'papel', 'papéis')}</a> e ` : ''}da memória da família.</p></header>
       ${copa(todos)}<p class="rsG"><span><i class="pt mor"></i>Antepassado</span>${de ? '<span><i class="pt"></i>Irmão, tio ou primo</span>' : ''}<span><i class="pt nao"></i>Falta descobrir</span>${rep ? `<span>${plu(rep, 'ponto repete', 'pontos repetem')} alguém de outro ramo</span>` : ''}</p>
-      ${ramosR(q0)}${origens()}${tM}${tN}
+      ${ramosR(q0)}${origens()}${cruzamentos()}${tM}${tN}
       <section class="rs"><h3>O que está firme</h3><p class="rsL">${passos.length ? firmeza(ant, vivos, passos.length, firmes) : 'Ainda não há ligações para contar.'}</p>
         ${passos.length ? `<div class="rsF" aria-hidden="true">${nv.filter(x => x[1]).map(([k, x]) => `<i class="f-${k}" style="flex-grow:${x}"></i>`).join('')}</div>` : ''}
         <ul class="rsK">${[...nv, ['pista', pistas.length]].filter(x => x[1]).map(([k, x]) => `<li>${selo(k)}<strong>${x}</strong><h4>${NIVEIS[k].rot}</h4><p>${NIVEIS[k].diz}</p></li>`).join('')}</ul></section>

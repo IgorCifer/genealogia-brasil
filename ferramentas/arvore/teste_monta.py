@@ -714,6 +714,28 @@ class Familia(Casa):
         casal = ['Joaquim Jequitibá', 'Benedita Jatobá']
         self.assertEqual([(x[0], sorted(x[1])) for x in r], [('tia-avó', sorted(casal)), ('sobrinha-neta', sorted(casal)), ('marido da tia-avó', []), ('irmã', sorted(casal)), ('mulher', []), ('mulher do irmão', []), ('mulher do filho', [])])
 
+    def test_casal_que_ja_era_parente(self):
+        """Da linha direta aos primos distantes, cada casal com o nome certo do parentesco."""
+        p = lambda pos, mesmo=None: {'pos': pos, 'nome': f'Pessoa {pos}', 'sexo': 'F' if pos % 2 else 'M', 'anos': '1800 a 1850', 'nivel': 'certo', **({'mesmo_que': mesmo} if mesmo else {})}
+        base = [p(q) for q in range(1, 8)]
+        casos = {
+            'nada': base,
+            'irmãos': base[:5] + [p(6, 4), p(7, 5)],
+            'meio-irmãos': base[:5] + [p(6, 4), p(7)],
+            'primos': base + [p(8), p(9), p(12, 8), p(13, 9)],
+            'primos de segundo grau': base + [p(q) for q in (8, 9, 12, 13, 16, 17)] + [p(24, 16), p(25, 17)],
+            'tio e sobrinha': base + [p(12, 4), p(13, 5)],
+            'tia e sobrinho': base + [p(8, 6), p(9, 7)],
+            'parentes': base + [p(q) for q in (8, 9, 12, 13)] + [p(24, 8), p(25, 9)],
+        }
+        for certo, pessoas in casos.items():
+            self.casa()
+            self.d['pessoas'] = pessoas
+            r = self.js("const r = eramParentes('p3', 'p2'); return r && [r.curto, r.firme, r.diz];")
+            with self.subTest(certo):
+                self.assertEqual(r and r[:2], None if certo == 'nada' else [certo, True])
+        self.assertEqual(r[2], 'Pessoa 2 era primo do pai de Pessoa 3.')
+
     def test_o_caminho_vai_de_um_ao_outro(self):
         self.exemplo()
         r = self.js("""const l = [...GENTE.values()].filter(n => !n.mesmo), ruins = []; let n = 0;

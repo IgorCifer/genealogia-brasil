@@ -524,6 +524,8 @@ A imagem é feita no próprio navegador, sem internet. Quando o navegador não d
 
 ## Impressão e PDF
 
+Quando há casamento entre parentes, o **Resumo** ganha a parte **Quando a família se cruza**, e a ficha de cada um diz o que os dois eram: irmãos, tio e sobrinha, primos de qualquer grau. A mesma parte mostra dois irmãos casados com duas irmãs, e quem formou família com dois irmãos. A página acha sozinha, também nos parentes de lado. Não é preciso escrever nada: basta o `mesmo_que`, ou os pais de cada um.
+
 Para imprimir a vista que está na tela, abra **Compartilhar** e escolha **Imprimir a vista**, ou use o imprimir do navegador. Ela sai deitada, do maior tamanho que couber na folha. A Família pode passar para a segunda folha, para a letra não ficar miúda. Há também um botão de imprimir na ficha da pessoa, no documento aberto e nas abas Histórias, Dúvidas e Resumo, que saem em pé. O papel sai sempre claro. Para um caderno em PDF, escolha "Salvar como PDF" na janela de impressão.
 
 ## Testes

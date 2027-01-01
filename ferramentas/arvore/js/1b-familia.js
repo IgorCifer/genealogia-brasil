@@ -15,7 +15,7 @@
    Quem desenha ouve document.addEventListener('gente', ...). refDe(id) dá o endereço que se escreve no arquivo, e achaRef(texto) faz o contrário. */
 const GENTE = new Map();
 let ANOTADOS = [];
-const { noDe, nomeDe, anosDe, paisDe, unioesDe, filhosDe, irmaosDo, relacaoCom, entre, caminhoAte, antepassadoDe, gerDe, abreGente, religa, refDe, achaRef, fichaDe, jaMorreu, nascimentoDe } = (() => {
+const { noDe, nomeDe, anosDe, paisDe, unioesDe, filhosDe, irmaosDo, relacaoCom, entre, eramParentes, caminhoAte, antepassadoDe, gerDe, abreGente, religa, refDe, achaRef, fichaDe, jaMorreu, nascimentoDe } = (() => {
   const igual = new Map(), geracao = new Map(), memoRel = new Map(), crus = new Map(), fichas = l => (Array.isArray(l) ? l : l ? [l] : []).filter(x => x && x.nome);
   const C = id => { const v = new Set(); while (igual.has(id) && !v.has(id)) { v.add(id); id = igual.get(id); } return id; };
   const ePos = id => /^p\d+$/.test(id), dentro = (id, i) => ePos(id) ? `${id.slice(1)}:${i}` : `${id}/${i}`, soma = (l, x) => { if (x && !l.includes(x)) l.push(x); };
@@ -276,6 +276,14 @@ const { noDe, nomeDe, anosDe, paisDe, unioesDe, filhosDe, irmaosDo, relacaoCom, 
     for (const u of x.unioes) { const q = u.par && sangue(u.par, y.id); if (q) tenta(q.u + q.d, q.u === 1 && !q.d ? g2(y.id, 'sogro', 'sogra') : q.u === 1 && q.d === 1 ? g2(y.id, 'cunhado', 'cunhada') : !q.u && q.d === 1 ? g2(y.id, 'enteado', 'enteada') : `${graus(q)} ${dO(u.par, conjuge(u.par, u))}`, [x.id, ...via(q)]); }
     return r;
   }
+  /* O casal que já era da mesma família, da linha direta aos primos distantes. curto: "primos", "tio e sobrinha" ou "parentes". diz: a frase inteira. firme: cada passo tem registro ou é certeza. null se a árvore não mostra sangue em comum */
+  function eramParentes(a, b) {
+    let x = noDe(a), y = noDe(b); if (!x || !y || x === y || !sangue(x.id, y.id)) return null; if (x.sexo === 'F' && y.sexo === 'M') [x, y] = [y, x];
+    const r = porLaco(x.id, y.id), t = [porLaco(y.id, x.id).t, r.t], X = nomeDe(x.id), Y = nomeDe(y.id), vivos = x.vivo && y.vivo, firme = r.via.every(q => { const n = GENTE.get(q); return n.vivo || n.pos === 1 || FORCA[n.nivel] === 4; });
+    const par = [[/^meio-irmão$|^meia-irmã$/, 'meio-irmãos'], [/^irm(ão|ã)$/, 'irmãos'], [/^prim[oa]( de .* grau)?$/, 'primos']].find(([rx]) => t.every(z => rx.test(z))), grauP = par && /^prim/.test(t[0]) ? t[0].replace(/^prim[oa]/, '') : '';
+    const curto = par ? par[1] + grauP : t.some(z => / d[oa] | ou /.test(z)) ? 'parentes' : (/^(sobrinh|filh|net|bisnet|trinet|tataranet|descend)/.test(t[0]) ? [...t].reverse() : t).join(' e '); // o mais velho primeiro
+    return { curto, diz: curto === 'parentes' ? `${X} ${vivos ? 'é' : 'era'} ${t[0]} de ${Y}.` : `${vivos ? 'São' : 'Eram'} ${curto}.`, comum: r.comum, firme };
+  }
   /* Um dos dois, ou alguém ligado a ele, foi escrito como "primo" ou "parente a confirmar" de uma ficha. Passa por ali com as palavras da família: "primo do bisavô" e, na volta, "bisneta do primo" */
   const VOLTA = { pri: ['primo', 'prima'], tio: ['sobrinho', 'sobrinha'], tia: ['sobrinho', 'sobrinha'], sob: ['tio', 'tia'], cun: ['cunhado', 'cunhada'], con: ['concunhado', 'concunhada'], par: ['parente', 'parente'] };
   function peloEscrito(a, b) {
@@ -355,5 +363,5 @@ const { noDe, nomeDe, anosDe, paisDe, unioesDe, filhosDe, irmaosDo, relacaoCom, 
     document.dispatchEvent(new Event('gente')); return { gente: [...GENTE.values()].filter(n => !n.mesmo).length, perdidos };
   }
   religa();
-  return { noDe, nomeDe, anosDe, paisDe, unioesDe, filhosDe, irmaosDo, relacaoCom, entre, caminhoAte, antepassadoDe, gerDe, abreGente, religa, refDe, achaRef, fichaDe, jaMorreu, nascimentoDe };
+  return { noDe, nomeDe, anosDe, paisDe, unioesDe, filhosDe, irmaosDo, relacaoCom, entre, eramParentes, caminhoAte, antepassadoDe, gerDe, abreGente, religa, refDe, achaRef, fichaDe, jaMorreu, nascimentoDe };
 })();
