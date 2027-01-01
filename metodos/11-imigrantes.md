@@ -269,6 +269,17 @@ Testado em 27/12/2026: [imptrck](https://github.com/imptrck) leu batismos e casa
 
 **Cidade do Porto:** busque o nome na coleção "Portugal, Porto, Registros Paroquiais, 1535-2006", do FamilySearch, anote a data e a freguesia e abra o livro pelo tombo.pt. Testado em 28/12/2026 em Santo Ildefonso: casamentos de 1842 a 1859 e batismos de 1847 a 1857 abriram, e os registros estavam na data do índice, com pais e avós. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [191](https://github.com/jotage0410/genealogia-brasil/issues/191).
 
+**A imagem do FamilySearch está fechada e a cidade é grande demais para folhear?** O índice dá o número da página, e o mesmo livro está aberto no Digitarq.
+1. Na ficha do registro, no FamilySearch, abra **Informações do documento** e anote o **DGS do FamilySearch** e o **Image Number**.
+2. No [catálogo do FamilySearch](https://www.familysearch.org/pt/search/catalog), busque por esse número em **Filme/Ficha/Número do grupo de imagens (DGS)**: o resultado diz a paróquia.
+3. Ache os livros da paróquia pelo tombo.pt ou pelo Digitarq. Batismos são a série 001, casamentos a 002 e óbitos a 003.
+4. Não sabe qual dos livros é o do DGS? Em **Registros**, busque só pelo número do filme e um sobrenome comum. As datas dos outros registros mostram os anos do livro.
+5. No visualizador do Digitarq, o livro pode ter **duas séries de fotos**: primeiro as do microfilme antigo, em preto e branco e com duas páginas por foto, e depois as novas, em tons de cinza e com uma página por foto. O *Image Number* é o número do **ficheiro** da série nova, que aparece no rodapé (`..._m0098.jpg`), e não a posição na barra de navegar. Some a quantidade de fotos do microfilme.
+
+Exemplo inventado: o índice diz "Bento Jatobá, batizado em 1684, pai Baltazar Jatobá", DGS 100000001, imagem 120. O livro tem 300 fotos de microfilme e depois as novas: o termo está na posição 420, ficheiro m0120, e diz 1664.
+
+*Engana* porque esse índice é automático e erra muito. Trocou "sesenta" por "setenta", dez anos de diferença. Junta no mesmo registro os padrinhos e gente de outros termos da página, e muitas vezes não traz a mãe. Serve para chegar à página: só a imagem prova. Se o ano do índice não bate com a idade da pessoa, procure dez anos antes e dez depois. Nem todo livro tem as duas séries. Testado em 31/12/2026 num livro de batismos da Sé de Évora, de 1668 a 1673: a conta do passo 5 bateu em dois registros do mesmo DGS, e o batismo procurado estava lá, com pai, mãe e padrinhos. Dica de [knorrium](https://github.com/knorrium).
+
 O índice foi testado em 28/12/2026 em uma freguesia do distrito de Setúbal: três batismos e três casamentos achados por ele e lidos na imagem. Dica de [henriquedpl](https://github.com/henriquedpl), no [PR 88](https://github.com/jotage0410/genealogia-brasil/pull/88).
 
 **Vai baixar as fotos do Digitarq?** Vá devagar e baixe só o que for usar. Depois de várias imagens seguidas, o site respondeu erro 429, que quer dizer pedidos demais. Vai pôr a foto num site da família? Veja a licença: nas do Arquivo Distrital do Porto que foram usadas, era a CC BY-SA 4.0, que pede o crédito ao arquivo. Visto em dezembro de 2026. Não sabemos quantas fotos disparam o erro, nem quanto ele dura. Quatro pedidos ao mesmo tempo já bastaram, em 29/12/2026, e no lugar da foto ficou um arquivo de 178 bytes: confira o tamanho do que baixou. Dica de [Takasss](https://github.com/Takasss), na issue [401](https://github.com/jotage0410/genealogia-brasil/issues/401).
