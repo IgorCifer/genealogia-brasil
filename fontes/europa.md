@@ -168,6 +168,7 @@ Passo a passo: [por onde começar](../metodos/11-imigrantes.md#espanha-por-onde-
 | Fonte | O que tem | 30/12/2026 |
 |---|---|---|
 | [Livros de igreja do País Basco](https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/sacramentales/maintSimple?locale=es) | Batismo, casamento e óbito por sobrenome, nas dioceses de Bilbao, San Sebastián e Vitoria | abriu |
+| [Catálogo do Arquivo Foral de Bizkaia](https://apps.bizkaia.eus/ARIT/) | Processos, escrituras, famílias, comércio e câmaras da Biscaia, com resumo de cada documento. [Passo a passo](../metodos/11-imigrantes.md#espanha-biscaia-gente-comum-no-catálogo-do-arquivo-foral) | testado em 31/12/2026 |
 | [Arquivo Histórico do País Basco](https://www.artxibo.euskadi.eus/) | A página principal | abriu |
 | [Arxius en Línia](https://arxiusenlinia.cultura.gencat.cat/) | Arquivos da Catalunha | navegador |
 | [Arquivos da Andaluzia](https://www.juntadeandalucia.es/cultura/archivos/) | A rede de arquivos da região | abriu |
