@@ -224,6 +224,34 @@ Exemplo inventado: Bento Curió casou no civil por volta de 1915. Leia as págin
 
 *Engana* porque há casos antigos, de 1890 a 1898, no meio das páginas de 1914 e de 1918, e a numeração pula. Sobrenome comprido vem abreviado. Distrito com cartório próprio pode não estar ali. Testado em 31/12/2026: as páginas 17 a 26 foram lidas, com a imagem legível. Nenhum processo foi pedido.
 
+### Aracati: caixas de casamento civil que abrem de casa, de 1875 aos anos 1940
+O FamilySearch tem 210 itens, em 47 grupos de imagens, com processos de casamento civil de Aracati, do Arquivo Público. Servem para achar os pais do noivo e da noiva quando o casamento na igreja não aparece ou não diz. O índice do BrasilisGen, logo acima, para em 1923. Estas caixas vão adiante.
+
+| Ano | Grupo de imagens | O que vimos |
+|---|---|---|
+| 1927 | 108303124 | 9 capas |
+| 1928 | 108215273 | 15 capas; o número pula cinco processos |
+| 1929 | 108215276 | 37 capas de 1929 e 3 de 1936; a numeração recomeça no meio |
+| 1930 | 108215279 | 17 capas e um processo solto de 1933 |
+| 1932 | 108303150 | 22 capas |
+| 1934 | 108303147 | 27 capas |
+| 1891 | 108215236 | só na lista, não aberta |
+| 1920 e 1925 | 108215277 | só na lista, não aberta |
+| 1936 | 108303129 e 108303132 | só na lista, não abertas |
+| 1937 e 1938 | 108303127 | só na lista, não aberta |
+
+1. Entre com a conta grátis e abra a [lista das caixas de Aracati](https://www.familysearch.org/pt/records/images/search-results?creator=Arquivo%20Publico%20do%20Estado%20do%20Cear%C3%A1&keyword=Aracati&place=5739&pageSize=100). Escolha pelo ano.
+2. Clique no botão de quadrinhos, no alto à direita da imagem, para ver as miniaturas.
+3. Role até o fim e anote o número das **folhas brancas**. Cada uma é a capa moderna de um processo: o ano, o número e os dois noivos, em letra grande. Há uma a cada 13 a 17 imagens. Na miniatura não dá para ler o nome.
+4. Saia dos quadrinhos. Digite o número de cada capa no campo **Imagem** e aperte Enter. Uma caixa de 600 imagens vira 40 folhas.
+5. Achou o casal? Leia as folhas seguintes: o pedido, a idade, os pais e as certidões.
+
+Exemplo inventado: Bento Jatobá e Rita Curió casaram perto de 1930, e a igreja não diz os pais dela. Nos quadrinhos da caixa do ano, a terceira folha branca traz os dois nomes. Nas folhas seguintes está o batismo dela, com pai e mãe.
+
+*Engana* porque alguns processos não têm capa branca: se duas capas estão muito longe uma da outra, abra as folhas do meio. Em várias caixas, a primeira ou as duas primeiras imagens têm cadeado, e o resto abre. Não confie na busca por texto aqui: na caixa de 1929, a única em que ela respondeu, um sobrenome comum deu zero. São processos da sede: distrito com cartório próprio pode não estar ali. Não vimos caixa de 1926, 1931, 1933 nem 1935. Nas mais novas há gente que pode estar viva.
+
+Testado em 31/12/2026 e 01/01/2027, de casa: lemos na imagem as capas de seis caixas, mais de 120. O casal procurado não estava.
+
 ### Arrolamentos de bens de Tauá, de 1917 a 1921
 O FamilySearch tem um grupo com 1.246 imagens desses processos, e a busca por texto lê as folhas. Eles podem trazer o dia da morte, a viúva ou o viúvo, os herdeiros, a avaliação dos bens e o imposto. Servem quando não se acha o óbito. Há também processo de Arneiroz.
 
