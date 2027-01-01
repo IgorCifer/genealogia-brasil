@@ -91,6 +91,18 @@ Exemplo inventado: a busca traz a lista, com "Testamento, Bento Jatobá". No fil
 
 *Engana* porque a transcrição troca nomes, e há filme com data errada. Testado em 27 e 28/12/2026: a lista, o inventário e o testamento da mesma pessoa. Dica de [pedroapsm](https://github.com/pedroapsm), na issue [266](https://github.com/jotage0410/genealogia-brasil/issues/266).
 
+### Inventário de outro estado, copiado dentro de um processo do Rio
+Serve para achar o inventário de quem tinha negócio no Rio e família em outro estado. Junto dos inventários do Tribunal há também ações de cobrança contra herdeiros. Para provar quem eram os herdeiros, o processo pode trazer a **certidão do inventário feito na outra cidade**, com o dia da morte, os filhos, o estado civil deles e os bens.
+
+1. No [texto completo](https://www.familysearch.org/pt/search/full-text), com conta grátis, busque o nome do morto entre aspas, sem escolher lugar. O processo aparece como Rio de Janeiro, mesmo que o inventário seja de longe.
+2. Abra também o que não parece inventário: petição, execução, carta precatória, habilitação de herdeiros.
+3. Folheie o processo do começo ao fim. A cópia costuma abrir com uma frase como "Certifico que revendo em meu cartorio os autos de inventario".
+4. Anote a cidade, o cartório e o ano que a certidão diz. Com eles, procure o inventário original no arquivo do outro estado.
+
+Exemplo inventado: um fornecedor cobra no Rio a firma de Simão Jatobá, já morto. A viúva mora em Curitiba. No meio do processo está a certidão do inventário de lá, com os três filhos de Simão e a casa que ficou para cada um.
+
+*Engana* porque a certidão copia só as partes pedidas, e não o inventário inteiro. A leitura automática erra nome e valor: confira na imagem. Testado em 31/12/2026, em um processo do fim do século 19: a certidão trazia a morte, os herdeiros e a partilha. Li as folhas principais na imagem e o resto na transcrição. Foi um processo só, e não sei quantos trazem essa cópia.
+
 ### Niterói: índices de óbitos por livro, de 1930 a 1946
 Serve para achar um óbito que a busca por nome não traz, sem folhear o livro inteiro. São índices à mão de um dos cartórios de Niterói, de março de 1930 a outubro de 1946, com falha em 1945.
 
