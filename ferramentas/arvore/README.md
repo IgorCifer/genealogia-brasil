@@ -499,7 +499,7 @@ O retrato aparece no cartão do antepassado na vista Árvore, no alto da ficha e
 
 ## Tamanho do arquivo
 
-As fotos vão dentro da página, sem o que o celular guarda junto com elas: o lugar com latitude e longitude, a hora e o modelo do aparelho. A imagem fica igual, e o seu arquivo não muda. Se o arquivo passar de 15 MB, o programa encolhe as mais pesadas, só até caber, e diz quantas foram. As leves e os seus arquivos ficam como estão. Para isso ele usa o que estiver instalado no computador: `sips` (no macOS), `magick` ou `convert` (ImageMagick) ou `ffmpeg`. Se nada disso existir, ou se mesmo assim não couber, ele grava a página, diz o tamanho dela e mostra quais são as maiores fotos.
+As fotos vão dentro da página, sem o que o celular guarda junto com elas: o lugar com latitude e longitude, a hora e o modelo do aparelho. A imagem fica igual, e o seu arquivo não muda. Se o arquivo passar de 15 MB, o programa encolhe as mais pesadas, só até caber, e diz quantas foram. As leves e os seus arquivos ficam como estão. Para isso ele usa o que estiver instalado no computador: `sips` (no macOS), `magick` ou `convert` (ImageMagick), `ffmpeg` ou, no Windows, o PowerShell que já vem nele. Se nada disso existir, ou se mesmo assim não couber, ele grava a página, diz o tamanho dela e mostra quais são as maiores fotos.
 
 ## Compartilhar e salvar como imagem
 
