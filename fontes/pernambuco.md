@@ -233,6 +233,25 @@ Num município com mais de 600 estabelecimentos, a melhor das três leituras rec
 
 **O tesseract travou?** O `OMP_THREAD_LIMIT=1` importa quando várias páginas são lidas ao mesmo tempo. Num computador de 4 núcleos, quatro leituras juntas sem ele não terminaram em 40 segundos e deixaram arquivos vazios; com ele, as quatro acabaram em menos de 2 segundos. Uma página por vez, tanto faz. Com ele, as 443 páginas do volume levaram 16 minutos.
 
+## Buíque: igreja e cartório no FamilySearch
+
+Os livros de Buíque abrem de casa, com conta grátis, e a busca de texto completo lê a letra do padre e do escrivão. Servem para achar os pais dos noivos e os irmãos de alguém sem folhear tudo.
+
+| Filme | O que há (anos do título e do catálogo do site) | Repare |
+|---|---|---|
+| 004683310 | Igreja: casamentos de 1853 a 1865, 1873 a 1888 e 1893 a 1949; óbitos de 1873 a 1906 e de 1941 a 1971 | Pelo título, faltam casamentos de 1865 a 1873 e de 1888 a 1893. Traz também casamentos de Arcoverde, de 1938 a 1953 |
+| 004683311 | Igreja: batismos. Apareceram folhas de 1872 a 1914 | Não conferi o primeiro nem o último ano |
+| [004144930](https://www.familysearch.org/pt/search/catalog/koha:503020) | Cartório: nascimentos de 1889 a 1933, casamentos, e óbitos de 1889 a 1931 | Os anos seguintes estão nos filmes 4145719 e 4145720, que não abri |
+
+1. Abra `https://www.familysearch.org/pt/search/full-text/results?q.text=%2BJatobá&q.groupName=004683310`. Troque o nome e o número do filme. O `%2B` é o sinal `+`.
+2. Espere a lista carregar. Antes disso a tela pode mostrar (0).
+3. Deu zero? Troque o fim do nome por `*`: `+Custod*` no lugar de `+Custódia`. O `*` não funciona entre aspas.
+4. Abra a folha e confira na imagem quem é filho de quem.
+
+Exemplo inventado: `+Custod* +Jatobá` no filme 004683311 mostra os batismos dos filhos de Custódia Jatobá, com os padrinhos.
+
+*Engana:* perto da costura do livro a transcrição mistura as linhas, e o índice chegou a dar os pais de uma criança à criança do lado. O sobrenome da mãe muda de um papel para outro. Zero não prova ausência: num caso, o nome inteiro deu zero e o mesmo nome com `*` deu 55 folhas. Testado em 31/12/2026: li na imagem batismos de 1883 a 1907, casamentos na igreja de 1893 a 1906 e casamentos no cartório de 1900 e 1919.
+
 ## Sertão do Pajeú: inventários no FamilySearch
 
 Os inventários antigos de Ingazeira, Afogados da Ingazeira, Flores e Serra Talhada foram fotografados em caixas, e a busca de texto completo lê a letra do escrivão. A partilha diz quem eram os filhos, os genros e, quando um filho já tinha morrido, os netos. Ajuda muito onde o livro da igreja sumiu ou está fechado.
