@@ -93,6 +93,7 @@ def acrescentar(caminho, linha):
 
 
 def pedacos(texto):
+    texto = re.sub(r"(?<=[0-9])-(?=[0-9])", " ", texto or "")  # "1598-2007" são dois anos. O limpo() tira o hífen, e sobraria um número de livro
     p = re.findall(r"[a-z0-9]+\*?", limpo(texto))
     return [x for x in p if x not in SOLTAS] or p
 
