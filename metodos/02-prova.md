@@ -120,6 +120,17 @@ Um registro só dá o nome dos pais uma vez, e o escrivão erra: repete o nome d
 
 **Quando engana:** nome de devoção, como "Maria das Dores", repete-se em muitas famílias; sem o lugar ou outro dado, dois casais iguais podem ser dois casais. E nenhum papel junta os irmãos: que são irmãos é conclusão sua, e fica dito assim. Testado em 29/12/2026, num caso, na Paraíba, com os quatro registros lidos na imagem. Dica de [dantba](https://github.com/dantba).
 
+### O escrivão trocou os avós de lado? Leia o registro do irmão
+Serve para não subir pela linha errada quando o termo põe os pais da mãe no lugar dos pais do pai. Aqui o erro está no próprio papel. Quando o erro é do índice, veja [os avós no lugar errado](03-familysearch-buscar.md#nascimento-com-a-imagem-fechada-os-avós-podem-estar-no-lugar-errado-do-índice).
+
+1. O sobrenome dos avós paternos não combina com o do pai, e o dos maternos combina? Desconfie de troca.
+2. Leia os termos seguintes do mesmo livro. Quem registrava um filho às vezes voltava na mesma semana para registrar os outros.
+3. Compare os avós nos dois termos e confira com o casamento dos pais ou com uma dispensa de parentesco.
+
+**Exemplo inventado:** Bento Jatobá registra um filho, e o termo dá o casal Curió como avós paternos. Três dias depois ele registra mais três, e os Curió passam a avós maternos.
+
+**Quando engana:** o filho podia usar só o sobrenome da mãe. Sem o segundo papel, a troca é hipótese. Testado em 31/12/2026, em dois termos do mesmo pai, com três dias de diferença, lidos na imagem.
+
 ### Nenhum papel diz quem é o pai? Compare duas listas de irmãos
 Serve para antepassado antigo, dos séculos 16 e 17, que mudou de terra: aqui não sobrou o nome do pai dele, e lá a genealogia da família não conta que ele existiu.
 
