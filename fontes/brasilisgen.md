@@ -30,6 +30,18 @@ Exemplo inventado: o índice de inventários da cidade de Rita Curió não abre.
 
 *Engana* porque só vale para arquivo público, e PDF ou foto dentro da pasta aparece só pelo nome. Índice grande demora a abrir: espere a página terminar antes de buscar, para não tomar por zero. Testado em 31/12/2026, sem login: quatro índices de Aracati abriram em texto, e as pastas do Ceará, em lista.
 
+### Que imagem do filme é esta, e quais faltam na pasta
+Serve para pedir a imagem certa num centro do FamilySearch e para saber se o ano que falta existe no filme. Em pastas que vieram de microfilme, a foto guarda por dentro o número do filme e o da imagem.
+
+1. Baixe a **foto original**, pelo botão de baixar do Drive. A miniatura não serve: o Google apaga essa parte.
+2. Leia o comentário do arquivo JPEG. Peça ao Claude: "leia o comentário deste JPEG". Ele traz `film` e `frame`.
+3. Faça isso na primeira e na última foto de cada pasta da cidade, e ponha os números em ordem.
+4. Há um pulo entre uma pasta e outra? São as imagens que faltam. Anote filme e números e veja no centro.
+
+Exemplo inventado: a pasta de batismos da Vila do Ipê acaba na imagem 1293, e a seguinte começa na 1334. As 40 do meio estão no filme, mas não no Drive.
+
+*Engana* porque a folha pode ter sido pulada na própria filmagem, e aí nem no centro ela aparece: se a numeração não pula e o ano falta, aquele ano não está no filme. Testado em 31/12/2026 com seis filmes de Russas (CE): num deles faltavam 40 imagens nas pastas; noutro, de casamentos, não faltava nenhuma.
+
 ## Ceará
 **Do estado todo:** listas do que o Arquivo Público (APEC) guarda, com o acervo de cartórios (2023 e 2026) e os livros de terras; índices do cartório de órfãos (1717 a 1943); índice da Guarda Nacional (1850 a 1897); listas de inventários de várias cidades (1709 a 1964) e índice de testamentos (1825 a 1975) do NEDHIS; sesmarias; Acervo Studart; mapa das freguesias; índice da Diocese de Iguatu; donos de terra em 1920.
 
