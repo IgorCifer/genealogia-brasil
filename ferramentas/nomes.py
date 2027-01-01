@@ -490,12 +490,14 @@ def da_arvore(pasta):
         if x.get("vivo") is not None:
             return bool(x["vivo"])
         if nasceu:  # "entre 1900 e 1950" vale 1950; "depois de 1900" vale como sem data
-            nasceu = _monta.nasceu_ate(HOJE, nasceu, (x.get("nasc") or {}).get("texto"), x.get("anos"))
+            n = x.get("nasc")
+            nasceu = _monta.nasceu_ate(HOJE, nasceu, n.get("texto") if isinstance(n, dict) else n, x.get("anos"))
         return not morreu and (nasceu > HOJE - VIVO if nasceu else geracao <= 3)
 
     def anos(x):
-        n, m = x.get("nasc") or {}, x.get("morte") or {}
-        nasceu, morreu = n.get("ano"), m.get("ano") or ("sim" if m.get("texto") else None)
+        # como a página: a data pode estar escrita como ano, como texto ou como ficha inteira, e "não se sabe se já morreu" não é notícia da morte
+        n, m = (_monta.quando(x.get(k)) or {} for k in ("nasc", "morte"))
+        nasceu, morreu = n.get("ano"), m.get("ano") or ("sim" if m and not _monta.SEM_NOTICIA.search(m["texto"]) else None)
         texto = x.get("anos") or ""
         n_resumo, m_resumo = anos_do_resumo(texto)
         return nasceu or n_resumo, morreu or m_resumo or ("sim" if _monta.tem_morte(texto) else None)
@@ -530,7 +532,7 @@ def da_arvore(pasta):
         if p_vivo:
             vivos += 1
         else:
-            onde = {lugares.get((p.get(c) or {}).get("lugar")) for c in ("nasc", "morte")} | {lugares.get(f.get("lugar")) for f in p.get("fatos") or []}
+            onde = {lugares.get(v.get("lugar")) for v in (p.get("nasc"), p.get("morte")) if isinstance(v, dict)} | {lugares.get(f.get("lugar")) for f in p.get("fatos") or []}
             mulher = p.get("sexo") == "F" if p.get("sexo") else pos % 2
             geracao = {3: ("avô", "avó"), 4: ("bisavô", "bisavó"), 5: ("trisavô", "trisavó")}.get(pos.bit_length(), ("antepassado", "antepassada"))[bool(mulher)]
             linhas.append(linha(
