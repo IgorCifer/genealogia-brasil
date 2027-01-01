@@ -102,6 +102,25 @@ class Auditar(unittest.TestCase):
         self.assertTrue(any("mais de um ano antes do filho" in e for e in r["erros"]))
         self.assertTrue(any("teria 60 anos no nascimento do filho" in a for a in r["avisos"]))
 
+    def test_papel_lido_na_foto_sem_a_foto_na_pagina(self):
+        self.grava(
+            pessoas={"pessoas": [{"pos": 1, "nome": "Clara Sabiá", "vivo": True}]},
+            documentos={"documentos": [
+                {"slug": "batismo-sem-foto", "titulo": "Batismo de Tomé Jatobá", "ano": 1880, "tipo": "batismo", "lido": "foto", "foto": None, "link": "https://exemplo.org/1", "papeis": []},
+                {"slug": "obito-sem-nada", "ano": 1890, "tipo": "óbito", "lido": "foto", "papeis": []},
+                {"slug": "batismo-com-foto", "ano": 1881, "tipo": "batismo", "lido": "foto", "foto": "1881.jpg", "papeis": []},
+                {"slug": "recente", "ano": 1958, "tipo": "nascimento", "lido": "foto", "foto": None, "papeis": []},  # pode citar gente viva
+                {"slug": "sem-ano", "tipo": "batismo", "lido": "foto", "foto": None, "papeis": []},
+                {"slug": "indice", "ano": 1870, "tipo": "batismo", "lido": "resumo", "foto": None, "papeis": []},
+            ]},
+        )
+        r = auditar.auditar(self.dados, hoje=2026)
+        self.assertEqual(r["sem_foto"], [
+            {"slug": "batismo-sem-foto", "titulo": "Batismo de Tomé Jatobá", "link": True},
+            {"slug": "obito-sem-nada", "titulo": "obito-sem-nada", "link": False},
+        ])
+        self.assertEqual((r["erros"], r["avisos"]), ([], []))  # é lembrete, não erro: --estrito não reprova
+
     def test_implexo_invalido_e_sexo_trocado(self):
         self.grava(pessoas={"pessoas": [
             {"pos": 1, "nome": "Clara Sabiá", "vivo": True},
