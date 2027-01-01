@@ -211,6 +211,18 @@ O batismo de filho natural cala o pai, mas muitas vezes diz os avós maternos. C
 
 *Engana* porque mostra que as famílias eram ligadas, não que aquele homem é o pai: podia ser outro irmão. E os avós podem ter o mesmo nome de outro casal do lugar. O passo sobe de pista para **provável** e para ali, até um papel juntar os dois. Testado em 31/12/2026, em uma paróquia do Rio Grande do Sul, de 1877 a 1893: casamento e batismo lidos na imagem, óbito pela transcrição automática.
 
+## O casamento dela se perdeu: procure quando foi madrinha
+Serve para provar o pai de uma mulher do século 18 quando o casamento dela não existe mais. Ao anotar uma madrinha moça, o padre costumava escrever "solteira, filha de fulano".
+
+1. Veja de quando são os primeiros filhos dela. Os batismos que interessam são os dos 15 anos **antes**.
+2. Procure o nome dela como **madrinha** de filhos dos vizinhos e dos parentes, na mesma freguesia.
+3. Há livro de genealogia da região? Procure ali também: o autor às vezes copia a madrinha. Pegue a data e abra a imagem.
+4. Confira que é a mesma mulher: a freguesia, o ano em que casou e os padrinhos dos filhos dela.
+
+Exemplo inventado: o casamento de Clara Sabiá sumiu. No batismo de uma vizinha, três anos antes do primeiro filho dela, a madrinha é "Clara, solteira, filha de Tomé Sabiá".
+
+*Engana* porque pode haver duas moças de mesmo nome na freguesia, e o assento costuma dar só o pai: a mãe fica por provar. Testado em 01/01/2027, em um caso do século 18, com o assento lido na imagem.
+
 ## O zero
 "Não achei" só vale com a lista do que foi procurado: palavras, grafias, anos e livros. Teste a busca com um registro que você sabe que existe, **no mesmo livro ou filme**, incluindo as letras trocáveis (`B`/`P`, `C`/`K`, `F`/`V`). Número de filme digitado errado também dá zero, e a tela é igual. Conte quantos registros de um sobrenome comum há naquele ano: sem cobertura, a ausência não diz nada. **Amostra não é varredura:** folhear páginas soltas (uma a cada cinco, por exemplo) e não achar nada não prova ausência; anote sempre como amostra no diário.
 
