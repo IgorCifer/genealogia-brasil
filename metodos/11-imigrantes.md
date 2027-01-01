@@ -145,6 +145,16 @@ O [Projeto Imigrantes](https://imigrantes.es.gov.br/), do Arquivo Público do es
 
 Exemplo inventado: a família diz "Jatobi". Escreva "Jat", e aparece "Jatobatti". Abra o grupo, depois o chefe da família, e leia a comuna e o porto.
 
+**A lista de sobrenomes é fechada, e isso deixa você provar uma ausência.** O menu **Família** não é um resultado de busca: ele traz **todos os sobrenomes do banco** que começam pelas letras que você digitou. Então, se o sobrenome não está no menu, ele não está no banco. Para usar isso:
+
+- Digite só **duas letras** e leia o menu inteiro. Anote **quantos sobrenomes vieram** — é esse número que torna o seu zero defensável, e é assim que você descobre a grafia vizinha com que a família pode ter sido registrada.
+- **O filtro é por começo de palavra, não por pedaço.** Procurar "erci" dá zero mesmo havendo "Querci" no banco. Comece sempre pelas primeiras letras.
+- Anote a data do seu zero. O arquivo diz que acrescenta dados sempre que aparece documento novo.
+
+Exemplo inventado: a família se chama Curió e você quer saber se vale continuar. "CURI" traz só "CURIONI" e "CURIEL". Antes de desistir, digite "CU" sozinho: vieram 40 sobrenomes e nenhum é "CURIÓ". Agora o zero vale, e você pode escrever no diário "os 40 sobrenomes com CU foram lidos". De quebra, "CURIONI" vira um candidato a erro de escrivão: se o chefe tem a idade certa e o ano certo, peça o registro de entrada por e-mail e compare a comuna.
+
+Testado em 01/01/2027: a varredura de nove prefixos de quatro letras deu zero, e os prefixos curtos trouxeram 36 sobrenomes em "QU", dois em "CUE" e doze em "GUER". O controle foi um sobrenome que eu já sabia estar lá, cuja ficha trouxe o chefe com a idade e o nome do pai e da mãe iguais aos de um documento de época.
+
 *Engana* porque, sem cookies, o zero parece resultado de verdade. O sobrenome está na grafia da lista: teste variantes. Família grande continua na página 2. Algumas fichas não têm comuna. A base junta várias listas e não é o documento original. O site diz que a cópia do registro de entrada se pede por imigrantes@ape.es.gov.br. Testado em 29/12/2026: com cookies, "Rossi" trouxe 5 nomes e "Bon", 90; sem cookies e com a página recarregada, tudo deu zero. Dez grupos foram abertos até a ficha da pessoa. Dica de [lchenri](https://github.com/lchenri), na [issue 238](https://github.com/jotage0410/genealogia-brasil/issues/238).
 
 ### Italianos em São Paulo: achar pela mulher ou pelo filho no CISEI
