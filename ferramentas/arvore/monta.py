@@ -30,6 +30,8 @@ SEM_NOTICIA = re.compile(r'não (?:se sabe|sabemos|há notícia)|sem notícia|se
 _COMECO = r'\W*(?:(?:nasceu|nascid[oa]|batizad[oa]|registrad[oa])\s+)?'
 SEM_LIMITE = re.compile(_COMECO + r'(?:depois de|após|a partir de)\b', re.I)  # nascimento sem ano máximo
 ENTRE = re.compile(_COMECO + r'entre\b.*?(?<!\d)(\d{4})(?!\d).*?(?<!\d)(\d{4})(?!\d)', re.I)
+# O fato é a morte da própria pessoa. "Morre o pai", "Morre sua mãe" e "Morre um filho" são a de outra
+MORRE_ELE = re.compile(r'(?:Morre|Morreu|Falece|Faleceu)\b(?! (?:o|a|seu|sua) | uma? (?:filh|irm|net))')
 MORREU = re.compile(r'^\W*(?:morreu|faleceu|(?:foi )?(?:falecid|sepultad|enterrad)[oa])\s+', re.I)  # o verbo antes da data da morte
 BLOCOS = {'cap': '', 'p': 'x', 'cita': 'x', 'saiba': 'x', 'papel': 'docs', 'candidatos': 'l', 'linha': 'l', 'conta': 'l'}  # tipo de bloco da história: o campo que não pode faltar
 LIGACAO = {'da', 'de', 'do', 'das', 'dos', 'e', 'di', 'della', 'del', 'von', 'van'}
@@ -492,7 +494,7 @@ def vida_de(registros, docs=(), posicoes=()):
             f = re.search(r'\d{4}\s*(?:a|até|-|\u2013)\s*(?:\d{1,2}/){0,2}(\d{4})', str(x.get('anos') or ''))
             v['morreu'], v['morte'] = True, v['morte'] or (morreu_ate(m) if m and m['ano'] else f and int(f[1]))
         for f in fatos_de(x):
-            if re.match(r'(?:Morre|Morreu|Falece|Faleceu)\b(?! (?:o|a) )', str(f.get('texto') or '')):
+            if MORRE_ELE.match(str(f.get('texto') or '')):
                 v['morreu'], v['morte'] = True, v['morte'] or ano_de(f.get('ano'))
             ate.append((ano_de(f.get('ano')) or 9999) - (ADULTO if DE_ADULTO.match(str(f.get('texto') or '')) else 0))
         nascs.append(0 if apos else limite or ano_nasc(x) or 0)

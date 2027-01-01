@@ -402,6 +402,14 @@ class Vivos(Base):
         for segredo in ('Zeca', 'Dora', 'Recife', 'Campinas'):
             self.assertNotIn(segredo, dados)
 
+    def test_fato_da_morte_de_parente_nao_e_a_da_pessoa(self):
+        for texto in ('Morre o pai, Tomé.', 'Morre seu pai, Tomé.', 'Faleceu sua mãe, Rita.', 'Morre um filho.', 'Falece uma irmã, em Vila do Ipê.'):
+            p = {'nasc': {'ano': 1950}, 'fatos': [{'ano': 1990, 'texto': texto}]}
+            self.assertTrue(self.situacao(**p)[0], texto)
+            self.assertNotIn('Renato', json.dumps(self.monta(sem_vivos=True)[1], ensure_ascii=False), texto)
+        for texto in ('Morre em Vila do Ipê.', 'Morreu.', 'Falece um ano depois da mulher.', 'Morre de febre amarela.'):
+            self.assertFalse(self.situacao(nasc={'ano': 1950}, fatos=[{'ano': 1990, 'texto': texto}])[0], texto)
+
     def test_mandato_na_nota_nao_e_nascimento_e_morte(self):
         irmaos = [{'nome': 'Breno Jequitibá', 'sexo': 'M', 'nota': 'Foi prefeito de Salinas de 1973 a 1976.'}, {'nome': 'Caio Jequitibá', 'sexo': 'M', 'nota': '1973 a 1976, prefeito de Salinas'},
                   {'nome': 'Ivo Jequitibá', 'sexo': 'M', 'nota': '14/08/1936 a 09/11/1996, no Rio'}, {'nome': 'Rui Jequitibá', 'sexo': 'M', 'nota': '1936 a 1996'}]
