@@ -387,6 +387,8 @@ Opcional. Sem ele, a aba Histórias não aparece.
 }
 ```
 
+`capa` é opcional: `"capa": "chegada-1908-familia-aroeira"` escolhe o papel que abre a história, pelo `slug` do documento. Ele precisa estar citado em algum bloco dela. Sem `capa`, sem foto ou com a foto escondida por causa de gente viva, a página escolhe sozinha a foto de formato mais próximo.
+
 `tema` é opcional. Com dois temas ou mais, a aba ganha um botão para cada tema e um campo que procura por título, nome, lugar ou palavra do texto. Acento não faz diferença. Serve para quem já tem muitas histórias.
 
 O botão "Copiar o texto" leva a história inteira como texto, com negrito e itálico do WhatsApp, o que ainda não é certo e as fontes. Os links viram texto comum e as fotos ficam de fora. Com "Esconder vivos" ligado, o texto copiado também sai sem os nomes.
