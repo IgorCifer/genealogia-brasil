@@ -151,6 +151,21 @@ class Faltam(unittest.TestCase):
         self.assertEqual(self.janela("casamento", *avo({"ano": 1895, "texto": "antes de 1895"}, {"ano": 1950}), pos=4)[:2], (1880, 1901))
         self.assertEqual(self.janela("casamento", *avo({"ano": 1895, "texto": "entre 1870 e 1895"}, {"ano": 1950}), pos=4)[:2], (1884, 1901))
 
+    def test_achado_de_outra_pessoa_da_mesma_linha_nao_vale(self):
+        for procurei, resultado, quer in (("batismos: Bento Jatobá; Rita Curió", "achei Rita Curió, imagem 12", "metade"), ("batismos: Bento Jatobá, Rita Curió, Tomé Umbu", "achei o de Rita Curió", "metade"),
+                                          ("batismos: Bento Jatobá; Rita Curió", "achei Bento Jathobá, imagem 12", "achado"), ("batismos: Bento Jatobá; Rita Curió", "não achei", "zero"),
+                                          ("batismo de Bento Jatobá", "achei, imagem 12", "achado"), ("batismo de Bento Jatobá, filho de Simão Jatobá e Rita Curió", "achei, imagem 12", "achado")):
+            with self.subTest(procurei=procurei, resultado=resultado):
+                i = self.item(self.le(self.bento(), diario=[busca(procurei=procurei, anos="1900-1902", resultado=resultado)]), 2, "nascimento")
+                self.assertEqual(i["situacao"], quer, i["frase"])
+                self.assertEqual("Confira se esta foi achada" in i["frase"], quer == "metade")
+
+    def test_casamento_vale_pelo_nome_de_um_dos_dois(self):
+        casal = [ficha(1, "Clara Jatobá", vivo=True), ficha(2, "Bento Jatobá", 1901, 1970), ficha(3, "Rita Curió", 1905, 1980)]
+        for resultado, quer in (("achei o de Rita Curió, imagem 4", "achado"), ("achei o de Tomé Umbu", "metade")):
+            r = self.le(casal, diario=[busca(procurei="casamentos: Bento Jatobá; Tomé Umbu", resultado=resultado)])
+            self.assertEqual(self.item(r, 2, "casamento")["situacao"], quer, resultado)
+
     def test_busca_com_curinga_e_anotacao_refeita(self):
         velha, nova = busca(procurei="batismo de Bento Jatob*", anos="1901", falta="31 a 50", resultado="não achei"), busca(dia="2026-12-05", procurei="batismo de Bento Jatob*", anos="1901", resultado="não achei")
         self.assertEqual(self.item(self.le(self.bento(), diario=[velha]), 2, "nascimento")["situacao"], "metade")

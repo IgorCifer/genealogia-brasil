@@ -285,19 +285,32 @@ def do_diario(fato, diario, de, ate):
     return r
 
 
-def situacao(tem, procuras):
+# "filho de Simão Jatobá" diz quem é a pessoa, e não mais uma que se procura
+NOME_INTEIRO = re.compile(r"(?!filh|pai|m[ãa]e|vi[úu]v|casad|espos|irm)(?:.*:\s*)?(?:\w+ d[aeo]s? )?[A-ZÀ-Þ][\w'-]+(?: (?:d[aeo]s? |e )?[A-ZÀ-Þ][\w'-]+)+")
+
+
+def e_dela(b, nomes_dela):
+    """Uma linha do diário pode juntar várias pessoas, como "batismos: Bento Jatobá; Rita Curió". Aí o achado só vale para quem o resultado diz."""
+    lista = [x for x in re.split(r"[;,|\n]", b["procurei"]) if NOME_INTEIRO.fullmatch(x.strip())]
+    return len(lista) < 2 or tem_nome(nomes_dela, b["resultado"])
+
+
+def situacao(tem, procuras, nomes_dela=()):
     """(estado, frase). estado: tem, indice, achado, metade, zero ou nunca."""
     if any(imagem for _, imagem, _ in tem):
         return "tem", next(t for t, imagem, _ in tem if imagem)
     if tem:
         return "indice", f"só o índice ou o resumo ({tem[0][0]}). Falta abrir a imagem"
     acertou = [b for b in procuras if not buscas.falhou(b) and not buscas.ZERO.match(nomes.limpo(b["resultado"])) and b["resultado"]]
-    if acertou:
-        return "achado", f"o diário diz que achou, em {acertou[0]['onde']}: \"{acertou[0]['resultado']}\". Falta guardar o papel"
+    dela = next((b for b in acertou if e_dela(b, nomes_dela)), None)
+    if dela:
+        return "achado", f"o diário diz que achou, em {dela['onde']}: \"{dela['resultado']}\". Falta guardar o papel"
     aberta = next((b for b in procuras if buscas.falhou(b) or b["falta"] or buscas.sem_teste(b)), None)
     if aberta:
         motivo = "o site falhou" if buscas.falhou(aberta) else f"falta ler {aberta['falta']}" if aberta["falta"] else "o zero não foi testado"
         return "metade", f"busca pela metade, em {aberta['onde']}: {motivo}"
+    if acertou:
+        return "metade", f"o diário tem uma busca de várias pessoas, em {acertou[0]['onde']}: \"{acertou[0]['resultado']}\". Confira se esta foi achada, e anote uma linha só dela"
     if procuras:
         return "zero", f"já procurado em {len(procuras)} {'lugar' if len(procuras) == 1 else 'lugares'}, sem achar: {'; '.join(b['onde'] for b in procuras[:3])}"
     return "nunca", "ninguém procurou ainda"
@@ -358,12 +371,13 @@ def da_arvore(pasta, indice=(), diario=(), hoje=HOJE):
                     continue
             de, ate, como, lugar = janela(a, pos, fato)
             tem = papeis(a, pos, fato, indice, de, ate) or (papeis(a, par, fato, indice, de, ate) if fato == "casamento" and par in a.p else [])
-            estado, frase = situacao(tem, do_diario(fato, procuras, de, ate))
+            dos_dois = [*a.nomes(pos), *(a.nomes(par) if fato == "casamento" and par in a.p else [])]
+            estado, frase = situacao(tem, do_diario(fato, procuras, de, ate), dos_dois)
             civil = no_brasil(lugar) is not None and (de or 0) >= CIVIL
             so_batismo = estado == "tem" and fato == "nascimento" and civil and all(b for _, _, b in tem)
             peso, porque = resolve(a, nomeados(a, pos, fato, de, ate, lugar, so_batismo))
             if so_batismo and peso:  # o batismo diz os pais; o registro civil diz também os quatro avós
-                extra = situacao([], [b for b in do_diario(fato, procuras, de, ate) if "cartorio" in nomes.limpo(b["onde"] + b["li"])])
+                extra = situacao([], [b for b in do_diario(fato, procuras, de, ate) if "cartorio" in nomes.limpo(b["onde"] + b["li"])], dos_dois)
                 estado_item, frase = extra[0], f"o batismo já está em casa. O do cartório traz também os avós: {extra[1]}"
             else:
                 estado_item = estado
@@ -397,7 +411,7 @@ def da_lista(linhas, indice=(), diario=(), hoje=HOJE):
         casais.add(casal)
         for fato, de in (("nascimento", nasc), *([("casamento", None)] if com_par else []), ("óbito", morte)):
             ate = de
-            estado, frase = situacao(do_indice(nomes_dela, fato, indice.de(nomes_dela), de, ate), do_diario(fato, procuras, de, ate))
+            estado, frase = situacao(do_indice(nomes_dela, fato, indice.de(nomes_dela), de, ate), do_diario(fato, procuras, de, ate), [*nomes_dela, *([x["conjuge"]] if fato == "casamento" else [])])
             dela["papeis"][fato] = estado
             if estado != "tem":
                 itens.append({"pos": None, "fato": fato, "titulo": {"nascimento": "Nascimento ou batismo de ", "casamento": "Casamento de ", "óbito": "Óbito de "}[fato] + x["nome"] + (f" com {x['conjuge']}" if fato == "casamento" else ""), "situacao": estado, "frase": frase, "de": de, "ate": ate, "como": "", "lugar": lugar,
