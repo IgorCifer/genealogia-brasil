@@ -85,7 +85,7 @@ Exemplo inventado: Bento Jatobá casou com Rita Curió em Natal por volta de 189
 *Engana* o título "[1870-1782]": a descrição diz 1870 a 1872. Os anos são os dos títulos, e pode haver outras falhas dentro dos livros. São Gonçalo do Amarante e Macaíba não estão lá. Dica de [Mp455](https://github.com/Mp455), na issue [1055](https://github.com/jotage0410/genealogia-brasil/issues/1055).
 
 ### Santo Antônio: livros do cartório só na busca de Imagens
-O catálogo não mostra os livros do cartório de Santo Antônio, e parece que não há nada online. Há: óbitos de 1949 a 2014 (livros C-08 a C-15, sem 1998 a 2004), casamentos de 1949 a 1954 e alguns nascimentos. Serve para quem viveu em Santo Antônio e arredores. Lagoa d'Anta, ali perto, foi de Nova Cruz até 1962.
+O catálogo não mostra os livros do cartório de Santo Antônio, e parece que não há nada online. Há: óbitos de 1949 a 2014 (livros C-08 a C-15, sem 1998 a 2004), casamentos de 1949 a 1954 e alguns nascimentos. Serve para quem viveu em Santo Antônio e arredores. Lagoa d'Anta, ali perto, foi de Nova Cruz até 1962. Conta grátis.
 
 1. Vá em **Pesquisa**, **Imagens**. No lugar, escolha "Santo Antônio, Rio Grande do Norte, Brasil (Município, 1948 - Atual)" e clique em **Pesquisar**. A lista mostra cada livro com os anos.
 2. Os livros não têm índice: abra o dos anos certos e folheie.
