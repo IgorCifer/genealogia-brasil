@@ -177,6 +177,24 @@ class Auditar(unittest.TestCase):
         self.assertEqual(r["erros"], [])
         self.assertEqual(r["avisos"], [])
 
+    def test_apos_ou_e_decada_tambem_sao_limites(self):
+        def limites(texto):
+            return auditar._limites_data({"texto": texto})[3:]
+        for texto, certo in (("após 1883", (1883, None)), ("Após 12/05/1883", (1883, None)), ("a partir de março de 1883", (1883, None)), ("1883 ou 1892", (1883, 1892)),
+                             ("12/05/1883 ou 12/05/1884", (1883, 1884)), ("década de 1880", (1880, 1889)), ("fim da década de 1880, em Campinas", (1880, 1889)),
+                             ("12/05/1883, registrado após 1890", (1883, 1883)), ("12/05/1883, sepultado após a missa", (1883, 1883)), ("12/05/1883, casa aberta na década de 1850", (1883, 1883))):
+            self.assertEqual(limites(texto), certo, texto)
+        self.assertEqual(auditar._limites_data(None, "1850, morreu após 1883", "morte")[3:], (1883, None))
+        self.assertEqual(auditar._limites_data(None, "1850, morreu após 1883", "nasc")[3:], (1850, 1850))
+        self.assertEqual(auditar._limites_data(None, "1860 ou 1865 a 1930", "nasc")[3:], (1860, 1865))
+        for morte, erros in (("após 1883", 0), ("1883 ou 1892", 0), ("década de 1880", 0), ("1883 ou 1885", 1), ("década de 1870", 1)):
+            self.grava(pessoas={"pessoas": [
+                {"pos": 1, "nome": "Clara Sabiá", "vivo": True},
+                {"pos": 2, "nome": "Bento Jatobá", "anos": "1889 a 1950", "nivel": "certo"},
+                {"pos": 5, "nome": "Rita Curió", "nasc": {"ano": 1856}, "morte": {"texto": morte}, "nivel": "familia"},
+            ]})
+            self.assertEqual(len(auditar.auditar(self.dados, hoje=2026)["erros"]), erros, morte)
+
     def test_resumo_com_morte_depois_de_e_nasc_entre_separa_as_metades(self):
         self.grava(pessoas={"pessoas": [
             {"pos": 1, "nome": "Clara Sabiá", "vivo": True},
