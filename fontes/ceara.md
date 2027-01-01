@@ -48,6 +48,19 @@ Exemplo inventado: Bento Jatobá é dono de um sítio no recenseamento de 1920. 
 
 *Engana* porque é livro, feito de memória e de papéis que nem sempre cita: vale como pista até achar o registro. Traz também gente viva, e esses dados não se copiam. Nem todo município tem livro. Testado em 30/12/2026: quatro PDFs baixados, sem cadastro, todos com texto que se pesquisa. Um dono de sítio de 1920 apareceu no de Meruoca com nascimento, casamento e morte.
 
+### Coreaú, antiga Palma: cem anos de notícias de jornal, de 1858 a 1958
+Serve para achar gente de Coreaú em edital, lista de donos de terra, nomeação e notícia, e para saber onde estão os processos da comarca.
+
+O livro é [*100 anos de registros jornalísticos de Coreaú-Ceará, 1858-1958*](https://drive.google.com/file/d/1lqsLkSY7m_mj_luyJvVIo-ldyTXBQSmX/view), de Mavignier, Marcondes e Mardone França, 604 páginas, em PDF, grátis e sem login. Está no acervo aberto do [BrasilisGen](brasilisgen.md#ceará), na pasta Coreaú, Biblioteca.
+
+1. Baixe o PDF e use Ctrl+F com o sobrenome. Antes de 1944 a cidade se chamava Palma: a notícia pode dizer só esse nome.
+2. Veja também o índice de nomes, no fim. Ele não dá a página: volte ao Ctrl+F.
+3. A notícia fala de um processo, como divisão de fazenda ou inventário? O livro diz que os originais estão no Fórum de Coreaú e que há cópia digital na Associação Memória Salva Vale do Coreaú.
+
+Exemplo inventado: Bento Jatobá aparece num edital como dono de parte de uma fazenda. O processo da divisão, no fórum, pode dizer de quem ele herdou.
+
+*Engana* porque o nome foi copiado do jornal pelos autores: confira no original. Lista de donos não diz idade nem pais. Os autores reservam os direitos: consulte, não republique. Testado em 31/12/2026: o texto das 604 páginas se pesquisa, e um sobrenome da cidade deu 33 resultados. Não falamos com o fórum nem com a associação, e não achamos o site dela.
+
 ### Revista do Instituto do Ceará: a página de cada ano
 A revista sai desde 1887, e cada artigo é um PDF separado, grátis. Alguns volumes trazem genealogias de famílias do estado, com filhos, cônjuges e anos de morte. O de 1946 tem "Minha Árvore de Família", do padre Azarias Sobreira, sobre famílias do Cariri, e um estudo dos Bezerra de Menezes.
 
