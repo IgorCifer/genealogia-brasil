@@ -1851,6 +1851,28 @@ A [base de Bremen](https://public-juling.de/passagierlisten/) tem 738 mil passag
 
 Testado em 30/12/2026: um sobrenome comum trouxe resultados de 1907 a 1928; o porto de Santos mostrou cerca de 240 partidas, de 1907 a 1938, a maioria de 1925 a 1935; e abrimos uma lista. Não comparamos com a chegada no Brasil. O prazo de duas a quatro semanas de viagem é estimativa nossa. Dica de [Avila237](https://github.com/Avila237).
 
+### Alemanha: o índice das igrejas católicas, pelo nome dos pais
+Serve quando os papéis do Brasil já dizem os pais do imigrante e falta o batismo ou o casamento na Alemanha. O FamilySearch tem índices de livros católicos alemães, grátis, com conta. Duas coleções que usamos:
+
+- *Germany, Rhineland, Diocese of Trier, Catholic Church Records, 1543-1958*: Hunsrück, Mosela e Sarre. É a mesma que [aparece em alemão](../fontes/rio-grande-do-sul.md) como *Bistum Trier*.
+- *Germany, Baden, Archdiocese of Freiburg im Breisgau, Catholic Church Records, 1463-1931*: Baden.
+
+Procure também em *Germany, Births and Baptisms*, *Germany, Marriages* e *Germany, Deaths and Burials*: o mesmo assento pode estar só em uma delas.
+
+1. Abra a [busca de registros](https://www.familysearch.org/pt/search/record/results). **Deixe em branco o nome do imigrante.** Preencha o nome dos pais dele, com o sobrenome de solteira da mãe, e `Germany` no lugar. Podem vir vários filhos do casal, e o seu entre eles, mesmo com o nome escrito de outro jeito.
+2. Veio pouco? Tire o sobrenome do pai e tente outras grafias do da mãe.
+3. Os nomes estão em latim, e a forma dos pais muda: "filho de Johann" vira `Joannis`. `Petri` é Peter, `Jacobi` é Jakob, `Nicolai` é Nikolaus.
+4. O casamento muitas vezes diz os pais do noivo e os da noiva. Com esses nomes, faça a mesma busca de novo, um casal por vez, e suba uma geração.
+5. Leia todos os filhos. Dois com o mesmo nome? Procure o óbito do primeiro. Era comum dar ao bebê o nome do irmão morto, e o seu pode ser o segundo ou o terceiro.
+6. Confira com outra fonte: a lista de emigrantes, o aviso no jornal, o livro de famílias da aldeia.
+7. A imagem pode não abrir em casa. Anote o endereço do registro e o número do filme e da imagem, e veja [como usar um centro FamilySearch](03-familysearch-buscar.md).
+
+**Exemplo inventado:** o casamento de Bento Curiomann, no Brasil, diz que ele era filho de Pedro Curiomann e Rita Jatobach. A busca por `Bento Curiomann` dá zero. A busca só com os pais, `Peter Curiomann` e `Rita Jatobach`, traz `Benedictus Curioman`, de Vogelheim, e seis irmãos.
+
+*Engana* de quatro jeitos. É índice: sozinho, é pista. Só sobe para provável quando outro papel bate, como o dia do nascimento ou o mesmo casal num documento do Brasil. Provado, só com a imagem lida. Quem indexou às vezes troca o homem pela mulher no casamento, corta o sobrenome ou põe só "Rhineland" no lugar da aldeia. Aldeia pequena tem casais quase iguais: compare os dois nomes, o lugar e a data. E faltam livros e anos: não achar não prova nada. Para saber se o erro é da busca, procure do mesmo jeito um casal que você já achou.
+
+Testado em 31/12/2026, com 14 grupos de casais conhecidos por papéis do Brasil: em nove apareceu pelo menos um registro que batia. Em dois batismos, o dia era o mesmo do aviso de morte publicado no Brasil. Um batismo que não vinha pelo nome veio pelo nome dos pais. Nos três registros em que tentamos, a imagem não abriu em casa.
+
 ### Alemanha: quando o código do lugar zera a busca no anuário
 
 Uma certidão brasileira diz a cidade e a profissão do imigrante? O anuário de endereços (*Adressbuch*) pode indicar em que rua procurar a família antes da partida.
