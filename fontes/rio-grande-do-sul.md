@@ -226,7 +226,17 @@ Exemplo inventado: o batismo diz que Bento Jatobá morava no lote 90. Na linha, 
 - O mapa é aproximado, e o próprio site avisa. Os lotes com dono são todos do RS: de Santa Catarina há só mapas antigos digitalizados.
 - Consulte à mão. O site tem limite de consultas por minuto.
 
-Testado em 30/12/2026: na Serra, li quatro linhas inteiras, lote por lote. Três donos já conhecidos por registro civil voltaram com o mesmo número, um deles com uma letra trocada. Quatro famílias de uma página do livro da colônia também bateram no número do lote. Na parte alemã, só vi que a busca por um sobrenome comum devolve nomes. Dica de [GeSalla27](https://github.com/GeSalla27).
+Testado em 30/12/2026: na Serra, li quatro linhas inteiras, lote por lote. Três donos já conhecidos por registro civil voltaram com o mesmo número, um deles com uma letra trocada. Quatro famílias de uma página do livro da colônia também bateram no número do lote. Dica de [GeSalla27](https://github.com/GeSalla27).
+
+**Na colônia de Santa Cruz**, o que o mapa mostra muda conforme o lugar:
+- **Vila de Santa Cruz:** as fichas dos terrenos, por quadra, e das chácaras citam o códice C393 do Arquivo Histórico do RS. Uma ficha pode juntar vários donos do mesmo terreno, e cunhado ou genro pode estar ali ou no terreno vizinho. Abra também os dois vizinhos, pelo mapa: o número deles nem sempre é o seguinte.
+- **Entrada do Rio Pardinho:** as fichas citam o códice SA151, de 1876. Algumas trazem vários nomes com o mesmo sobrenome.
+- **Linha Santa Cruz (Picada Velha):** está desenhada, mas os lotes 82, 84 e 86 estavam sem dono.
+- **Monte Alverne e Paredão:** só aparecem no [mapa antigo de Santa Cruz, de 1922](https://colonias.heuser.pro.br/app/osm3-mapa/sobreposto/1/1/5519). A busca por sobrenome não procura nele.
+
+Exemplo inventado: Bento Jatobá está na Quadra Z, lote 12, em 1872. A ficha do lote 13, na mesma quadra, traz Pedro Curió, e o registro de casamento mostra que Pedro era cunhado de Bento.
+
+*Engana:* nas 17 buscas que fiz, a lista veio sempre com 30 nomes, muitos só parecidos. Trinta resultados não são trinta parentes. Quando a ficha tem vários donos, cada ano e cada preço valem para o dono ao lado deles, não para todos. E "não tomou posse" quer dizer que a pessoa não chegou a ocupar o terreno. Testado em 01/01/2027; não vi os códices.
 
 ### Colônias italianas: chegada, lote e os quatro avós
 Serve para família da Serra Gaúcha. Tudo no FamilySearch, com conta grátis.
