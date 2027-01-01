@@ -364,6 +364,31 @@ Exemplo inventado: Rita Curió morava em Minas e não está nos óbitos de lá. 
 
 *Engana* porque o índice trocou a cidade do óbito, e o título do rolo trazia outra: vale o que está no papel. Cônjuge e filhos não estavam no formulário: isso se vê na certidão. Testado em 30/12/2026 com um só, dos anos 1980, que abriu de casa. Dica de [stormofsteel](https://github.com/stormofsteel), na issue [670](https://github.com/jotage0410/genealogia-brasil/issues/670).
 
+### Inventários e Testamentos: um nome em todos os volumes de uma vez
+Serve para achar pais, genros, filhas com dote e irmãos no século 17, quando quase não há livro de igreja. A pessoa aparece também no inventário dos outros. O pacote do [Internet Archive](https://archive.org/details/inventarios-e-testamentos-vol-01-a-31) diz "vol. 1 a 31", mas tem também volumes depois do 31, como 32, 33, 45, 46 e 47. São 42 textos prontos.
+
+1. Veja o nome no índice do [Projeto Compartilhar](http://projetocompartilhar.org/SAESPp/indiceSAESPp.htm), que diz o volume.
+2. Na lista de arquivos do Internet Archive, abra os que terminam em `_djvu.txt` e procure o nome em todos.
+3. Tente as grafias: Alvares, Alves, Alvres; Suzana, Susana; Fernandes, Frz.
+4. Achou? Abra o volume na página e leia na imagem impressa.
+5. Procure também o sogro, a sogra e o cunhado.
+
+**Exemplo inventado:** o inventário de Bento Jatobá não diz o nome do sogro. No da sogra, o juiz lista os dotes das filhas, e Bento está lá como genro.
+
+**Quando engana:** o texto automático troca letras, e zero nele é fraco. A edição é cópia: partes estão cortadas com pontinhos, e o manuscrito pode dizer mais. Nome comum pede vila, mulher e irmãos iguais. Testado em 01/01/2027: 41 textos abriram e o do volume 46 falhou; cinco papéis de 1607 a 1638 foram lidos na página impressa. Dica de [ParksLorna](https://github.com/ParksLorna).
+
+### Silva Leme: veja as correções e a família do marido
+Serve para não dar como desmentido um parentesco só porque o nome falta na lista de filhos da *Genealogia Paulistana*. O autor publicou uma lista de correções, a "Addenda", por volume e página. Às vezes corrige também no meio de outro volume, na família do marido.
+
+1. Ache a família e anote volume, página e número da pessoa.
+2. No [texto completo](https://www.familysearch.org/pt/search/full-text), busque o nome do pai entre aspas e veja todas as páginas do livro.
+3. Procure uma página com "ADDENDA" que cite aquele volume e aquela página.
+4. Leia também a família do marido ou da mulher.
+
+**Exemplo inventado:** Rita Jatobá não está entre os filhos de Bento Jatobá no volume 2. Na família do marido, no volume 5, o autor diz que ela foi omitida, e a lista de correções a põe no lugar.
+
+**Quando engana:** continua sendo livro, e não registro da época. Cópias em páginas da internet podem não trazer as correções. Testado em 01/01/2027, com uma família de Sorocaba: a filha faltava no volume 6 e aparecia no 8 e nas correções. Dica de [ParksLorna](https://github.com/ParksLorna).
+
 ### Piracicaba: notas de falecimento e um dicionário de moradores
 Serve para subir uma geração a partir de quem morreu há pouco, sem esperar a certidão. Os três sites são grátis e abrem sem login.
 
@@ -451,6 +476,25 @@ O [catálogo do FamilySearch](https://www.familysearch.org/pt/search/catalog/346
 **Quando engana:** o catálogo não mostra tudo. Procure também em Imagens, pelo lugar. E resumo não é o assento: use como pista. Não confunda com Parnaíba, no Piauí.
 
 Lista do catálogo lida em 29/12/2026. Não pedimos nada à diocese nem abrimos a revista ou o livro de 1662. Dica de [rafaelss95](https://github.com/rafaelss95), no [PR 634](https://github.com/jotage0410/genealogia-brasil/pull/634).
+
+### Sorocaba: casamentos de 1679 a 1773, com os avós desde 1754
+Serve para ligar um casal de 1740 aos pais dele sem achar o casamento antigo: basta um filho ou sobrinho que casou depois de 1754. Daí em diante, muitos assentos dizem os quatro avós e a terra de cada um. É o [filme 004632386](https://www.familysearch.org/search/film/004632386), com 645 imagens, grátis, com conta.
+
+| Imagens | O que tem |
+|---|---|
+| 1 a 306 | casamentos até 1757 |
+| 315 até perto da 444 | outro livro: casamentos de escravizados e administrados, de 1736 em diante |
+| dali até a 645 | casamentos até 1773 |
+
+1. Liste os filhos e os sobrinhos do casal.
+2. Abra o filme, com a transcrição ao lado, e vá ao ano pelo número da imagem.
+3. Procure o sobrenome dos pais em cada folha.
+4. Leia a imagem e anote os avós e a terra de cada um.
+5. Compare com a terra que aparece no casamento mais antigo.
+
+**Exemplo inventado:** Rita Jatobá casou em 1742, e o papel só diz os pais. A filha dela casou em 1766, e o papel diz que a avó era de Itu: combina com a noiva de 1718, filha de gente de Itu.
+
+**Quando engana:** o padre às vezes parece pôr um avô do lado errado, ou o da primeira mulher. A transcrição erra sobrenomes. As imagens 105 a 108, 307 a 313, 523 a 531 e 642 a 645 estão restritas. Testado em 01/01/2027: seis assentos de 1754 a 1770 lidos na imagem, todos com avós, e outros só na transcrição. As imagens 348 a 399 e 401 a 439 não foram lidas. Dica de [ParksLorna](https://github.com/ParksLorna).
 
 ### Dispensas de casamento: comece pelo nome do noivo
 
