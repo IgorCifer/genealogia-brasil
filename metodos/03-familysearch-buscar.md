@@ -931,6 +931,16 @@ Exemplo inventado: o livro de enterros de 1912 a 1923 dá "Imagem com restriçã
 
 *Engana* porque só funciona em livro com índice por nome, e em outros livros o cadeado cobre páginas de verdade. A cidade pode vir trocada: um dos livros de Simão Dias aparece como "Estância". E a tabela falha: numa linha ela deixou os pais de fora e trocou dias por anos. Achou a linha, leia a página. Testado em 29/12/2026, em dois livros de óbitos de Simão Dias, em Sergipe, de 1912 a 1933: só a imagem 1 estava fechada, e abriram as de 2 a 400. Dica de [jadsonalmeidac2-netizen](https://github.com/jadsonalmeidac2-netizen), no [PR 513](https://github.com/jotage0410/genealogia-brasil/pull/513).
 
+**Livro fechado ontem pode abrir hoje: volte e teste de novo.** Serve quando você anotou um livro como "Imagem com restrição" e parou ali.
+1. No [texto completo](https://www.familysearch.org/pt/search/full-text), busque o sobrenome e a cidade com `+` na frente: `+Curió +"Vila do Cedro"`.
+2. Abra um resultado. Se o livro foi liberado, aparecem a imagem e a transcrição.
+3. Anote o número do filme, no alto da tela, e busque só dentro dele: acrescente `&q.groupName=NÚMERO` ao endereço.
+4. Continua fechado? Anote o dia do teste e tente em outra semana.
+
+Exemplo inventado: o livro de batismos de 1911 de Vila do Cedro estava fechado na segunda. Na quarta, `+Bento +Curió` dentro do filme trouxe 23 páginas.
+
+*Engana* porque a transcrição erra nomes, e zero não prova que o livro continua fechado: abra uma imagem do meio. Distrito com paróquia própria não está no livro da cidade. Testado em Minas Gerais: um livro de batismos e um de casamentos, fechados em 29/12/2026, abriram em 31/12/2026. Não sei por que foram liberados nem se isso é comum. Dica de [uaijoaopaulo](https://github.com/uaijoaopaulo).
+
 Imagem realmente fechada ou com aviso de acesso limitado se vê num [centro FamilySearch](https://www.familysearch.org/pt/centers/locator), de graça. Anote filme, item e número da imagem, junte várias e ligue antes de ir. Não tente adivinhar o texto testando palavras na busca.
 
 **Veja de casa se a imagem fechada deve abrir no centro.** Evita viagem perdida.
