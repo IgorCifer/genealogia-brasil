@@ -192,7 +192,7 @@ class Exemplo(Base):
 
     def test_exemplo_so_avisa_dos_vivos(self):
         _, _, avisos, _ = self.monta()
-        self.assertEqual([a for a in avisos if 'pessoa viva' not in a], [])
+        self.assertEqual([a for a in avisos if 'pessoa viva' not in a and 'fora do Mapa' not in a], [])  # no exemplo, duas pessoas não têm lugar nos papéis
 
     def test_de_quem_esta_vivo_so_nome_e_sexo(self):
         _, d, avisos, conta = self.monta()
@@ -1123,6 +1123,22 @@ class DadosRuins(Base):
         for t in ('pessoa pulada', 'item pulado', 'nível desconhecido', 'fato pulado', 'documento pulado', 'o link não começa com http', 'foto não encontrada', 'lugar pulado', 'história pulada', 'blocos pulados, de tipo desconhecido ou vazios: 2',
                   'documento citado não existe: nao-existe', 'documento citado não existe: some', 'lugar sem ficha: sem-ficha', 'posição que não existe: 99', 'o filho dela ou dele (2)'):
             self.assertIn(t, tudo)
+
+    def test_avisa_quem_fica_fora_do_mapa(self):
+        self.grava(
+            pessoas={'pessoas': [{'pos': 1, 'nome': 'Clara Sabiá', 'vivo': True},
+                                 {'pos': 2, 'nome': 'Bento Jatobá', 'anos': '1850 a 1900', 'historia': ['Nasceu em Campinas.']},
+                                 {'pos': 3, 'nome': 'Rita Curió', 'anos': '1855 a 1910', 'nasc': {'texto': '1855, em Campinas', 'ano': 1855, 'lugar': 'campinas'}}]},
+            lugares={'lugares': [{'slug': 'campinas', 'nome': 'Campinas', 'regiao': 'São Paulo', 'lat': -22.9, 'lon': -47.06}]})
+        aviso = [a for a in self.monta()[2] if 'fora do Mapa' in a]
+        self.assertEqual(len(aviso), 1)
+        self.assertIn('ficam fora do Mapa (1): 2 Bento Jatobá', aviso[0])
+        self.assertNotIn('Rita Curió', aviso[0])
+        self.assertNotIn('Clara', aviso[0])
+
+    def test_sem_lugares_nao_avisa_do_mapa(self):
+        self.grava(pessoas={'pessoas': [{'pos': 1, 'nome': 'Clara Sabiá', 'vivo': True}, {'pos': 2, 'nome': 'Bento Jatobá', 'anos': '1850 a 1900'}]})
+        self.assertNotIn('fora do Mapa', '\n'.join(self.monta()[2]))
 
     def test_json_quebrado(self):
         self.grava(pessoas={'pessoas': [{'pos': 1, 'nome': 'Clara Sabiá', 'vivo': True}]})
