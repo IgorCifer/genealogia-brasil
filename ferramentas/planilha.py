@@ -43,7 +43,7 @@ TITULOS = ["nome", "sexo", "nascimento", "lugar de nascimento", "casamento", "mo
 LARGURAS = [30, 7, 18, 24, 18, 18, 24, 30, 30, 30, 50]
 AJUDA = ["Como preencher", "Uma linha por pessoa. Comece por você e vá para trás: pais, avós, bisavós. O que não souber fica em branco.",
          "Pai, mãe e cônjuge: escreva o nome igual ao da linha dele. Se ele ainda não tem linha, tudo bem.",
-         "Datas: 12/03/1880, março de 1880, 1880 ou cerca de 1880.", "Sexo: M ou F.",
+         "Datas: 12/03/1880, março de 1880, 1880, cerca de 1880 ou entre 1880 e 1885.", "Sexo: M ou F.",
          "Morte: se a pessoa morreu e você não sabe quando, escreva sim. Sem isso, quem nasceu há menos de 110 anos conta como vivo e só o nome entra na árvore.",
          "Duas pessoas com o mesmo nome? Ponha o ano depois do nome, também nas linhas dos filhos: Bento Jatobá (1850)."]
 NS = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
@@ -168,6 +168,10 @@ def data_ged(texto):
     t = nomes.limpo(texto)
     if not t:
         return "", True
+    # "entre 1910 e 1920", "1910-1920": a dúvida continua, e a idade de quem pode estar vivo se conta pelo ano mais novo
+    faixa = re.fullmatch(r"(?:entre |de )?(1[4-9]\d\d|20\d\d) ?(?:-|\u2013|/|a|ate|e|ou) ?(1[4-9]\d\d|20\d\d)", nomes.limpo(re.sub(r"(?<=\d)-(?=\d)", " - ", texto)))
+    if faixa:
+        return "BET {} AND {}".format(*sorted(faixa.groups())), True
     duas = re.fullmatch(r"(\d{4}) ou (\d\d/\d\d/\d{4})", t)
     if duas:  # célula de data do Excel: em 1597 é mais fácil ser 15/05/1904
         return data_ged(duas[2] if int(duas[1]) < 1700 else duas[1])[0], False
