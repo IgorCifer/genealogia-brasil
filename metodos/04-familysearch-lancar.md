@@ -100,6 +100,18 @@ Exemplo inventado: batismo de Rita Curió, 02/02/1740. O link abre o livro, a ci
 
 *Engana* quando o arquivo muda de endereço: o link quebra, e só a citação completa salva. E o link abre o papel inteiro: se ele cita gente viva, não repita o nome dela na fonte. Testado em 30/12/2026, com dezenas de fontes de um arquivo de Portugal, que entraram na hora. No mesmo dia, parte das imagens de livro enviadas às Recordações foi restrita pelo site, sem dizer a regra. Dica de [fornalhacriativa](https://github.com/fornalhacriativa).
 
+### A foto enviada ficou restrita: como perceber e o que fazer
+Serve para não perder o papel que você subiu como fonte ou recordação. O FamilySearch confere cada arquivo pelas [regras de envio](https://www.familysearch.org/pt/legal/familysearch-upload-guidelines-and-policies) e pode restringir um deles sem dizer o motivo.
+
+1. **Antes de enviar**, guarde o original fora do site.
+2. Na fonte, escreva também a transcrição e a referência do arquivo. Esse texto continua lá, mesmo se a imagem cair.
+3. **Umas horas depois**, abra a fonte e a galeria de recordações e veja se algum item diz "Restrito". Olhar só a lista de fontes da ficha não basta: ela parece normal.
+4. Ficou restrito? Chega um e-mail. Dá para contestar respondendo a ele, em até 30 dias. Diga o que é o papel, de que arquivo público veio e que a pessoa já morreu. Passado o prazo, o site apaga a imagem.
+
+Exemplo inventado: o processo de naturalização de Bento Jatobá, em PDF, entra como fonte. Na ficha está tudo certo, mas ao abrir a fonte aparece "Restrito". A transcrição continua lá, e a pessoa responde ao e-mail.
+
+*Engana* porque um arquivo passa e outro parecido não: não sabemos a regra. Testado em 29/12/2026, com cinco envios: quatro foram liberados em menos de uma hora, e um PDF de processo de naturalização ficou restrito, sem o motivo. Contestamos, e em 01/01/2027 ainda não havia resposta. Dica de [rodrigoleonessa](https://github.com/rodrigoleonessa).
+
 ### Uma fonte para a família inteira
 Lista de navio, de hospedaria ou de censo nomeia a família toda. Criar a mesma fonte em cada ficha espalha cópias, e um conserto depois teria de ser feito em todas. Crie uma vez e anexe a cada pessoa:
 
