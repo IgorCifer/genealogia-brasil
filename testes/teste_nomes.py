@@ -1,6 +1,7 @@
 import contextlib
 import io
 import json
+import re
 import subprocess
 import sys
 import tempfile
@@ -10,6 +11,8 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ / "ferramentas"))
 import arquivos  # noqa: E402
+import buscar_texto  # noqa: E402
+import grafias  # noqa: E402
 import nomes  # noqa: E402
 
 DADOS = RAIZ / "exemplo" / "arvore" / "dados"
@@ -259,6 +262,56 @@ class Lista(Base):
         self.assertIn("PODEM SER A MESMA PESSOA: 1", s)
         self.assertIn("combina: nascimento", s)
         self.assertEqual(self.lista.read_bytes(), antes, "só mostra, não muda a lista")
+
+
+class Letras(unittest.TestCase):
+    def test_letra_que_nao_e_acento_nao_parte_a_palavra(self):
+        for escrito, chave in (("Bento Weiß", ["bento", "weiss"]), ("Łucja Jatobał", ["lucja", "jatobal"]), ("Stanisław Curió", ["stanislaw", "curio"]), ("Søren Ipê", ["soren", "ipe"]), ("Bento Weiſs", ["bento", "weiss"])):
+            self.assertEqual(nomes.palavras(escrito), chave, escrito)
+
+    def test_toda_letra_da_tabela_vira_letra_simples(self):
+        for letra in map(chr, nomes.LETRAS):
+            self.assertRegex(nomes.sem_acento(letra), r"^[A-Za-z]{1,2}$", letra)
+
+    def test_busca_em_livro_acha_as_duas_escritas(self):
+        for busca, livro in (("Weiss", "Bento Weiß, colono"), ("Weiß", "Bento Weiss, colono"), ("Lucja", "Łucja Jatobá"), ("Søren", "Soren Curió")):
+            texto = buscar_texto.limpar(livro)
+            self.assertRegex(texto, nomes.expressao(busca), busca)
+
+    def test_letra_com_acento_em_cima_tambem_vale(self):
+        for escrito in ("H\u01ffst", "Ho\u0338\u0301st", "H\u00f8\u0301st"):  # a mesma letra, escrita de três jeitos no arquivo
+            self.assertEqual(nomes.palavras(escrito), ["host"], ascii(escrito))
+            self.assertEqual(buscar_texto.limpar(escrito), "host", ascii(escrito))
+            self.assertEqual(grafias.limpo(escrito), "host", ascii(escrito))
+
+    def test_expressao_regular_le_a_letra_como_esta_no_livro(self):
+        for busca, texto, acha in ((r"\bWei[ßs]\b", "Bento Weiß", True), (r"\bWei\u00df\b", "Bento Weiß", True), (r"\bWei[^ß]+\b", "Bento Weiß", False), (r"(?<=Wei[ß])mann", "Bento Weißmann", True), (r"\b[æ-ø]gir\b", "Bento Ægir", True), (r"\bWei(ß|ss)\b", "Bento Weiss", True), (r"\bJatob[áã]\b", "Bento Jatobá", True)):
+            achados = buscar_texto.procurar(texto, {busca: re.compile(buscar_texto.limpar_regex(busca), re.I)}, regex=[busca])
+            self.assertEqual(bool(achados[busca]), acha, (busca, texto))
+
+    def test_mesmo_termo_como_nome_e_como_expressao(self):
+        with tempfile.TemporaryDirectory() as pasta:
+            livro = Path(pasta) / "livro.txt"
+            livro.write_text("Bento Weiß, colono", "utf-8")
+            r = subprocess.run([sys.executable, str(RAIZ / "ferramentas" / "buscar_texto.py"), str(livro), "Weiss", "--regex", "Weiss", "--regex", "Wei[ß]"], capture_output=True, text=True, encoding="utf-8")
+        self.assertEqual(r.returncode, 0, r.stderr)
+        for linha in ("  Weiss: 1", "  Weiss (expressão): 0", "  Wei[ß]: 1"):
+            self.assertIn(linha, r.stdout.splitlines())
+
+    def test_a_expressao_do_grafias_acha_as_duas_escritas(self):
+        for nome, livros in (("Weiß", ("Weiß", "Weiss", "Veiß")), ("Łucja", ("Łucja", "Lucja")), ("Søren", ("Søren", "Soren")), ("Ægir", ("Ægir", "Aegir"))):
+            for livro in livros:
+                for trocar in (True, False):
+                    self.assertRegex(buscar_texto.limpar(livro, trocar), f"^{grafias.expressao(nome)}$", (nome, livro, trocar))
+
+    def test_curinga_guarda_tambem_a_letra_do_livro(self):
+        self.assertIn("łuc?a", grafias.curingas("Łucja"))
+        self.assertIn("luc?a", grafias.curingas("Łucja"))
+        self.assertEqual(len(grafias.curingas("Menezes")), len(set(grafias.curingas("Menezes"))))
+
+    def test_o_que_ja_funcionava_continua(self):
+        for escrito, chave in (("Rita Müller", ["rita", "muller"]), ("Tomé Jatobá", ["tome", "jatoba"]), ("Simão d'Ipê", ["simao", "ipe"])):
+            self.assertEqual(nomes.palavras(escrito), chave, escrito)
 
 
 class LivroGrande(unittest.TestCase):
