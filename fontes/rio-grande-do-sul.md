@@ -304,6 +304,18 @@ Os casamentos de 1945 e 1946 e os óbitos de 1967 podem estar em um grupo ou no 
 Exemplo inventado: o casamento de Bento Jatobá, de 1941, diz que o pai nasceu em Santa Cruz do Sul em 3 de maio de 1870. Você vai direto a esse mês nos [batismos de lá](#santa-cruz-do-sul-batismos-que-dizem-os-quatro-avós).
 
 *Engana* de quatro jeitos. O casamento no cartório pode vir vinte anos depois do primeiro filho (caminho 140): não achou perto do nascimento, siga em frente no livro. A nota de morte pode ser de outro cartório, sem dizer qual. O [catálogo](https://www.familysearch.org/pt/search/catalog/koha:1285878) não mostra livro de igreja: batismo e casamento religioso, peça à paróquia ou à diocese. E os livros recentes citam gente viva: esses dados não se usam. Lido na imagem em 30 e 31/12/2026: quatro casamentos, de 1940 e 1942, e quatro óbitos, de 1950 a 1999. Três casamentos dizem o nascimento de pais dos dois lados; no outro, os pais da noiva têm "datas ignoradas". De pai já morto, pode vir só o dia da morte, ou nem isso. Os anos de cada item vêm do catálogo; não folheei todos.
+### Barão: óbitos de 1929 a 1940 num livro com o título "Bagé"
+No FamilySearch, coleção *Brasil, Rio Grande do Sul, Registro Civil, 1810-2022*, há um livro chamado "Obito: Bagé. Registros de óbito maio de 1929–abril de 1940", com 204 imagens. Os assentos não são de Bagé: são do cartório de Barão, no Vale do Caí, que era então distrito de Montenegro. Cobre Linha Francesa e arredores. Cada óbito dá idade, estado civil, os pais (vivos ou falecidos), quem declarou e o cemitério.
+
+Serve para achar o óbito de colono de Barão, Salvador do Sul ou São Vendelino nesses anos. Quem procura pelo nome do lugar não abre um livro de "Bagé".
+
+1. Abra a [busca de texto completo](https://www.familysearch.org/search/full-text/results), com conta grátis.
+2. Escreva, sem aspas, o nome e o sobrenome da pessoa, o sobrenome dos pais e a palavra `obito`.
+3. Abra o resultado e leia a imagem. O fecho do assento ("Barão, [dia] de [mês] de 19..") mostra o distrito.
+
+Exemplo inventado: Rita Curió, filha de Bento Jatobá, morreu em Linha Francesa em 1935. A busca `Rita Curió Jatobá obito` traz o assento nesse livro. O título diz Bagé, mas o fecho diz Barão.
+
+*Engana* porque a transcrição automática pode errar o ano: num assento de 1932 ela leu 1992. Confira a data na imagem. Não sei se há outros livros de Barão com o mesmo erro de título. Testado em 31/12/2026: pela busca de texto completo, voltou um óbito de 1932 que a busca por nome não mostrava, e o fecho da página dizia Barão.
 
 ### Ivoti: óbitos de 1868 a 1942, pela lista de nomes de cada página
 Serve quando a busca por nome não acha uma morte na antiga Bom Jardim, hoje Ivoti, porque a máquina leu o sobrenome errado. É o livro católico de São Pedro Apóstolo, com 93 imagens. Grátis, com conta.
