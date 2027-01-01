@@ -62,6 +62,8 @@ O endereço já abre com a busca: `memoria.bn.gov.br/DocReader/docreader.aspx?bi
 
 **Leitura:** passe o mouse em cima da página e aparece a barra de ampliar. Use "ajustar à largura": a letra fica legível e a marca verde fica no lugar certo. "100%" às vezes centra no lugar errado.
 
+**Guardar a página:** aí o "100%" ajuda. Clique nele, espere carregar, clique na página com o botão direito e escolha "Salvar imagem como". Abra o arquivo e confira a letra miúda. Numa página testada em 28 e 29/12/2026, no Chrome do Windows, a imagem passou de 474 × 596 para 4.302 × 5.414 pixels. O [guia da Biblioteca](https://www.gov.br/bn/pt-br/atuacao/colecoes-e-servicos-aos-leitores/publicacoes-seriadas/tutorial-basico_hdb_v5.pdf), na página 8, ensina esse caminho.
+
 ### Confira se faltam edições no período
 Um jornal digitalizado na Hemeroteca pode ter buracos de semanas inteiras. Se a busca der zero para uma data certa, como a semana de uma morte, verifique os números de edição no visualizador antes de descartar o jornal.
 
