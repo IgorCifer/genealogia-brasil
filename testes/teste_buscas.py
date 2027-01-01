@@ -171,6 +171,30 @@ class Diario(unittest.TestCase):
         self.assertIn("Fechou", self.anotar(lugar="Matriz de Santa Rita", li="imagens 31 a 50"))
         self.assertIn("Nada pela metade", self.roda("faltando"))
 
+    def test_item_do_filme_fecha_so_o_dele(self):
+        self.anotar(onde="FamilySearch, filme 4700000, item 1", li="imagens 1 a 10", falta="11 a 90")
+        self.assertNotIn("Fechou", self.anotar(onde="FamilySearch, filme 4700000, item 2", li="imagens 91 a 140"))
+        self.assertIn("FICOU PELA METADE: 1", self.roda("faltando"), "ler o item 2 não fecha o item 1")
+        self.assertIn("Fechou", self.anotar(onde="FS, filme 004700000, Item n.º 01", li="imagens 11 a 90"))
+        self.assertIn("Nada pela metade", self.roda("faltando"))
+        self.assertIn("2 busca(s)", self.roda("placar"))
+
+    def test_filme_inteiro_fecha_os_itens_e_o_item_nao_fecha_o_filme(self):
+        self.anotar(onde="FamilySearch, filme 4700000, item 1", li="imagens 1 a 90")
+        self.anotar(onde="FamilySearch, filme 4700000, itens 2 e 3", li="imagens 91 a 140", falta="141 a 200")
+        self.assertIn("FICOU PELA METADE: 1", self.roda("faltando"))
+        self.assertIn("Fechou", self.anotar(li="imagens 1 a 200"))
+        self.assertIn("Nada pela metade", self.roda("faltando"))
+        self.assertIn("1 busca(s)", self.roda("placar"))
+        self.anotar(li="imagens 1 a 200", falta="201 a 412")
+        self.assertNotIn("Fechou", self.anotar(onde="FamilySearch, filme 4700000, item 4", li="imagens 201 a 412"))
+        self.assertIn("FICOU PELA METADE: 1", self.roda("faltando"), "só a anotação do filme inteiro fecha a do filme inteiro")
+
+    def test_itens_do_filme_entende_os_jeitos_de_anotar(self):
+        for onde, certo in (("FamilySearch, filme 4700000, item 2", {2}), ("filme 4700000, Item n.º 02", {2}), ("filme 4700000, itens 3 e 4", {3, 4}), ("DGS 4700000, items 3-5", {3, 5}),
+                            ("FamilySearch, filme 4700000", set()), ("filme 4700000 (3 itens)", set()), ("filme 4700000, item de 1880", set())):
+            self.assertEqual(buscas.itens_do_filme({"onde": onde}), certo, onde)
+
     def test_anotacao_sem_site_fecha_a_primeira_e_nao_muda_a_ordem(self):
         def busca(onde, dia):
             return {**dict.fromkeys(buscas.COLUNAS, ""), "onde": onde, "dia": dia, "anos": "1890", "procurei": "Rita Curió", "como": "imagem"}
