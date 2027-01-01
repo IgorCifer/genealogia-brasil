@@ -400,6 +400,35 @@ Os livros da paróquia de Nossa Senhora do Livramento, de Trairi, têm busca por
 Exemplo inventado: Bento Curió casou em Trairi em 1936, e o termo diz "natural de Itapipoca". O batismo dele está nos livros de lá, e não nos de Trairi.
 
 *Engana* porque a transcrição erra muito nome. Faltam os casamentos de novembro de 1922 a novembro de 1931. Nos óbitos, o sobrenome do vigário aparece em toda página: veja se o nome achado é do morto ou só a assinatura. Nos livros mais novos há gente que pode estar viva: use só para quem já morreu. Testado em 31/12/2026, com conta grátis, em casa: um sobrenome comum trouxe 1.027 resultados no primeiro filme, e páginas de casamento e o livro de óbitos de Mundaú foram abertos na imagem.
+## Sorteio militar de 1927 no jornal, com o nome do pai
+
+Serve para achar o pai de um homem que estava em idade de servir em 1927, quando não há batismo nem registro. Em setembro e outubro daquele ano, o *Correio do Ceará* publicou, com o título "A Junta de Sorteio Militar", os rapazes sorteados para o Exército em cada município. Quase todos vêm com o nome do pai, ou o da mãe.
+
+1. Abra o [Correio do Ceará na Hemeroteca](https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=028290). É grátis. O site pede um código de tempos em tempos, e quem digita é a pessoa.
+2. Na lista de pastas, à esquerda, escolha a edição da tabela e vá à página indicada.
+3. Leia a cidade inteira. Muitos aparecem só com o primeiro nome.
+
+| Edição e página | Municípios |
+|---|---|
+| 3744 | Fortaleza (fim da lista) |
+| 3745, p. 3 | Acaraú, Aquiraz, Aracati, Aracoiaba, Araripe, Barbalha, Baturité |
+| 3746 a 3749 | não abrimos; pela ordem do alfabeto, devem trazer as cidades seguintes |
+| 3752, p. 3 | Lavras e o começo de Limoeiro |
+| 3753, p. 4 | o resto de Limoeiro |
+| 3757, p. 4 | fim de Maranguape, Maria Pereira, Maurity |
+| 3759, p. 3 | Morada Nova, Nova Russas, Pacatuba |
+| 3760, p. 4 | Palma, Pedra Branca, Pereiro e o começo de Quixadá |
+| 3761, p. 3 | o resto de Quixadá, Quixeramobim, Redenção, Riacho do Sangue, Saboeiro e o começo de São João de Uruburetama |
+| 3762, p. 4 | o resto de São João de Uruburetama, Santana, Santa Quitéria, São Benedito, Russas, São Francisco de Uruburetama, São Mateus, Senador Pompeu e o começo de Sobral |
+| 3764, p. 5 | o resto de Sobral, Soure, Tamboril, Tianguá, Trairi, Ubajara |
+
+A cidade não está na tabela? Busque no jornal `"resultado dos sorteios em varios"`, com as aspas. A busca mostra quase todas as páginas da lista, mas não trouxe a 3760 nem a 3761.
+
+Há outros sorteios no mesmo jornal. A edição 1980, de 1921, página 4, traz os de Fortaleza da classe de 1900, com o pai. As listas do interior que vimos em 1918 dão só nome, número e cidade.
+
+Exemplo inventado: falta o pai de Bento, nascido por volta de 1905 em Aracoiaba. Na edição 3745 está "Bento, filho de Simão Jatobá". É a pista para procurar o casamento de Simão.
+
+Testado em 31/12/2026: lidas na imagem as cidades de Aracoiaba, Baturité, Lavras, Limoeiro, Quixadá, Quixeramobim e Redenção; as outras, só o título. *Engana:* só entra quem foi sorteado, não todos os alistados. A lista não diz idade nem povoado, então pai de nome comum é só pista.
 
 ## Cuidados daqui
 
