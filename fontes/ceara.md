@@ -166,6 +166,27 @@ Engana quando:
 - **As imagens estão fora de ordem.** O próprio título avisa, em quase todas as caixas de Acaraú.
 - **Idade e lugar de batismo são ditos pela família.** Num processo que lemos, os dois não batiam com o livro da igreja.
 
+### Aracoiaba: caixas de casamento civil, de 1890 em diante
+
+Serve para achar o casamento civil e, dentro do processo, o que ele diz da família dos noivos. O livro da igreja muitas vezes não diz os pais. São [35 grupos de imagens](https://www.familysearch.org/pt/records/images/search-results?creator=Arquivo%20Publico%20do%20Estado%20do%20Cear%C3%A1&keyword=Aracoiaba&place=5739&pageSize=100) com o título "Cartório Aracoiaba - Matrimonios", da sede e do distrito de Vazantes, quase todos de 1890 a 1950.
+
+**Três caixas de Vazantes começam com um índice à mão**, feito nos anos 1980, com o ano e o nome dos noivos:
+
+| Grupo de imagens | Anos do índice | Imagens do índice |
+|---|---|---|
+| 106226588 | 1890 a 1904 | 1 a 5 |
+| 106226591 | 1905 a 1913 | 2 a 6 |
+| 106226815 | 1931 a 1938 | 2 a 5 |
+
+1. Abra a caixa em miniaturas. Página bem branca, no começo, é o índice: leia inteiro antes de folhear.
+2. Não há índice, ou ele tem cadeado? Procure as capas. A capa tem o ano no alto, "Justificação para casamento", os nomes dos noivos no meio e "Autuação" embaixo. As de 1910 têm o brasão, que se vê até na miniatura.
+3. Abra só as capas da sua época. Nas primeiras trezentas imagens da caixa da sede havia uma capa a cada dez ou doze.
+4. Vá devagar. Abrindo muitas imagens seguidas, o site respondeu com o erro 429, de excesso de pedidos.
+
+Exemplo inventado: o índice diz "1912, março, Bento Jatobá, Rita Curió, 20". O casal está no processo 20 daquela caixa.
+
+Testado em 31/12/2026: os três índices lidos inteiros na imagem, e 30 capas da sede, de 1908 e 1910, no grupo 106226592. As outras caixas não foram folheadas. *Engana:* a busca por texto não cobre as duas caixas que testamos, 106226591 e 106226592; até "Silva" deu zero. O catálogo erra a data: a caixa dita "até 1931" tem casamentos de 1931 a 1938. Em 106226593, 106226594 e 106226595, as primeiras imagens têm cadeado, e pode ser que o índice esteja ali.
+
 ### Arrolamentos de bens de Tauá, de 1917 a 1921
 O FamilySearch tem um grupo com 1.246 imagens desses processos, e a busca por texto lê as folhas. Eles podem trazer o dia da morte, a viúva ou o viúvo, os herdeiros, a avaliação dos bens e o imposto. Servem quando não se acha o óbito. Há também processo de Arneiroz.
 
