@@ -189,6 +189,44 @@ Serve quando a foto está nítida, mas a letra é tão deitada que nem você nem
 *Engana* porque endireitar não recupera tinta apagada nem verso que vazou, e a imagem mexida pode fazer uma letra parecer outra. Confira sempre na foto original e guarde as duas. Foto torta é outro problema: se são as linhas que sobem ou descem, gire a foto antes.
 
 Testado em 31/12/2026, em um só assento, de um livro de casamentos do Nordeste dos anos 1920, com a letra deitada uns 45 graus para a esquerda: os pais dos noivos, que não se liam, apareceram.
+## Tinta apagada: divida a foto pelo fundo dela
+Serve para página amarelada ou de tinta fraca, quando aumentar o contraste deixa tudo cinza. A conta compara cada ponto com o papel em volta dele: o papel fica branco, com mancha ou sem, e o traço escurece.
+
+1. Abra a foto no navegador, no maior tamanho que o site der.
+2. Peça ao Claude para rodar a conta abaixo na foto aberta. Ela trabalha em uma cópia, só na tela: o original não muda e nada é baixado.
+3. Comece com força 3. Tinta muito fraca: 4.
+4. Achou um nome? Volte à foto original e confira a letra antes de anotar.
+
+```js
+function clarear(foto, forca = 3) {
+  const novo = () => Object.assign(document.createElement('canvas'),
+    { width: foto.naturalWidth, height: foto.naturalHeight });
+  const quadro = novo(), fundo = novo();
+  const q = quadro.getContext('2d'), f = fundo.getContext('2d');
+  q.drawImage(foto, 0, 0);
+  f.filter = `blur(${Math.round(quadro.width / 60)}px)`; // borrada, a foto vira só papel
+  f.drawImage(foto, 0, 0);
+  const letra = q.getImageData(0, 0, quadro.width, quadro.height);
+  const papel = f.getImageData(0, 0, quadro.width, quadro.height).data;
+  const d = letra.data;
+  for (let i = 0; i < d.length; i += 4) {
+    const parte = Math.min(1, d[i] / Math.max(60, papel[i]));
+    d[i] = d[i + 1] = d[i + 2] = 255 * parte ** forca;
+  }
+  q.putImageData(letra, 0, 0);
+  return quadro; // ponha na página com document.body.append(...)
+}
+```
+
+Exemplo inventado: numa página de 1888 só se vê uma mancha clara. Depois da conta, lê-se "Bento Jatobá, casado com Rita Curió".
+
+*Engana* de quatro jeitos:
+- Não traz de volta a tinta que sumiu.
+- Mancha pequena e letra do verso também escurecem e parecem traço.
+- Junto da borda escura do livro, a letra some. Leia esse pedaço na foto original.
+- Só funciona se o site deixar o programa ler a foto. Não deixou? Não force.
+
+Testado em 31/12/2026, no navegador do aplicativo do Claude, em fotos do [BrasilisGen](../fontes/brasilisgen.md): num livro de óbitos de 204 fotos, as páginas fracas ficaram cinza com o contraste comum, e a maior parte voltou a dar leitura com a conta. Não testado no FamilySearch.
 
 ## Varrer um livro inteiro pela coluna da margem
 
