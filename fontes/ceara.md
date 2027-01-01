@@ -31,6 +31,7 @@ Pistas boas, com página para conferir. Os autores copiam uns dos outros: duas o
 | F. A. Vasconcelos Arruda, *Genealogia Sobralense* (volumes por família) | Genealogias das famílias de Sobral, com páginas por ramo | trechos do volume 5 usados em 12/2026; não lido inteiro |
 | Nicodemos Araújo, livros de família de Acaraú e Bela Cruz (anos 1970) | Descendências inteiras do Baixo Acaraú. Às vezes transcreve um termo de casamento | trechos de três livros usados em 12/2026; não lidos inteiros |
 | Borges da Fonseca, *Nobiliarquia Pernambucana* | Famílias de Pernambuco que subiram para o Ceará no século 18 | três páginas usadas em 12/2026; não lido inteiro |
+| F. A. de Araújo Lima, série *Famílias Cearenses* (um volume por família ou ribeira) | Famílias dos séculos 18 e 19, com força no Vale do Jaguaribe. A nota no fim do capítulo dá o livro da igreja e a folha | [como ler a nota](#vale-do-jaguaribe-do-livro-de-família-à-folha-do-livro-da-igreja); não lido inteiro |
 
 Blogs de história local de Acaraú e de Bela Cruz às vezes citam livro e folha da freguesia. Use a citação para achar a imagem, não como prova.
 
@@ -47,6 +48,23 @@ O Inesp, editora da Assembleia do Ceará, dá em PDF livros sobre municípios do
 Exemplo inventado: Bento Jatobá é dono de um sítio no recenseamento de 1920. O livro do município diz com quem ele casou e o nome dos filhos. Com isso se pede a certidão.
 
 *Engana* porque é livro, feito de memória e de papéis que nem sempre cita: vale como pista até achar o registro. Traz também gente viva, e esses dados não se copiam. Nem todo município tem livro. Testado em 30/12/2026: quatro PDFs baixados, sem cadastro, todos com texto que se pesquisa. Um dono de sítio de 1920 apareceu no de Meruoca com nascimento, casamento e morte.
+
+### Vale do Jaguaribe: do livro de família à folha do livro da igreja
+Serve para quem tem gente em Russas, Limoeiro do Norte, Tabuleiro do Norte, Alto Santo, Morada Nova e arredores, e quer sair da árvore copiada para o registro.
+
+| Fonte | O que tem | Como usar |
+|---|---|---|
+| *Famílias Cearenses*, de F. A. de Araújo Lima, no [site do autor](https://familiascearenses.com.br) e, em parte, no [Internet Archive](https://archive.org/search?query=title%3A%28familias+cearenses%29): um volume, um índice e uma coletânea dos artigos do site | Casais dos séculos 18 e 19, com filhos, datas e padrinhos | Vá à nota do capítulo. `LR4-78` quer dizer Livro de Russas 4, folha 78: é esse o registro a pedir ou a abrir. Ano entre `< >` é conta do autor, e não data de papel |
+| Duas dissertações da UFC sobre Limoeiro, de [2009](https://repositorio.ufc.br/ri/bitstream/riufc/2891/1/2009_dis_eochaves.pdf) e de [2014](https://repositorio.ufc.br/ri/bitstream/riufc/8689/1/2014_dis_lmgreges.pdf) | Número e datas dos livros de batismo, casamento e óbito guardados na Diocese (1862 a 1886, e óbitos de Russas desde 1836). Inventários de 1850 a 1884 no fórum da cidade. Um anexo lista devedores, com o sítio de cada um | Leia a lista de fontes e os anexos, e peça o livro pelo número |
+| [*Almanach do Ceará*](https://archive.org/search?query=per817295), 1896 a 1902, no Internet Archive | Funcionários, comerciantes e autoridades, município por município | Baixe o texto e procure pelo município. Serve também para descobrir um homônimo |
+
+1. Ache o casal no livro de família e anote a nota, com livro e folha.
+2. Procure a folha: no [BrasilisGen](brasilisgen.md), no FamilySearch ou pedindo à Diocese de Limoeiro do Norte.
+3. Não há folha na nota? Use as listas das dissertações para saber que livro cobre o ano.
+
+Exemplo inventado: a árvore diz que Bento Jatobá casou com Rita Curió em 1785, sem fonte. O livro de família traz o casal, com a nota `LR4-78`. Na folha 78 estão os pais dos dois.
+
+*Engana* porque o livro é trabalho de um autor: serve de caminho, e a prova é a folha. A árvore coletiva costuma copiar o ano entre `< >` como se fosse certo. O repositório da UFC pede que programas não usem a busca: abra pelo link. Testado em 28/12/2026: um casamento de 1785 que só existia em árvore da internet apareceu no livro com os pais e a folha; as duas dissertações têm texto que se pesquisa; no almanaque, passei sobrenomes por seis anos e achei um homônimo na capital. Em 01/01/2027 o site do autor não respondeu: tente outro dia, ou a coletânea do Internet Archive, que só vi na lista.
 
 ### Coreaú, antiga Palma: cem anos de notícias de jornal, de 1858 a 1958
 Serve para achar gente de Coreaú em edital, lista de donos de terra, nomeação e notícia, e para saber onde estão os processos da comarca.
