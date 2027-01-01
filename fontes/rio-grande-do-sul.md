@@ -413,6 +413,21 @@ Exemplo inventado: o batismo de João Jatobá não está no Rio Grande do Sul. P
 
 *Engana* porque o título diz 1879 a 2020, e cada lugar tem só alguns anos. Não achar não quer dizer nada para quem nasceu em Cerro Largo ou Rivera. Lida a tabela em 28/12/2026; os livros de Cerro Largo, ninguém abriu. Dica de [mvpsaraiva](https://github.com/mvpsaraiva), na issue [127](https://github.com/jotage0410/genealogia-brasil/issues/127).
 
+### Fronteira com o Uruguai: a busca de texto lê os livros, e a linha dos avós diz a nacionalidade
+Serve para saber de que lado da fronteira a pessoa nasceu, e quando e onde morreram os pais dela, quando os livros brasileiros não dizem. Filho casado costumava morar do outro lado, e registrava os filhos lá.
+
+A [busca de texto completo](https://www.familysearch.org/pt/search/full-text) do FamilySearch lê os livros do registro civil uruguaio que o índice de nomes não cobre, e mostra a imagem. Pede conta grátis.
+
+1. Busque pelos **avós**, não pela pessoa: `+Sobrenome +"Nome e sobrenome da avó"`. O sinal de mais obriga a palavra; as aspas prendem a frase.
+2. Escreva os prenomes em espanhol e tente as duas grafias: Estevão e Esteban, Thereza e Teresa, Guilherme e Guillermo.
+3. Escreva a cidade brasileira como o escrivão uruguaio escrevia. **Jaguarão é "Yaguarón"**, também sem acento. O estado vem como "Estado de Rio Grande, Brasil".
+4. No nascimento uruguaio, leia a linha "nieta por línea paterna de" e a seguinte. O formulário pede a nacionalidade de cada avô, e às vezes o dia e o lugar da morte. "Oriental" quer dizer uruguaio; do lado de cá, "natural do Estado Oriental".
+5. Repita a busca nos livros brasileiros do distrito da fronteira. O casamento civil daqui também diz quem é "natural do Estado Oriental".
+
+Exemplo inventado: Otília Curió some dos livros de Jaguarão. A busca `+Jequitibá +"Otilia Curió"` traz um nascimento de 1905 em Treinta y Tres: o filho dela declara a criança "nieta de Bento Jequitibá y Otilia Curió, aquel Brasilero y esta Oriental, ambos fallecidos". Outro registro, de um irmão dela, diz que o pai morreu "en Yaguarón" em agosto de tal ano.
+
+*Engana* porque quem declara é o neto ou o filho, de memória: o ano da morte pode estar errado. A nacionalidade também se troca: num termo brasileiro o escrivão inverteu avô e avó, repetindo a frase do termo vizinho; confira em mais de um registro. "Oriental" diz o país, não a cidade. A busca não acha tudo, porque a leitura do computador erra sobrenomes; zero resultado não quer dizer que não existe. Testado em 31/12/2026 com uma família do 2º distrito de Jaguarão: vieram livros de nascimento e de óbito de Treinta y Tres, de 1885 a 1917, com imagem, e três registros deram a nacionalidade de uma avó e duas datas de morte que não estão nos livros brasileiros on-line. A busca com "Yaguaron" trouxe um deles. Apareceu também um livro de nascimentos de Cerro Largo, 1879 a 1888, na lista de resultados; esse eu não abri. Os outros departamentos não foram testados.
+
 ### Montevidéu, 1816 a 1828: quem veio com a tropa portuguesa
 Serve para a família daqui que diz "natural de Montevidéu" ou "da Espanha" antes de 1830. Oficial e soldado português casaram lá nesses anos. O assento diz posto, terra e pais, e o batismo traz os quatro avós.
 
@@ -811,6 +826,38 @@ Os livros antigos de igreja de Pelotas não estão no FamilySearch: em Imagens, 
 2. Escreva com o nome do casal e os anos.
 
 Exemplo inventado: Bento Jatobá casou em Pelotas em 1852. A busca dá zero, mas ele pode estar na planilha. *Engana:* a planilha não está publicada, e não sei se o grupo atende pedidos. Só li os resumos, em 29/12/2026. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [614](https://github.com/jotage0410/genealogia-brasil/issues/614).
+
+### Jaguarão: onde está cada livro do registro civil, e os do 2º distrito
+A busca por nome falha muito em Jaguarão: o índice do site foi feito por computador e lê mal os sobrenomes, sobretudo os alemães. Os livros estão no FamilySearch, com conta grátis, em dois catálogos. Dá para ir direto ao livro certo.
+
+| O que | Anos | Onde |
+|---|---|---|
+| Nascimentos | 1876 a 1899 | filme 004092641 |
+| Nascimentos | 1899 a 1907 e 1910 a 1915 | filme 004092642 |
+| Nascimentos | 1907 a 1910 e 1916 a 1921 | filme 004092643 |
+| Casamentos | 1889 a 1911 | filme 004092643 |
+| Casamentos | 1911 a 1923 | filme 004092644 |
+| Óbitos | 1876 a 1904 | filme 004092644 |
+| Óbitos | 1904 a 1921 | filme 004092645 |
+| 2º distrito: nascimentos, casamentos e óbitos | de 1897 em diante | filme 004092646 |
+| Habilitações de casamento | 1890 a 1934 | [segundo catálogo](https://www.familysearch.org/pt/search/catalog/olib:2039494) |
+| Óbitos, livros 1 a 10 e 42 a 54 | 1929 a 1939 e 1964 a 1976 | segundo catálogo, um grupo por livro |
+
+Os sete primeiros filmes estão no [primeiro catálogo](https://www.familysearch.org/pt/search/catalog/koha:638106). **Os óbitos de 1939 a 1964 não estão no site:** para esses anos, peça ao cartório.
+
+1. **Livros da cidade até 1921:** abra o filme e veja a grade de miniaturas. Os cadeados separam um livro do outro. O índice fica no **fim** de cada livro, pelo **primeiro nome**, com o número do termo. Digite o número na caixa "Imagem" para pular direto.
+2. **Livros do 2º distrito** (filme 004092646): aqui o índice fica no **começo** do livro. Quem nasceu, casou ou morreu na campanha está nestes livros, e não nos da cidade.
+3. **Busca só pelo prenome, presa ao filme:** `https://www.familysearch.org/pt/search/record/results?q.givenName=Ot*lia&q.filmNumber=004092646`. Troque o nome e o número do filme ou do grupo. Assim o sobrenome mal lido não atrapalha. Para achar os filhos de uma mulher, use `q.motherGivenName` no lugar de `q.givenName`.
+4. Achou no índice do site? Abra a imagem e confira o ano e os pais.
+
+Exemplo inventado: Otília Jequitibá nasceu em 1903 no interior de Jaguarão e a busca por nome não traz nada. No filme 004092646, o índice do começo do livro de 1902 a 1914 tem "Otília" na letra O, com a folha. O óbito dela, em 1965, aparece na busca por `Ot*lia` presa ao grupo do livro 42, indexado como "Otilia Jequitiba Rosa", com o sobrenome do marido de uma testemunha.
+
+*Testado* em 31/12/2026: li na imagem os índices de dois livros de nascimento da cidade e de dois do 2º distrito, e achei por eles quatro nascimentos. A busca por prenome, em 23 grupos de óbito, achou um óbito de 1965 com o sobrenome trocado e um casamento de 1900 indexado com o nome de uma testemunha no lugar do da noiva. *Engana* por quatro motivos:
+
+- Dentro do filme, os livros não estão em ordem de ano, e o título do grupo no site pode não bater com os anos do livro. O filme do 2º distrito aparece como "casamento 1907 a 1929" e tem nascimentos e óbitos desde 1897.
+- O índice do site pode errar o ano e trocar os pais pelos filhos: um óbito de 1902 estava como de 1900.
+- Em alguns grupos, a busca só por prenome responde "inclua o sobrenome" e não busca.
+- Os livros de óbito de 1916 em diante não têm índice no fim, e o livro de nascimentos de 1920 a 1930 (grupo 107222178) está com cadeado.
 
 ## Não serviu
 
