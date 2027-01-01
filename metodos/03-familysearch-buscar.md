@@ -228,6 +228,31 @@ Exemplo inventado: a família lembra dos irmãos Belmiro e Sabiá, mas ninguém 
 
 Testado em 28/12/2026, num estado do Nordeste: dois primeiros nomes incomuns de irmãos, buscados com espaço, deram 2.299 resultados; com `+` nos dois, deram 8. Dica de [feliperfranca](https://github.com/feliperfranca), no [PR 184](https://github.com/jotage0410/genealogia-brasil/pull/184).
 
+### Paes, Pais e Paz: troque uma letra do sobrenome
+Serve quando o casamento "não existe" e você só tentou a grafia da certidão mais nova. O texto completo procura a frase como a máquina leu, e sobrenome antigo que muda uma letra dá outra lista.
+
+1. Busque o casal com a grafia que você tem.
+2. Troque uma letra do sobrenome da mulher e repita, com o mesmo lugar.
+3. Troque também o primeiro nome: Ignacio, Inacio; Catharina, Catherina, Caterina.
+4. Anote cada grafia no diário, com o resultado.
+
+**Exemplo inventado:** Bento Jatobá com "Rita Paes" trouxe só homônimos. Com "Rita Pais", três resultados, e um era o casamento.
+
+**Quando engana:** "pais" também é palavra comum e aparece em muito assento. Use a frase inteira, com o primeiro nome. Testado em 01/01/2027, num livro de casamentos de Sorocaba do século 18: com "Paes", nenhum acerto em 148 resultados; com "Pais", o casamento era o primeiro de três. Dica de [ParksLorna](https://github.com/ParksLorna).
+
+### O batismo não aparece? Busque só os pais
+Serve quando você conhece o nome de adulto, sabe quem devem ser os pais, e nenhum batismo com esse nome aparece. A pessoa pode ter sido batizada com outro primeiro nome.
+
+1. No [texto completo](https://www.familysearch.org/pt/search/full-text), busque só os pais, sem o filho: `+"Nome Sobrenome do pai" +PrimeiroNomeDaMãe`, no estado ou na província.
+2. Apareceu um filho com outro primeiro nome, da mesma época? Compare o nome da mulher, o lugar e a idade.
+3. Procure a casa dos pais numa lista de habitantes. Veja qual dos dois nomes está lá, e se o outro falta.
+4. Repita a busca pelo sogro. Irmãos que casaram na mesma casa podem ter outra dispensa, com a mesma árvore.
+5. Procure um casal com o nome antigo depois do casamento. Existe? São dois irmãos.
+
+**Exemplo inventado:** Bento Jatobá casou por volta de 1850, e não há batismo de Bento. Pelos pais, aparece a dispensa de Benício Jatobá, com o batismo copiado. Na lista de habitantes, a casa dos pais tem Bento, 16 anos, e nenhum Benício.
+
+**Quando engana:** podem ser dois irmãos, e a lista não diz parentesco. Sem um papel que use os dois nomes, fica **provável**. Testado em 01/01/2027, com dispensas da antiga diocese de São Paulo: a busca pelos pais deu 6 resultados, e um era o processo, lido na imagem. Dica de [ParksLorna](https://github.com/ParksLorna).
+
 ### Nome que também é palavra de reza
 
 Alguns primeiros nomes são, ao mesmo tempo, palavras do texto litúrgico: **Hosana, Glória, Conceição, Assunção, Natividade, Salve**. No texto completo eles aparecem em livros de batismo por causa do **rito**, não por causa de uma pessoa, e enchem a lista de falso positivo.
@@ -432,6 +457,19 @@ Livro com texto completo mostra a transcrição ao lado da imagem, e ela muda ju
 5. Anote as imagens que passou.
 
 Serve quando o padre escreveu "ignoram-se os avós", ou quando a máquina leu mal um dos nomes. Cuidado com o nome do padre, que se repete em cada assinatura. Testado em 28/12/2026. Dica de [henriquedpl](https://github.com/henriquedpl), no [PR 87](https://github.com/jotage0410/genealogia-brasil/pull/87).
+
+### Folheie pelo índice de cada folha
+Serve para achar um casamento que a busca por nome não traz e, de passagem, os irmãos e primos do mesmo livro. Em algumas coleções, como [Brasil, Casamentos](https://www.familysearch.org/pt/search/collection/1500709), o visor tem o painel "Índice de imagens", com noivos, pais e data dos assentos daquela folha.
+
+1. Abra uma folha do livro certo, sem a transcrição.
+2. Abra o painel "Índice de imagens".
+3. Passe as folhas e leia só os nomes dos pais.
+4. Folha sem índice? Leia a transcrição, ou a imagem.
+5. Achou? Confira na imagem. Anote as folhas que passou e as que ficaram de fora.
+
+**Exemplo inventado:** a busca por Curió com Jatobá deu zero. No índice das folhas de 1739, Bento Curió e Rita Jatobá estavam lá, com os pais dos dois.
+
+**Quando engana:** nem toda folha tem índice, e painel vazio não quer dizer folha sem assento. O visor pode trocar de coleção no meio do livro e perder o painel. Passando rápido, o aviso de imagem restrita às vezes é falso: abra a folha de novo antes de anotar. O índice erra nomes: é pista, não prova. Testado em 01/01/2027, em mais de duzentas folhas de casamentos de Sorocaba: dois sobrenomes que deram zero na busca estavam no livro. Dica de [ParksLorna](https://github.com/ParksLorna).
 
 ## Deu zero? Ainda não acabou
 
