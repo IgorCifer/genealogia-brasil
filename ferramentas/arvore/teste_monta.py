@@ -679,6 +679,17 @@ class Familia(Casa):
               } return { n: l.length, ruins };""")
             self.assertEqual(r, {'n': self.conta['pessoas'] + self.conta['parentes'], 'ruins': []})
 
+    def test_nascimento_do_filho_nao_vira_o_do_pai(self):
+        """Ficha sem nascimento, com o fato "Nasce a filha": a linha do alto não pode mostrar o ano da filha como se fosse o dele."""
+        self.exemplo()
+        painel = (AQUI / 'js' / '5-painel.js').read_text('utf-8')
+        vida = painel[painel.index('function vidaDe('):painel.index('const htmlVida')]
+        r = self.js("""const datas = { leAnos: () => ({}) }, marco = (q, d) => ({ verbo: q }), diaMes = x => x, lugarNome = x => x, porSexo = (n, m) => m;
+          """ + vida + """
+          const f = fatos => vidaDe({ id: 'ninguem' }, { fatos }).map(x => [x.verbo, x.ano]);
+          return [f([{ ano: 1743, texto: 'Nasce a filha Rita.' }, { ano: 1750, texto: 'Morre o pai, Bento.' }]), f([{ ano: 1743, texto: 'Nasce a filha Rita.' }, { ano: 1720, texto: 'Nasce em Cedro.' }, { ano: 1790, texto: 'Morre em Cedro.' }])];""")
+        self.assertEqual(r, [[], [['Nasceu', 1720], ['Morreu', 1790]]])
+
     def test_parentesco_do_exemplo(self):
         self.exemplo()
         r = self.js("const q = n => [...GENTE.values()].find(x => x.nome === n).id; return Object.fromEntries(['Elias Sabiá Jequitibá', 'Otto Umburana Jequitibá', 'Dora Umburana', 'Caetano Jequitibá', 'Yara Cajueiro', 'Tainá Cajueiro Jequitibá', 'Zulmira Jequitibá', 'Genival Andiroba', 'Marcos Andiroba', 'Sofia Andiroba', 'Durval Guabiroba', 'Mateus Sapucaia', 'Alice Jequitibá Sapucaia', 'Alípio Jequitibá', 'Eulália Pitanga'].map(n => [n, [relacaoCom(q(n)), gerDe(q(n))]]));")

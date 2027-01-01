@@ -60,12 +60,12 @@ function marco(q, d) { // { texto, ano, lugar }: data certa vira ano e dia; o qu
   const aprox = d.ano && new RegExp(`^(?:por volta de|cerca de) ${d.ano}(?:, |\\. ?|$)`, 'i').exec(t); // o ano já está no alto: não se repete
   return { ano: d.ano || null, verbo, diz: aprox ? ['Ano aproximado', maiuscula(t.slice(aprox[0].length).replace(DIA, dataBonita))] : [maiuscula(t.replace(DIA, dataBonita))], oco: !certo };
 }
-function vidaDe(n, c) {
+function vidaDe(n, c) { // "Nasce a filha Rita" e "Morre o pai" são de outra pessoa: não viram o nascimento nem a morte do dono da ficha
   const a = datas.leAnos(n); n = { ...n, nasc: n.nasc?.texto ? n.nasc : a.nasc, morte: n.morte?.texto ? n.morte : a.morte }; // muita gente só tem o texto dos anos: "1870 a 1950"
   const l = [], fatos = c.fatos || [], doFato = (rx, verbo) => { const f = fatos.find(f => rx.test(f.texto) && f.ano); return f && { ano: f.ano, verbo, diz: [diaMes(f.data), lugarNome(f.lugar)] }; };
-  const nasceu = n.nasc?.texto ? marco('Nasceu', n.nasc) : doFato(/^Nasce\b/, 'Nasceu') || doFato(/^É batizad/, porSexo(n, 'Batizado', 'Batizada')); if (nasceu) l.push(nasceu);
+  const nasceu = n.nasc?.texto ? marco('Nasceu', n.nasc) : doFato(/^Nasce\b(?! [oa]s? )/, 'Nasceu') || doFato(/^É batizad/, porSexo(n, 'Batizado', 'Batizada')); if (nasceu) l.push(nasceu);
   const casou = unioesDe(n.id).filter(u => u.par && u.casados && u.ano && ve(u.par)).map(u => ({ ano: u.ano, verbo: `Casou com ${nomeDe(u.par).split(' ')[0]}`, diz: [diaMes(u.data), lugarNome(u.lugar)], oco: u.nivel === 'pista' || u.nivel === 'provavel' })); l.push(...casou.slice(0, 3));
-  const morreu = n.morte?.texto ? marco('Morreu', n.morte) : doFato(/^(Morre|Falece)\b/, 'Morreu') || doFato(/^É (enterrad|sepultad)/, porSexo(n, 'Enterrado', 'Enterrada')); if (morreu) l.push({ ...morreu, fim: true });
+  const morreu = n.morte?.texto ? marco('Morreu', n.morte) : doFato(/^(Morre|Falece)\b(?! [oa]s? )/, 'Morreu') || doFato(/^É (enterrad|sepultad)/, porSexo(n, 'Enterrado', 'Enterrada')); if (morreu) l.push({ ...morreu, fim: true });
   return l;
 }
 const htmlVida = l => l.length ? `<ol class="vidaP" style="--n:${l.length}">${l.map(x => `<li class="${x.oco ? 'oco' : ''}${x.fim ? ' fim' : ''}"><b>${x.ano || '?'}</b><span>${T(x.verbo)}</span>${x.diz.filter(Boolean).map(q => `<small>${T(q)}</small>`).join('')}</li>`).join('')}</ol>` : '';
