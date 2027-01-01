@@ -338,6 +338,10 @@ async function testa(b, arq, [tela, width, height]) {
     await p.evaluate(() => arvore.tudo(false));
   }
 
+  // a data com dúvida entra na ordem pelo ano que ela diz, e não no fim de tudo
+  const ordem = (await p.evaluate(() => ['12/05/1880', '05/1880', '1880', 'antes de 1880', 'depois de 12/05/1880', 'sem data', null].map(dataNum))).join(', ');
+  ok(ordem === '18800512, 18800500, 18800000, 18800000, 18800000, 99990000, 99990000', `a ordem das datas saiu errada: ${ordem}`);
+
   // Datas: a conta de quem vivia, o texto "1870 a 1950" de quem não tem outra data, e o passeio dos anos sem o botão fugir da mão
   const dat = await p.evaluate(async () => {
     const r = [], espera = ms => new Promise(f => setTimeout(f, ms)), C = datas.confere(), HOJE = new Date().getFullYear(); modo('datas'); await espera(300);

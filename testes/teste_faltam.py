@@ -151,6 +151,13 @@ class Faltam(unittest.TestCase):
         self.assertEqual(self.janela("casamento", *avo({"ano": 1895, "texto": "antes de 1895"}, {"ano": 1950}), pos=4)[:2], (1880, 1901))
         self.assertEqual(self.janela("casamento", *avo({"ano": 1895, "texto": "entre 1870 e 1895"}, {"ano": 1950}), pos=4)[:2], (1884, 1901))
 
+    def test_casamento_com_limite_abre_o_periodo(self):
+        for data, quer in (("antes de 1899", (1879, 1899)), ("entre 1890 e 1899", (1890, 1899)), ("depois de 12/05/1899", (1899, 1919)), ("por volta de 1899", (1894, 1904)),
+                           ("12/05/1899", (1899, 1899)), (None, (1899, 1899))):
+            with self.subTest(data=data):
+                casa = ficha(2, "Bento Jatobá", 1870, 1950, fatos=[{"ano": 1899, "data": data, "texto": "Casa com Rita Curió."}])
+                self.assertEqual(self.janela("casamento", casa)[:2], quer)
+
     def test_achado_de_outra_pessoa_da_mesma_linha_nao_vale(self):
         for procurei, resultado, quer in (("batismos: Bento Jatobá; Rita Curió", "achei Rita Curió, imagem 12", "metade"), ("batismos: Bento Jatobá, Rita Curió, Tomé Umbu", "achei o de Rita Curió", "metade"),
                                           ("batismos: Bento Jatobá; Rita Curió", "achei Bento Jathobá, imagem 12", "achado"), ("batismos: Bento Jatobá; Rita Curió", "não achei", "zero"),
