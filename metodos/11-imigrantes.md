@@ -329,6 +329,21 @@ Exemplo inventado: em 1863, Bento Jatobá e Rita Curió batizam um filho na Ribe
 
 *Engana* porque um ano pode estar num caderno à parte, com outro número na série. O mesmo nome de criança se repete muito: confira pais e avós. Testado em dezembro de 2026, em livros de 1849 a 1896 lidos na imagem. Dica de [oprprfbio](https://github.com/oprprfbio), na issue [554](https://github.com/jotage0410/genealogia-brasil/issues/554).
 
+### Portugal: Viana do Castelo antes do livro da igreja, pelos livros da Câmara
+Serve para quem chegou a uma família de **Viana do Castelo** por volta de 1500 a 1600 e não tem batismo para ler. Os livros dos acordos e vereações da Câmara dizem quem morava na vila: quem teve cargo no ano, quem foi chamado para uma reunião e quem assinou. Há livro de 1516, com foto, grátis e sem conta.
+
+1. Abra o [Arquivo e Memória de Viana do Castelo](https://arquivo.cm-viana-castelo.pt/) e procure os livros dos acordos e vereações da Câmara. Entre os mais antigos há os de 1516, 1517 e 1518, 1521, 1525, 1526, 1531, 1533, 1538 e 1543.
+2. Comece pelas **listas de cargos**: juízes, almotacés (fiscais do mercado), jurados e quadrilheiros (guardas de rua). Elas juntam muitos nomes em poucas folhas, e a dos quadrilheiros costuma dizer a rua.
+3. Depois vá às **reuniões com muita assinatura**, quando o povo foi chamado por pregão. Folheie as miniaturas e pare nas folhas que terminam com um bloco de nomes.
+4. Achou o nome? Anote livro, imagem, data e o que o papel diz dele: assinou, foi testemunha, teve cargo.
+5. Compare a [assinatura](06-leitura-de-documentos.md) de um ano com a de outro. É o que separa dois homens de mesmo nome.
+
+Exemplo inventado: Simão Jatobá assina em 1531 e em 1533, com o mesmo traço. Um terceiro papel, de 1538, tem outro traço. Anote os dois primeiros como a mesma pessoa, provável, e o terceiro como dúvida.
+
+*Engana* porque quase nunca diz pai, mulher ou idade: prova que um homem com aquele nome estava na vila, e não que era o seu. Nome comum se repete no mesmo ano. O catálogo não traz os nomes, então não adianta buscar. Use sempre a lista de imagens do próprio livro: os números do endereço não são seguidos, e um número chutado abre papel de outra pessoa. As fotos têm a marca do arquivo: peça autorização antes de publicar.
+
+Testado em 31/12/2026: nove livros, de 1516 a 1543, folheados em parte, e não lidos inteiros. Um nome procurado apareceu em 1531 e em 1533, com a mesma assinatura, e uma vez como testemunha; um segundo nome não apareceu. Não testamos os livros depois de 1543. Dica de [cassianoliveira](https://github.com/cassianoliveira).
+
 ### Portugal: o batismo não está na terra dos pais? Siga os irmãos
 Serve quando se sabe a data de nascimento, mas a pessoa não está na freguesia onde os pais casaram, nem na do pai, nem na da mãe. Família de jornaleiro ou caseiro mudava de freguesia a cada poucos anos.
 
