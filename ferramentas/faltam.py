@@ -174,7 +174,8 @@ def janela(a, pos, fato):
     par = a.p.get(pos ^ 1) or {}
     for f in fatos_da_ficha(p) + fatos_da_ficha(par):
         if CASOU.search(str(f.get("texto") or "")) and monta.ano_de(f.get("ano")):
-            return monta.ano_de(f["ano"]), monta.ano_de(f["ano"]), "", a.lugar(f.get("lugar"))
+            casou, c_de, c_ate, c_como = limites({"ano": f["ano"], "texto": f.get("data")})
+            return c_de or casou - 20, c_ate or max(casou, min(casou + 20, a.hoje)), c_como, a.lugar(f.get("lugar"))  # o lado aberto vai até 20 anos
     # sem o dia do casamento, os palpites são a terra da noiva e o lugar onde nasceu o filho
     perto_dela = [a.lugar(x["nasc"]["lugar"]) for x in (a.p.get(pos | 1), None if (pos >> 1) in a.vivas else a.p.get(pos >> 1), p) if x and isinstance(x.get("nasc"), dict) and x["nasc"].get("lugar")]
     palpites = list(dict.fromkeys(x["nome"] for x in perto_dela))[:2]
