@@ -308,7 +308,7 @@ Exemplo inventado: Rita Curió morreu em 1912. Pelo nome da pasta, você desisti
 **Do estado:** livros; catálogo de documentos de imigrantes (1861 a 1984); nenhuma pasta de cidade com arquivo.
 
 ### Pernambuco
-**Do estado:** Fundo Orlando Cavalcanti, caixas 1 a 218; Memorial da Justiça.
+**Do estado:** Fundo Orlando Cavalcanti, caixas 1 a 218 (só a lista; os papéis estão no IAHGP, no Recife: [como pedir](pernambuco.md#iahgp-o-fundo-orlando-cavalcanti-e-como-pedir)); Memorial da Justiça.
 
 - **Bom Conselho:** casamentos (1842 a 1882)
 - **Brejo da Madre de Deus:** casamentos (1799 a 1940)

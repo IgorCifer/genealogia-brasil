@@ -1,6 +1,6 @@
 # Pernambuco
 
-Quem conferiu e quando: brunomartinsmv, dezembro de 2026. Endereços verificados via HTTP em 27/12/2026; fontes que dependem de navegador, login ou estavam fora do ar no dia estão registradas abaixo. O portal de catálogos do Arquivo Público foi conferido por [Lucasilva999](https://github.com/Lucasilva999) em 28/12/2026. As partes sobre o Agreste também são dele, de 23 a 28/12/2026.
+Quem conferiu e quando: brunomartinsmv, dezembro de 2026. Endereços verificados via HTTP em 27/12/2026; fontes que dependem de navegador, login ou estavam fora do ar no dia estão registradas abaixo. O portal de catálogos do Arquivo Público foi conferido por [Lucasilva999](https://github.com/Lucasilva999) em 28/12/2026. As partes sobre o Agreste também são dele, de 23 a 28/12/2026, e a do IAHGP, de 01/01/2027.
 
 ## Pela internet
 
@@ -8,6 +8,7 @@ Quem conferiu e quando: brunomartinsmv, dezembro de 2026. Endereços verificados
 |---|---|---|---|
 | [Ficha do APEJE no CONARQ](https://www.gov.br/conarq/pt-br/servicos-1/consulta-as-entidades-custodiadoras-de-acervos-arquivisticos-cadastradas/entidades-custodiadoras-no-estado-de-pernambuco/arquivo-publico-estadual-jordao-emerenciano) | Dados oficiais, endereço e contatos do Arquivo Público Estadual Jordão Emerenciano (documentos coloniais, imperiais, sesmarias, correspondência da província, DOPS e jornais) | Serve de reserva: o [site do arquivo](https://www.arquivopublico.pe.gov.br) falhou em 27/12/2026 e voltou em 28/12/2026 | endereço abriu em 27/12/2026 |
 | [Catálogos do APEJE](https://www.acervo.arquivopublico.pe.gov.br/index.php/acervo-iconografico) | Cerca de 20 listas em PDF do que o arquivo guarda: petições, câmaras, prefeituras, polícia, terras, passaportes, cartórios. É a lista, não o documento | Grátis, sem login. Abra o catálogo, baixe o PDF e procure com Ctrl+F o nome antigo **e** o atual do lugar. Anote o código do volume para pedir ao arquivo. Veja [os que mais servem](#catálogos-do-arquivo-público) | em 28/12/2026 baixei nove PDFs e li a parte de terras, petições e cartórios. Não vi nenhum documento |
+| Fundo Orlando Cavalcanti, do IAHGP: lista das caixas [1 a 180](https://docs.google.com/spreadsheets/d/1HNB4-At0VSuN_e1tb-NwXA8lb0ylfc72m2Gfrs_jP-4/edit) e [181 a 218](https://docs.google.com/spreadsheets/d/1aC7AqIo67ab2sw6dOeUucyVFiDESBXPrf10ZrtG1DFI/edit), no acervo [BrasilisGen](brasilisgen.md) | Inventários, testamentos, sesmarias e anotações de um genealogista, sobretudo do Agreste e do Sertão, dos anos 1700 aos 1900. É a lista, não o documento | Grátis, sem login. Ctrl+F pelo nome e pelo lugar, e anote a caixa. Veja [como pedir](#iahgp-o-fundo-orlando-cavalcanti-e-como-pedir) | em 01/01/2027 procurei lugares e sobrenomes nas duas listas, e voltaram. Não vi nenhum documento |
 | FamilySearch, Igreja Católica (1762 a 2002) e Registro Civil de Pernambuco (1804 a 2023) | Batismos, casamentos, óbitos paroquiais e registros civis do Recife, Olinda, Zona da Mata, Agreste e Sertão | Conta grátis no navegador ([Pesquisar no FamilySearch](https://www.familysearch.org/pt/search/)). Procure também pelo Catálogo e em Imagens, porque muitas freguesias do interior só aparecem navegando por lugar | exige login no navegador; não testado aqui |
 | FamilySearch, texto completo: "Recife, Pernambuco. Genealogies" | Recortes de livros e notas de genealogistas sobre famílias de Pernambuco, também do século 20. Serve para achar para onde foi cada ramo | Conta grátis. Junte dois termos obrigatórios: `+"Barão do Jatobá" +"Curió"`, com o título na grafia antiga (Marquez). Veja também a imagem seguinte: a lista continua. Folha deitada sai ilegível: gire em "Ajustar imagem" | testado em 27/12/2026: um título e um sobrenome trouxeram a folha certa. É livro, não registro, e pode pular filho. Dica de [pedroapsm](https://github.com/pedroapsm), na issue [267](https://github.com/jotage0410/genealogia-brasil/issues/267) |
 | [Hemeroteca Digital Brasileira](https://memoria.bn.gov.br/hdb/uf.aspx), Biblioteca Nacional | Destaque para o *Diario de Pernambuco* (o jornal em circulação mais antigo da América Latina, desde 1825), além de folhas de Olinda, Goiana, Caruaru, Garanhuns e Petrolina | Grátis no navegador; pede código de verificação ao abrir páginas. O *Diario de Pernambuco* noticiava óbitos, editais, navios e negócios de todo o Nordeste, não só de Pernambuco | usado em pesquisas anteriores; exige navegador e código |
@@ -123,9 +124,38 @@ Serve para o Recife depois de 1926, onde a coleção da Flórida já acabou. Al�
 
 **Arquivo Público Estadual Jordão Emerenciano (APEJE)**, no Recife (endereços e contatos na [ficha do CONARQ](https://www.gov.br/conarq/pt-br/servicos-1/consulta-as-entidades-custodiadoras-de-acervos-arquivisticos-cadastradas/entidades-custodiadoras-no-estado-de-pernambuco/arquivo-publico-estadual-jordao-emerenciano)). Custodia os livros de sesmarias, a correspondência dos governadores e presidentes de província, códices coloniais, jornais locais e o acervo da DOPS-PE. A [página de contato](https://www.arquivopublico.pe.gov.br/fale-conosco) diz Rua do Imperador Dom Pedro II, 371, Santo Antônio, das 8h às 14h, e traz o e-mail de atendimento (lida em 28/12/2026). A página de horários só diz "Em breve": confirme antes de ir.
 
-**Instituto Arqueológico, Histórico e Geográfico Pernambucano (IAHGP)**, no Recife ([arqueologico.com.br](https://arqueologico.com.br/), retornou HTTP 403 para programa em 27/12/2026; testar no navegador). Mantém biblioteca histórica, revista própria desde 1863 e manuscritos sobre Pernambuco colonial e imperial.
+**Instituto Arqueológico, Histórico e Geográfico Pernambucano (IAHGP)**, no Recife, Rua do Hospício, 130 ([arqueologico.com.br](https://arqueologico.com.br/)). Mantém biblioteca histórica, revista própria desde 1863 e manuscritos sobre Pernambuco colonial e imperial. Pesquisa só aos sábados, com agendamento. Guarda inventários do interior que saíram dos cartórios: veja [como pedir](#iahgp-o-fundo-orlando-cavalcanti-e-como-pedir).
 
 **Memorial da Justiça de Pernambuco (TJPE)**, no Recife. Reúne processos judiciais históricos, inventários e testamentos recolhidos de comarcas antigas. Segundo [notícia de 19/11/2009](https://oabpe.org.br/cgj-pe-recebe-acervo-de-registro-civil-digitalizado/), recebeu também cópia digital do registro civil do estado, de 1889 a 2005, feita pela Sociedade Genealógica de Utah. Pode ajudar quando a imagem tem cadeado no FamilySearch. Só li a notícia, em 28/12/2026: não testei o acesso nem sei se a consulta continua. Pergunte antes de ir.
+
+## IAHGP: o Fundo Orlando Cavalcanti e como pedir
+
+**O que é.** O acervo de um juiz e genealogista (1919 a 1984), doado pela família ao instituto. Segundo a [página do arquivo](https://arqueologico.com.br/acervos/arquivo/), são cerca de 160 caixas de papéis judiciais e de cartório e cerca de 60 de cartas, notas e cópias.
+
+**Para que serve.** Ele recolheu inventários e testamentos dos cartórios do interior. Se o inventário não está no cartório da comarca, pode estar aqui. Um pesquisador conta no *Diario de Pernambuco* que procurou nos cartórios e não achou nada, e depois encontrou a maioria no fundo ([parte 1](https://www.diariodepernambuco.com.br/noticia/politica/2017/11/samuel-albuquerque-a-botija-de-orlando-cavalcanti-i.html), [parte 2](https://www.diariodepernambuco.com.br/noticia/politica/2018/01/samuel-albuquerque-a-botija-de-orlando-cavalcanti-ii.html)).
+
+**O que há nas listas** (caixas [1 a 180](https://docs.google.com/spreadsheets/d/1HNB4-At0VSuN_e1tb-NwXA8lb0ylfc72m2Gfrs_jP-4/edit) e [181 a 218](https://docs.google.com/spreadsheets/d/1aC7AqIo67ab2sw6dOeUucyVFiDESBXPrf10ZrtG1DFI/edit)):
+- **Processos:** Paudalho, Pesqueira, Cabrobó, Garanhuns, Buíque e Cimbres aparecem em mais de cem linhas cada um. Há também Águas Belas, Brejo da Madre de Deus, Pedra, Tacaratu, Flores e outros.
+- **Cadernetas de anotações por lugar:** por exemplo, a 37 (Brejo da Madre de Deus), a 46 (Águas Belas, Bom Conselho, Cimbres, Garanhuns e Quebrangulo), a 59 (Garanhuns) e a 74 (Buíque).
+- **Catálogo por família**, em ordem alfabética, nas caixas 215 e 216.
+
+**Como pedir.** Passos do [post do instituto de 30/10/2026](https://www.instagram.com/p/DfILVaAFbj5/):
+1. Escreva para o e-mail da [página de contatos](https://arqueologico.com.br/contatos/), com a palavra **PESQUISA** no assunto, e peça o catálogo de documentos.
+2. Mande a referência completa: fundo, caixa e documento. As listas acima já dão isso, mas são de 2022 e 2023: peça que confirmem a caixa.
+3. Agende. A pesquisa é aos sábados, das 8h às 12h. A [página de visitas](https://arqueologico.com.br/visitas/) diz 8h30 às 11h30: confirme.
+4. Mora longe? A mesma página oferece "consultas remotas" por esse e-mail. Pergunte se mandam cópia e quanto custa.
+
+**Exemplo inventado:** "PESQUISA: Fundo Orlando Cavalcanti, caixa 300, inventário de Bento Jatobá, inventariante Rita Curió, 1850. É possível receber cópia digital? Há custo?"
+
+**Quando engana:**
+- O instituto **não pesquisa nem transcreve**. "Procurem a família Jatobá" não serve: mande a caixa e o documento.
+- Muitos processos estão na lista sem o lugar. Procure também só pelo nome, com as grafias antigas.
+- As cadernetas aparecem nas duas listas, com números de caixa diferentes. Cite os dois.
+- O [catálogo na internet](https://biblioteca.bib.br/Biblivre5/iahgp) é de livros. Em 01/01/2027, "inventário Garanhuns" não trouxe nada ali.
+- O estado de muitos papéis é ruim (fungo, rasgos). Pode não dar para manusear.
+- Há recesso no fim do ano: o [de 2026](https://www.instagram.com/instituto_arqueologico/p/DhQp5vByJKG/) vai de 23/12 a 08/01/2027.
+
+**O que testei, em 01/01/2027:** procurei nomes e lugares nas listas, sem ler linha a linha, e li as páginas e os posts. **Não pedi nenhum documento.** Não achei escrito se a pesquisa ou a cópia são grátis, nem se pode fotografar: pergunte.
 
 ## Igreja
 
@@ -363,12 +393,13 @@ A certidão velha do Recife traz o número antigo do cartório. Quem procura ess
 ## Não serviu
 
 - **Portal `www.arquivopublico.pe.gov.br` e `arquivopublico.pe.gov.br`**: falhou na resolução de DNS em 27/12/2026, mas **os dois endereços abriram em 28/12/2026**. Se cair de novo, use a ficha do CONARQ ou o portal de catálogos, que fica em outro endereço.
-- **Endereço `www.iahgp.org.br`**: domínio inexistente no DNS em 27/12/2026. O portal do instituto fica em `arqueologico.com.br` (bloqueou acesso automatizado com HTTP 403; abrir no navegador).
+- **Endereço `www.iahgp.org.br`**: domínio inexistente no DNS em 27/12/2026. O portal do instituto fica em `arqueologico.com.br`, que deu HTTP 403 a programa nesse dia e abriu em 01/01/2027.
 
 ## Falta escrever
 
 - Controle prático nas coleções pernambucanas do FamilySearch logado, fora do Agreste (IDs diretos e lista de municípios com restrição).
 - Regras atuais de consulta e cópia digital no Arquivo da Arquidiocese de Olinda e Recife, no APEJE e no Memorial da Justiça do TJPE.
+- IAHGP: se mandam cópia a quem mora longe, quanto custa e se pode fotografar.
 - No Agreste: ler o miolo dos nascimentos de Águas Belas e dos livros de Correntes, Igapó, Saloá, Brejão, Jupi e Angelim.
 - Acervos regionais de Caruaru, Garanhuns, Goiana, Petrolina e Sertão do Pajeú.
 
