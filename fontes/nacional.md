@@ -86,6 +86,8 @@ Quando o pai aparece, ele também serve de busca: sobrenome mais o primeiro nome
 
 O registro pode ter sido feito em outra cidade. A divergência, por si só, não identifica um erro nem prova onde ocorreu a morte. Em 31/12/2026, conferi três fichas. Uma trazia municípios diferentes, outra mostrava uma diocese na busca e um município na anotação, e a terceira informava só a UF na anotação.
 
+**Faltou o cartório na ficha do falecido? Abra também a ficha do pai ou da mãe dele.** Cada óbito gera fichas separadas para o morto e para os pais, e às vezes o livro, a folha e o termo só aparecem na anotação de uma delas. Com esses números dá para pedir também a certidão de um filho já falecido, que ajuda a chegar aos avós. Exemplo inventado: a ficha de Otomar Jatobá só traz o dia, e a da mãe, Rita Curió, no mesmo óbito, traz o livro e a folha. Engana porque o nascimento pode repetir o dia da morte, com um ano absurdo. Testado em 31/12/2026, com cinco pessoas do Rio Grande do Sul. Dica de [bruschu](https://github.com/bruschu).
+
 ### Diário de Justiça Eletrônico Nacional: o falecido que foi servidor ou parte em processo
 As publicações dos tribunais do país têm busca pelo nome da parte, no [site do CNJ](https://comunica.pje.jus.br). Ação coletiva de servidores lista os autores pelo nome completo, e o texto costuma dizer o cargo e a época. Também aparecem inventário e habilitação de herdeiros.
 
