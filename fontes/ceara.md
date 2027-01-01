@@ -246,6 +246,25 @@ Serve para saber, antes de começar, se vale procurar on-line ou se é melhor pe
 Exemplo inventado: Bento Jatobá Curió batizou filhos por volta de 1910. Com o sobrenome Curió vêm dois batismos. Com Jatobá, no lugar Imperatriz, vem mais um, num livro de Itapajé. Já uma filha casada em 1970 não está nos filmes: peça a certidão em inteiro teor.
 
 *Engana* porque a transcrição erra muito nome, e zero não prova ausência. O padre também trocava o sobrenome da mãe de um filho para outro. Não testamos os batismos de 1928 a 1937, de junho a dezembro de 1942, de 1944 a 1945 e de 1946 a 1950. Nos livros mais novos há gente viva: use só para quem já morreu. Testado em 29 e 30/12/2026, com conta grátis, em casa. Como controle, dois batismos já conhecidos voltaram na mesma busca. Dica de [gabeldev](https://github.com/gabeldev).
+## Cascavel: óbito de antes de 1923 só no cartório, e fechado em casa
+
+Serve para quem procura um óbito em Cascavel antes de junho de 1923. Os óbitos da igreja de Cascavel que estão no FamilySearch começam em junho de 1923 (filme 004815788). Para antes disso, sobra o cartório.
+
+| Livros | Onde | O que vimos |
+|---|---|---|
+| Óbitos da igreja de Cascavel, jun/1923 a mar/1929 | Filme 004815788 | Páginas abertas e com transcrição |
+| [Registro civil de Cascavel](https://www.familysearch.org/pt/search/catalog/koha:467164), óbitos 1889 a 1922 | Filme 8107025, itens 5 a 12 | Cadeado nas imagens 1 e 1800 |
+| Idem, óbitos 1889 a mar/1927 | Filme 8162136 | Cadeado nas imagens 1 e 2500 |
+| Idem, óbitos 1922 a 1925 | Filme 8157685, itens 23 a 25 | Cadeado na imagem 1 |
+
+1. Procure primeiro no livro da igreja, se a morte pode ser de junho de 1923 em diante.
+2. Para antes, abra o catálogo do registro civil e anote o filme e o item da linha de óbitos do ano que você quer.
+3. Peça para ver as imagens num centro de FamilySearch (há um em Fortaleza) ou numa biblioteca afiliada. Sem ir até lá, peça a certidão ao cartório de Cascavel, com o ano aproximado.
+
+Exemplo inventado: Rita Curió já tinha morrido quando o filho casou em 1925, mas não aparece nos óbitos da igreja de 1923 a 1925. O óbito deve estar no cartório, filme 8107025, entre 1900 e 1922.
+
+*Engana* porque a busca de texto completo dá zero nos filmes do cartório, até para "Silva": eles não têm transcrição, e zero não quer dizer que a pessoa não está lá. O cadeado vale em casa, com conta grátis. No centro, a imagem pode abrir. Testado em 01/01/2027.
+
 ## Várzea Alegre: casamentos de 1902 a 1917 em livro de batismo
 Serve para quem procura um casamento em Várzea Alegre, ou no antigo povoado do Junco, e acha que o livro não existe. Os livros com título de casamento vistos na busca vão de 1882 a 1902 e recomeçam em 1917. Muitos casamentos desse intervalo estão em dois livros que o FamilySearch chama de "Registros de Batismo": 1902 a 1905 e 1909 a 1917.
 
