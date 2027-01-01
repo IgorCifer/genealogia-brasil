@@ -103,6 +103,14 @@ Testado em 31/12/2026, com conta grátis: li pelo nome na margem os batismos de 
 
 Exemplo inventado: Georg Curió, 40 anos, chega em 1861 com Carl, de 15, e "[um nascido a bordo]". Carl Curió casa na colônia em 1868, com 22 anos: a idade bate. *Engana* quando vêm vários casais juntos, porque o índice não diz de quem é o bebê. Testado em 29/12/2026: achamos uma anotação assim no volume 2. O passo 4 não foi testado. Dica de [patrickbatista42](https://github.com/patrickbatista42).
 
+**Leia também os companheiros da mesma folha, e desconfie de `"Rússia"` no volume 1.**
+1. Anote o par fundo/ano e o número de folha (`fl.`) da entrada que você achou.
+2. Procure no mesmo volume todas as pessoas com o mesmo número de folha e ano. Isso reconstrói o grupo de viagem, separa linhagens homônimas vindas de regiões diferentes e denuncia ano ou volume arrastado por erro da linha de cima.
+3. No volume 1, se um imigrante germânico aparecer como `"Rússia"` em 1861/1862 (`MA p/ PRESP`), confira o manuscrito antes de descartar: houve queda do `"P"` inicial de `"Prússia"` em todas as 30 ocorrências de `"Rússia"` concentradas em duas folhas seguidas daquele lote.
+4. Nos **Memoriais de Lotes**, o mesmo número de lote (por exemplo, `lote 12`) se repete em linhas ou rios diferentes da mesma colônia. Vizinhança física real exige coincidir também a linha colonial e a folha do códice.
+
+Exemplo inventado: no índice, Bento Jatobá e Simão Sabiá aparecem no "lote 12" da mesma colônia, mas em folhas diferentes; só viram vizinhos de terra quando dividem a mesma folha e a mesma linha colonial. *Engana* porque folhas de navio podem juntar duas embarcações ou dois destinos; confirme sempre no manuscrito original. Testado em 29 e 30/12/2026 nos índices de imigrantes e memoriais do APESC.
+
 ### Joinville: óbitos do distrito de Pedreira guardados como Maranhão e Ceará
 Pedreira é o nome antigo de Pirabeiraba, distrito de Joinville. O nome [mudou depois da Segunda Guerra](https://www.nsctotal.com.br/?p=2609750). Três livros de óbito dali estão no FamilySearch com o lugar errado, e por isso não saem na lista de Joinville:
 
@@ -121,13 +129,6 @@ São talões, com cerca de 200 imagens cada filme. Cada folha repete um termo do
 Exemplo inventado: Rita Curió morreu em Pedreira em 1942. A busca com Santa Catarina no lugar não traz o talão. Só com o número do filme e o sobrenome, ele vem como se fosse do Maranhão, com o nome dos pais.
 
 *Engana* porque a folha impressa diz só "Pedreira", sem o estado. Não confunda com Pedreiras, no Maranhão, nem com Pedreira, em São Paulo. As primeiras imagens têm cadeado: vá para o meio do livro. Testado em 31/12/2026, com conta grátis, em casa: li na imagem folhas dos três livros, com Joinville, a Estrada Dona Francisca e o cemitério protestante, e passei a lista dos 298 conjuntos de Joinville. Do filme 004143850, só vi a lista.
-**Leia também os companheiros da mesma folha, e desconfie de `"Rússia"` no volume 1.**
-1. Anote o par fundo/ano e o número de folha (`fl.`) da entrada que você achou.
-2. Procure no mesmo volume todas as pessoas com o mesmo número de folha e ano. Isso reconstrói o grupo de viagem, separa linhagens homônimas vindas de regiões diferentes e denuncia ano ou volume arrastado por erro da linha de cima.
-3. No volume 1, se um imigrante germânico aparecer como `"Rússia"` em 1861/1862 (`MA p/ PRESP`), confira o manuscrito antes de descartar: houve queda do `"P"` inicial de `"Prússia"` em todas as 30 ocorrências de `"Rússia"` concentradas em duas folhas seguidas daquele lote.
-4. Nos **Memoriais de Lotes**, o mesmo número de lote (por exemplo, `lote 12`) se repete em linhas ou rios diferentes da mesma colônia. Vizinhança física real exige coincidir também a linha colonial e a folha do códice.
-
-Exemplo inventado: no índice, Bento Jatobá e Simão Sabiá aparecem no "lote 12" da mesma colônia, mas em folhas diferentes; só viram vizinhos de terra quando dividem a mesma folha e a mesma linha colonial. *Engana* porque folhas de navio podem juntar duas embarcações ou dois destinos; confirme sempre no manuscrito original. Testado em 29 e 30/12/2026 nos índices de imigrantes e memoriais do APESC.
 
 ## Presencial
 

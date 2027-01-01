@@ -68,9 +68,7 @@ Até 31/12/1943 a cidade se chamava **Santa Luzia** ([ficha do IBGE](https://bib
 
 *Engana* porque quem mora perto do Distrito Federal pode ter morrido em hospital de lá, e o óbito fica lá. Há outras cidades chamadas Santa Luzia. Visto em 29/12/2026, sem fazer pedido. Dica de [MagnusIIIBR](https://github.com/MagnusIIIBR), na issue [342](https://github.com/jotage0410/genealogia-brasil/issues/342).
 
-**Livro das famílias antigas.** Gelmires Reis publicou em 1929 uma genealogia das famílias de Santa Luzia. Procure o livro em biblioteca pelo autor. Há uma [cópia no Scribd](https://pt.scribd.com/document/565116668/Genealogia-de-Santa-Luzia), posta por um usuário do site; não conferimos os direitos dela. Ali, o campo **Buscar no documento**, à esquerda, mostra quantas vezes o sobrenome aparece e leva a cada página, sem baixar nem pagar.
-
-Exemplo inventado: "Curió" aparece cinco vezes, e uma delas traz os filhos de Bento. *Engana* porque a busca lê texto automático e perde nome mal lido: teste antes um sobrenome que você já viu no livro. E livro não é registro: serve de pista. Testado em 30/12/2026.
+**Livro das famílias antigas.** Gelmires Reis publicou em 1929 uma genealogia das famílias de Santa Luzia. Procure o livro em biblioteca pelo autor. Exemplo inventado: o livro traz os filhos de Bento Curió. *Engana* porque livro não é registro: serve de pista.
 
 ## Goiânia: em qual cartório pedir, pelo ano
 Serve para não pedir certidão a um cartório que ainda não existia. As datas são as da [lista do Tribunal](https://www.tjgo.jus.br/files/2026/07%20-%20Julho/Lista_Vacancia.pdf) de julho de 2026.

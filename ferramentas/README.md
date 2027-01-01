@@ -87,13 +87,13 @@ python3 ferramentas/buscar_texto.py minha-familia/livros/livro.txt "Vila do Ipê
 
 O `--ocr` usa o leitor do próprio Mac (precisa das ferramentas de desenvolvedor da Apple). Com `--rapido` sai em segundos, mas erra mais; com `--sem-cortar` não divide páginas deitadas ao meio. No Windows 10 e 11, usa o leitor do próprio Windows, também sem instalar nada: se os acentos saírem errados, adicione Português (Brasil) em Configurações, Hora e idioma, Idioma. No Linux, instale o [OCRmyPDF](https://ocrmypdf.readthedocs.io) (para PDF) ou o `tesseract` (para fotos avulsas) com o idioma português. Para PDFs grandes, use `--de` e `--ate` para ler só o trecho que interessa.
 
-**No Windows, o PDF com texto trava antes disso.** Para PDF que já tem texto, o `pdf_texto.py` chama o `pdftotext`, do pacote poppler. No Linux e no Mac ele se instala com um comando; **no Windows não vem nada**, e a saída sugerida é baixar um zip solto, descompactar e mexer no PATH na mão. Enquanto isso não muda no script, o caminho curto é a biblioteca `pypdf`:
+**No Windows, PDF que já tem texto pede um programa a mais.** Para PDF que já tem texto, o `pdf_texto.py` chama o `pdftotext`, do pacote poppler. No Linux e no Mac ele se instala com um comando; **no Windows não vem nada**, e a saída sugerida é baixar um zip solto, descompactar e mexer no PATH na mão. Enquanto isso não muda no script, o caminho curto é a biblioteca `pypdf`:
 
 ```bash
 py -m pip install pypdf
 ```
 
-e ler o PDF por ela, com o leitor do próprio Claude. Funciona em qualquer sistema, sem programa de fora, e dá conta de volume grande: testado em 31/12/2026 com um diário oficial de 1955, de 961 páginas e 109 MB. Ela só lê PDF que **já tem texto**; PDF que é foto pura continua precisando do `--ocr`. Dica de [ferrazrafael2003-art](https://github.com/ferrazrafael2003-art).
+Depois, o Claude lê o PDF com ela. Funciona em qualquer sistema, sem programa de fora, e dá conta de volume grande: testado em 31/12/2026 com um diário oficial de 1955, de 961 páginas e 109 MB. Ela só lê PDF que **já tem texto**; PDF que é foto pura continua precisando do `--ocr`. Dica de [ferrazrafael2003-art](https://github.com/ferrazrafael2003-art).
 
 Achou? Abra a imagem da página. A leitura automática troca letra e data.
 

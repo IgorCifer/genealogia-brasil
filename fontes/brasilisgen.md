@@ -67,7 +67,7 @@ Exemplo inventado: o índice de inventários da cidade de Rita Curió não abre.
 | Guaramiranga | livros e textos sobre o lugar |
 | Ibaretama | outros documentos |
 | Ibiapina | inventários (índice, relação ou livro), casamentos |
-| Icapuí | óbitos (1877 a 1916; a pasta diz 1907, veja a nota no fim do Ceará) |
+| Icapuí | óbitos (1877 a 1916; a pasta diz 1907). [O que há dentro](#icapuí-o-livro-de-óbitos-vai-até-1916-e-não-1907) |
 | Icó | inventários (índice, relação ou livro) (1824 a 1899), processos de inventário ou testamento (1798 a 1872), terras (1854), batismos (1728 a 1775), Guarda Nacional (1886), outros documentos (1760 a 1899) |
 | Iguatu | inventários (índice, relação ou livro) (1767 a 1939), processos de inventário ou testamento (1906 a 1930), terras (1856), nascimentos (1917 a 1926), casamentos (1890 a 1892), eleitores e censo (1897), livros e textos sobre o lugar |
 | Independência | inventários (índice, relação ou livro), eleitores e censo (1898) |
@@ -132,6 +132,7 @@ Serve para achar o pai de um adulto e o número do papel antes de pedir ao cart�
 Exemplo inventado: Rita Curió nasceu em 1909 e não tem batismo na internet. O índice de 1933 a mostra registrada aos 24 anos, com o pai, Simão Curió, a mãe, o registro e a folha.
 
 Testado em 31/12/2026: nascimentos e eleitores lidos inteiros na imagem; os outros procurados por palavra, no texto lido por máquina, com três páginas conferidas na imagem. *Engana:* no livro 3 de nascimentos, quase tudo do registro 118 ao 157 está como "ilegível". Os eleitores não trazem Aracoiaba, que já era município, nem quem não sabia ler. A transcrição das terras pula os registros 1092 a 1146. Numa habilitação de Capistrano, as duas listas dão noivas diferentes. E há registros de crianças dos anos 1930, que podem estar vivas: não copie.
+
 ### Redenção: a lista de noivos escondida nos autos do cartório
 
 Serve para saber se um casal casou no civil em Redenção, e em que ano, antes de pedir o processo no Arquivo Público do Ceará. A habilitação costuma dar os pais dos noivos.
@@ -145,7 +146,9 @@ O arquivo se chama [APEC - Autos do cartório do registro civil de Redenção - 
 Exemplo inventado: o primeiro filho de Bento Jatobá e Rita Curió nasceu em 1913. Na lista, os dois aparecem no ano de 1912, com o número 9.
 
 Testado em 31/12/2026: as 49 páginas lidas na imagem. Não pedimos nenhum processo. *Engana:* a busca por palavra falha, porque a letra está torta e apagada na margem. Faltam os anos de 1908, 1915, 1919, 1928 e 1930. Quem casou só na igreja não entra.
-**Icapuí: o livro de óbitos vai até 1916, e não 1907.** A [pasta](https://drive.google.com/embeddedfolderview?id=1UczLJzRedl3XrCOpePJ-1CH_01YUWoXx#list) se chama "Óbitos (1877 a 1907)", mas as 204 fotos vão de janeiro de 1877 a agosto de 1916. É a paróquia de Areias, hoje Ibicuitaba. O óbito de criança diz os pais, e o de adulto casado diz o cônjuge.
+
+### Icapuí: o livro de óbitos vai até 1916, e não 1907
+A [pasta](https://drive.google.com/embeddedfolderview?id=1UczLJzRedl3XrCOpePJ-1CH_01YUWoXx#list) se chama "Óbitos (1877 a 1907)", mas as 204 fotos vão de janeiro de 1877 a agosto de 1916. É a paróquia de Areias, hoje Ibicuitaba. O óbito de criança diz os pais, e o de adulto casado diz o cônjuge.
 
 1. Abra a pasta e entre na foto. Cada uma mostra duas páginas.
 2. Leia o nome do morto na margem, e os pais ou o cônjuge no texto.
@@ -194,7 +197,7 @@ Exemplo inventado: Rita Curió morreu em 1912. Pelo nome da pasta, você desisti
 - **Jacobina:** 20 livros da matriz de Santo Antônio, em fotos, sem transcrição nem índice. Os anos **não** são seguidos:
   - Batismos: 1814 a 1818, 1818 a 1836, maio de 1834 a janeiro de 1841 (com salto de abril de 1838 a junho de 1840), 1872 a janeiro de 1875, junho de 1884 a agosto de 1886, agosto de 1886 a novembro de 1888, 1917 a 1920. Não há de 1842 a 1871, de 1875 a 1883, de 1889 a 1916, nem depois de 1920.
   - Casamentos: 1814 a 1825, junho de 1825 a novembro de 1835, 1841 a março de 1859, 1872 a 1877, 1877 a 1883, 1883 a 1889, 1889 a 1892, 1896 a 1915, 1915 a 1925, 1926 a maio de 1930. Não há de dezembro de 1835 a 1840, nem de abril de 1859 a 1871.
-  - **O livro de batismos "1834 a 1841" é de outra paróquia.** O termo de abertura diz "Matriz velha de Santo Antonio da Jacobina", e os assentos falam em "Jacobina Velha" e tratam a "Jacobina Nova" como outro lugar. Não achou ali alguém da vila? Isso não prova nada: os batismos da vila nesses anos não estão no acervo.
+  - **O livro de batismos "1834 a 1841" é de outra paróquia.** O termo de abertura diz "Matriz velha de Santo Antonio da Jacobina", e os assentos falam em "Jacobina Velha" e tratam a "Jacobina Nova" como outro lugar. Não achou ali alguém da vila? Isso não prova nada: os batismos da vila de 1837 a 1841 não estão no acervo.
   - O livro de casamentos "1825 a 1842" só tem foto até a folha 106, de 22 de novembro de 1835. Em 1828, de junho a novembro, a tinta quase sumiu.
   - Óbitos: 1814 a 1826, 1826 a 1858, 1872 a junho de 1881.
   - A pasta de óbitos "1870" engana: o livro vai de janeiro de 1872 a 15 de junho de 1881. Na de casamentos "1841 a 1859", as fotos 124 a 135 são de outro livro, de 1815 a 1824.
@@ -322,7 +325,7 @@ Exemplo inventado: Rita Curió morreu em 1912. Pelo nome da pasta, você desisti
 ### Piauí
 **Do estado:** donos de terra em 1762; mapa de sesmarias de 1674.
 
-- **Campo Maior:** 4 PDFs de imagem da Freguesia de Santo Antonio, sem transcrição nem índice: batismos rotulados 1839 a 1843 (100 páginas, fora de ordem: 1835 a 1837 e 1842 a 1844) e 1846 a 1848 (72 páginas, desde a folha 207, julho de 1846; falta 1844 a 1845); óbitos 1824 a 1838 (99 páginas, misto: páginas 1 a 11 são óbitos de 1831 a 1838 e 12 a 99 são batismos de 1824 a 1827) e óbitos 1835 a 1871 (401 páginas). O maior, de 157 MB, não abre na prévia do Drive ("arquivo grande demais"): baixe e leia no seu computador. Ctrl+F não funciona, é imagem pura de manuscrito. Testado em 31/12/2026: os quatro livros foram lidos página a página
+- **Campo Maior:** 4 PDFs de imagem da Freguesia de Santo Antonio, sem transcrição nem índice: batismos rotulados 1839 a 1843 (100 páginas, fora de ordem: 1835 a 1837 e 1842 a 1844) e 1846 a 1848 (72 páginas, desde a folha 207, julho de 1846; entre um e outro, faltam 1845 e o começo de 1846); óbitos 1824 a 1838 (99 páginas, misto: páginas 1 a 11 são óbitos de 1831 a 1838 e 12 a 99 são batismos de 1824 a 1827) e óbitos 1835 a 1871 (401 páginas). O maior, de 157 MB, não abre na prévia do Drive ("arquivo grande demais"): baixe e leia no seu computador. Ctrl+F não funciona, é imagem pura de manuscrito. Testado em 31/12/2026: os quatro livros foram lidos página a página
 - **Castelo do Piauí:** casamentos (1798 a 1811), eleitores e censo (1876 a 1890)
 - **Jaicós:** processos de inventário ou testamento (1862 a 1889), terras (1854), batismos (1704 a 1907), nascimentos (1864), casamentos (1850 a 1967), eleitores e censo (1876), outros documentos (1883 a 1886)
 - **Oeiras:** batismos (1704 a 1835)
@@ -453,7 +456,7 @@ Serve para não perder tempo com índice que a busca do PDF não lê, e para nã
 2. No impresso em foto, passe um leitor de texto. No manuscrito, leia com os olhos: o leitor não serve.
 3. Achou? Anote pacote e processo para pedir ao Arquivo Público.
 
-Exemplo inventado: Bento Jatobá e Rosa Curió aparecem em 1927, no pacote 8, processo 40. *Engana:* leitor de texto erra nome, e zero nele não prova ausência. Há registros recentes, com gente viva. Testado em 31/12/2026: Jucás lido inteiro na imagem; Várzea Alegre e Iguatu, por leitor de texto.
+Exemplo inventado: Bento Jatobá e Rosa Curió aparecem em 1927, no pacote 8, processo 40. *Engana:* leitor de texto erra nome, e zero nele não prova ausência. Há registros recentes, com gente viva: use só para quem já morreu. Testado em 31/12/2026: Jucás lido inteiro na imagem; Várzea Alegre e Iguatu, por leitor de texto.
 
 ### Sousa e Cajazeiras (PB): folhas soltas e fora de ordem
 Servem também para Uiraúna e São João do Rio do Peixe, lugares que aparecem nesses livros.

@@ -1,12 +1,12 @@
 # Espírito Santo
 
-Quem testou e quando: [maissaber-dev](https://github.com/maissaber-dev), em 29/12/2026. Guia curto: por enquanto, os donos de terra de 1920 em Cachoeiro do Itapemirim, o registro civil no FamilySearch e o catálogo dos livros de cartório do Arquivo Público.
+Quem testou e quando: [maissaber-dev](https://github.com/maissaber-dev), em 29/12/2026. Guia curto: por enquanto, os donos de terra de 1920, o registro civil no FamilySearch e o catálogo dos livros de cartório do Arquivo Público.
 
 ## Pela internet
 
 | Fonte | O que tem e que anos cobre | Como usar | Controle |
 |---|---|---|---|
-| [Recenseamento de 1920, donos de terra](https://ape.es.gov.br/recenseamento), no Arquivo Público do Espírito Santo | Nome do dono e da propriedade ou do lugar, no dia 01/09/1920. **São 30 PDFs, um por município**, cobrindo o estado inteiro: 20.941 propriedades nos 31 municípios de então | Grátis, sem login. **Os PDFs já trazem camada de texto**: não precisa de OCR. Veja o passo a passo abaixo | em 01/01/2027, texto tirado de oito PDFs com `pdftotext`, sem OCR; a leitura conferida com 71 sobrenomes italianos |
+| [Recenseamento de 1920, donos de terra](https://ape.es.gov.br/recenseamento), no Arquivo Público do Espírito Santo | Nome do dono e da propriedade ou do lugar, no dia 01/09/1920. **São 31 PDFs, um por município**, cobrindo o estado inteiro: 20.941 propriedades nos 31 municípios de então | Grátis, sem login. **Os PDFs já trazem camada de texto**: não precisa de OCR. Veja o passo a passo abaixo | em 01/01/2027, texto tirado de oito PDFs com `pdftotext`, sem OCR; a leitura conferida com 71 sobrenomes italianos |
 | [Projeto Imigrantes](https://imigrantes.es.gov.br/) | Famílias de imigrantes | Veja o [passo a passo](../metodos/11-imigrantes.md#espírito-santo-a-ficha-diz-a-comuna-e-o-zero-pode-ser-falso) | está no guia de imigrantes |
 | FamilySearch, coleção "Brazil, Espirito Santo, Civil Registration, 1850-2020" | Registros de cartório com busca por nome. O site dizia ter mais de 5,2 milhões | Pede login. Na [busca de registros](https://www.familysearch.org/pt/search/record/results), ponha o nome e o lugar "Espírito Santo, Brasil", e confira o nome da coleção no resultado | em 29/12/2026 a busca pelo estado trouxe registros; uma busca de casamento de 1959 a 1964 deu zero. Dica de [armand1m](https://github.com/armand1m). |
 | [Catálogo de Registros Civis do Arquivo Público](https://ape.es.gov.br/media/PDF/Acervo/Fundos_Publicos/catalogo_registros-civis.pdf), na página de [fundos públicos](https://ape.es.gov.br/fundos-documentais-publicos) | Lista das caixas de nascimento, casamento e óbito guardadas lá, por cidade e distrito. Nas três cidades testadas, os anos vão de 1929 a 1975, com buracos | Grátis, sem login. PDF de 22 páginas com texto pesquisável. Lista livros, não pessoas: veja o [passo a passo](#livro-de-cartório-com-cadeado-ache-a-caixa-e-peça-ao-arquivo-público) | em 31/12/2026 busquei São Mateus, Linhares e Colatina; numa caixa de São Mateus, cidade, anos e número batem com o FamilySearch. Dica de [armand1m](https://github.com/armand1m). |
@@ -14,7 +14,7 @@ Quem testou e quando: [maissaber-dev](https://github.com/maissaber-dev), em 29/1
 ## Donos de terra de 1920: passo a passo
 Serve para saber em que lugar a família tinha terra e para achar possíveis irmãos, vizinhos na lista.
 
-**São 30 arquivos, não um.** A página [Recenseamento 1920](https://ape.es.gov.br/recenseamento) lista um PDF por município, de Afonso Cláudio a Vitória. O endereço segue o padrão `https://ape.es.gov.br/media/PDF/Recenseamento/Recenseamento_1920_NOME.pdf`, com `NOME` sem acento e com underline: `Sao_Pedro_Itabapoana`, `Cach_Itapemirim`, `Sao_Jose_Calcado`, `Ponte_Itabapoana`, `Afonso_Claudio`, `Victoria`.
+**São 31 arquivos, não um.** A página [Recenseamento 1920](https://ape.es.gov.br/recenseamento) lista um PDF por município, de Afonso Cláudio a Vitória. O endereço segue o padrão `https://ape.es.gov.br/media/PDF/Recenseamento/Recenseamento_1920_NOME.pdf`, com `NOME` sem acento e com underline: `Sao_Pedro_Itabapoana`, `Cach_Itapemirim`, `Sao_Jose_Calcado`, `Ponte_Itabapoana`, `Afonso_Claudio`, `Victoria`.
 
 1. Baixe os PDFs dos municípios que interessam.
 2. Tire o texto, em qualquer sistema: `pdftotext ARQUIVO.pdf saida.txt`. **Não precisa de OCR**: os arquivos já têm camada de texto. (Se o seu leitor de PDF faz Ctrl+F, também serve.)
@@ -23,7 +23,7 @@ Serve para saber em que lugar a família tinha terra e para achar possíveis irm
 5. Abra a página na imagem e confira o nome e o lugar. O sinal » quer dizer "o mesmo lugar da linha de cima".
 6. Compare os prenomes com os filhos da ficha do Projeto Imigrantes.
 
-Exemplo inventado: a ficha do imigrante traz Pietro Curiolli, com os filhos Carlo e Dante. Na lista de 1920, procure também "Curioli". Se os três nomes aparecem no mesmo município, é uma boa pista de que a família ficou ali. Deu zero nos três? Antes de concluir, procure no mesmo arquivo `Bini`, `Rigoni` e `Sabatini`: se esses aparecem, a leitura funciona, e o zero quer dizer que os Curiolli não eram donos de terra ali.
+Exemplo inventado: a ficha do imigrante traz Pietro Curiolli, com os filhos Carlo e Dante. Na lista de 1920, procure também "Curioli". Se os três nomes aparecem no mesmo município, é uma boa pista de que a família ficou ali. Deu zero nos três? Antes de concluir, procure no mesmo arquivo `Bini`, `Rigoni` e `Sabatini`: se esses aparecem, a leitura funciona, e o zero pesa mais. Ainda não prova: a máquina pode ter errado justo aquele nome.
 
 Testado em 01/01/2027 em oito municípios (São Pedro do Itabapoana, Cachoeiro do Itapemirim, Itapemirim, Ponte do Itabapoana, São José do Calçado, São João de Muqui, Alegre e Rio Novo). O de São Pedro do Itabapoana tem 726 propriedades e 594 nomes legíveis; o de Cachoeiro, 1.476 propriedades. No teste da leitura vieram 71 sobrenomes italianos, entre eles Capisconi, Bini, Rigoni, Bernardi, Sabatini, Capettini, Mascini, Pelicioni e Macini.
 
