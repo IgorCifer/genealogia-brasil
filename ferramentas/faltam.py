@@ -63,6 +63,16 @@ def ano(bloco, texto="", morte=False):
     return a, aprox
 
 
+def limites(bloco, texto="", morte=False):
+    """(ano, de, até, como sabe). "Antes de" vem sem o primeiro limite, e "depois de", sem o último. "Por volta de" tem folga de 5."""
+    a, aprox, _, de, ate = auditar._limites_data(bloco, texto, "morte" if morte else "nasc")
+    if not aprox:
+        return a, a, a, ""
+    if de and ate:
+        return a, de, ate, f"por volta de {a}" if (de, ate) == (a - 5, a + 5) else "pela data da ficha"
+    return a, de, ate, f"a ficha só diz {'desde' if de else 'até'} quando"
+
+
 class Arvore:
     """A árvore lida uma vez, com quem é quem e quem está vivo."""
 
@@ -147,17 +157,18 @@ def fatos_da_ficha(p):
 def janela(a, pos, fato):
     """(de, até, como sabe, lugar). como: "" quando está na ficha, ou a conta que foi feita."""
     p, crias = a.p[pos], filhos(a, pos)
-    nasc, n_aprox = ano(p.get("nasc"), p.get("anos"))
+    nasc, n_de, n_ate, n_como = limites(p.get("nasc"), p.get("anos"))
     n_lugar = (p.get("nasc") or {}).get("lugar") if isinstance(p.get("nasc"), dict) else None
     if fato == "nascimento":
-        if nasc:
-            return (nasc - 5, nasc + 5, f"por volta de {nasc}", a.lugar(n_lugar)) if n_aprox else (nasc, nasc, "", a.lugar(n_lugar))
+        if nasc:  # o lado que a ficha deixou aberto sai da idade do filho mais velho. Sem filho, são 50 anos
+            cedo, tarde = (crias[0] - 50, crias[0] - 15) if crias else (nasc, nasc)
+            return n_de or (cedo if cedo < nasc else nasc - 50), n_ate or (tarde if tarde > nasc else min(nasc + 50, a.hoje)), n_como, a.lugar(n_lugar)
         return (crias[0] - 50, crias[0] - 15, "pela idade do filho", a.lugar(n_lugar)) if crias else (None, None, "", a.lugar(n_lugar))
     if fato == "óbito":
-        morte, m_aprox = ano(p.get("morte"), p.get("anos"), morte=True)
+        morte, m_de, m_ate, m_como = limites(p.get("morte"), p.get("anos"), morte=True)
         m_lugar = (p.get("morte") or {}).get("lugar") if isinstance(p.get("morte"), dict) else None
-        if morte:
-            return (morte - 5, morte + 5, f"por volta de {morte}", a.lugar(m_lugar)) if m_aprox else (morte, morte, "", a.lugar(m_lugar))
+        if morte:  # antes de: desde o último filho, ou o nascimento. Depois de: até os 100 anos
+            return m_de or max((x for x in (nasc, *crias) if x and x < morte), default=morte - 50), m_ate or max(morte, min((nasc or morte) + 100, a.hoje)), m_como, a.lugar(m_lugar)
         vivo_em = [x for x in [nasc, *crias, *(monta.ano_de(f.get("ano")) for f in fatos_da_ficha(p))] if x]
         return (max(vivo_em), min(min(vivo_em) + 100, a.hoje), "depois da última notícia", a.lugar(m_lugar)) if vivo_em else (None, None, "", a.lugar(m_lugar))
     par = a.p.get(pos ^ 1) or {}
@@ -170,7 +181,8 @@ def janela(a, pos, fato):
     lugar = {**perto_dela[0], "nome": "talvez em " + " ou ".join(palpites)} if palpites else None
     if not crias:
         return None, None, "", lugar
-    idade = [x + 14 for x in (nasc, ano(par.get("nasc"), par.get("anos"))[0]) if x]
+    # "antes de 1880" não diz a idade mínima, e em "entre 1860 e 1895" ela sai de 1860
+    idade = [(x if como.startswith("por volta") else de) + 14 for x, de, _, como in (limites(y.get("nasc"), y.get("anos")) for y in (p, par)) if de]
     return min(max([crias[0] - 20, *idade]), crias[0]), crias[0] + 1, "antes do primeiro filho que se conhece", lugar
 
 
