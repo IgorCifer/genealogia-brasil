@@ -162,6 +162,21 @@ Exemplo inventado: o batismo de Bento Jatobá está numa imagem coberta de azul,
 
 *Engana* porque não abre imagem com cadeado, e não se deve tentar: imagem fechada é no [centro FamilySearch](03-familysearch-buscar.md#porta-fechada). O endereço é interno do site e pode mudar sem aviso; se parar de funcionar, volte ao visor e tente ler aproximando a imagem. Testado em 30/12/2026, numa imagem aberta de um livro de batismos de 1925 da Diocese de Registro (SP): no visor o realce cobria os três assentos da página, e pela foto sozinha os três ficaram legíveis.
 
+## Letra muito inclinada: endireite a imagem
+Serve quando a foto está nítida, mas a letra é tão deitada que nem você nem a transcrição automática leem. Antes de achar que a página está espelhada ou perdida, incline a imagem para o lado contrário.
+
+1. Baixe o repositório e abra `ferramentas/desinclinar.html` com dois cliques. Funciona sem internet, e a foto não sai do computador.
+2. Em **Foto**, escolha a imagem. Recorte antes só o assento que quer ler: fica mais leve e dá para ampliar mais.
+3. Mexa em **Inclinar** até as hastes do "l", do "d" e do "f" ficarem em pé. Letra deitada para a esquerda pede número positivo; para a direita, negativo.
+4. Aumente **Tamanho** e **Contraste**. **Salvar cópia** grava um PNG novo e não muda a foto original.
+5. Leia de novo, começando pelo que você já sabe, como o nome dos noivos na margem, para aprender a mão do padre.
+
+**Exemplo inventado:** no casamento de Bento Jatobá com Rita Curió, só a margem se lê. Com 43 graus, aparece no meio do texto "filho legitimo de Simão Jatobá e Thereza Sabiá".
+
+*Engana* porque endireitar não recupera tinta apagada nem verso que vazou, e a imagem mexida pode fazer uma letra parecer outra. Confira sempre na foto original e guarde as duas. Foto torta é outro problema: se são as linhas que sobem ou descem, gire a foto antes.
+
+Testado em 31/12/2026, em um só assento, de um livro de casamentos do Nordeste dos anos 1920, com a letra deitada uns 45 graus para a esquerda: os pais dos noivos, que não se liam, apareceram.
+
 ## Varrer um livro inteiro pela coluna da margem
 
 Serve quando você precisa achar um sobrenome num livro de dezenas ou centenas de imagens, e esse livro não tem índice, não tem transcrição e não entra na busca por texto.
