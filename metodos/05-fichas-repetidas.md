@@ -33,6 +33,16 @@ Exemplo inventado: a ficha dizia "Bento Jatobá, 1931". Com o óbito, virou "Ben
 4. Reabra a ficha e os parentes: um casal de pais só, nenhum filho em dobro, "Possíveis repetições (0)".
 5. Corrija data errada que veio junto. Já vimos o ano do filho no lugar do ano do pai.
 
+**O site avisou "mesclagem não recomendada"?** O aviso compara os dados das duas fichas, e um deles pode estar errado. Antes de desistir ou de insistir, ache o dado que causou o aviso.
+
+1. Leia o motivo na tela de unir e anote. Saia sem unir.
+2. Se for a distância entre os lugares, abra o lápis do nascimento nas duas fichas. Compare o lugar **escrito** com o lugar **padronizado**: o sistema às vezes troca um país ou uma cidade por outro lugar.
+3. Veja no histórico de alterações se quem padronizou foi o sistema, e não uma pessoa.
+4. Se for o ano, veja se ele tem fonte. Ano sem fonte não derruba um batismo lido na imagem.
+5. Era erro, e há papel que liga as duas? Explique isso no motivo da união e fique com o valor que tem prova.
+
+Exemplo inventado: a ficha de Bento Jatobá diz "Bélgica", e o sistema padronizou como um lugar em Minas Gerais. A outra ficha dele diz Bélgica, e está certa. O aviso mediu a distância entre os dois lugares. *Engana* porque o mesmo aviso aparece quando são mesmo duas pessoas. Sem papel que ligue as duas, obedeça e não junte. Testado em 01/01/2027, em duas uniões: numa, o lugar padronizado estava errado; na outra, o ano e o país não tinham fonte.
+
 Unir mexe no trabalho de outra pessoa. Por isso a decisão é sempre de quem é dono da pesquisa, par por par ou pela lista.
 
 ## Chegou a árvore de um parente: compare antes de juntar
