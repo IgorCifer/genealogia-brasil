@@ -160,6 +160,35 @@ Exemplo inventado: a lista traz o inventário de Bento Jatobá, de 1784, com Rit
 
 *Engana* porque são só os que a autora usou, menos de vinte: faltar ali não quer dizer que não exista. Testado em 30/12/2026: li a lista e os quadros. Não vi os inventários nem confirmei se continuam no fórum.
 
+### Pombal: livros da igreja de 1748 a 1902, abertos de casa
+Serve para gente do Piancó, das Piranhas, de Catolé do Rocha e de Brejo do Cruz, de antes de esses lugares terem freguesia própria. Os livros estão no [catálogo do FamilySearch](https://www.familysearch.org/pt/search/catalog/koha:593406), com conta grátis.
+
+| Livros | Anos |
+|---|---|
+| Batismos | 1748 a 1755, 1794 a 1796, 1829 a 1833, 1842 a 1902 |
+| Casamentos | 1817 a 1829, 1884 a 1900 |
+| Óbitos | 1825 a 1841 e 1879 a 1889, com buracos |
+
+1. Abra o catálogo e o filme do ano. Os batismos de 1748 a 1755 são a parte 5 do filme 004016090, com 77 fotos.
+2. Busque o sobrenome preso ao filme: `https://www.familysearch.org/pt/search/record/results?q.filmNumber=4016090&q.surname=SOBRENOME`. Tente também o [texto completo](https://www.familysearch.org/pt/search/full-text/results?q.groupName=004016090&q.text=%2BJatoba).
+3. Achou? Abra a foto e leia o assento inteiro. A transcrição fica ao lado.
+
+Exemplo inventado: Bento Jatobá morava perto de Catolé do Rocha em 1750, e não há livro de lá nessa época. O batismo do filho dele está em Pombal.
+
+*Engana:* os livros estão fora de ordem, a transcrição erra ano e nome, e não há casamento do século 18. Testado em 01/01/2027, de casa: a busca por sobrenome achou um batismo dos anos 1750, conferido na imagem. Os outros livros, só vi na lista.
+
+### Sertão de Pombal, 1700 a 1800: a família na tese que leu os livros de notas
+Serve para achar escritura, dote, procuração, testamento e herança de antes dos livros de igreja que sobraram, em Pombal, Piancó, Patu e Catolé do Rocha. Aparecem também famílias do Jaguaribe (CE), do Seridó (RN) e de Goiana (PE). Yan Bezerra de Morais usou os livros do 1º Ofício de Pombal na [tese da UFF, de 2023](https://www.historia.uff.br/academico/media/aluno/2471/projeto/YAN_-_Tese_-_Sert%C3%A3o_em_Movimento.pdf) e na [dissertação da UFRPE, de 2018](http://www.tede2.ufrpe.br:8080/tede2/handle/tede2/7573).
+
+1. Baixe os dois PDFs, grátis e sem cadastro. O texto se pesquisa.
+2. Passe todos os sobrenomes da família, com as grafias da época.
+3. Achou? Leia a nota de rodapé: ela dá o livro, a data e a folha do cartório.
+4. Peça a cópia ao cartório com esses dados.
+
+Exemplo inventado: Gaspar Sabiá e a mulher, Clara, só aparecem no batismo de um neto. A tese conta que em 1739 os dois deram um sítio em dote a uma filha, e cita livro e folha.
+
+*Engana* porque é o resumo do historiador: para provar parentesco, falta ver a folha. O mesmo nome serve para pai, filho padre e primo. Testado em 01/01/2027: os dois PDFs abriram e a busca por sobrenome trouxe escrituras e procurações. Não pedi cópia ao cartório.
+
 ## Presencial
 - **Arquivo Histórico Waldemar Bispo Duarte (FUNESC, João Pessoa):** acervo provincial, sesmarias, ofícios de câmaras municipais e jornais antigos. A ficha institucional está no [CONARQ](https://www.gov.br/conarq/pt-br/servicos-1/consulta-as-entidades-custodiadoras-de-acervos-arquivisticos-cadastradas/entidades-custodiadoras-no-estado-da-paraiba). As sesmarias dele estão fotografadas na internet (veja acima). Não fui presencialmente.
 - **Fóruns e arquivos do TJPB (comarcas do sertão e brejo):** inventários, testamentos e processos cíveis/criminais antigos. Não testei online.
