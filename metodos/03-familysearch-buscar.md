@@ -725,6 +725,18 @@ Um item de microfilme pode trazer no título um intervalo de vinte anos (por exe
 
 **Quando engana:** em capelas rurais pequenas ou freguesias recém-criadas, oitenta ou noventa imagens podem cobrir vinte anos seguidos sem salto; quem decide é sempre conferir as datas nas folhas do meio do livro. Testado em 29/12/2026 num item paroquial do século 19 catalogado como `"1814 a 1835"` (92 imagens), onde todas as folhas abertas eram apenas de `1835–1838` e `1814–1815`, enquanto os cadernos de `1816–1821` e `1820–1824` estavam nos itens vizinhos do mesmo filme. Dica de [davimaciel1](https://github.com/davimaciel1), no [PR 214](https://github.com/jotage0410/genealogia-brasil/pull/214).
 
+### O zero é falso: a parte do filme que você quer não está na lista
+Serve quando a busca presa ao filme deu zero e o catálogo diz que o livro está ali. O rolo pode ter várias partes, e o site mostrar só algumas. O livro que interessa pode ser justo a que falta.
+
+1. No **Catálogo**, abra a ficha da paróquia. Anote o número do filme e em que **Item** dele está o livro, com os anos.
+2. Liste as partes em `familysearch.org/pt/records/images/search-results?page=1&imageGroupNumbers=000000000` (trocando pelos nove algarismos do filme).
+3. Cada linha diz "Item 1 de 5", "Item 2 de 5". Compare o total com as linhas que apareceram, e os anos com os do catálogo.
+4. Falta a parte do seu livro? O zero não vale. Anote no diário "parte não mostrada", e não "não achei". Pergunte por ela em um centro do FamilySearch.
+
+**Exemplo inventado:** Bento Jatobá casou por volta de 1872 na Vila do Cedro. A busca no filme dá zero. O catálogo põe os casamentos de 1868 a 1879 no item 5, e a lista mostra os itens 1 a 4, todos de batismos depois de 1900. O casamento nunca foi procurado de verdade.
+
+**Quando engana:** a tela não diz por que a parte falta. Restrição de acesso é suposição. O número do item no catálogo vem do microfilme e pode não bater com o do site: decida pelos anos. Testado em 31/12/2026 no filme 004594896, de Lençóis Paulista (SP): "Maria" trouxe 494 páginas, a lista dizia 5 partes e mostrava 4, e faltavam os casamentos de 1868 a 1879. Dica de [yiokregulus2](https://github.com/yiokregulus2).
+
 ### Folhas lavadas por água ou ilegíveis: conferir o item vizinho que sobrepõe os mesmos meses
 Quando um livro paroquial apresenta um bloco de páginas lavadas por umidade, rasgadas ou manchadas bem no ano procurado, os mesmos meses podem ter sobrado em tinta legível num item vizinho do mesmo rolo de microfilme (por exemplo, um caderno de desobrigas das capelas ou o livro imediatamente anterior, que só encerrou meses depois da abertura do livro novo).
 
