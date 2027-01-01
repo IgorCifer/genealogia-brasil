@@ -2,7 +2,7 @@
 """Junta modelo, css, js, dados e fotos em um arquivo HTML só, que abre sem internet.
 
 Uso:
-  python3 monta.py [pasta_dos_dados] [pasta_das_fotos] [saida] [--sem-vivos]
+  python3 monta.py [pasta_dos_dados] [pasta_das_fotos] [saida] [--sem-vivos] [--midia-externa]
 
 Se faltar um caminho, vale: dados = ./dados, fotos = ../fotos (ao lado da pasta dos dados),
 saida = arvore.html, também ao lado da pasta dos dados. Com --sem-vivos, a saída padrão é arvore-sem-vivos.html.
@@ -11,6 +11,7 @@ Não altera os dados. O que vier fora do formato é pulado e avisado na tela.
 De quem está vivo, só o nome, o sexo e o lugar na família entram na página. Com --sem-vivos, nem o nome.
 """
 import argparse, base64, csv, datetime, hashlib, html, json, os, pathlib, re, shutil, struct, subprocess, sys, tempfile, unicodedata, zlib
+from urllib.parse import quote
 
 AQUI = pathlib.Path(__file__).resolve().parent
 TETO = 15 * 1024 * 1024  # tamanho máximo do arquivo, antes de encolher as fotos
@@ -1361,7 +1362,7 @@ def quem_vive(dados, hoje=None):
     return monta(dados, '.', hoje=hoje, so_nomes=True)
 
 
-def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=False, fotos_max=None):
+def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=False, fotos_max=None, *, pasta_midia=None):
     """Lê a pasta dos dados e devolve (html, avisos, conta). so_nomes: para antes, e devolve quem_vive()."""
     if sem_vivos and com_vivos:
         raise ValueError('sem_vivos e com_vivos pedem coisas contrárias: escolha um.')
@@ -1811,6 +1812,8 @@ def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=Fa
     css = '\n'.join(f.read_text('utf-8') for f in [AQUI / 'estilo.css', *sorted((AQUI / 'css').glob('*.css'))])
     js = '\n'.join(f.read_text('utf-8') for f in sorted((AQUI / 'js').glob('*.js')))
     modelo = (AQUI / 'modelo.html').read_text('utf-8').replace('/*TITULO*/', html.escape(familia['titulo']))
+    if pasta_midia is not None:
+        modelo = modelo.replace('img-src data: blob:;', "img-src 'self' data: blob:;")
     pacote = {'familia': familia, 'pessoas': pessoas, 'parentes': parentes, 'documentos': docs, 'lugares': lugares, 'historias': historias, 'descartados': descartados}
     acompanha = None if sem_vivos else pesquisa(dados, nomes_vivos, avisos)  # anotação de trabalho fala de todo mundo: não vai na versão sem os vivos
     if acompanha:
@@ -1825,9 +1828,15 @@ def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=Fa
             h = a + v + b
         return h
 
-    imagens = embute(arqs, fotos_max, 70)  # com fotos_max, quem pediu escolheu o tamanho: o teto não encolhe mais nada
+    if pasta_midia is not None:
+        if esc and esc.restos(pasta_midia.name):
+            raise SystemExit('Não gravei: há nome de gente viva no nome da pasta de mídia. Escolha outro nome para o HTML.')
+        imagens, medidas, arquivos = separa_fotos(arqs, pasta_midia.name, fotos_max)
+        pacote['medidas_fotos'] = medidas
+    else:
+        imagens = embute(arqs, fotos_max, 70)  # com fotos_max, quem pediu escolheu o tamanho: o teto não encolhe mais nada
     pagina = junta(imagens)
-    if not fotos_max and len(pagina.encode()) > TETO:
+    if pasta_midia is None and not fotos_max and len(pagina.encode()) > TETO:
         antes, prog = len(pagina.encode()), redimensionador() if arqs else None
         mb = lambda n: f'{n / 1048576:.1f}'.replace('.', ',') + ' MB'
         quantas = 0
@@ -1843,9 +1852,11 @@ def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=Fa
                           + (f'As maiores são {", ".join(maiores)}. Troque por fotos menores ou tire alguma' if maiores else 'Não é por causa das fotos: são os textos'))
 
     if esc:  # última conferência, no arquivo já pronto. Se sobrou algum nome, nada é gravado.
-        sobrou = esc.restos(pacote) + esc.no_arquivo(junta({}))
+        sobrou = esc.restos(pacote) + esc.no_arquivo(pagina if pasta_midia is not None else junta({}))
         if sobrou:
             raise SystemExit(f'Não gravei: ainda há {len(set(sobrou))} nome de gente viva no arquivo. Confira nos dados: {", ".join(sorted(set(sobrou)))}')
+    if pasta_midia is not None:
+        grava_midia(pasta_midia, arquivos)
     conta = {'pessoas': len(pessoas), 'documentos': len(docs), 'fotos': len(arqs), 'lugares': len(lugares), 'historias': len(historias), 'vivos': len(vivos),
              'parentes': len({gente.c(k) for k in gente.nos} - {f'p{q}' for q in vistos}),
              'lados_vivos': len({gente.c(k) for k, v in gente.vivo.items() if v} - {f'p{q}' for q in vistos}), 'linhas': gente.conta, 'anotados': de_onde}
@@ -2129,6 +2140,62 @@ def sem_rastro(b):
     return limpa(b) if limpa else b
 
 
+def dimensoes(b, tipo):
+    """Largura e altura no navegador, já levando em conta a orientação."""
+    w = h = 0
+    vira = 1
+    try:
+        if tipo == 'image/jpeg':
+            i = 2
+            while i + 4 <= len(b) and b[i] == 0xff:
+                marca = b[i + 1]
+                if marca == 0xff:
+                    i += 1
+                    continue
+                if marca in (0xda, 0xd9):
+                    break
+                fim = i + 2 + struct.unpack_from('>H', b, i + 2)[0]
+                if marca == 0xe1 and b[i + 4:i + 10] == b'Exif\0\0':
+                    vira = orientacao(b[i + 10:fim])
+                if 0xc0 <= marca <= 0xcf and marca not in (0xc4, 0xc8, 0xcc):
+                    h, w = struct.unpack_from('>HH', b, i + 5)
+                    break
+                if fim <= i + 3:
+                    break
+                i = fim
+        elif tipo == 'image/png':
+            w, h = struct.unpack_from('>II', b, 16)
+            i = 8
+            while i + 12 <= len(b):
+                n, bloco = struct.unpack_from('>I4s', b, i)
+                if bloco == b'eXIf':
+                    vira = orientacao(b[i + 8:i + 8 + n])
+                    break
+                i += 12 + n
+        elif tipo == 'image/webp':
+            bloco = b[12:16]
+            if bloco == b'VP8X':
+                w = int.from_bytes(b[24:27], 'little') + 1
+                h = int.from_bytes(b[27:30], 'little') + 1
+                i = 12
+                while i + 8 <= len(b):
+                    bloco, n = struct.unpack_from('<4sI', b, i)
+                    if bloco == b'EXIF':
+                        exif = b[i + 8:i + 8 + n]
+                        vira = orientacao(exif[6:] if exif.startswith(b'Exif\0\0') else exif)
+                        break
+                    i += 8 + n + n % 2
+            elif bloco == b'VP8L':
+                v = struct.unpack_from('<I', b, 21)[0]
+                w, h = (v & 0x3fff) + 1, ((v >> 14) & 0x3fff) + 1
+            elif bloco == b'VP8 ':
+                w, h = (v & 0x3fff for v in struct.unpack_from('<HH', b, 26))
+    except struct.error:
+        return None
+    if w and h:
+        return (h, w) if vira >= 5 else (w, h)
+
+
 def redimensionador():
     """Primeiro programa disponível para reduzir fotos: sips (Mac), magick/convert (ImageMagick), ffmpeg ou o PowerShell, que já vem no Windows."""
     # No Windows, "convert" no PATH costuma ser o utilitário de disco System32\convert.exe.
@@ -2170,9 +2237,7 @@ def encolhe_no_windows(pares, lado, q, pasta):
                    env={**os.environ, 'FOTOS_LISTA': str(lista), 'FOTOS_LADO': str(lado), 'FOTOS_Q': str(q)})
 
 
-def embute(arqs, lado=None, q=None, programa=None):
-    """As fotos viram texto dentro da página. Com lado e q, encolhe antes."""
-    out = {}
+def prepara_fotos(arqs, lado=None, q=None, programa=None):
     prog = programa or (redimensionador() if lado else None)
     with tempfile.TemporaryDirectory() as t:
         if lado and prog == 'powershell':
@@ -2193,9 +2258,41 @@ def embute(arqs, lado=None, q=None, programa=None):
                 certo = not cmd or subprocess.run(cmd, capture_output=True).returncode == 0
                 if certo and s.is_file() and s.stat().st_size < len(b):
                     b = s.read_bytes()
-            b = sem_rastro(b)
-            out[nome] = f'data:{mime(b)};base64,' + base64.b64encode(b).decode()
-    return out
+            yield nome, sem_rastro(b)
+
+
+def embute(arqs, lado=None, q=None, programa=None):
+    """As fotos viram texto dentro da página. Com lado e q, encolhe antes."""
+    return {nome: f'data:{mime(b)};base64,' + base64.b64encode(b).decode()
+            for nome, b in prepara_fotos(arqs, lado, q, programa)}
+
+
+def separa_fotos(arqs, pasta, lado):
+    imagens, medidas, arquivos = {}, {}, {}
+    extensao = {'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp'}
+    url = quote(pasta, safe='')
+    for chave, b in prepara_fotos(arqs, lado, 70):
+        tipo = mime(b)
+        nome = f'{hashlib.sha256(b).hexdigest()}.{extensao[tipo]}'
+        if nome not in arquivos:
+            arquivos[nome] = b
+            medidas[f'{url}/{nome}'] = dimensoes(b, tipo)
+        imagens[chave] = f'{url}/{nome}'
+    return imagens, medidas, arquivos
+
+
+def grava_midia(pasta, arquivos):
+    # Não misture as fotos de duas montagens: uma delas pode ter dados de vivos.
+    if pasta.is_symlink() or (pasta.exists() and (not pasta.is_dir() or any(
+            f.name not in arquivos or f.is_symlink() or not f.is_file() or f.read_bytes() != arquivos[f.name]
+            for f in pasta.iterdir()))):
+        raise SystemExit(f'Não gravei: a pasta {pasta} já tem outros arquivos. Escolha outra saída ou mova a pasta antiga.')
+    pasta.mkdir(exist_ok=True)
+    for nome, b in arquivos.items():
+        f = pasta / nome
+        if not f.exists():
+            with f.open('xb') as arq:
+                arq.write(b)
 
 
 def corte(tamanhos, falta):
@@ -2231,6 +2328,7 @@ def main(argv=None):
     a.add_argument('saida', nargs='?', help='arquivo que será criado (padrão: arvore.html, ao lado da pasta dos dados)')
     a.add_argument('--sem-vivos', action='store_true', help='troca o nome de quem está vivo por "Pessoa viva" dentro do próprio arquivo')
     a.add_argument('--com-vivos', action='store_true', help='põe também as datas, os lugares, os documentos e os retratos de quem está vivo. Só para guardar em casa: nunca em site aberto')
+    a.add_argument('--midia-externa', action='store_true', help='grava as fotos numa pasta ao lado do HTML, para servir os dois pelo mesmo site. O padrão é um arquivo só')
     o = a.parse_args(argv)
     dados = pathlib.Path(o.dados).resolve()
     fotos = pathlib.Path(o.fotos) if o.fotos else dados.parent / 'fotos'
@@ -2239,10 +2337,15 @@ def main(argv=None):
     saida = pathlib.Path(o.saida) if o.saida else dados.parent / ('arvore-sem-vivos.html' if o.sem_vivos else 'arvore.html')
     if hasattr(sys.stdout, 'reconfigure'):
         sys.stdout.reconfigure(encoding='utf-8', errors='replace')
-    pagina, avisos, n = monta(dados, fotos, o.sem_vivos, com_vivos=o.com_vivos)
+    pasta_midia = saida.with_name(saida.name + '-midia')
+    if not o.midia_externa and pasta_midia.is_dir() and any(re.fullmatch(r'[0-9a-f]{64}\.(jpg|png|webp)', f.name) for f in pasta_midia.iterdir()):
+        raise SystemExit(f'Não gravei: ficaram fotos de uma montagem anterior em {pasta_midia}. Escolha outra saída ou mova a pasta antiga.')
+    pagina, avisos, n = monta(dados, fotos, o.sem_vivos, com_vivos=o.com_vivos, pasta_midia=pasta_midia if o.midia_externa else None)
     saida.write_text(pagina, 'utf-8')
     print(f'{saida}  {len(pagina.encode()) / 1048576:.1f} MB. Pessoas: {n["pessoas"]}, documentos: {n["documentos"]}, fotos: {n["fotos"]}, lugares: {n["lugares"]}, histórias: {n["historias"]}.')
     print(f' {n["vivos"]} {"pessoa viva" if n["vivos"] == 1 else "pessoas vivas"}: ' + ('os nomes não estão no arquivo.' if o.sem_vivos else 'com os dados, por causa de --com-vivos. NÃO ponha este arquivo em site aberto.' if o.com_vivos else 'só o nome, o sexo e o lugar na família estão no arquivo. Para mostrar a outras pessoas, use --sem-vivos.'))
+    if o.midia_externa:
+        print(f' Fotos em {pasta_midia}. Mantenha a pasta ao lado do HTML ao servir a página.')
     c = n['linhas']
     print(f' Parentes de lado: {n["parentes"]}, com {n["lados_vivos"]} {"pessoa viva" if n["lados_vivos"] == 1 else "pessoas vivas"}.' + (f' Em irmaos_e_filhos há {c["linhas"]} linhas, com {c["nomes"]} nomes: {c["juntaram"]} já estavam na árvore, {c["entraram"]} {"entrou" if c["entraram"] == 1 else "entraram"} agora e {len(c["fora"])} {"ficou" if len(c["fora"]) == 1 else "ficaram"} só na ficha.' if c['linhas'] else ''))
     if n['anotados']:
