@@ -343,6 +343,26 @@ Diego Carneiro pôs no Internet Archive a leitura automática dos livros de par�
 Exemplo inventado: Rita Curió, filha de Reginaldo Jatobá, não aparece com esse nome. Procurando só "jatob" e depois "reginal", surge um batismo com o pai escrito "Riginaldo Jatobá". A imagem mostra que é ela.
 
 *Engana* porque a máquina erra muito nome, junta palavras e corta linhas: não achar ali não prova que o registro não exista. Os anos são os do nome do arquivo e podem ter buracos ou estar errados. Há folha fotografada duas vezes, com leituras diferentes: compare. Os livros mais novos podem citar gente viva, e esses dados não se copiam. Testado em 31/12/2026: um batismo dos anos 1850 que já tínhamos lido na imagem estava no texto. Anos e quantidades vêm dos nomes dos arquivos; os livros não foram abertos um a um.
+## Icapuí e Areias (Ibicuitaba): que livros existem e quais não têm índice
+Serve para não confiar num zero do índice e para chegar ao centro do FamilySearch sabendo que livro pedir. Os anos são os do catálogo: [igreja de Icapuí](https://www.familysearch.org/pt/search/catalog/koha:762441) e [registro civil de Icapuí](https://www.familysearch.org/pt/search/catalog/koha:970108). O registro civil inclui Areias, hoje Ibicuitaba.
+
+| Livros | Anos | Grupo de imagens |
+|---|---|---|
+| Igreja, batismos | 1875 a 1883 e 1892 a 1895 | 007719868 |
+| Igreja, batismos | 1895 a 1934 | 008162209, itens 1 a 7 |
+| Igreja, batismos | 1936 a 1939 e 1944 a 1951 | 008163609 |
+| Igreja, casamentos | 1877 a 1883, **1883 a 1918**, 1935 a 1939 e 1943 a 1952 | 008162209, itens 8 a 13 |
+| Cartório, nascimentos | 1890 a 1932 | 008158410, itens 6 a 9 |
+| Cartório, casamentos | 1890 a 1957 | 008158410, itens 10 a 13 |
+| Cartório, óbitos | 1889 a 1959 | 008158410, item 14 |
+
+1. **Casamento na igreja de 1883 a 1918:** o livro existe e quase não tem índice. Não busque pelo nome. Anote o grupo e folheie num [centro do FamilySearch](https://www.familysearch.org/pt/centers/locator), que é grátis.
+2. **Casamento de 1919 a 1934:** não há livro da igreja nessa lista. Vá ao cartório. O índice dele quase para em 1921, então depois disso também é preciso folhear.
+3. **Travou nos avós?** Procure no cartório o nascimento de um filho, até 1932. Nos dois registros de 1924 que abrimos, o índice traz os avós.
+
+Exemplo inventado: ninguém acha os pais de Bento Curió. A filha dele, Rita, já falecida, foi registrada em Areias em 1922. O registro dela pode dizer os pais de Bento.
+
+*Engana* porque nem todo mundo registrou o filho. O índice dos nascimentos é pequeno, com 24 registros em 1924, e às vezes junta nomes de mais de um registro. Testado em 31/12/2026, com conta grátis, de casa: lemos as duas listas do catálogo e contamos o índice. Nos casamentos da igreja, vieram 266 registros de 1870 a 1882 e só 6 de 1884 a 1899. As imagens não foram vistas, porque de casa elas não abrem.
 
 ## Livros da igreja de Itapipoca
 
