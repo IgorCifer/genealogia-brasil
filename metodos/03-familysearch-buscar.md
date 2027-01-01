@@ -1061,6 +1061,18 @@ Exemplo inventado: o catálogo diz que "Matrimônios 1854 a 1875" da Vila do Ip�
 
 *Engana* de três jeitos. Não vale para todo livro: em registro civil do século 20 e em batismos de 1929 e 1930, o link deu "Imagem com restrição" ou "Esta imagem não está disponível on-line". A numeração pode mudar de um dia para outro (uma folha que era a "208 de 212" virou a "207 de 210"): ache a folha pelo texto, não só pelo número. E fonte anexada não prova que a ficha está certa: leia a folha. Testado em 30 e 31/12/2026, em três livros paroquiais do Ceará do século 19 (dois de casamentos e um de batismos), marcados como fechados no catálogo: os três abriram assim. Em dois livros civis do Ceará (óbitos de 1974 e 1982) e em dois de batismos de 1929 e 1930, não abriram.
 
+**Livro fechado e sem índice? As fontes dos vizinhos dizem em que página começar no centro.** Serve para não folhear o livro inteiro no dia da visita. Mostra também se quem pôs os pais numa ficha sem fonte parece ter lido um registro ou só juntou nomes.
+
+1. Na ficha, desça até **Últimas alterações** e toque em **Mostrar todos**. Anote a conta, o dia e tudo o que ela mudou naquele dia.
+2. O dia certo do casamento, os pais dos dois noivos e a idade deles, postos na mesma hora, sugerem que a pessoa leu o casamento.
+3. Abra as fichas dos cunhados e vizinhos em que a mesma conta mexeu. Em **Fontes**, procure um registro do mesmo lugar e de data próxima.
+4. A fonte costuma trazer o endereço da imagem e o número do grupo de imagens (DGS). É o mesmo livro? Guarde os dois.
+5. No centro, abra essa imagem e avance ou volte até a data que você quer.
+
+Exemplo inventado: a ficha de Bento Jatobá diz "casado em 12/03/1890", sem fonte. A mesma conta pôs, na ficha da cunhada Rita Curió, a imagem do casamento dela, de fevereiro de 1890, no mesmo livro. O de Bento deve estar poucas folhas adiante.
+
+*Engana* porque é dedução, não prova: a pessoa pode ter copiado de outra árvore ou ligado por nome igual. Veja se em outras fichas ela escreve "hipótese". Só olhe: não toque em **Restaurar**. Testado em parte, em 31/12/2026: achamos assim a imagem de um casamento um ano antes do que procuramos. De casa ela deu "Imagem com restrição". Ainda não fomos ao centro ver a página certa.
+
 Imagem realmente fechada ou com aviso de acesso limitado se vê num [centro FamilySearch](https://www.familysearch.org/pt/centers/locator), de graça. Anote filme, item e número da imagem, junte várias e ligue antes de ir. Não tente adivinhar o texto testando palavras na busca.
 
 **Veja de casa se a imagem fechada deve abrir no centro.** Evita viagem perdida.
