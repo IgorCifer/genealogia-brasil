@@ -291,7 +291,7 @@
   .fichaP .bl{margin-top:22px}.cartaoP{padding:0;background:none}.nomeP{padding:0}
   .fatosP li,.ge,.cartaoP p,.papP,.uniaoP>h4,.vidaP{break-inside:avoid}.fichaP h3,.fichaP h4{break-after:avoid}
   .papeisP{grid-template-columns:repeat(3,minmax(0,1fr))}
-  #visor{color-scheme:light;--folha:#fff;--folha2:#fff;--tinta:#1d1d1f;--tinta2:#5f5f66;--fio2:rgba(0,0,0,.2);--acao:#0a6cdc}
+  #visor{color-scheme:light;--folha:#fff;--folha2:#fff;--tinta:#1d1d1f;--tinta2:#5f5f66;--fio2:rgba(0,0,0,.2);--acao:#0a6ad8}
   #visor :is(.t0,.t4,.t5,.t6,.t7){--c:#eee;--c2:#f4f4f4;--f:#1d1d1f}
   .ge,.caminhoP button{width:100%;margin-inline:0;padding-inline:0}.duplaP{gap:4px 24px}
   dialog#visor[open]{display:flex!important;flex-direction:column}
