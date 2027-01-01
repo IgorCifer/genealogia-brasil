@@ -258,6 +258,15 @@ class Auditar(unittest.TestCase):
         for papel in ("mãe", "madrinha", "testemunha"):
             self.assertEqual(len(self.citada_depois(papel)), 1, papel)
 
+    def test_pai_so_citado_na_filiacao_depois_de_morto_nao_e_contradicao(self):
+        for papel in ("citado como pai", "citada como mãe", "Citada como mae", "só citada como mãe dele", "citados como pais do noivo", "citado como o pai dela"):
+            for tipo in ("naturalização", "passaporte", "casamento", "jornal"):
+                self.assertEqual(self.citada_depois(papel, tipo), [], (papel, tipo))
+
+    def test_citado_que_tambem_estava_la_continua_no_aviso(self):
+        for papel in ("citado como pai e testemunha", "citada como mãe, declarante", "citada como madrinha", "citada", "pai"):
+            self.assertEqual(len(self.citada_depois(papel, "naturalização")), 1, papel)
+
     def sexos(self, *pessoas):
         self.grava(pessoas={"pessoas": [{"pos": 1, "nome": "Zelda Ximbica", "vivo": True}, *pessoas]})
         return [x for x in auditar.auditar(self.dados, hoje=2026)["avisos"] if "sexo" in x]
