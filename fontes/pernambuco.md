@@ -68,14 +68,16 @@ Eles dizem o volume e os anos, quase nunca o nome das pessoas. Servem para chega
 ### Passaportes antigos: pessoas que seguiram viagem
 Os registros de passaportes podem servir para investigar a passagem de uma família por Pernambuco antes de se estabelecer em outra província. No [Catálogo dos Registros](https://www.acervo.arquivopublico.pe.gov.br/index.php/catalogo-dos-registros-pdf), do Arquivo Público Estadual Jordão Emerenciano, abra o PDF e procure **Registros de Passaportes**, páginas 17 e 18.
 
-- R.P. 1, Passaportes de Pessoas (antigo R.A. 2.1): volume R.P. 1/2, de 1793 a 1830; R.P. 1/3, de 1830 a 1840; R.P. 1/4 e 1/5, de 1858 a 1863 e 1865; R.P. 1/6, de 1865 a 1868.
+- R.P. 1, Passaportes de Pessoas (antigo R.A. 2.1): volume R.P. 1/2, de 1793 a 1830; R.P. 1/3, de 1830 a 1840; R.P. 1/4, de 1858 a 1863; R.P. 1/5, de 1858 a 1865; R.P. 1/6, de 1865 a 1868.
 - R.P. 2, Passaportes de Embarcações (antigo R.A. 2.2): série diferente. R.P. 2/7 cobre 1827 a 1830 e R.P. 2/8 cobre 1838 a 1851. Não há volume intermediário indicado no catálogo.
 
 O projeto acadêmico [Trânsitos no Brasil Imperial](https://www.tbrasilimperial.com/projecto-3), na seção **Documentos Digitalizados**, indica cinco livros de passaportes de Pernambuco digitalizados, com acesso por link externo. A busca por nome, na página **Banco de dados**, não inclui esses cinco livros. Escolha o volume pela referência do catálogo, examine os nomes e datas e anote a folha. Se não conseguir abrir, peça orientação ao arquivo com os códigos novo e antigo.
 
-Exemplo inventado: Bento Jatobá teria deixado o Recife em 1833. Procure primeiro no R.P. 1/3, não no R.P. 2/8, que começa em 1838.
+**Atenção ao R.P. 1/3 (1830–1840):** na folha 245 verso, os registros saltam de 14/10/1831 para 12/04/1836 na mesma página manuscrita. Na cópia consultada, é a parte 4 de 6, página 73 do PDF (confira também as páginas 72 e 74). O intervalo do catálogo não garante que todos os anos estejam cobertos.
 
-*Engana:* a emissão de um passaporte não prova que a viagem foi feita, e uma lacuna entre volumes não é prova de que ninguém tenha viajado. Testado em 31/12/2026: o catálogo original abriu e os códigos e períodos foram conferidos; a página do projeto lista cinco volumes. Não li os livros digitalizados nem testei pedido ao arquivo.
+Exemplo inventado: Bento Jatobá teria deixado o Recife em 1833. Confira a lacuna no R.P. 1/3 e procure também a correspondência dos juízes de paz e notícias de embarque e chegada nos jornais. O R.P. 2/8 só começa em 1838. A correspondência é uma fonte complementar, não um livro contínuo de passaportes.
+
+*Engana:* a emissão de um passaporte não prova que a viagem foi feita, e lacunas dentro de um volume ou entre volumes não excluem a viagem. Testado em 31/12/2026: conferi o catálogo original e a página do projeto, que lista cinco volumes, e examinei as páginas 72 a 74 da parte 4 do R.P. 1/3. Não examinei integralmente todos os volumes nem testei pedido ao arquivo.
 
 ## Diario de Pernambuco na Universidade da Flórida, sem código de verificação
 A Universidade da Flórida pôs na internet as edições antigas do *Diario de Pernambuco*. Serve para notícia, edital, aviso de fuga de pessoa escravizada, dono de engenho e venda de terra. O site é em inglês, e o jornal, em português. Procura depois dos anos 1920? O [Internet Archive](#diario-de-pernambuco-no-internet-archive-sem-código-de-verificação) vai até 1959.
