@@ -16,8 +16,8 @@ Os caminhos de 72 em diante estão na ordem em que chegaram. Esta tabela junta t
 | **Casamento** que não aparece | 7, 36, 113, 115, 118, 119, 132, 140, 143, 147, 151, 155, 160, 165, 169 |
 | **Nascimento ou batismo** que não aparece | 57, 58, 111, 133, 138, 141, 153, 154, 159, 163, 166, 169 |
 | Não sei quem são **os pais** | 10, 11, 14, 42, 45, 88, 111, 124, 125, 148, 149, 168 |
-| **Viúvo**, viúva, segundo casamento | 7, 149 |
-| **Padrinho**, testemunha, compadre, vizinho | 13, 34, 37, 43, 84, 86, 88, 121, 139, 145 |
+| **Viúvo**, viúva, segundo casamento | 7, 149, 169 |
+| **Padrinho**, testemunha, compadre, vizinho | 13, 34, 37, 43, 84, 86, 88, 121, 139, 145, 169 |
 | **Mulher** que muda de nome | 9, 44, 60, 160 |
 | Dois com **o mesmo nome** | 29, 38, 39, 59, 85, 86, 87, 110, 135, 169 |
 | **Nome escrito errado** ou trocado | 5, 43, 54, 82, 85, 116, 133, 144, 148, 153, 161, 165 |
@@ -41,7 +41,7 @@ Os caminhos de 72 em diante estão na ordem em que chegaram. Esta tabela junta t
 | **Cristão-novo**, Inquisição | 102, 109 |
 | **Padre** na família | 27, 73 |
 | **Jornal**, diário oficial, almanaque | 22, 23, 24, 50, 92, 100, 110, 120, 125, 127 |
-| **Terra**, inventário, escritura | 21, 25, 37, 55, 65, 136, 145 |
+| **Terra**, inventário, escritura | 21, 25, 37, 55, 65, 136, 145, 169 |
 | **Livro, tese** ou folheto sobre a família | 26, 61, 62, 64, 68, 114, 127 |
 | Nome de **rua**, homenagem | 49, 120 |
 | **Ficha da árvore coletiva**: repetida, errada, filho que falta | 3, 19, 58, 70, 77, 78, 118, 134 |
@@ -248,5 +248,7 @@ Tem uma ideia nova? Leia antes os caminhos da linha dela: o mesmo pode estar esc
 169. A matrícula da Hospedaria de São Paulo é de muito depois da chegada e não tem vapor? Não é a chegada ao país: é gente que já morava aqui e passou de novo pela Hospedaria. Ler no fim da ficha onde morava e há quanto tempo, e começar a busca no cartório e na paróquia daquele lugar, a partir daquele ano. Passo a passo em [São Paulo](../fontes/sao-paulo.md#hospedaria-a-família-inteira-na-ficha). Testado em 31/12/2026, só no índice. Dica de [Medawarjv](https://github.com/Medawarjv).
 169. Achou um batismo com o nome e os pais certos, mas não sabe se é a mesma pessoa que casou anos depois? Ler a margem do batismo na imagem: o padre podia anotar ali "casou-se nesta paróquia a tal dia com fulano". O nome do cônjuge prova quem é, e a data serve quando o livro de casamentos daquele ano não está on-line. Passo a passo em [leitura de documentos](06-leitura-de-documentos.md#nota-de-casamento-na-margem-do-batismo-a-criança-é-a-mesma-pessoa-que-casou).
 169. A família tem um nome raro e ninguém achou os pais do bisavô? Ler os comentários de blogs e fóruns da cidade, e não só os textos. Um bisneto pode ter perguntado ali, com a linha dele escrita. Buscar o nome completo entre aspas, depois o sobrenome com o nome da cidade, abrir cada página e descer até o fim. Anotar o que a pessoa diz, a data e o endereço, sem o nome de quem escreveu, que pode estar vivo. Exemplo inventado: num blog sobre a cidade, alguém pergunta "meu bisavô Bento Curió, filho de Simão, era daí?". São três gerações numa frase. Engana: a mesma pessoa pergunta em vários sites, e parece confirmação. Conte como uma lembrança só, veja se ela copiou de árvore on-line e procure o papel. Para escrever a ela, só com o seu sim ao texto. Testado em 31/12/2026: quatro mensagens assim, em três sites.
+
+169. O registro diz o número da colônia ou do lote, mas o sobrenome da família não está no índice dos colonos? Procurar pelo **lote**, e não pelo nome. Numa planta da linha ou do travessão, ver de quem era o lote. Levar esse nome ao índice do livro e abrir a página dele: quem tinha dois lotes pode estar uma vez só, na página de outra linha. Ler a casa toda, com "enteado" e "enteada", e a coluna de observações do lado direito. Exemplo inventado: Bento Jatobá mora na colônia 12, e não há Jatobá no índice. Na planta, o 12 é de um Curió. Na página de Curió, a mulher é viúva de um Jatobá, Bento é enteado, e a observação diz que o lote é dela e dos filhos. Engana porque enteado aparece sem sobrenome: falta outro papel, como o óbito ou o nascimento de um irmão. A planta é cópia, pode não ter data e troca letras: numa delas, o nome da mulher virou nome de homem. Testado em 31/12/2026, em Caxias do Sul, com uma planta e um livro do [arquivo histórico](../fontes/rio-grande-do-sul.md): a página trouxe a família inteira do lote.
 
 Descobriu outro? Entra aqui, com o próximo número. Ponha o número também na tabela [Achar pelo assunto](#achar-pelo-assunto).
