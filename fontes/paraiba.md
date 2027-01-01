@@ -54,6 +54,23 @@ Exemplo inventado: a família sabe que Rita Curió fazia anos em 3 de maio. Na e
 
 *Engana* porque o texto lido por máquina é ruim: mistura colunas e quebra os nomes. Zero no Ctrl+F não quer dizer que a pessoa não está ali. Os proclamas que vimos em junho, julho e agosto de 1943 eram todos do cartório da capital: não achar um casal do interior não prova nada. A busca do próprio site também falhou: não achou uma edição que está na lista. E a nota de aniversário pode ser de um homônimo: confira no registro. Testado em 30/12/2026: olhei a lista de anos e meses, passei o texto das 73 edições desses três meses de 1943 e conferi na imagem 50 páginas com proclamas.
 
+### Cruz do Espírito Santo e Sapé: casamentos de 1901 a 1909 e óbitos de 1934 e 1935
+Serve para famílias da várzea do rio Paraíba. No FamilySearch, com conta grátis:
+
+| Lugar e anos | Onde está | O que saber |
+|---|---|---|
+| Cruz do Espírito Santo, casamentos da igreja, março de 1901 a cerca de 1906 | grupo de imagens (DGS) 004815955, item 6 | Li a transcrição de dezembro de 1903 até o fim |
+| Cruz do Espírito Santo, casamentos da igreja, janeiro de 1907 a janeiro de 1909 | mesmo grupo, item 7 | As imagens 3 e 4 estão fechadas |
+| Sapé, óbitos do cartório, 02/02/1934 a 23/10/1935 | grupo de imagens (DGS) 004117190, item 9, com 237 imagens | O óbito lido diz a idade e os pais |
+
+1. Abra **Pesquisa**, **Texto completo**. Preencha "Número do grupo de imagens (DGS)" e um sobrenome da região. Abra qualquer resultado.
+2. No alto da imagem, escolha o item da tabela e folheie.
+3. Leia primeiro a transcrição, para achar os nomes, e confira na imagem.
+
+**Exemplo inventado:** o casamento de Rita Curió não aparece. O óbito dela, em Sapé, em 1935, diz que era filha de Simão Curió e Clara Sabiá.
+
+*Engana* porque o mesmo nome aparece em casais diferentes da região: compare sempre a mulher. E o sobrenome dos pais pode mudar de um papel para outro. Testado em dezembro de 2026: li a transcrição dos casamentos nas partes indicadas e um óbito de Sapé na imagem.
+
 ### Campina Grande: inventários de 1783 a 1890, em foto
 O núcleo de história da UEPB fotografou os [inventários do Fórum Afonso Campos](https://nucleos.uepb.edu.br/nupehl/acervos/comarca-de-campina-grande/inventarios-seculo-xix/), caixa por caixa. Serve para provar viúva, filhos e genros de Campina Grande, Boa Vista, Fagundes e Queimadas antes do cartório.
 
