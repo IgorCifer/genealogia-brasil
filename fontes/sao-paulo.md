@@ -342,6 +342,29 @@ Serve quando a coluna Destino da matrícula da Hospedaria traz o nome do fazende
 
 Testado em 29/12/2026 com um nome cortado, que a lista completou. Não vimos o livro impresso. Dica de [bzangi](https://github.com/bzangi).
 
+### São Carlos: óbitos, cemitérios e habilitações de casamento
+O Arquivo Público e Histórico de São Carlos, da [Fundação Pró-Memória](https://promemoria.saocarlos.sp.gov.br/registroscivisdigitalizados), pôs parte do acervo no FamilySearch. Segundo a página da fundação, estão lá:
+
+| O que | Anos |
+|---|---|
+| Registros civis de óbito | 1889 a 1999 |
+| Guias de sepultamento | 1896 a 2013 |
+| Livros do Cemitério Nossa Senhora do Carmo | 1896 a 2007 |
+| Livros do Cemitério Santo Antônio de Pádua | 1964 a 1990 |
+| Habilitações de casamento de São Carlos | 1890 a 1921 |
+| Habilitações de casamento de Santa Eudóxia | 1913 a 1921 |
+
+A habilitação é o maço de papéis que os noivos entregavam para casar. Costuma ter a certidão de nascimento ou de batismo dos dois, e por isso pode dizer a cidade de origem de quem veio da Itália, de Portugal ou de outro estado.
+
+1. Entre na conta grátis do FamilySearch e abra [Imagens](https://www.familysearch.org/pt/records/images/).
+2. Em localidade, escreva São Carlos, São Paulo, e escolha o grupo pelo tipo e pelo ano.
+3. Repita com Santa Eudóxia, Água Vermelha e os outros distritos.
+4. Não sabe o ano da morte? Comece pelos livros do cemitério.
+
+**Exemplo inventado:** o casamento de Bento Jatobello, de 1905, só diz "natural da Itália". Na habilitação está a certidão que ele trouxe, com o nome do comune.
+
+*Engana* porque guia de sepultamento dá o dia do enterro, e não o da morte. Os documentos mais novos citam gente viva: use só para quem já morreu. **Não testado:** em 01/01/2027 lemos a página da fundação, com os anos acima, mas não abrimos os livros no FamilySearch. Pode haver cadeado. Dica de [julioy1](https://github.com/julioy1).
+
 ### Ibitinga e Ibaté: dois livros de óbitos com o título errado
 
 Serve para achar óbito da igreja nessas cidades, e para não dizer "não achei" por ter aberto o livro errado. Os dois estão no FamilySearch, em **Imagens**, e pedem conta grátis.
