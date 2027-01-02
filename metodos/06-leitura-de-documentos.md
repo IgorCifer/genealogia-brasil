@@ -346,6 +346,15 @@ Exemplo inventado: você procura Jacinto, nascido por volta de 1840. Em 60 image
 Exemplo inventado: o batismo de Bento Jatobá, num livro de 260 fotos e uns 4 mil assentos, aparece na folha 31 de 70.
 
 *Engana* porque página torta e lombada escura fazem o programa pular assentos sem avisar. No primeiro teste, em sete páginas contadas à mão, faltavam 19 de 49; endireitar a página antes de cortar resolveu quase tudo. Sem essa conta, não escreva "não está no livro". Testado em 31/12/2026, em dois livros da mesma paróquia, com fotos abertas: dois batismos achados.
+**Uma página por foto? O texto muda de lado.** Nos livros portugueses do [Digitarq](https://digitarq.arquivos.pt), cada foto pode trazer uma página só. Na página da direita, o texto fica no meio da imagem; na da esquerda, fica encostado à esquerda. Quem corta a tira sempre no mesmo lugar perde metade do livro, e página cheia parece página em branco.
+
+1. Em cada foto, ache onde o texto começa e corte a partir dali.
+2. O nome está colado na costura e a tira não se lê? Corte o bloco de texto inteiro e amplie.
+3. Antes de pular as "em branco", abra duas ou três e confira.
+
+Exemplo inventado: num livro de 48 fotos, as tiras de 24 saem vazias. Você abre a foto 2 e lá está o fim do casamento de Bento Jatobá, que começou na foto 1.
+
+*Engana* porque a borda preta do filme parece tinta para um programa: conte como texto só a parte clara com letras. Testado em 01/01/2027, em três livros de casamento de 1860 a 1862, 48 fotos: com o corte fixo, páginas cheias passaram por vazias; com o bloco inteiro, os 13 casamentos foram lidos. Dica de [rarf](https://github.com/rarf).
 
 ## Quando há dois livros do mesmo ato
 
