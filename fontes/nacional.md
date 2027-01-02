@@ -184,6 +184,25 @@ O Cadastro Nacional de Endereços para Fins Estatísticos do IBGE ajuda a locali
 
 **Teste de 29/12/2026.** A comparação por rua e número localizou um comércio com descrição genérica em um censo e nome no outro. Os arquivos abriram sem cadastro nem código. O endereço pode mudar de número. A coincidência, por si só, não demonstra quem era o dono nem que a loja funcionou ali durante todo o intervalo. Dica de [rhacius](https://github.com/rhacius), no [PR 558](https://github.com/jotage0410/genealogia-brasil/pull/558).
 
+### CNEFE: onde fica o córrego ou a fazenda da família
+O mesmo cadastro de endereços do IBGE tem o nome da **localidade rural** de cada endereço e a **coordenada**. Serve quando a família, um censo ou um processo cita um córrego ou uma fazenda que não está no mapa.
+
+1. Abra a lista do [CNEFE de 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/) e a pasta do estado. Baixe o ZIP do município **e o de todos os vizinhos**.
+2. Procure o nome, sem acento, em três colunas: `DSC_LOCALIDADE`, `NOM_SEGLOGR` (a estrada ou rua) e `DSC_ESTABELECIMENTO` (escola, posto de saúde, fazenda).
+3. Achou? Copie `LATITUDE` e `LONGITUDE` de uma linha e cole num mapa.
+4. Liste as outras localidades em volta, até uns 10 km. Os nomes delas costumam ser os que a família também cita, e às vezes trazem um sobrenome: "Córrego dos Jatobás".
+5. Veja de que município o lugar era na época: `python3 ferramentas/lugar.py "CIDADE, UF" --ano 1920`.
+
+**Exemplo inventado:** o censo de 1920 põe Bento Jatobá no Córrego do Ipê, em Vila do Cedro. Hoje o Córrego do Ipê está no cadastro do município ao lado, a 2 km da divisa. O óbito de Bento se procura nos dois cartórios.
+
+*Engana* de três jeitos:
+
+- **Nome igual, lugar diferente.** Num teste, o nome da fazenda apareceu como bairro dentro de uma cidade. Veja se as ruas são urbanas antes de comemorar.
+- **O cadastro é de hoje.** Fazenda que mudou de nome não aparece. Zero não prova que não existiu.
+- **Tem morador de hoje.** Algum estabelecimento leva o nome do dono, que está vivo. Não anote, não publique e não procure a pessoa: daqui sai só o lugar.
+
+Testado em 01/01/2027, em 17 municípios da Zona da Mata de Minas: um córrego citado no recenseamento de 1920 apareceu com 317 endereços, na divisa de outro município, perto de duas localidades que a família citava. Outro nome, de fazenda, não apareceu. Abre sem cadastro nem código.
+
 ### ViaCEP: a rua com o sobrenome da família
 Serve para achar parente que virou nome de rua, no começo da pesquisa ou quando o ramo travou. O [ViaCEP](https://viacep.com.br) lista as ruas de uma cidade que têm CEP próprio.
 
