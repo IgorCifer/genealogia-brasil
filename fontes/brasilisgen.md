@@ -44,6 +44,17 @@ Serve para achar o batismo ou o casamento que está num livro de paróquia com "
 Exemplo inventado: o batismo de Rita Curió, de Vila do Ipê, 1831, está num filme com cadeado. Aqui há a pasta "Batismos 1828 a 1835" de Vila do Ipê, com 200 fotos cujos nomes trazem o número desse filme. Com o sim da pessoa, lendo só a margem, aparece "Rita" na foto 87. Aí se abre a entrada e se conferem os pais.
 
 *Engana* porque, antes de 1834, muitos padres não escreviam o nome na margem, e aí é preciso ler a entrada inteira. Há folhas marcadas "Página(s) Desbotada(s)" que não dá para ler inteiras. O fim do livro pode ter registros feitos com atraso, de anos anteriores. Nome igual na margem não quer dizer a mesma criança: confira os pais. Testado em 01/01/2027: um livro de batismos do Ceará de 1828 a 1835, com 213 fotos, foi lido inteiro, e umas 35 entradas do mesmo prenome foram conferidas. A pessoa procurada não estava. Lendo pela margem, foram uns 10 minutos para cada 20 fotos.
+### Que imagem do filme é esta, e quais faltam na pasta
+Serve para pedir a imagem certa num centro do FamilySearch e para saber se o ano que falta existe no filme. Em pastas que vieram de microfilme, a foto guarda por dentro o número do filme e o da imagem.
+
+1. Baixe a **foto original**, pelo botão de baixar do Drive. A miniatura não serve: o Google apaga essa parte.
+2. Leia o comentário do arquivo JPEG. Peça ao Claude: "leia o comentário deste JPEG". Ele traz `film` e `frame`.
+3. Faça isso na primeira e na última foto de cada pasta da cidade, e ponha os números em ordem.
+4. Há um pulo entre uma pasta e outra? São as imagens que faltam. Anote filme e números e veja no centro.
+
+Exemplo inventado: a pasta de batismos da Vila do Ipê acaba na imagem 1293, e a seguinte começa na 1334. As 40 do meio estão no filme, mas não no Drive.
+
+*Engana* porque a folha pode ter sido pulada na própria filmagem, e aí nem no centro ela aparece: se a numeração não pula e o ano falta, aquele ano não está no filme. Testado em 31/12/2026 com seis filmes de Russas (CE): num deles faltavam 40 imagens nas pastas; noutro, de casamentos, não faltava nenhuma.
 
 ## Ceará
 **Do estado todo:** listas do que o Arquivo Público (APEC) guarda, com o acervo de cartórios (2023 e 2026) e os livros de terras; índices do cartório de órfãos (1717 a 1943); índice da Guarda Nacional (1850 a 1897); listas de inventários de várias cidades (1709 a 1964) e índice de testamentos (1825 a 1975) do NEDHIS; sesmarias; Acervo Studart; mapa das freguesias; índice da Diocese de Iguatu; donos de terra em 1920.
