@@ -207,6 +207,18 @@ Exemplo inventado: Bento Jatobá, nascido em 1702, tem como mãe Rita Curió, na
 ## Diário
 Uma linha por mudança salva: número, dia, ficha, mudança, **valor de antes**, fonte. É o que permite desfazer. "Últimas alterações" no site também mostra quem mudou e deixa restaurar.
 
+### Alguém tirou os pais certos: o "Restaurar" não resolve
+Serve quando a ficha tinha os pais certos e outra conta tirou a ligação. Em "Últimas alterações", a linha do parentesco excluído aparece na ficha do filho e na do pai só como referência, sem o botão de restaurar.
+
+1. Leia o motivo que a outra pessoa escreveu. Ela pode ter razão: confira o papel antes.
+2. Com o sim da pessoa, ligue de novo pelo caminho normal: ficha do filho, "Acrescentar pai ou mãe", "Por número de ID". O pai já tem a mulher na árvore? Escolha **o casal** ("Select Couple"), e a mãe vem junto.
+3. O site não pede o motivo nessa hora. Abra o lápis dos pais, ache "Reason This Information Is Correct", que é o motivo de a informação estar certa, e escreva que papel prova. Sem isso, quem tirou uma vez pode tirar outra.
+4. A fonte também foi tirada? Essa, sim, volta pelo "Restaurar" ("Restore"), em "Últimas alterações".
+
+Exemplo inventado: Bento Jatobá ficou sem pais em fevereiro, com o motivo "duplicado". O registro de nascimento dele diz o pai e os quatro avós. Ligue Bento ao casal pelo número, escreva o registro no motivo e restaure a fonte.
+
+*Engana:* o "Restaurar" ao lado de uma nota repõe a nota, também a de quem tirou os pais. Leia a linha inteira antes de tocar. Testado em 31/12/2026, no site em inglês, em dois irmãos: as duas ligações voltaram, com o motivo escrito. Dica de [rarf](https://github.com/rarf).
+
 ### O que a pesquisa achou e ainda não está lá
 `python3 ferramentas/lancar.py` compara a árvore e os papéis guardados com o diário e diz, pessoa por pessoa, o que falta levar. Não entra no site: só prepara.
 
