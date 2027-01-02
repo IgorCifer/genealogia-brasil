@@ -474,6 +474,30 @@ Exemplo inventado: Bento Curió casou em Quixeramobim em 1868. O termo diz que e
 
 *Engana* porque a transcrição troca nome de gente e de lugar: confira os dois na imagem. No livro de 1818 a 1831, as imagens 182 a 193, mais ou menos de junho de 1830 a janeiro de 1831, têm a tinta vazada e não dão leitura. A partir de meados dos anos 1830, o sobrenome do vigário enche a busca: veja se o nome achado é do noivo ou só a assinatura. A busca com duas palavras às vezes dá erro, que não vale como zero. Testado em 31/12/2026, com conta grátis, em casa: a transcrição de umas 200 imagens, de 1827 a 1838, foi lida, e um sobrenome comum trouxe 1.474 resultados, dos nove livros.
 
+## Quixadá: casamentos de 1910 a 1914 e batismos de 1888 a 1892, quando a busca por nome falha
+
+Os livros da paróquia de Quixadá estão abertos no FamilySearch, com texto lido pela máquina. A busca por nome perde gente que está lá, porque a máquina troca letras. Lendo a transcrição folha por folha, o casamento aparece. Os livros cobrem também as capelas, como Serra Azul, Califórnia e Custódio.
+
+| Filme | Imagens | O que é |
+|---|---|---|
+| 004683131, item 3 | até a 434 | casamentos; outubro de 1910 perto da 387, setembro de 1911 na 431 |
+| 004683131, item 4 | 435 a 546 | casamentos, 11/09/1911 a 19/07/1913 |
+| 004683131, item 5 | 547 a 655 | casamentos, de julho de 1913 em diante; novembro de 1914 perto da 614 |
+| 004683127, item 7 | 1119 a 1320 | batismos, 1888 a 1890 |
+| 004683127, item 9 | 1430 a 1535 | batismos; novembro de 1891 na 1441, março de 1892 perto da 1458 |
+
+1. Entre na conta grátis e abra `familysearch.org/pt/records/images/search-results?page=1&imageGroupNumbers=004683131`. Para os batismos, troque o número no fim.
+2. Clique em qualquer linha, escolha **Ver grupo de imagens** e digite o número da tabela no campo **Imagem**.
+3. Ponha `?view=fullText&lang=pt` no fim do endereço da imagem. O texto abre ao lado e a contagem passa a ser a de dentro do item.
+4. Passe uma folha por vez, devagar. Nos casamentos, procure o primeiro nome dos noivos, que também está na margem. Aceite letra trocada.
+5. Leia a imagem antes de aceitar.
+
+O casamento desses anos dá a idade e a terra de cada noivo, mas quase nunca os pais. O batismo dá os pais e os padrinhos.
+
+Exemplo inventado: a busca por "Belmiro Curió" não traz nada. Na folha, a margem diz "Belmiro e Rita", e a máquina leu o noivo como "Belmiro Curia".
+
+*Engana* porque o livro de batismos de 1888 a 1890 é uma cópia em folha impressa moderna: está escrito "Ano de 1990" e "mil novecentos", com "oito" emendado à mão em cima. A máquina lê 1990, e a busca por ano se perde. Alguns batismos não trazem o nome dos pais. Não achar na transcrição não prova ausência. Testado em 01/01/2027, com conta grátis, em casa: lidas pela transcrição as imagens 439 a 637 dos casamentos e o item 7 inteiro dos batismos. Um casamento que não veio nos 50 primeiros resultados da busca pelo noivo, nem nos 100 primeiros pela noiva, estava no item 5 e foi conferido na imagem.
+
 ## Filmes de Sobral e de Santana do Acaraú: em que imagem cai cada ano
 
 No FamilySearch, os livros antigos de Sobral estão juntos em poucos filmes, fora de ordem. O site lista os 12 livros de batismo do filme 005190603 com a mesma descrição, "Sobral, 1834 a 1868", sem dizer o ano de cada um. Com este mapa você vai direto ao mês.
