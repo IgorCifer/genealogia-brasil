@@ -174,11 +174,22 @@ def _qualificador_antes(texto, inicio):
     )
     if re.search(r"antes\s+de\s+$", antes):
         return "BEF "
-    if re.search(r"(?:depois\s+de|após)\s+$", antes):
+    if re.search(r"(?:depois\s+de|após|a\s+partir\s+de)\s+$", antes):
         return "AFT "
     if re.search(r"(?:(?:por volta|cerca)\s+de|c\.)\s+$", antes):
         return "ABT "
     return ""
+
+
+def _faixa_dita(texto, ano=None):
+    """(primeiro, último) ano de "1880 ou 1885" e de "década de 1880", no começo do texto. None quando não é isso, ou quando o ano da ficha é outro."""
+    t = monta.MORREU.sub("", texto)
+    ou, decada = monta.OU.match(t), monta.DECADA.match(t)
+    if not ou and not decada:
+        return None
+    de, ate = sorted((int(ou[1]), int(ou[2]))) if ou else (int(decada[1] + "0"), int(decada[1] + "9"))
+    a = monta.ano_de(ano)
+    return (de, ate) if de < ate and (a is None or de <= a <= ate) else None
 
 
 def para_data_ged(data=None, ano=None, texto=None):
@@ -197,6 +208,9 @@ def para_data_ged(data=None, ano=None, texto=None):
             ms, a = int(m_my.group(1)), int(m_my.group(2))
             if 1 <= ms <= 12:
                 return f"{NUM_MES_GED[ms]} {a}"
+    faixa = _faixa_dita(txt, ano)
+    if faixa:
+        return "BET {} AND {}".format(*faixa)
     # Só aproveita DD/MM/AAAA do texto se não houver 'ano' ou se o ano da data bater com 'ano'.
     if txt:
         m = re.search(r"\b(\d{1,2})/(\d{1,2})/(\d{4})\b", txt)
@@ -231,6 +245,8 @@ def _anos_para_ged(texto_anos):
         return "", "", False
     # as contas abaixo leem "12/3/1890" e "3/1890": passa a data por extenso para número
     low = DATA_POR_EXTENSO.sub(lambda m: "/".join(filter(None, (m[1], str(_mes(m[2])), m[3]))), t.lower())
+    # "nasceu em 1880 ou 1885" é o mesmo que "nasceu entre 1880 e 1885"
+    low = re.sub(r"\b(nasceu|nascid[oa]|batizad[oa]|morreu|faleceu|falecid[oa])\s+(?:em\s+)?(\d{4})\s+ou\s+(\d{4})\b", r"\1 entre \2 e \3", low)
     if re.match(r"^(?:citad[oa]|casad[oa]|casou|vivia)\b", low):
         return "", "", False
 
