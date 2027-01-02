@@ -122,6 +122,14 @@ Serve para o Recife depois de 1926, onde a coleção da Flórida já acabou. Al�
 
 *Engana* porque faltam os anos de 1949 e de 1951 a 1963, e edições soltas dos outros; nome partido no fim da linha some da busca; e o jornal cita gente que pode estar viva, cujos dados não se guardam. Testado em 31/12/2026, em edições de 1927 a 1950: a palavra "Recife" trouxe 1.360 páginas em 1928, um nome inventado deu zero, e um nome conhecido apareceu e foi lido na imagem.
 
+**Letra miúda no leitor DocReader? Aumente a janela.** Quando a roda do mouse e o clique não ampliam a página:
+
+1. O leitor manda a imagem proporcional ao tamanho da janela. Numa janela de 1.100 por 950, a página vem com 587 pontos de largura e não se lê.
+2. Abra o leitor numa janela maior — por exemplo, 2.600 por 3.900 no modo de dispositivo do navegador — e recarregue. A imagem vem com 2.564 pontos.
+3. Faça a busca e leia só o trecho em volta da marca verde.
+
+Exemplo inventado: Bento Jatobá aparece no "Foro" de uma edição de 1938. Na janela comum é um borrão; na janela grande, lê-se o número do processo. *Engana:* a marca verde pode cobrir a palavra, e o jornal cita gente que pode estar viva, cujo dado não se guarda. Testado em 31/12/2026, no *Diario da Manhã* de 1938, em 29 marcas de duas buscas, trecho a trecho.
+
 ## Presencial
 
 **Arquivo Público Estadual Jordão Emerenciano (APEJE)**, no Recife (endereços e contatos na [ficha do CONARQ](https://www.gov.br/conarq/pt-br/servicos-1/consulta-as-entidades-custodiadoras-de-acervos-arquivisticos-cadastradas/entidades-custodiadoras-no-estado-de-pernambuco/arquivo-publico-estadual-jordao-emerenciano)). Custodia os livros de sesmarias, a correspondência dos governadores e presidentes de província, códices coloniais, jornais locais e o acervo da DOPS-PE. A [página de contato](https://www.arquivopublico.pe.gov.br/fale-conosco) diz Rua do Imperador Dom Pedro II, 371, Santo Antônio, das 8h às 14h, e traz o e-mail de atendimento (lida em 28/12/2026). A página de horários só diz "Em breve": confirme antes de ir.
