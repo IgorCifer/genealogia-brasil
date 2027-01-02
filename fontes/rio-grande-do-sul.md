@@ -724,6 +724,31 @@ Exemplo inventado: o índice dá dois documentos para Bento Jatobá. Num recibo 
 
 *Engana* de quatro jeitos. Nome comum repete muito, e quase nunca há pais, idade ou mulher. "Bombeiro", nesses papéis, é espião. É transcrição: o original está no Arquivo Histórico, em Porto Alegre. E há outros volumes, então não achar nesses sete não fecha a busca. Testado em 01/01/2027: três nomes já vistos num livro de igreja apareceram, com posto, lugar ou lista. Dica de [marciomsantos-pmw](https://github.com/marciomsantos-pmw), na issue [1453](https://github.com/jotage0410/genealogia-brasil/issues/1453).
 
+**As cartas do volume 2, com índice na tela.** O [Varela Digital](https://carlamenegat.github.io/VarelaDigital/assets/html/indexes.html) traz os nomes de quem escreveu, recebeu ou foi citado nas cartas dos chefes da guerra. Há índice de pessoas, de lugares e de grupos, mapa e uma rede de parentes. Grátis, sem código, em inglês.
+
+1. Abra a página e procure o nome com Ctrl+F. Ele pode estar sem o sobrenome.
+2. Clique no nome para ver em que cartas está, e leia a carta em "Viewer".
+
+Exemplo inventado: o índice dá duas cartas para Bento Jatobá. Numa delas, quem escreve o chama de cunhado.
+
+*Engana* porque só cobre o volume 2. Testado em 01/01/2027, só nos índices: um chefe conhecido apareceu, e três nomes menos conhecidos, não. As cartas não foram abertas. Dica de [marciomsantos-pmw](https://github.com/marciomsantos-pmw), na issue [1460](https://github.com/jotage0410/genealogia-brasil/issues/1460).
+
+### Jornais da guerra dos Farrapos, de 1830 a 1839
+Serve para achar alguém em nomeação, juramento, doação para a tropa ou lista de jurados, e para saber onde estava o quartel dos farroupilhas em cada mês. Estão na Hemeroteca Digital, grátis. Dois valem a visita:
+
+- [*O Povo*](https://memoria.bn.gov.br/DocReader/DocReader.aspx?bib=718742), jornal oficial dos farroupilhas, de 1838 a 1840, com 678 páginas.
+- [*O Mensageiro*](https://memoria.bn.gov.br/DocReader/DocReader.aspx?bib=811734), de Porto Alegre, de 1835 e 1836. Os números 28, 29 e 32, de 1836, trazem a lista de jurados da cidade, pela primeira letra do nome.
+
+1. Abra a [busca por jornal](https://memoria.bn.gov.br/hdb/periodico.aspx) no navegador. Na aba "Local", clique em RS, escolha a década e "Pesquisar". São 20 jornais e coleções.
+2. Digite o nome na lista que abre. Ela diz quantas vezes ele aparece em cada jornal, e essa conta não pede código.
+3. Clique no jornal para ver a página. Aí o site pede um código de três números, e quem digita é a pessoa.
+4. Viamão, naquele tempo, também era "Setembrina". Procure os dois nomes.
+5. A lista termina em "continuar-se-há"? Siga para o número seguinte.
+
+Exemplo inventado: Simão Curió, fazendeiro em Triunfo, dá zero em *O Mensageiro* e uma vez em *O Povo*. Está na lista de quem doou gado para a tropa em 1839.
+
+*Engana* porque a impressão é ruim e a busca lê mal: não achar não prova nada. Testado em 01/01/2027, no Chrome: um chefe conhecido apareceu nos dois jornais. Programa recebe erro 403. Dica de [marciomsantos-pmw](https://github.com/marciomsantos-pmw), na issue [1459](https://github.com/jotage0410/genealogia-brasil/issues/1459).
+
 ### Açorianos em Porto Alegre: o livro das famílias
 Serve para achar a ilha, os pais e os descendentes de um casal açoriano que passou por Porto Alegre, Viamão, Gravataí ou Taquari. Alguns ramos chegam a São Leopoldo.
 
