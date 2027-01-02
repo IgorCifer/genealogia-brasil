@@ -361,6 +361,27 @@ Exemplo inventado: Rita Curió, filha de Bento Jatobá, morreu em Linha Francesa
 
 *Engana* porque a transcrição automática pode errar o ano: num assento de 1932 ela leu 1992. Confira a data na imagem. Não sei se há outros livros de Barão com o mesmo erro de título. Testado em 31/12/2026: pela busca de texto completo, voltou um óbito de 1932 que a busca por nome não mostrava, e o fecho da página dizia Barão.
 
+### São Jerônimo, 4º distrito (hoje Barão do Triunfo): óbitos e casamentos do cartório, num filme que começa fechado
+Serve para achar óbito de gente nascida no fim do século 18, com o nome dos pais, e casamento dos anos 1920. Não confunda com Barão, do Vale do Caí, da seção acima.
+
+O [filme 004093329](https://www.familysearch.org/search/film/004093329) do FamilySearch tem 2.322 imagens, com vários livros, e pede conta grátis.
+
+| Imagem | O que está ali |
+|---|---|
+| 165 | casamentos de 1920 |
+| 244 | óbitos de 1881 |
+| 272 | óbitos de 1901 |
+| 500 | óbitos de 1919 |
+
+1. Procure pelo nome na busca de registros, com São Jerônimo no lugar, e abra a imagem pelo resultado.
+2. Dali, ande com as setas ou digite o número da imagem.
+3. Apareceu aviso de imagem com restrição, como na capa do livro de óbitos? Não desista do filme: outras páginas abrem normalmente. Deixe a fechada de lado e siga por outro registro do índice.
+4. Leia o assento até o fim: ele pode dizer os pais, o cônjuge e os filhos.
+
+Exemplo inventado: o óbito de Rita Curió, de 1881, com 86 anos, diz que ela era filha de Bento Jatobá e Ana Curió. O casal já estava junto em 1795, antes de qualquer cartório.
+
+*Engana* porque a capa fechada faz pensar que o livro todo é fechado. A idade do óbito pode errar vários anos. Página com restrição continua fechada: não há atalho. Testado em 01/01/2027: as quatro imagens da tabela abriram e foram lidas. As outras páginas não foram conferidas uma a uma. Dica de [LucasMachadoAF](https://github.com/LucasMachadoAF).
+
 ### Ivoti: óbitos de 1868 a 1942, pela lista de nomes de cada página
 Serve quando a busca por nome não acha uma morte na antiga Bom Jardim, hoje Ivoti, porque a máquina leu o sobrenome errado. É o livro católico de São Pedro Apóstolo, com 93 imagens. Grátis, com conta.
 
