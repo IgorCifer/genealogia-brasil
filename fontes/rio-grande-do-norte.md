@@ -85,7 +85,7 @@ Exemplo inventado: Bento Jatobá casou com Rita Curió em Natal por volta de 189
 *Engana* o título "[1870-1782]": a descrição diz 1870 a 1872. Os anos são os dos títulos, e pode haver outras falhas dentro dos livros. São Gonçalo do Amarante e Macaíba não estão lá. Dica de [Mp455](https://github.com/Mp455), na issue [1055](https://github.com/jotage0410/genealogia-brasil/issues/1055).
 
 ### Santo Antônio: livros do cartório só na busca de Imagens
-O catálogo não mostra os livros do cartório de Santo Antônio, e parece que não há nada online. Há: óbitos de 1949 a 2014 (livros C-08 a C-15, sem 1998 a 2004), casamentos de 1949 a 1954 e alguns nascimentos. Serve para quem viveu em Santo Antônio e arredores, como Lagoa d'Anta, que foi do município até 1962. Conta grátis.
+O catálogo não mostra os livros do cartório de Santo Antônio, e parece que não há nada online. Há: óbitos de 1949 a 2014 (livros C-08 a C-15, sem 1998 a 2004), casamentos de 1949 a 1954 e alguns nascimentos. Serve para quem viveu em Santo Antônio e arredores. Lagoa d'Anta, ali perto, foi de Nova Cruz até 1962. Conta grátis.
 
 1. Vá em **Pesquisa**, **Imagens**. No lugar, escolha "Santo Antônio, Rio Grande do Norte, Brasil (Município, 1948 - Atual)" e clique em **Pesquisar**. A lista mostra cada livro com os anos.
 2. Os livros não têm índice: abra o dos anos certos e folheie.
@@ -94,6 +94,25 @@ O catálogo não mostra os livros do cartório de Santo Antônio, e parece que n
 Exemplo inventado: Bento Jatobá morreu em Santo Antônio em 1975. O catálogo não mostra livro de óbito. Na busca de Imagens aparece o livro C-11, de 1973 a 1983, e o óbito está lá.
 
 *Engana* o lugar "Santo Antônio (1890 a 1943)": traz só três livros de casamento. Não há livro de 2015 em diante. Os batismos de dezembro de 1941 a maio de 1944 (itens 8 e 9 do filme) têm cadeado. Visto em 30/12/2026: a lista tinha 23 grupos de imagens; nenhum óbito do cartório foi lido, só os anos que cada livro diz cobrir.
+
+### Nova Cruz: casamentos de 1887 a 1909 e de 1917 a 1924
+Serve para famílias de Nova Cruz e de Lagoa d'Anta, que fez parte do município até 1962. No FamilySearch, com conta grátis, há dois livros de casamentos da igreja com imagem aberta:
+
+| Anos | Onde está | O que traz |
+|---|---|---|
+| Janeiro de 1887 a janeiro de 1909 | grupo de imagens (DGS) 008163615, item 4, com 109 imagens | Na mesma página, um assento diz os pais dos noivos e outro não |
+| 1917 a 1924 | grupo de imagens (DGS) 008163624, item 2, com 167 imagens | No assento lido, os pais dos dois noivos. A letra é muito deitada para a esquerda |
+
+1. Abra **Pesquisa**, **Texto completo**. Preencha "Número do grupo de imagens (DGS)" e um sobrenome da região. Abra qualquer resultado.
+2. No alto da imagem, escolha o item da tabela e folheie. Os nomes dos noivos ficam na margem.
+
+**Exemplo inventado:** Bento Jatobá casou com Rita Curió em 1895, e o assento não diz os pais. O casamento da filha deles, em 1919, repete os dois nomes e confirma o casal.
+
+**Onde pedir o papel do cartório:** Lagoa d'Anta virou município em 11/05/1962, separada de Nova Cruz ([IBGE](https://biblioteca.ibge.gov.br/visualizacao/dtb/riograndedonorte/lagoadanta.pdf)). Para antes disso, pergunte em Nova Cruz.
+
+**Santo Antônio já teve outro nome:** foi Padre Miguelinho de 30/12/1943 a 23/12/1948 ([IBGE](https://biblioteca.ibge.gov.br/visualizacao/dtb/riograndedonorte/santoantonio.pdf)). Em papel desses anos, procure pelos dois.
+
+*Engana* porque a transcrição automática erra muito no livro de 1917 a 1924: zero na busca não prova nada. Testado em 31/12/2026: li na imagem um assento de cada livro. Não folheei os livros inteiros nem testei os cartórios.
 
 ### Caicó: os livros antigos estão em "Diocese de Caicó"
 Os livros de igreja mais antigos do Seridó não aparecem quando se procura pela cidade. Serve para ler na imagem casamentos e batismos de antes de 1850. No FamilySearch, [Imagens, Diocese de Caicó](https://www.familysearch.org/pt/records/images/search-results?place=10307492), havia 123 volumes da paróquia de Sant'Ana. Entre eles, casamentos de 1788 a 1809 e batismos de 1803 a 1805.
