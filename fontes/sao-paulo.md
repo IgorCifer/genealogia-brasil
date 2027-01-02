@@ -381,6 +381,25 @@ Exemplo inventado: a nota de Rita Curió diz que ela era filha de Bento Jatobá.
 
 *Engana:* a nota tem erro de digitação e é pista, não certidão. Ela cita filhos vivos: **não anote nem pesquise quem está vivo.** Testado em 31/12/2026: as pessoas procuradas vieram nas notas, com os pais. Vimos notas de 2024 e 2026 e um mês só do Pirapop; não sabemos se elas cobrem todos os óbitos. Dica de [fooabobabar](https://github.com/fooabobabar), na issue [1007](https://github.com/jotage0410/genealogia-brasil/issues/1007).
 
+### O cartório do distrito fechou: quem ficou com os livros
+Muitos distritos paulistas tiveram cartório e perderam. A [lista de cartórios anexados e extintos](https://www.arpensp.org.br/cartorios-anexados-e-extintos), da associação dos registradores (Arpen-SP), tem mais de 390 linhas. De um lado está o nome antigo, e do outro, o cartório que guarda os livros hoje. É grátis e não pede login.
+
+1. Abra a lista e procure o distrito com Ctrl+F. Tente também o nome antigo.
+2. Anote o "Cartório Atual".
+3. Pegue o contato dele na [lista de cartórios paulistas](https://www.arpensp.org.br/cartorios-paulistas), da mesma associação. Prefira esse endereço ao de sites de lista: dois e-mails que tiramos de outros lugares voltaram, porque não existiam mais.
+4. Confira desde quando o distrito tem cartório. Antes disso, o registro está no distrito de onde ele saiu.
+
+| Lugar | O que vimos |
+|---|---|
+| Ururaí | os livros estão em Santa Adélia. O distrito é de 1919, com a grafia "Ururahy" ([Lei 1.665](https://www.al.sp.gov.br/repositorio/legislacao/lei/1919/lei-1665-27.11.1919.html)) |
+| Jurema | hoje é Jurupema |
+| Bastos | o distrito só foi criado em 14/01/1936, com terra de Varpa ([Lei 2.620](https://www.al.sp.gov.br/repositorio/legislacao/lei/1936/lei-2620-14.01.1936.html)). Nasceu na colônia antes disso? Comece por Varpa |
+| Varpa | passou de Campos Novos para Marília em dezembro de 1933 ([Decreto 6.204](https://www.al.sp.gov.br/repositorio/legislacao/decreto/1933/decreto-6204-11.12.1933.html)). No FamilySearch está em Tupã, com [nascimentos de 1929 em diante](https://www.familysearch.org/en/search/catalog/olib:4282558); as imagens que tentamos tinham restrição |
+
+**Exemplo inventado:** a avó dizia que nasceu em Vila do Sabiá, e a cidade não tem cartório. A lista diz "Vila do Sabiá" e, ao lado, "Vila do Cedro". A certidão se pede em Vila do Cedro.
+
+*Engana* porque a lista não traz datas, nem diz se todos os livros foram para o mesmo lugar: pergunte ao cartório antes de pagar. A data da lei também não é o dia em que o cartório abriu. Testado em 01/01/2027: a lista abriu, com Ururaí e Jurema. As leis foram lidas de 29 a 31/12/2026; em 01/01/2027 o site da Assembleia dava erro. Não pedimos certidão por esse caminho. Dica de [julioy1](https://github.com/julioy1).
+
 ## Presencial
 
 **Arquivo Público do Estado de São Paulo (APESP)**, em São Paulo ([arquivoestado.sp.gov.br](https://www.arquivoestado.sp.gov.br)). Guarda séries originais de maços de população, registro de terras, processos judiciais históricos, polícia (DEOPS) e documentos coloniais. Confirme regras de agendamento e reprodução na página oficial antes de ir e leve o pedido pronto (`modelos/PEDIDO-ARQUIVO.md`).
