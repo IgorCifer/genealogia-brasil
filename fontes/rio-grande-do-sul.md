@@ -249,6 +249,8 @@ Testado em 30/12/2026: na Serra, li quatro linhas inteiras, lote por lote. Três
 - **Linha Santa Cruz (Picada Velha):** está desenhada, mas os lotes 82, 84 e 86 estavam sem dono.
 - **Monte Alverne e Paredão:** só aparecem no [mapa antigo de Santa Cruz, de 1922](https://colonias.heuser.pro.br/app/osm3-mapa/sobreposto/1/1/5519). A busca por sobrenome não procura nele.
 
+Quer a família com idades, porto e navio? Vá ao [cadastro dos lotes](#santa-cruz-do-sul-o-cadastro-dos-lotes-com-a-família-e-o-navio).
+
 Exemplo inventado: Bento Jatobá está na Quadra Z, lote 12, em 1872. A ficha do lote 13, na mesma quadra, traz Pedro Curió, e o registro de casamento mostra que Pedro era cunhado de Bento.
 
 *Engana:* nas 17 buscas que fiz, a lista veio sempre com 30 nomes, muitos só parecidos. Trinta resultados não são trinta parentes. Quando a ficha tem vários donos, cada ano e cada preço valem para o dono ao lado deles, não para todos. E "não tomou posse" quer dizer que a pessoa não chegou a ocupar o terreno. Testado em 01/01/2027; não vi os códices.
@@ -496,7 +498,7 @@ Exemplo inventado: o batismo de Rita Jatobá só diz os pais; o do irmão Simão
 *Engana* de três jeitos. O título do item 4 no site diz "1800 a 1864", mas há batismos de 1867 nele. Às vezes o padre só põe os avós paternos. E dois irmãos podem trazer nomes diferentes para a mesma avó: compare com outro papel. Lido na imagem em 28/12/2026: quatro páginas, de 1861 a 1871, com avós de sete famílias. Em dois batismos, de 1873 e 1879, o índice não mostra avós; não abri a imagem deles. Dica de [math251](https://github.com/math251), no [PR 163](https://github.com/jotage0410/genealogia-brasil/pull/163).
 
 ### São Jerônimo e Triunfo: batismos, casamentos e óbitos da igreja, e em que imagem está cada época
-Servem para subir do século 19 ao 18 no baixo Jacuí. Há batismos que dizem os pais, os quatro avós e de onde cada avô vinha. São livros longos do FamilySearch, com conta grátis, e a tabela poupa folhear.
+Serve para subir do século 19 ao 18 no baixo Jacuí. Há batismos que dizem os pais, os quatro avós e de onde cada avô vinha. São livros longos do FamilySearch, com conta grátis, e a tabela poupa folhear.
 
 | Filme | Lugar e livro | Imagem e época |
 |---|---|---|
@@ -1085,7 +1087,7 @@ Exemplo inventado: para o casamento de Bento Jatobá, em 1912, bastam as capas c
 *Engana* porque os anos das capas são aproximados, e processo sem capa ou imagem com cadeado escapam. Em cinco caixas, a busca de texto por um sobrenome comum deu zero. E nem todo processo traz certidão de nascimento: às vezes a idade foi só jurada por testemunhas. Testado em 29/12/2026: seis caixas da letra P, cerca de 7.200 miniaturas; o processo procurado, de 1913, estava na sexta. Dica de [AndreeBurlamaqui](https://github.com/AndreeBurlamaqui), no [PR 564](https://github.com/jotage0410/genealogia-brasil/pull/564).
 
 ### Porto Alegre, cartórios dos anos 1920: o índice de nomes está no começo do livro
-Serve para achar um casamento ou um óbito de Porto Alegre sem depender do índice do site nem do texto automático, que leem mal a letra. Cada livro do registro civil traz, nas primeiras imagens, um índice alfabético feito pelo escrivão.
+Serve para achar um casamento ou um óbito de Porto Alegre sem depender do índice do site nem do texto automático, que leem mal a letra. Os livros de cartório que abri trazem, nas primeiras imagens, um índice alfabético feito pelo escrivão.
 
 1. Com a conta aberta, abra a [busca de imagens de Porto Alegre](https://www.familysearch.org/pt/records/images/search-results?place=11262042&startDate=1924&endDate=1924&pageSize=100) e troque o ano no endereço.
 2. Abra o item do tipo e da época. A imagem 1 é uma ficha que diz a **zona** e o tipo, como "2ª Zona de Porto Alegre, Matrimonios". O rótulo da lista não diz a zona.
@@ -1096,7 +1098,7 @@ Dois filmes que conferi pela ficha da imagem 1: o 004103756 é da 4ª Zona, óbi
 
 Exemplo inventado: no índice de um livro de óbitos, na letra B, está "Bento Jatobá 44". O termo está na folha 44.
 
-*Engana* de quatro jeitos. A letra procurada pode cair numa imagem com cadeado, e aí o índice daquele livro não serve: não tente abrir, peça a certidão ao cartório da zona. A posição das letras muda de livro para livro, então confira a letra da página vizinha. Criança que morreu sem nome não entra pelo nome. E a cidade tinha várias zonas: não achar numa não diz nada das outras. Os livros de nascimento de 1926 a 1931 que abri estavam quase todos com cadeado. Testado em 31/12/2026 e 01/01/2027: nove nomes achados pelo índice e conferidos no termo; letra C lida em doze livros de óbito.
+*Engana* de quatro jeitos. A letra procurada pode cair numa imagem com cadeado, e aí o índice daquele livro não serve: não tente abrir, peça a certidão ao cartório da zona. A posição das letras muda de livro para livro, então confira a letra da página vizinha. Criança que morreu sem nome não entra pelo nome. E a cidade tinha várias zonas: não achar numa não diz nada das outras. Os livros de nascimento de 1926 a 1931 que abri estavam quase todos com cadeado. Quem nasceu há menos de 110 anos e não tem óbito conta como vivo: não pesquise. Testado em 31/12/2026 e 01/01/2027: nove nomes achados pelo índice e conferidos no termo; letra C lida em doze livros de óbito.
 
 ### Porto Alegre: qual livro de batismo abrir, 1844 a 1858
 Serve para não procurar a criança no livro errado, nem concluir que o livro não existe. A Matriz (Madre de Deus) e o Rosário tinham livros separados para crianças livres e para escravizadas, e o título no FamilySearch não avisa.

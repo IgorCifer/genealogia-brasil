@@ -8,7 +8,7 @@ Quem testou e quando: [heitordelima](https://github.com/heitordelima), na [issue
 |---|---|---|---|
 | [Hemeroteca do IHGG](https://hemeroteca.ihgg.org), Instituto Histórico e Geográfico de Goiás | Jornais que não estão na Biblioteca Nacional, como *O Anápolis* (1938 a 1950) e o *Correio Oficial*. São 119 títulos, de 31 cidades | Grátis, sem login. Escolha a cidade ou o jornal e abra o PDF por ano | abriu em 28 e 29/12/2026. *Engana:* a busca falha em página manchada; folheie os editais. [Como buscar](#jornais-do-ihgg-a-busca-perde-nomes) |
 | [Recenseamento de 1920, donos de terra de Goiás](https://archive.org/details/recenseamento1920go), no Internet Archive | Nome do dono e da propriedade, por município. Anápolis aparece como "Annapolis", com 670 propriedades | Grátis, sem login. Use a lupa do livro com o município ou o sobrenome | abriu em 28/12/2026. Só mostra quem era dono naquele ano, sem pais nem idade. [Como achar a página](#recenseamento-de-1920-do-nome-à-página) |
-| [Acervo do Tribunal de Justiça de Goiás](https://atom.tjgo.jus.br) | Fichas de processos e inventários | Grátis. Busque o sobrenome ou a comarca | deu erro 502 em 28/12/2026 e abriu em 29 e 31/12. Testado com [Luziânia](#luziânia-inventários-de-1824-a-1932-em-pdf) |
+| [Acervo do Tribunal de Justiça de Goiás](https://atom.tjgo.jus.br) | Fichas de processos e inventários | Grátis. Busque o sobrenome ou a comarca | às vezes sai do ar: deu erro 502 em 28/12/2026 e em 01/01/2027, e abriu em 29 e 31/12/2026. Testado com [Luziânia](#luziânia-inventários-de-1824-a-1932-em-pdf) |
 | FamilySearch, registro civil de Goiás | Livros de cartório | Conta grátis. Folheie pelo lugar ou busque por nome | falta testar |
 
 ## Jornais do IHGG: a busca perde nomes
