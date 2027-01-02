@@ -543,6 +543,24 @@ Exemplo inventado: Rita Curió, filha de Reginaldo Jatobá, não aparece com ess
 Exemplo inventado: Bento Jatobá casou com Rita Curió em 1868. Não há livro com esse ano no nome. Ele está no S39.
 
 *Engana* porque, nas folhas rasgadas dos anos 1860, a máquina quase não lê: zero ali não prova nada. Testado em 01/01/2027: um casamento dos anos 1860, um batismo dos anos 1870 e um óbito dos anos 1880, achados no texto, foram conferidos na imagem. Dica de [IgorCifer](https://github.com/IgorCifer).
+### Os índices do Arquivo Público, na mesma série
+Diego Carneiro também pôs no Internet Archive [15 índices do Arquivo Público do Ceará](https://archive.org/details/indice-inventarios-arrolamentos-casamentos-etc-1814-1939-acarau-ocred), com texto pesquisável. Servem para saber se existe o processo de casamento civil ou o inventário, e em que pacote está, antes de pedir ao arquivo. A habilitação costuma dizer a idade e os pais dos noivos.
+
+| Lugar | Índices |
+|---|---|
+| Acaraú | inventários e casamentos (1814 a 1939), arrolamentos e testamentos (1927 a 1949), casamentos (1910 a 1948), óbitos (1934 a 1936), cartórios (1865 a 1949), ações criminais e cíveis (1826 a 1943), terras |
+| Santana do Acaraú | habilitações de casamento (1916 a 1938), inventários e testamentos (1816 a 1935), terras |
+| Sobral | inventários, ações cíveis e criminais |
+| Camocim | cartórios |
+
+1. Abra a coleção e clique em **SHOW ALL**, em *Download Options*.
+2. Abra o índice que termina em `_djvu.txt` e use Ctrl+F com um pedaço do sobrenome. Procure também o outro noivo.
+3. Achou? Anote o ano, o pacote e o número, e confira no PDF do mesmo índice.
+4. Peça o processo ao [Arquivo Público](#no-arquivo-público-em-fortaleza) com esses números.
+
+Exemplo inventado: Bento Curió casou na igreja em 1923. No índice de habilitações de Santana, o nome dele está no pacote 05, perto do nome da noiva.
+
+*Engana* porque a máquina lê mal a página datilografada e separa o nome do ano e do número. Os óbitos de Acaraú e o arquivo "Outros Índices" quase não têm palavra legível no texto: leia esses dois no PDF. Não achar não prova que o processo não existe. Os índices mais novos podem citar gente viva, e esses dados não se copiam. Testado em 01/01/2027: um casamento já lido no livro da igreja estava no índice de Santana, com os dois noivos. Os outros foram só procurados por palavra, e nenhum processo foi pedido. Dica de [MagnusIIIBR](https://github.com/MagnusIIIBR).
 
 ## Icapuí e Areias (Ibicuitaba): que livros existem e quais não têm índice
 Serve para não confiar num zero do índice e para chegar ao centro do FamilySearch sabendo que livro pedir. Os anos são os do catálogo: [igreja de Icapuí](https://www.familysearch.org/pt/search/catalog/koha:762441) e [registro civil de Icapuí](https://www.familysearch.org/pt/search/catalog/koha:970108). O registro civil inclui Areias, hoje Ibicuitaba.
