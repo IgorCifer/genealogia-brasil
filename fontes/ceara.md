@@ -585,6 +585,24 @@ Diego Carneiro também pôs no Internet Archive [15 índices do Arquivo Público
 Exemplo inventado: Bento Curió casou na igreja em 1923. No índice de habilitações de Santana, o nome dele está no pacote 05, perto do nome da noiva.
 
 *Engana* porque a máquina lê mal a página datilografada e separa o nome do ano e do número. Os óbitos de Acaraú e o arquivo "Outros Índices" quase não têm palavra legível no texto: leia esses dois no PDF. Não achar não prova que o processo não existe. Os índices mais novos podem citar gente viva, e esses dados não se copiam. Testado em 01/01/2027: um casamento já lido no livro da igreja estava no índice de Santana, com os dois noivos. Os outros foram só procurados por palavra, e nenhum processo foi pedido. Dica de [MagnusIIIBR](https://github.com/MagnusIIIBR).
+### Sobral, 1760 a 1798: um batismo só dá os quatro avós
+Serve para subir duas gerações de uma vez, e para descobrir de onde veio o português ou o pernambucano da família. Nesses anos o padre costumava escrever os quatro avós e a terra de cada um: "natural de Lisboa", "natural do Recife". Santana do Acaraú, Acaraú e arredores ainda batizavam em Sobral.
+
+| Batismos de Sobral | Filhos legítimos com os avós escritos |
+|---|---|
+| 1760 a 1798 | cerca de 7 em cada 10 |
+| 1801 a 1808 | 1 em cada 3 num livro, menos de 1 em 10 nos outros |
+| 1810 a 1848 | quase nenhum |
+
+1. O seu antepassado nasceu depois de 1800? Ache o nome dos pais dele e procure o batismo **dos pais**, ou dos irmãos dos pais, nos livros S001 a S008 da [coleção de Sobral](https://archive.org/details/s-049-batismos-de-sobral-1889-1900).
+2. Procure pelo casal, e não pela criança: o primeiro nome do pai e, perto dele, o da mãe. Qualquer irmão serve, porque os avós são os mesmos.
+3. Não achou o casal? Procure os dois como **avós**: eles aparecem de novo no batismo de cada neto.
+4. Junte dois irmãos. O padre dizia "de Portugal" num assento e o nome da vila no outro.
+5. Abra a imagem pelo link que vem **depois** do texto da folha.
+
+Exemplo inventado: Bento Jatobá, batizado em 1815, só tem os pais, Simão Jatobá e Rita Curió. O batismo de um irmão de Simão, em 1786, diz que o avô Reginaldo Jatobá era natural de Viana e que a avó era do Ceará.
+
+*Engana* porque a mesma pessoa troca de sobrenome de um papel para outro, às vezes por completo: confirme pela mulher e pelos filhos. A máquina também parte o assento quando ele muda de página, e joga um pedaço no assento de outro. Houve casais de mesmo nome na mesma vila. Contagem feita em 01/01/2027 por palavra, na leitura automática dos livros S001 a S031, então é aproximada. Dez assentos achados assim foram abertos na imagem: os avós estavam lá, mas vários nomes estavam errados no texto.
 
 ## Icapuí e Areias (Ibicuitaba): que livros existem e quais não têm índice
 Serve para não confiar num zero do índice e para chegar ao centro do FamilySearch sabendo que livro pedir. Os anos são os do catálogo: [igreja de Icapuí](https://www.familysearch.org/pt/search/catalog/koha:762441) e [registro civil de Icapuí](https://www.familysearch.org/pt/search/catalog/koha:970108). O registro civil inclui Areias, hoje Ibicuitaba.
