@@ -419,7 +419,7 @@ def main(argv=None):
             for x in r["erros"]:
                 print(f"  - {x}")
         if r["referencias_postumas"]:
-            print(f"\nREFERÊNCIAS PÓSTUMAS EM LIVROS ({len(r['referencias_postumas'])}) — ano da obra, sem comprovação de presença:")
+            print(f"\nCITADOS EM LIVRO DEPOIS DA MORTE ({len(r['referencias_postumas'])}). O ano é o do livro, e não quer dizer que a pessoa estava viva:")
             for x in r["referencias_postumas"]:
                 print("  -", x)
         if r["avisos"]:
