@@ -99,6 +99,18 @@ Testado em 27/12/2026 no Almanak Laemmert: uma frase com 12 ocorrências caiu pa
 
 Engana quando a página não repete o nome do lugar: a lista de uma cidade pode continuar da página anterior. Zero com uma palavra só não descarta. Teste duas ou três, e a grafia antiga do lugar. Deu ocorrência com o seu lugar? Aí vale abrir e ler.
 
+### Só um ano, ou só uma edição, pelo endereço
+Serve quando o nome dá ocorrência demais na década, ou quando você já sabe o ano. A contagem aparece antes do código de verificação.
+
+1. Abra o jornal com a frase, como no passo 1 aí de cima.
+2. No fim do endereço, ponha `&pasta=ano 1964`. O leitor abre na primeira ocorrência daquele ano. No alto, ao lado do ano e da edição, o número entre parênteses diz quantas há naquela edição.
+3. Troque só o ano e repita. Dez endereços dão o mapa da década.
+4. Quer uma edição só? `&pasta=ano 1964\Edição 20001`. Serve para ver se outro nome da família está no mesmo jornal do aviso de missa.
+
+Exemplo inventado: "Simão Jatobá" dá 40 páginas nos anos 60. Com `ano 1964`, o leitor abre na edição 20001, com (1): é a missa dele. Na mesma edição, "Rita Curió" vem sem número: ela não assina o aviso.
+
+*Engana:* sem ocorrência naquele ano, o leitor abre do mesmo jeito, só que sem o número entre parênteses. Isso é o zero. Cada década tem o seu código, como `030015_08` para o *Jornal do Brasil* de 1960 a 1969: ano fora da década não vale. E o nome que a máquina leu errado continua de fora. Testado em 31/12/2026 e 01/01/2027, no *Jornal do Brasil* e no *Correio da Manhã* dos anos 60: uma palavra comum abriu no ano pedido, com o número, e uma frase inventada veio sem número. Dica de [rarf](https://github.com/rarf).
+
 ### O zero da contagem: espere, e use dois controles
 
 Enquanto o site soma, a tabela das décadas aparece com **0** em todas as linhas, igual a um resultado vazio de verdade. Quem anota nessa hora guarda um zero que não existe.
