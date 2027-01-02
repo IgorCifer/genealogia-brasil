@@ -61,6 +61,20 @@ Exemplo inventado: a busca por Bento Jatobá em Minas traz milhares de folhas. C
 
 Testado em 30/12/2026, em Ubá, Minas Gerais: 318 processos de 1855 a 1867, em 55 filmes. As capas foram lidas pela transcrição automática. Num volume de 1.174 imagens, o começo do sobrenome com asterisco trouxe 10 folhas. Dica de [nicolasbicalho](https://github.com/nicolasbicalho), na issue [834](https://github.com/jotage0410/genealogia-brasil/issues/834).
 
+### Todos os sobrenomes de uma vez, na planilha da comarca
+Buscar um nome por vez faz esquecer o genro, a cunhada e a grafia antiga. Com a lista da comarca no computador, você passa a família inteira numa rodada e sai com a fila de processos pronta.
+
+1. Baixe a planilha da comarca. Em Minas, estão na [pasta do Tribunal](https://drive.google.com/drive/folders/152nBoY8EfYG8kaeRMg12PQ7Ghpp-AH11). Salve em `minha-familia/`.
+2. Faça a lista dos sobrenomes: os da linha direta, os de solteira, os dos cônjuges dos irmãos e as grafias de cada um (`python3 ferramentas/grafias.py SOBRENOME`).
+3. Peça ao Claude: "filtre esta planilha linha por linha, com todos estes sobrenomes". À mão, use o filtro da planilha na coluna das partes, um sobrenome por vez. O `buscar_texto.py` lê o CSV como uma página só e mostra pouco: aqui não serve.
+4. Corte pelos anos que servem e anote número, data, caixa e partes de cada um.
+5. Ponha primeiro na fila: inventário, arrolamento, partilha e tutela. Depois, divisão de terra, que cita muitos vizinhos.
+6. Repita nas comarcas em volta. Guarde a lista com a data: é dela que você risca o que já leu.
+
+**Exemplo inventado:** a família é Jatobá, Curió e Sabiá. Na planilha saem 14 processos de 1870 a 1930. Um é o arrolamento de Tomé Sabiá, em que Rita Curió aparece como nora: ninguém teria buscado por Tomé.
+
+*Engana:* a planilha costuma trazer só parte das pessoas do processo, então zero não quer dizer que a família não está lá dentro. Sobrenome comum traz dezenas de homônimos: o lugar e a idade é que decidem. Testado em 01/01/2027, em Ubá, Muriaé e Piranga: com o índice dessas comarcas já no computador e um filtro linha por linha, saíram 744 processos de 1870 a 1930 com os sobrenomes procurados. Ainda não lemos quase nenhum.
+
 ### Quanto valeria hoje: três contas para um valor em réis
 Serve para contar à família o tamanho de uma herança ou de uma venda. Não há um valor certo: cada conta responde a uma pergunta. Mostre as três juntas.
 
