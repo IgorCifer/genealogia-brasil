@@ -938,6 +938,22 @@ class Privacidade(unittest.TestCase):
         self.assertEqual(ficha("BIRT", "1870"), ("1870", ["Nasce.", "Morre."]))
         self.assertEqual(ficha("BIRT", "ABT 1870"), ("por volta de 1870", ["Nasce.", "Morre."]))
 
+    def test_casamento_com_limite_guarda_a_duvida_e_volta_igual(self):
+        for data, duvida in (("BEF 1880", "antes de 1880"), ("AFT 12 MAY 1880", "depois de 12/05/1880"), ("BET 1870 AND 1880", "entre 1870 e 1880"), ("ABT 1880", "por volta de 1880"), ("1880", None), ("12 MAY 1880", "12/05/1880")):
+            for lugar in ("", "Vila do Ipê"):
+                with self.subTest(data=data, lugar=lugar):
+                    plac = f"2 PLAC {lugar}\n" if lugar else ""
+                    ged = (f"0 HEAD\n0 @I1@ INDI\n1 NAME Simão /Jatobá/\n1 SEX M\n1 DEAT\n2 DATE 1950\n1 FAMC @F1@\n0 @I2@ INDI\n1 NAME Bento /Jatobá/\n1 SEX M\n1 DEAT\n2 DATE 1910\n1 FAMS @F1@\n"
+                           f"0 @I3@ INDI\n1 NAME Rita /Curió/\n1 SEX F\n1 DEAT\n2 DATE 1915\n1 FAMS @F1@\n0 @F1@ FAM\n1 HUSB @I2@\n1 WIFE @I3@\n1 CHIL @I1@\n1 MARR\n2 DATE {data}\n{plac}0 TRLR\n")
+                    dados, volta = self.pasta / "arvore" / "dados", self.pasta / "volta.ged"
+                    self.importa(ged, para_arvore=dados, raiz_id="@I1@", substituir=True)
+                    bento = next(p for p in json.loads((dados / "pessoas.json").read_text("utf-8"))["pessoas"] if p["pos"] == 2)
+                    casa = next(f for f in bento["fatos"] if f["texto"].startswith("Casa com"))
+                    na_frase = f" {duvida}{',' if lugar else ''}" if duvida and " " in duvida else ""
+                    self.assertEqual((casa["ano"], casa["data"], casa["texto"]), (1880, duvida, f"Casa com Rita Curió{na_frase}{' em ' + lugar if lugar else ''}."))
+                    gedcom.exportar(dados, volta, hoje=HOJE)
+                    self.assertIn(f"1 MARR\n2 DATE {data}\n", volta.read_text("utf-8"))
+
 
 class TesteVerificarVivos(unittest.TestCase):
     """Árvore inventada: Bento Jatobá e Rita Curió já morreram; a filha deles, Serena Jatobá, está viva."""

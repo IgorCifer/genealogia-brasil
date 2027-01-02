@@ -196,6 +196,8 @@ def para_data_ged(data=None, ano=None, texto=None):
     """Converte data brasileira / texto do kit para formato GEDCOM, sem fabricar data exata."""
     txt = str(texto or "")
     s = str(data or "").strip()
+    if re.match(r"(?:entre|após|(?:antes|depois|por volta|cerca) de) ", s, re.I):  # a importação guarda assim o casamento "antes de 12/05/1880"
+        txt, s = s, ""
     # Quando o campo estruturado 'data' está preenchido, a data é exata: nunca aplica prefixo do texto.
     if s:
         m = re.search(r"\b(\d{1,2})/(\d{1,2})/(\d{4})\b", s)
@@ -770,8 +772,12 @@ def importar(caminho_ged, para_nomes=None, para_arvore=None, raiz_id=None, subst
                         outro_id = fam["wife"] if fam["husb"] == pid else fam["husb"]
                         outro = pessoas.get(outro_id)
                         if outro and outro_id not in vivos_ids:
-                            onde = f" em {fam['casamento']['lugar']}" if fam["casamento"]["lugar"] else ""
-                            fatos.append({"ano": fam["casamento"]["ano"], "data": fam["casamento"]["data"], "texto": f"Casa com {outro['nome']}{onde}.", "lugar": None, "docs": []})
+                            cas = fam["casamento"]
+                            onde = f" em {cas['lugar']}" if cas["lugar"] else ""
+                            # "antes de 1880" vai na frase e na data: o ano sozinho pareceria certo
+                            duvida = cas["texto"] if re.match(r"(?:entre|antes de|depois de|por volta de) ", cas["texto"]) else ""
+                            quando = f" {duvida}{',' if onde else ''}" if duvida else ""
+                            fatos.append({"ano": cas["ano"], "data": cas["data"] or duvida or None, "texto": f"Casa com {outro['nome']}{quando}{onde}.", "lugar": None, "docs": []})
                 if (
                     _tem_obito_confirmado(p.get("morte"))
                     and p["morte"].get("ano")

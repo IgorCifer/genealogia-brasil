@@ -2,7 +2,7 @@
    Cada página se refaz inteira por PAGINAS[nome](); os filtros só mexem no que mudou. */
 const filtro = { ramo: 0, tipo: '', tramo: 0, pessoa: 0, dec: 0, brasil: 0 };
 const PAGINAS = {};
-const dataNum = s => { const m = /^(?:(\d{1,2})\/)?(\d{1,2})\/(\d{4})$/.exec(s || ''); return m ? +m[3] * 10000 + +m[2] * 100 + +(m[1] || 0) : (parseInt(s, 10) || 9999) * 10000; };
+const dataNum = s => { const m = /^(?:(\d{1,2})\/)?(\d{1,2})\/(\d{4})$/.exec(s || ''); return m ? +m[3] * 10000 + +m[2] * 100 + +(m[1] || 0) : (+(/\d{4}/.exec(s || '') || [])[0] || 9999) * 10000; }; // "antes de 1880" fica em 1880
 const ordemDocs = () => [...DOCS.values()].sort((a, b) => (a.ano || 9999) - (b.ano || 9999) || dataNum(a.data) - dataNum(b.data));
 const plu = (n, um, mais) => `${n} ${n === 1 ? um : mais}`;
 const decada = a => Math.floor(a / 10) * 10;
