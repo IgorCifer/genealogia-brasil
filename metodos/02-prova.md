@@ -22,7 +22,7 @@ O caminho até um antepassado vale o que vale o passo mais fraco dele. Para ver 
 **Prova por dedução.** Um assento chama Ana de "filha" de João. Outro chama a mesma Ana de "irmã" de Tomé. João **pode** ser o pai de Tomé, mas os dois podem ser irmãos só por parte de mãe. Exemplo inventado: Ana Curió é filha de João Curió e Rita Sabiá. João morreu, Rita casou com Simão Jatobá e teve Tomé. Ana é irmã de Tomé, e João não é o pai dele. A mesma dúvida vale para a mãe. Anote como hipótese e procure um papel que diga quem são os pais de Tomé. Correção de [pjfpl-prog](https://github.com/pjfpl-prog), no [PR 647](https://github.com/jotage0410/genealogia-brasil/pull/647).
 
 ## Armadilhas que encontramos de verdade
-1. **Padrinho confundido com pai.** O índice lista todo mundo do batismo.
+1. **Padrinho confundido com pai.** O índice lista todo mundo do batismo. E o contrário: no óbito tardio, quem declara pode dar os padrinhos como pais. Leia a margem e o batismo ([caminho 177](01-caminhos.md)).
 2. **Batismo do afilhado anexado ao filho.** Criança com o mesmo nome, e o casal da família como padrinhos.
 3. **O índice junta dois assentos.** O pai de um batismo e a mãe do batismo de baixo viram casal.
 4. **A transcrição automática inventa sobrenome.** Se é esquisito e aparece uma vez só, abra a imagem.
