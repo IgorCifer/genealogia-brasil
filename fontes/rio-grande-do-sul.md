@@ -80,7 +80,7 @@ Testado em 29/12/2026, no navegador: um sobrenome italiano trouxe 20 habilitaç�
 Serve para saber em dois minutos se vale procurar ali o casamento da família. A [busca do APERS](https://buscadocumentos.apers.rs.gov.br/pesquisa-documentos), grátis e sem login, traz habilitações de casamento, mas só de alguns cartórios.
 
 1. Em **Busca por palavra**, escreva `habilitação` e um sobrenome comum na sua região, como Silva ou Müller. Preencha o ano inicial e o final com intervalo curto.
-2. Clique em **Pesquisar**. No teste, a tecla Enter não funcionou.
+2. Clique em **Pesquisar**. A tecla Enter não funcionou em 29/12/2026 e funcionou em 01/01/2027: na dúvida, use o botão.
 3. No resultado, leia a lista **Classificação**, nos filtros: ela diz os cartórios que têm papel naquela busca.
 4. A sua cidade não apareceu? Repita com outro sobrenome e outros anos.
 
@@ -88,7 +88,19 @@ Exemplo inventado: Bento Jatobá casou em Ijuí em 1945. `habilitação Silva`, 
 
 Nos anos 1940, apareceram Antônio Prado, Caçapava do Sul, Cachoeira do Sul, Camaquã, Encantado, Flores da Cunha, Ijuí, Montenegro, Palmeira das Missões, Santa Maria, Santiago, Santo Ângelo, São Borja, São Vicente do Sul e Tapes. Novo Hamburgo e São Leopoldo não apareceram.
 
-*Engana* porque a lista só mostra os cartórios daquela busca, e não o acervo inteiro. Papel que não foi indexado pode existir: pergunte ao arquivo. Escrever o nome da cidade na busca não resolve, porque ela procura nome de gente: "São Leopoldo" trouxe um noivo chamado Leopoldo. Habilitação recente pode ser de gente viva: essa não se pesquisa. Testado em 29/12/2026 com Silva, Schmidt, Müller e Santos, entre 1940 e 1950. Dica de [bruschu](https://github.com/bruschu).
+*Engana* porque a lista só mostra os cartórios daquela busca, e não o acervo inteiro. Papel que não foi indexado pode existir: pergunte ao arquivo. Escrever só o nome da cidade pode não resolver, porque a busca também procura nome de gente: "São Leopoldo" trouxe um noivo chamado Leopoldo. Sobrenome e cidade juntos podem funcionar: veja a seção seguinte. Habilitação recente pode ser de gente viva: essa não se pesquisa. Testado em 29/12/2026 com Silva, Schmidt, Müller e Santos, entre 1940 e 1950. Dica de [bruschu](https://github.com/bruschu).
+
+### APERS: sobrenome mais cidade, quando a lista vem grande demais
+Serve quando a [busca do APERS](https://buscadocumentos.apers.rs.gov.br/pesquisa-documentos) traz centenas de papéis do mesmo sobrenome e você só quer os de uma cidade.
+
+1. Em **Busca por palavra**, escreva o sobrenome e a cidade juntos, sem a palavra `habilitação`. Clique em **Pesquisar**.
+2. Confira o município de cada linha. Anote noivo, noiva e ano de cada habilitação de casamento.
+3. Procure cada casal no FamilySearch, pelo nome dos dois. O índice do casamento pode dar os pais.
+4. Abra no APERS só os casais que ficarem sem pais: as fotos da habilitação podem dizer.
+
+Exemplo inventado: `Jatobá` traz centenas de papéis. `Jatobá São Borja` traz poucos, e um é a habilitação de Bento Jatobá e Rita Curió, de 1911. No FamilySearch, o índice do casamento dá os pais de Bento.
+
+*Engana* porque a busca é por som e mistura sobrenomes parecidos. Cidade com nome de gente, como São Leopoldo, atrapalha. Nem todo papel está no índice: zero não prova nada. Papel recente pode ser de gente viva: esse não se pesquisa. Testado em 01/01/2027 com um sobrenome e uma cidade só: o sobrenome sozinho trouxe 817 registros; com São Borja, 62, todos do município. Dica de [LucasMachadoAF](https://github.com/LucasMachadoAF).
 
 ### Colonos chegados a Porto Alegre de 1857 a 1863
 O livro diz o dia da chegada e a colônia de destino. Tem um índice datilografado por sobrenome. A busca comum por nome pode não mostrar este livro, mas a busca por texto entra no filme: [comece por ela](#o-mesmo-filme-pela-busca-de-texto) e folheie se vier zero.
