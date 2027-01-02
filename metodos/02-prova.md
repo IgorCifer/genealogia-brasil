@@ -108,6 +108,17 @@ São três nomes para o pai, mas os filhos cabem numa fila só, e a madrinha é 
 
 *Engana:* fila que encaixa não prova sozinha, porque dois casais com poucos filhos também cabem nela. E a conta apertada também não prova que são dois: a idade da criança no batismo pode estar errada, ainda mais num livro copiado depois. Testado em dezembro de 2026, na imagem: em seis batismos o pai tinha cinco nomes, e a esposa, os padrinhos e a fila indicaram um casal só. Em outro caso, com duas meninas a menos de seis meses uma da outra, a dúvida continua. Dica de [viniciusdsandrade](https://github.com/viniciusdsandrade), no [PR 362](https://github.com/jotage0410/genealogia-brasil/pull/362).
 
+### Padrinho estranho no índice pode ser a assinatura do vigário
+Serve para não criar um parente que nunca existiu. O índice automático às vezes lê a assinatura do padre, no fim do assento, como se fosse o nome de um padrinho.
+
+1. Veio um padrinho, uma testemunha ou "outra pessoa" com nome sem sentido? Anote a data e a paróquia.
+2. Abra um assento com imagem da mesma paróquia e dos mesmos anos, no mesmo livro ou em outro, e leia a assinatura do fim.
+3. Compare o som e as letras com o nome estranho. Repita com outro assento.
+
+**Exemplo inventado:** o índice dá "Bentha Jatubaia" como madrinha. Os assentos da paróquia nesse ano são assinados pelo cônego Bento Jatobá.
+
+**Quando engana:** o padre também podia ser padrinho de verdade, e só a imagem decide. Testado em 31/12/2026, em índices de uma paróquia de capital, dos anos 1920 a 1940, comparados com a assinatura de um casamento lido na imagem. A imagem do assento original estava fechada: a troca é provável, não provada.
+
 ### O nome do pai ou da mãe parece engano? Confira num irmão
 Um registro só dá o nome dos pais uma vez, e o escrivão erra: repete o nome da sogra na linha da mãe, troca o sobrenome, copia do assento de cima. Quando o nome parecer estranho, procure o mesmo casal de pais no registro de **outro filho**, de preferência mais antigo e feito por outra mão.
 
