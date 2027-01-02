@@ -57,6 +57,21 @@ Exemplo inventado: Bento Jatobá se forma em 1870 e dedica a tese "à memória d
 - Os acentos saem trocados no texto do PDF. Busque por pedaços sem acento, ou use o script.
 - O arquivo renumerou o índice entre uma versão e outra. Anote a versão, e também estante, caixa, maço e documento.
 - O índice de testamentos dá livro e folha.
+- **O mesmo processo pode ter dois números (ID),** um para o marido e outro para a mulher. Compare estante, caixa, maço e documento: se tudo for igual, é um processo só, e basta um pedido.
+- **Data 30/12/1899, no índice de escrituras de Salvador, quer dizer "sem data".** Procure outras escrituras do mesmo tabelião e do mesmo livro: as datas delas dão o ano aproximado.
+
+### Terras de 1850: ponha o índice na ordem do livro
+O [índice dos registros eclesiásticos de terras](https://www.ba.gov.br/fpc/sites/site-fpc/files/2025-02/1_BasedeDadosSICRORegistrosEclesiasticosdeTerras_compressed.pdf) traz a freguesia, a terra, quem declarou, o livro, a folha e o número do registro. Dentro da freguesia, ele vem na ordem do nome da terra, e isso espalha a família por muitas páginas. Parente que foi ao vigário no mesmo dia costuma ter número vizinho.
+
+1. Baixe o PDF e tire o texto: `python3 ferramentas/pdf_texto.py terras.pdf terras.txt`.
+2. Separe as linhas da sua freguesia e anote o livro, a folha e o número de cada uma.
+3. Ponha essas linhas na ordem do número do registro, e não na do nome da terra.
+4. Ache o seu parente e leia os dez números de cima e os dez de baixo.
+5. Confira cada linha boa na imagem da página. Depois peça ao Arquivo a cópia da folha: é ela que pode dizer se a terra foi comprada ou herdada, e de quem.
+
+Exemplo inventado: Rita Curió declara a terra do Brejo, nº 40, e Bento Jatobá, a terra da Lagoa, nº 41. No índice estão a dez páginas um do outro. No livro estão na mesma folha, e um casamento de anos antes mostra que Bento é genro dela.
+
+*Engana:* número vizinho é pista, não prova: o índice não diz parentesco. O nome sai escrito de vários jeitos, e a mesma declaração pode virar três linhas com nomes diferentes: compare o número do registro. Faltam freguesias: Saúde e Campo Formoso não aparecem com nome próprio, e o zero ali não quer dizer nada. Testado em 01/01/2027, no índice inteiro, com 50.520 registros: numa freguesia do sertão, um genro e uma sogra já conhecidos pelo livro da igreja saíram com números seguidos. Só li o índice; as folhas ainda não.
 
 ## Terra no século 20: editais e inventários do arquivo
 O registro de terras da igreja é dos anos 1850. Para o século 20, o Diário Oficial publicava editais de venda de terras devolutas (terras do Estado), com **requerente, lugar, área, município e número do processo**. Serve para achar quem era posseiro num povoado que não tem livro.
