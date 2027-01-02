@@ -1159,6 +1159,39 @@ class SemPrograma(Base):
         self.assertIn("dataset.js !== 'pronta'", pagina)
 
 
+class CapaDaHistoria(Base):
+    def capa(self, escolhida, vivo=False, **mais):
+        papeis = [{'nome': 'Renato Sabiá', 'papel': 'o batizado'}] if vivo else [{'pos': 2, 'papel': 'o falecido'}]
+        self.grava(
+            pessoas={'pessoas': [{'pos': 1, 'nome': 'Renato Sabiá', 'vivo': True}, {'pos': 2, 'nome': 'Bento Sabiá', 'anos': '1850 a 1900', 'nivel': 'certo'}]},
+            documentos={'documentos': [{'slug': 'obito-1900', 'titulo': 'Óbito', 'tipo': 'óbito', 'ano': 1900, 'papeis': [{'pos': 2, 'papel': 'o falecido'}]},
+                                       {'slug': 'batismo-renato', 'titulo': 'Batismo', 'tipo': 'batismo', 'ano': 1980 if vivo else 1850, 'papeis': papeis}, {'slug': 'solto', 'titulo': 'Solto'}]},
+            historias={'historias': [{'slug': 'h', 'titulo': 'H', 'capa': escolhida, 'blocos': [{'t': 'p', 'x': ['O [[obito-1900|óbito]].']}, {'t': 'papel', 'docs': ['batismo-renato']}]}]})
+        pagina, d, avisos, _ = self.monta(**mais)
+        return pagina, d['historias'][0], d['documentos'], [a for a in avisos if 'capa' in a]
+
+    def test_vale_o_papel_citado_na_historia(self):
+        for slug in ('obito-1900', 'batismo-renato'):
+            _, h, _, avisos = self.capa(slug)
+            self.assertEqual((h['capa'], avisos), (slug, []))
+
+    def test_papel_de_fora_avisa_e_volta_para_a_escolha_automatica(self):
+        for ruim in ('solto', 'nao-existe', 7, ['obito-1900']):
+            _, h, _, avisos = self.capa(ruim)
+            self.assertNotIn('capa', h)
+            self.assertEqual(len(avisos), 1, ruim)
+
+    def test_sem_vivos_a_capa_segue_o_nome_novo_do_papel(self):
+        _, h, docs, _ = self.capa('obito-1900', sem_vivos=True)
+        self.assertEqual(h['capa'], next(x['slug'] for x in docs if x['titulo'] == 'Óbito'))
+
+    def test_papel_de_gente_viva_na_capa_nao_deixa_o_nome_no_arquivo(self):
+        for sem_vivos in (False, True):
+            pagina, h, _, _ = self.capa('batismo-renato', vivo=True, sem_vivos=sem_vivos)
+            self.assertFalse(h.get('capa'))
+            self.assertNotIn('batismo-renato', pagina)
+
+
 class DadosRuins(Base):
     def test_pula_e_avisa(self):
         self.grava(

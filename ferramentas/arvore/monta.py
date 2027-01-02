@@ -1738,6 +1738,9 @@ def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=Fa
         historias.append(h)
         citados = [k for b in h['blocos'] for k in (b.get('docs') or []) + ([b['doc']] if b.get('doc') else [])] + re.findall(r'\[\[([\w-]+)\|', json.dumps(h['blocos'], ensure_ascii=False))
         avisos += [f'história {h["slug"]}: documento citado não existe: {k}' for k in citados if k not in slugs]
+        if h.get('capa') and h['capa'] not in citados:  # só papel da própria história: ele já passou pela regra de gente viva
+            avisos.append(f'história {h["slug"]}: a capa tem de ser um documento citado nos blocos dela. Ficou a escolha automática')
+            h.pop('capa')
         avisos += [f'história {h["slug"]}: pessoa não existe: {q}' for q in [x[0] for x in h['quem']] + h['liga'] if q not in vistos]
 
     # citações que não levam a lugar nenhum
@@ -2049,7 +2052,9 @@ def tira_vivos(esc, pessoas, parentes, docs, historias, arqs, avisos, limite):
             if b['t'] == 'linha':
                 b['l'] = [esc.tudo(x, (), antigo(ano_de(x['data']))) for x in b['l']]
             blocos.append(esc.tudo(b, ('doc', 'docs', *(['l'] if b['t'] == 'linha' else [])), b['t'] == 'cita' and (b['doc'] in velhos if b.get('doc') else antigo(parte))))
-        h = {**esc.tudo({**h, 'blocos': None}, ('slug',)), 'blocos': blocos}
+        h = {**esc.tudo({**h, 'blocos': None}, ('slug', 'capa')), 'blocos': blocos}
+        if h.get('capa'):
+            h['capa'] = troca.get(h['capa'])
         for b in h['blocos']:
             if b.get('docs'):
                 b['docs'] = segue(b['docs'])
