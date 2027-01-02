@@ -99,6 +99,19 @@ Serve para quem tem na mão um assento de morte italiano do século 19: dá para
 
 Trocar um pelo outro transforma um irmão em filho. Desenhe antes de concluir.
 
+**Filha ou irmã? Faça a conta duas vezes.** Serve quando um livro de família diz que uma mulher era filha de um casal e a data ou a herança não combina.
+
+1. Procure o casamento de um descendente dela com um descendente do casal.
+2. Leia o grau no fim do assento.
+3. Desenhe as duas linhas e conte os passos de cada lado, primeiro como se ela fosse filha, depois como se fosse irmã.
+4. Veja qual das duas dá o grau do papel.
+
+Exemplo inventado: o livro diz que Rita é filha de Ana Jatobá. Um neto de Rita casa com uma neta de Ana, "dispensados no terceiro gráo". Se Rita fosse filha de Ana, seria segundo com terceiro. Se as duas eram irmãs, é terceiro igual. Eram irmãs.
+
+**"Duplicado"** quer dizer dois casais em comum, e não um. "Terceiro gráo duplicado": dois dos quatro casais de bisavós se repetem dos dois lados. Se a sua árvore só mostra um, falta achar o outro.
+
+*Engana* porque alguns padres escreviam só o grau mais longe: veja se o mesmo padre escreve "segundo com terceiro" em outros assentos. Testado em 31/12/2026 e 01/01/2027, em assentos dos séculos 18 e 19 do Ceará: duas dispensas fecharam com a árvore, uma delas duplicada, e uma terceira mudou um parentesco que dois livros repetem.
+
 **O processo pode provar o que o livro da igreja não diz.** Serve quando a avó troca de sobrenome em cada papel ou o casamento antigo não traz o sobrenome da família.
 1. Procure o processo de qualquer neto ou bisneto do casal, não só o do seu antepassado. A árvore de cima é a mesma.
 2. Leia do começo ao fim: pedido, testemunhas, árvore e cópias dos assentos.
