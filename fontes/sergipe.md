@@ -222,6 +222,27 @@ Livro-índice da paróquia de Santo Antônio e Almas. Traz a criança, os pais, 
 Exemplo inventado: "Bento, Simão Jatobá e Rita Curió, livro 31, folha 12" leva à folha 12 do livro 31.
 
 *Engana* porque quem não tem pai no registro aparece só com a mãe, e o número da imagem não é o da folha. O título diz 1921, mas a letra que li vai até 1923. Algumas imagens têm cadeado. Não estar no índice não prova que não houve batismo. Testado em 01/01/2027: li uma letra inteira, de 1904 a 1923, e um batismo estava na folha indicada.
+### Ribeirópolis: era o Saco do Ribeiro, e a paróquia começa em 1936
+Ribeirópolis era um povoado de Itabaiana chamado **Saco do Ribeiro**. Virou distrito em 29/10/1927 e município em 18/12/1933, instalado em 01/01/1934 ([ficha do IBGE](https://biblioteca.ibge.gov.br/visualizacao/dtb/sergipe/ribeiropolis.pdf)). Serve para saber em que cidade procurar cada época.
+
+Os livros da paróquia do Sagrado Coração de Jesus estão no [catálogo 1482847](https://www.familysearch.org/pt/search/catalog/olib:1482847) do FamilySearch:
+
+| Livro | Anos | Filme | Abriu em casa? |
+|---|---|---|---|
+| Casamentos 1 | dezembro de 1936 a 1941 | [005537254](https://www.familysearch.org/search/film/005537254) | sim, menos a imagem 3. A lista de nomes embaixo da imagem quase sempre traz os pais e a idade |
+| Casamentos 2 | 1941 a 1950 | [005537255](https://www.familysearch.org/search/film/005537255) | sim, menos a imagem 2. Está no texto completo |
+| Batismos 1 e 2 | 1936 a 1941 | [005537248](https://www.familysearch.org/search/film/005537248) e [005537249](https://www.familysearch.org/search/film/005537249) | no segundo, nenhuma imagem apareceu; o primeiro só buscamos pelo índice |
+| Batismos 3 | 1941 a 1943 | [005537250](https://www.familysearch.org/search/film/005537250) | não, nas páginas que tentamos |
+| Batismos 4 a 6 | 1943 a 1949 | [005537251](https://www.familysearch.org/search/film/005537251), [005537252](https://www.familysearch.org/search/film/005537252) e [005537253](https://www.familysearch.org/search/film/005537253) | não |
+
+1. Casou de 1936 a 1950? Abra o livro e vá pela lista de nomes embaixo da imagem.
+2. O batismo está fechado? Procure o casamento da pessoa, ou o dos irmãos, que também traz os pais.
+3. Antes de 1936, procure a igreja em Itabaiana e em Frei Paulo.
+4. Antes de 1934, peça o registro civil em Itabaiana. Procure pelos dois nomes, Ribeirópolis e Saco do Ribeiro.
+
+**Exemplo inventado:** Rita Curió nasceu em 1944 e o batismo não abre. O casamento do irmão, de 1949, está no livro 2 e dá o nome dos pais dos dois.
+
+*Engana* porque o livro 1 aparece com duas numerações, com dois números de diferença. A lista de nomes e o texto são automáticos e erram: não achar não prova que não casou. Testado em 28 e 29/12/2026: o livro 1 de casamentos foi percorrido inteiro pela lista de nomes, e o 2, pelo texto automático. Alguns termos foram lidos na imagem. Dica de [julioy1](https://github.com/julioy1).
 
 ## Cuidados daqui
 - **Simão Dias já se chamou Anápolis**, de 1912 até o fim de 1943 ([ficha do IBGE](https://biblioteca.ibge.gov.br/visualizacao/dtb/sergipe/simaodias.pdf)). Papel dessa época que diz "Anápolis" pode ser daqui, e não de [Goiás](goias.md).
