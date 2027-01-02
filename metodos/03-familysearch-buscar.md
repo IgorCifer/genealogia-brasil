@@ -241,6 +241,14 @@ Exemplo inventado: Rita Curió era filha de Bento Curió e Ana Jatobá. Em Vila 
 
 *Engana* porque pais de nome comum podem ser de outra família, e o índice erra a idade. Zero não prova nada: nem todo livro tem índice. Testado em 29/12/2026, em cidades da Paraíba: veio o óbito de um provável irmão, conferido na imagem. Dica de [ummatias](https://github.com/ummatias), na issue [570](https://github.com/jotage0410/genealogia-brasil/issues/570).
 
+**Para batismos de um lugar, direto pelo endereço:** serve para achar irmãos e tios quando o nome da criança não é conhecido, além dos padrinhos (que costumam ser avós e tios).
+
+1. Na busca de registros, use `q.surname` com o sobrenome, `q.birthLikePlace` com o lugar por extenso e `q.birthLikePlace.exact=on`.
+2. Feche o período com `q.birthLikeDate.from` e `q.birthLikeDate.to`.
+3. Abra a ficha de cada batismo com os pais certos para conferir os padrinhos.
+
+Exemplo inventado: `q.surname=Curió`, Ipê Amarelo, 1830 a 1880, traz sete filhos de um casal; o primeiro tem os avós maternos como padrinhos. *Engana:* só acha o que foi indexado, a imagem pode estar fechada em casa, e o índice às vezes põe o nome do padre no lugar do nome da criança. Testado em 31/12/2026, numa freguesia de Pernambuco com dez sobrenomes: saíram catorze batismos novos de quatro casais.
+
 ## Texto completo: a sintaxe que o site documenta
 
 O próprio FamilySearch publica a sintaxe da busca de texto completo, no botão **"DICAS DE PESQUISA"**, no alto da página de resultados. Vale a leitura:
