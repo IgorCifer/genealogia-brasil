@@ -896,6 +896,26 @@ Exemplo inventado: Bento Jatobá batizou um filho no Rosário em 1852. A irmã R
 
 *Engana* porque a transcrição erra: zero na busca não prova ausência. "Faça sua busca novamente" é erro do site, não é zero. Testado em 29/12/2026: abri os cinco livros. No de 1850 a 1856 do Rosário, folheei quase todas as margens. No da Matriz, li cerca de 25 das 347 imagens. Nos de escravizados, só páginas de amostra. Dica de [bruschu](https://github.com/bruschu).
 
+### Porto Alegre: casamentos de Belém guardados como batismos e óbitos
+Serve para achar famílias da antiga freguesia de Nossa Senhora de Belém, na zona sul de Porto Alegre, hoje Belém Velho. No FamilySearch, o filme 004016111 aparece só como "Porto Alegre", e dois livros de casamento estão com outro tipo no título. Gente de Viamão também casou e batizou ali. Grátis, com conta.
+
+| Item | Título no site | O que achei dentro |
+|---|---|---|
+| 1 a 4 e 9 | Batismos, de 1872 a 1896 | batismos de Belém nos itens 3 e 4; os outros, só pelo título |
+| 5 | Óbitos paroquiais 1830-1864 | casamentos, nas páginas que li, de 1833 e 1837 |
+| 6 | Batismos 1870-1891 | casamentos, de fevereiro de 1870 a setembro de 1891 |
+| 7, 8 e 10 | Óbitos paroquiais, 1839-1845 e 1876-1887 | óbitos nos itens 7 e 8; no 7, há páginas de 1834; o 10, só pelo título |
+| 11 | Batismos 1889-1891 | batismos de outra igreja, Nossa Senhora da Conceição |
+
+1. Abra [esta busca](https://www.familysearch.org/pt/search/full-text/results?q.text=%2BJoaquina&q.groupName=004016111&count=100) e troque `Joaquina` pelo nome que procura. O `%2B` é o sinal de `+`, que obriga o nome a aparecer.
+2. Não escolha pelo tipo de registro: um casamento vem marcado como batismo ou como óbito.
+3. Abra a imagem. O termo pode continuar na página seguinte, e é lá que às vezes estão os pais da noiva.
+4. Para folhear, abra [a lista de livros](https://www.familysearch.org/pt/records/images/search-results?imageGroupNumbers=004016111&pageSize=100).
+
+Exemplo inventado: Ana Jatobá some de Viamão em 1881. Em 1887 ela casa em Belém com Bento Curió, no item 6, e a página seguinte diz os pais dela.
+
+*Engana* porque a transcrição erra nomes: zero na busca não prova ausência. Confira em cada termo o nome da igreja. No item 6, as três primeiras imagens e as últimas têm cadeado. Testado em 01/01/2027: no item 6, li na imagem o começo, o fim e um casamento de 1887; no item 4, um batismo de 1891. Nos itens 3, 5, 7, 8 e 11, li só a transcrição de algumas páginas. Dica de [bruschu](https://github.com/bruschu).
+
 ### Porto Alegre: irmãos da Santa Casa, com idade e pais
 Serve para achar os pais e a idade de um homem de Porto Alegre, no século 19, quando o batismo não aparece. A lista resume a entrada na irmandade da Santa Casa, de 1825 a 1871, de 196 homens que o livro identifica como descendentes de açorianos. Vai da página 36 à 54 do livro *Raízes açorianas no Rio Grande do Sul/Brasil* (Véra Lucia Maciel Barroso, org., 2024).
 
