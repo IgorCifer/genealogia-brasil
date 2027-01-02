@@ -449,6 +449,23 @@ Serve para não dar como desmentido um parentesco só porque o nome falta na lis
 **Exemplo inventado:** Rita Jatobá não está entre os filhos de Bento Jatobá no volume 2. Na família do marido, no volume 5, o autor diz que ela foi omitida, e a lista de correções a põe no lugar.
 
 **Quando engana:** continua sendo livro, e não registro da época. Cópias em páginas da internet podem não trazer as correções. Testado em 01/01/2027, com uma família de Sorocaba: a filha faltava no volume 6 e aparecia no 8 e nas correções. Dica de [ParksLorna](https://github.com/ParksLorna).
+### Presidente Prudente: o jornal O Imparcial, de 1961 a 1983
+A [Biblioteca Digital da Unesp](https://bibdig.biblioteca.unesp.br) tem o jornal *O Imparcial* em PDF, grátis e sem login. Serve para quem viveu na região de Presidente Prudente: há proclamas de casamento, convites de missa e notas de falecimento, anos em que o cartório ainda não abre na internet.
+
+1. Na busca do site, escreva o sobrenome mais raro e `Imparcial`. A busca lê o texto de dentro das edições.
+2. Veio demais? Junte outra palavra com `AND`: `Jatobá AND proclamas`, `Jatobá AND missa`.
+3. Repita com cada grafia do sobrenome, e com o nome do cônjuge.
+4. Abra o PDF e procure com Ctrl+F. Depois leia a página, e não só o trecho.
+
+**Exemplo inventado:** ninguém sabe quando Bento Jatobá morreu. `Jatobá AND missa` traz uma edição de março de 1971: "a família de Bento Jatobá convida para a missa de sétimo dia". A morte foi cerca de uma semana antes, e o óbito já tem onde ser procurado.
+
+**Quando engana:**
+- O programa que leu o jornal troca letras, mais ainda em sobrenome japonês, italiano ou polonês. Zero não prova nada.
+- Proclama diz que o casal queria casar, não que casou.
+- Nome igual é comum: confirme com pais ou cônjuge.
+- São edições recentes e citam gente viva. Use só para quem já morreu, e não publique.
+
+Testado de 28/12/2026 a 01/01/2027: a busca pelo título trouxe 5.642 resultados, do começo de 1961 a 31/12/1983. Achamos proclamas e convites de missa de pessoas que conhecíamos por outros papéis. Não conferimos se falta alguma edição. Dica de [julioy1](https://github.com/julioy1).
 
 ### Piracicaba: notas de falecimento e um dicionário de moradores
 Serve para subir uma geração a partir de quem morreu há pouco, sem esperar a certidão. Os três sites são grátis e abrem sem login.
