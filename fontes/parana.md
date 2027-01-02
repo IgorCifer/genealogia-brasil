@@ -122,6 +122,29 @@ Exemplo inventado: Bento Ipê, de Piraí, no Rio, parece estar num batismo de 18
 
 *Engana* porque só uma pasta foi conferida, a `005700499`: nas outras com o mesmo título, olhe o painel antes. No catálogo, o Piraí fluminense [só tem cartório](rio-de-janeiro.md#barra-do-piraí-e-piraí-no-familysearch-só-há-cartório). Testado em 31/12/2026.
 
+**Tomazina e São Jerônimo da Serra: os livros certos e o que o título esconde.** Serve para famílias que passaram do sul de São Paulo para o norte do Paraná entre 1890 e 1950.
+
+| Lugar | Livro | Filme |
+|---|---|---|
+| [Tomazina](https://www.familysearch.org/pt/search/catalog/347433), igreja (tem gente de Jaboti) | Batismos 1886-1899 | `004640525` |
+| Tomazina, igreja | Batismos 1899-1920 e casamentos 1886-1898 | `004640526` |
+| Tomazina, igreja | Casamentos 1898-1921 | `004640527` |
+| [São Jerônimo](https://www.familysearch.org/pt/search/catalog/347455), igreja (no catálogo, sob Jataizinho) | Batismos 1855-1905 e 1925-1926 | `004640527` |
+| São Jerônimo, igreja | Casamentos 1855-1928 | `004001345` |
+| São Jerônimo, cartório | Nascimentos 1922-1933 | `004583646` |
+| São Jerônimo, cartório | Casamentos 1921-1954 | `004583647` |
+| São Jerônimo, cartório | Óbitos 1930-1995 | `004583648` |
+
+1. Escolha o filme pelo ano.
+2. Nos livros de igreja, procure no texto completo só dentro do filme, com `q.groupName=NÚMERO`.
+3. Antes de aceitar um zero, teste com um nome muito comum, como Maria.
+4. O teste também deu zero? O filme não está no texto completo, mas pode ter índice de nomes: procure com `q.filmNumber=NÚMERO` e sobrenome `*`. Assim dá para achar só pelo prenome.
+5. Nem um nem outro? Folheie a imagem.
+
+Exemplo inventado: o batismo de Lina Jatobá, de 1905, parece cair numa falha entre "1899-1904" e "1906-1910". Não há falha: o primeiro livro vai até julho de 1906.
+
+*Engana* porque a letra do vigário de 1905 é difícil, e a transcrição erra muito: zero ali pede leitura na imagem. Testado em 01/01/2027: o livro "Batismos 1899-1904" de Tomazina tem 161 imagens, com março de 1905 na 130 e julho de 1906 na 159. O nome comum achou folhas em `004640527` e `004001345` e deu zero em `004583647`, que respondeu pelo índice de nomes.
+
 ### Inventários de arquivos nos anais da ANPUH
 
 Os anais dos simpósios [V](https://www.snh2011.anpuh.org/resources/anais/anpuhnacional/ANPUH.S05.pdf) e [VI](https://www.snh2011.anpuh.org/resources/anais/anpuhnacional/ANPUH.S06.pdf) da ANPUH incluem inventários de arquivos municipais e eclesiásticos do Paraná. Abra os PDFs integrais. Busque o município, a paróquia ou a cúria. Confira as tabelas até o fim do artigo e anote o nome da série, o item, as datas e a página impressa.
