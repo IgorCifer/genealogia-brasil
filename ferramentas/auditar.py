@@ -125,7 +125,7 @@ def _limites_data(bloco, texto_anos="", tipo="nasc"):
 
 
 def auditar(pasta_dados, hoje=None):
-    """Retorna dicionário com erros, avisos e passos_fracos."""
+    """Retorna dicionário com erros, avisos, passos_fracos e sem_foto."""
     pasta = Path(pasta_dados)
     hoje = hoje or datetime.date.today().year
     avisos_leitura = []
@@ -365,7 +365,13 @@ def auditar(pasta_dados, hoje=None):
             })
     passos_fracos.sort(key=lambda x: (-x["pendurados"], monta.ger(x["pos"]), x["pos"]))
 
-    return {"erros": erros, "avisos": avisos, "passos_fracos": passos_fracos}
+    # 6. Papel lido na foto, mas sem a foto na página: quem abre a árvore só vê a transcrição.
+    # Papel de menos de 110 anos fica de fora: ele pode citar gente viva, e deixar sem a foto pode ser de propósito.
+    sem_foto = [{"slug": s, "titulo": d.get("titulo") or s, "link": bool(d.get("link"))}
+                for s, d in docs.items() if str(d.get("lido") or "").lower() == "foto" and not d.get("foto")
+                and (monta.ano_de(d.get("ano")) or hoje) <= hoje - monta.IDADE]
+
+    return {"erros": erros, "avisos": avisos, "passos_fracos": passos_fracos, "sem_foto": sem_foto}
 
 
 def main(argv=None):
@@ -393,6 +399,13 @@ def main(argv=None):
                 print(f"  - pos {x['pos']} {x['nome']} [{x['nivel']}{dep}]")
         if not r["erros"] and not r["avisos"]:
             print("Nenhuma contradição cronológica encontrada.")
+        if r["sem_foto"]:
+            print(f"\nLIDOS NA FOTO, MAS SEM A FOTO NA PÁGINA ({len(r['sem_foto'])}):")
+            for x in r["sem_foto"][:10]:
+                print(f"  - {x['slug']}: {x['titulo']}{'' if x['link'] else ' (sem link também)'}")
+            if len(r["sem_foto"]) > 10:
+                print(f"  ... e mais {len(r['sem_foto']) - 10}")
+            print('  Já tem a imagem? Ponha na pasta de fotos e escreva o nome do arquivo no campo "foto".')
     falha = bool(r["erros"]) or (args.estrito and bool(r["avisos"]))
     sys.exit(1 if falha else 0)
 
