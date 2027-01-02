@@ -452,6 +452,13 @@ Na busca de registros, olhe o **título da aba**: só leia a lista quando ele vi
 
 **Terminou e deu zero, ou "Inclua o sobrenome para evitar esta mensagem" com o sobrenome escrito?** Recarregue a mesma página 5 a 10 segundos depois, sem mudar nada. Na primeira carga isso acontece muitas vezes, e na segunda vêm os resultados. Continua? Troque `%20` por `+` entre as palavras do endereço: a mesma busca às vezes passa ([issue 193](https://github.com/jotage0410/genealogia-brasil/issues/193)). Um zero do texto completo só vale depois de recarregar. Exemplo inventado: `+"Bento Jatobá" +Curió` dá zero; a mesma página, recarregada, traz três folhas. Visto várias vezes em 28/12/2026.
 
+**Continuou respondendo "Inclua o sobrenome" mesmo com o nome inteiro em `q.text`?** Repita só o sobrenome no parâmetro `q.surname` do endereço:
+
+1. Escreva o nome e a palavra obrigatória em `q.text`, com `+`, como sempre.
+2. Acrescente `&q.surname=SOBRENOME` no endereço: `familysearch.org/pt/search/full-text/results?q.text=%2B"Bento Jatobá" %2BCurió&q.surname=Jatobá&count=100`.
+
+Exemplo inventado: `+"Bento Jatobá" +Curió` sozinho é recusado; com `q.surname=Jatobá`, vem a lista. *Engana:* o sobrenome mal lido pela máquina fica de fora (tente outra grafia), e combinar com filtro de filme junto pode devolver "Algo deu errado". Testado em 31/12/2026: buscas recusadas duas vezes passaram com o sobrenome repetido no endereço.
+
 **Recarregou duas ou três vezes e continua zero? Teste o canário antes de anotar.** Às vezes não é a sua busca: é o site inteiro que está fora do ar, e o texto completo não avisa. Ele devolve `(0)`, com a frase de "nenhum resultado", igualzinho a uma busca que funcionou e não achou nada. Se você anotar esse zero no diário, fica com um "não existe" falso, e meses depois ninguém lembra de refazer.
 
 O canário é uma busca que você **já fez e já trouxe resultado**, de preferência de um papel que você abriu e leu na imagem. Guarde a frase dela e quantos resultados deu.
