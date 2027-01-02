@@ -416,6 +416,18 @@ class Vivos(Base):
         for texto in ('Morre em Vila do Ipê.', 'Morreu.', 'Falece um ano depois da mulher.', 'Morre de febre amarela.'):
             self.assertFalse(self.situacao(nasc={'ano': 1950}, fatos=[{'ano': 1990, 'texto': texto}])[0], texto)
 
+    DE_OUTRO = ('Citada como filha no óbito do pai, em 2003.', 'Foi ela quem declarou o óbito da mãe, em 2001.', 'Tinha 7 anos quando o pai morreu.', 'Sua mãe faleceu em 2001.', 'Morreu o marido em 1999.',
+                'Citada na declaração de óbito do Bento, em 2003.', 'É filha do falecido Bento.', 'Aparece no registro de óbito de sua avó.')
+    DELA = ('Morreu em 2003.', 'Óbito em 2003.', 'Índice de óbito: 2003.', 'O óbito dela é de 2003.', 'Citada no óbito do pai. Morreu em 2003.', 'O pai morreu em 1990 e ela faleceu em 2003.',
+            'Citada no índice de óbito de Nina Jequitibá, em 2003.', 'Foi sepultada com o marido.')
+
+    def test_obito_de_parente_na_nota_nao_e_o_da_pessoa(self):
+        for nota in self.DE_OUTRO + self.DELA:
+            irma = {'nome': 'Nina Jequitibá', 'sexo': 'F', 'anos': 'nasceu em 1960', 'nota': nota}
+            self.grava(pessoas={'pessoas': [{'pos': 1, 'nome': 'Clara Sabiá', 'vivo': True}, {'pos': 2, 'nome': 'Renato Jequitibá', 'nivel': 'certo', 'anos': '1940 a 2001', 'irmaos': [irma]}]})
+            self.assertEqual(self.monta()[1]['pessoas'][1]['irmaos'][0]['vivo'], nota in self.DE_OUTRO, nota)
+            self.assertEqual('Nina' in json.dumps(self.monta(sem_vivos=True)[1], ensure_ascii=False), nota in self.DELA, nota)
+
     def test_mandato_na_nota_nao_e_nascimento_e_morte(self):
         irmaos = [{'nome': 'Breno Jequitibá', 'sexo': 'M', 'nota': 'Foi prefeito de Salinas de 1973 a 1976.'}, {'nome': 'Caio Jequitibá', 'sexo': 'M', 'nota': '1973 a 1976, prefeito de Salinas'},
                   {'nome': 'Ivo Jequitibá', 'sexo': 'M', 'nota': '14/08/1936 a 09/11/1996, no Rio'}, {'nome': 'Rui Jequitibá', 'sexo': 'M', 'nota': '1936 a 1996'}]

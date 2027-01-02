@@ -21,6 +21,14 @@ DE = {4: 'avô, pai do pai', 5: 'avó, mãe do pai', 6: 'avô, pai da mãe', 7: 
 ESCONDIDO = 'Pessoa viva'
 # Só o verbo: Morretes, Morrinhos e Morro do Chapéu são cidades, e não notícia de morte
 MORTE = re.compile(r'\bmorr(?:e|eu|em|er|era|eram|endo|ia|iam|id[oa]s?)\b|\bfalec|\bóbito|\bfoi enterrad|\bfoi sepultad|†', re.I)
+# A morte de um parente, escrita na nota de outra pessoa: "citada no óbito do pai", "a mãe faleceu em 2001", "filha do falecido Bento"
+_PARENTE = r'(?:pais?|mãe|padrasto|madrasta|marido|mulher|espos[oa]|av[ôóo]s?|filh[oa]s?|irm(?:ão|ãos|ã|ãs)|net[oa]s?|ti[oa]s?|sogr[oa]s?)'
+MORTE_DE_PARENTE = re.compile(
+    rf'\b(?:óbitos?|falecimento) d(?:[oa]s?|e)(?: (?:seus?|suas?))? {_PARENTE}\b'
+    rf'|\b(?:[oa]s?|seus?|suas?) {_PARENTE} (?:já )?(?:morr(?:e|eu|em|era|eram)|falec(?:e|eu|em|era|eram)|foi (?:enterrad|sepultad)[oa])\b'
+    rf'|\b(?:morr(?:e|eu|eram)|falec(?:e|eu|eram)) (?:[oa]s?|seus?|suas?) {_PARENTE}\b'
+    rf'|\b{_PARENTE} d[oa]s? falecid[oa]s?\b', re.I)
+CITADO_NO_OBITO = re.compile(r'\b(?:citad[oa]|nomead[oa]|declar(?:ou|ante)|testemunha)\b[^.;]*?\bóbito d(?:[oa]s?|e) (\w+)', re.I)  # "citada no óbito de Bento": vale se Bento é outra pessoa
 NASCEU = re.compile(r'(?:[oa] |quem (?:foi )?)?(?:nasceu|registrad|batizad|nascid|recém|beb[êé]|criança)', re.I)  # papel de quem o registro é
 DE_ADULTO = re.compile(r'(?:Casa(?:-se)?|Batizam?|Registram?|É (?:padrinho|madrinha|testemunha|nomead[oa])) |(?:[oa] )?(?:pai|mãe|noiv[oa]|espos[oa]|padrinho|madrinha|testemunha|vi[úu]v[oa]|av[ôó])\b', re.I)  # fato ou papel de gente grande
 JA_ADULTO = re.compile(r'\b(?:cas(?:ou|ad[oa])|vi[úu]v[oa]|padrinho|madrinha|testemunha)\b[^.;\d]{0,30}(?:\d{1,2}/){0,2}(\d{4})(?!\d)', re.I)
@@ -473,12 +481,19 @@ def tem_morte(texto):
     return not SEM_NOTICIA.search(t) and bool(MORTE.search(t) or re.search(r'\d{4}\s*(?:a|até|-|\u2013)\s*\d{4}', faixas))
 
 
+def so_a_morte_dela(x, t):
+    """O texto sem a notícia da morte de outra pessoa. "Citada no óbito do pai. Morreu em 2003" vira "Citada no . Morreu em 2003"."""
+    nome = re.findall(r'\w+', str(x.get('nome') or '').lower())
+    t = CITADO_NO_OBITO.sub(lambda m: m[0] if m[1].lower() in nome else ' ', t)
+    return MORTE_DE_PARENTE.sub(' ', t)
+
+
 def morreu_no_texto(x, t):
     """Há notícia da morte em `t`, o que se escreveu da pessoa? Uma faixa de anos só vale como nascimento e morte no campo "anos", ou quando a nota
     começa por ela com dia e mês, ou é só ela. "Prefeito de 1973 a 1976" e "morou lá de 1975 a 1990" não dizem que alguém morreu."""
     if SEM_NOTICIA.search(t):
         return False
-    return tem_morte(x.get('anos')) or bool(MORTE.search(t)) or bool(VIDA_NA_NOTA.match(str(x.get('nota') or '')))
+    return tem_morte(x.get('anos')) or bool(MORTE.search(so_a_morte_dela(x, t))) or bool(VIDA_NA_NOTA.match(str(x.get('nota') or '')))
 
 
 def vida_de(registros, docs=(), posicoes=()):
