@@ -390,6 +390,19 @@ Exemplo inventado: `Bento Jatobá` dá zero. `Vila do Cedro`, na década certa, 
 
 *Engana* a cidade com nome de santo ou de rua, que traz páginas demais. O trecho que a busca mostra quase nunca é o da pessoa, e nome igual ainda pede outra prova. Testado em 31/12/2026: saíram papéis que a busca pelo nome não trazia. Dica de [leoporto15](https://github.com/leoporto15), na issue [1171](https://github.com/jotage0410/genealogia-brasil/issues/1171).
 
+### Diário Oficial: a lista militar do interior diz o nome do pai
+O Diário Oficial publicava, município por município, os rapazes alistados e os chamados para o Exército. Nas listas que lemos, cada linha traz o nome do rapaz e o do pai: "Bento, filho de Simão Jatobá". Serve para achar irmãos e para provar o pai de quem não tem batismo nem registro.
+
+1. Na [Imprensa Oficial](https://www.imprensaoficial.com.br), em **Busca por Palavra**, escreva o nome completo do **pai**. O rapaz costuma sair só com o primeiro nome.
+2. Deu zero? Escreva a cidade e `filho de`, ou a cidade e `incorporação`, e escolha a década.
+3. Abra a página e ache o título "MUNICIPIO DE", com o nome da cidade.
+4. Leia a lista inteira da cidade. Irmãos podem estar em anos diferentes.
+5. O rapaz era chamado com cerca de 20 anos. Use isso só para escolher os anos do nascimento.
+
+**Exemplo inventado:** a busca por "Simão Jatobá" traz duas páginas. Na de 1920 está "Bento, filho de Simão Jatobá". Na de 1932, "Pedro, filho de Simão Jatobá". São dois filhos que a família não conhecia.
+
+*Engana* porque a lista não diz a mãe nem a idade, e dois pais podem ter o mesmo nome na cidade. Ser chamado não quer dizer que o rapaz serviu. Testado em 01/01/2027, em duas listas de um mesmo município do interior, de 1920 e de 1932, lidas na página: cada uma trouxe filhos de dois pais que procurávamos. Não testamos outras cidades nem outros anos. Em outros estados: [Minas](minas-gerais.md#jornal-minas-gerais-o-sorteio-militar-traz-o-nome-do-pai) e [Ceará](ceara.md#sorteio-militar-de-1927-no-jornal-com-o-nome-do-pai). Dica de [julioy1](https://github.com/julioy1).
+
 ### Capital: declarações de óbito de 1996, um volume por dia
 Serve quando a imagem do cartório está trancada e você sabe o dia da morte. A folha do Serviço Funerário traz pais, estado civil, filhos, hospital e cemitério. É o mesmo tipo de volume que a tabela descreve para 2021, e também não entra na busca de texto.
 
