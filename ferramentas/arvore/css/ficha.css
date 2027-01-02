@@ -305,3 +305,12 @@
   .letraV.curta{max-height:none;-webkit-mask-image:none;mask-image:none}
   .folhaV{width:auto;padding:0;background:none;box-shadow:none;break-inside:avoid}.folhaV::before{content:none}
 }
+
+.ramos-pessoa{margin:0 0 20px;padding:12px 14px;border:1px solid var(--azul);border-radius:6px;background:color-mix(in srgb,var(--azul) 10%,transparent)}
+.ramos-pessoa h3{margin:0 0 4px;font-size:16px;color:var(--f)}
+.ramos-pessoa>p{margin:0 0 10px;color:var(--cinza);font-size:14px}
+.ramos-opcoes{display:flex;flex-wrap:wrap;gap:8px}
+.ramos-opcoes>a,.ramos-opcoes>.ramo-atual{display:flex;flex-direction:column;justify-content:center;min-height:42px;padding:6px 12px;border:1px solid var(--azul);border-radius:5px;background:var(--papel,transparent);color:var(--azul);text-decoration:none;line-height:1.25}
+.ramos-opcoes>a:hover{text-decoration:underline;background:color-mix(in srgb,var(--azul) 14%,transparent)}
+.ramos-opcoes>.ramo-atual{background:var(--azul);color:var(--papel,#fff);font-weight:700}
+.ramos-opcoes small{font-size:11px;font-weight:400;opacity:.85}

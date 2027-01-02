@@ -164,7 +164,10 @@ const arvore = {
     if (ret) t.append(retratoSVG(ret, x + 10, y + 10, rh * .75, rh));
     t.append(...linhasTexto(m.l, x + 12 + dx, y + 10 + m.f * .92, m.f, m.f * 1.17, { class: 'nm' }), ...linhasTexto(an, x + 12 + (vivo || raiz ? 0 : 14), ya, q12.f, 14, { class: 'an' }));
     if (!vivo && !raiz) t.append(seloSVG(c.nivel, x + 16.5, ya - 4.1, 5));
-    mi.append(t, longeDe(primeiro(pos), w, h, 27)); const b = marcaOrigem('p' + pos, x, y, w); if (b) mi.append(cantoDaBandeira(b, w, h)); e.append(mi); fora.append(e);
+    mi.append(t, longeDe(primeiro(pos), w, h, 27)); const b = marcaOrigem('p' + pos, x, y, w); if (b) mi.append(cantoDaBandeira(b, w, h));
+    const linhas = (PES.get(pos)?.perspectivas || []).length;
+    if (linhas > 1) mi.append(S('g', { class: 'persp-flag', transform: `translate(${n2(x + w - 22)},${n2(y + 6)})`, 'aria-hidden': 'true' }, S('rect', { x: 0, y: 0, width: 16, height: 16, rx: 3.5 }), S('path', { d: 'M5.5 11.5V4.5M5.5 9C5.5 7.5 10.5 7.5 10.5 6V4.5' }), S('circle', { cx: 5.5, cy: 11.5, r: 1.2 }), S('circle', { cx: 5.5, cy: 4.5, r: 1.2 }), S('circle', { cx: 10.5, cy: 4.5, r: 1.2 })));
+    e.append(mi); fora.append(e);
     if (this.temPais(pos)) {
       const ab = this.aberto(pos), n = ab ? 0 : this.acimaDe(pos), L = 39 + String(n).length * 7.4, s = S('g', { class: `seta t${tr}${ab ? '' : ' fechada'}`, 'data-seta': pos, 'data-ch': 's' + pos, role: 'button', tabindex: -1, 'aria-expanded': ab, 'aria-label': `${ab ? 'Fechar' : 'Abrir'} os antepassados de ${nome(pos)}${ab ? '' : `: ${n}`}` });
       s.append(S('rect', { class: 'alvo', x: -26, y: y - 38, width: 52, height: 42 })); const v = S('g', { class: 'mi' }); s.append(v);

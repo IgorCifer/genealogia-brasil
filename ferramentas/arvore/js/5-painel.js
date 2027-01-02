@@ -143,6 +143,13 @@ function htmlEntre(de, com) {
 }
 
 /* ---------- A ficha inteira ---------- */
+function htmlPerspectivas(p) {
+  const opcoes = p?.perspectivas || [];
+  if (opcoes.length < 2) return '';
+  const atual = FAM.perspectiva || FAM.titulo;
+  return `<section class="ramos-pessoa" aria-label="Linhas parentais"><h3>Linhas parentais</h3><p>Escolha a árvore que deseja abrir para esta pessoa:</p><div class="ramos-opcoes">${opcoes.map(o => o.nome === atual ? `<span class="ramo-atual">${esc(o.nome)} <small>nesta página</small></span>` : `<a href="${encodeURIComponent(o.arquivo)}">${esc(o.nome)} <small>abrir árvore</small></a>`).join('')}</div></section>`;
+}
+
 function htmlImplexo(pos) {
   const p = PES.get(pos), outros = pos ? outrosLugares(pos) : []; if (!outros.length) return '';
   const l = p.mesmo_que && PES.has(p.mesmo_que) ? [p.mesmo_que, ...outros.filter(q => q !== p.mesmo_que)] : outros;
@@ -170,7 +177,7 @@ function htmlFicha(n, pos = n.pos || 0) {
   return cab + `<div class="corpo t${n.ramo ?? 0}">${htmlVida(vida)}${n.vivo ? '' : fichaOrigem(n.id)}${acoes(n, !vivo && lugaresDe(n, c, docs).length > 0)}
     ${vivo ? `<p class="notaP">${n.semNoticia ? 'Sem saber se a pessoa morreu' : 'De quem está vivo'}, a página só mostra o nome e a família.</p>` : ''}
     ${hist || hs.length ? `<section class="bl histP"><h3>${c.historia?.length ? 'História' : 'O que se sabe'}</h3>${hist}${outros.length ? `<p class="notaP">Nos papéis, também aparece como ${esc(outros.length > 1 ? outros.slice(0, -1).join('; ') + ' ou ' + outros.at(-1) : outros[0])}.</p>` : ''}${hs.map(h => `<button type="button" class="leva" data-hist="${esc(h.slug)}">${icone('historias')}<span><small>Ler a história inteira</small>${T(h.titulo)}</span>${icone('seta')}</button>`).join('')}</section>` : outros.length ? `<p class="notaP">Nos papéis, também aparece como ${esc(outros.join('; '))}.</p>` : ''}
-    ${pos ? htmlImplexo(pos) : ''}${htmlFamilia(n, c)}${GENTE.size > 2 ? campoEntre(n) : ''}${vivo ? '' : htmlFatos(c) + htmlDocs(docs) + htmlSabemos(n, c, pos)}
+    ${p ? htmlPerspectivas(p) : ''}${pos ? htmlImplexo(pos) : ''}${htmlFamilia(n, c)}${GENTE.size > 2 ? campoEntre(n) : ''}${vivo ? '' : htmlFatos(c) + htmlDocs(docs) + htmlSabemos(n, c, pos)}
     <div class="peP">${c.id ? `<a class="leva" href="https://www.familysearch.org/pt/tree/person/details/${encodeURIComponent(c.id)}" target="_blank" rel="noopener noreferrer">${icone('pessoa')}<span>Abrir a ficha no FamilySearch</span>${icone('seta')}</a>` : ''}<button type="button" class="leva impr" data-imprimir>${icone('imprimir')}<span>Imprimir esta ficha</span></button></div></div>`;
 }
 /* Quem falta descobrir também tem ficha: diz o que se anotou e de onde partir */

@@ -114,3 +114,8 @@ body[data-modo=arvore] .quadro::after{content:"";position:absolute;inset:0;point
 
 /* Na legenda */
 #legenda .tint .casaL{margin:0 -4px 0 -9px}
+
+.persp-flag rect{fill:#fff;stroke:var(--capa,#2c4b8c);stroke-width:1.1}
+.persp-flag path{fill:none;stroke:var(--capa,#2c4b8c);stroke-width:1.25;stroke-linecap:round}
+.persp-flag text{font:700 7.2px var(--corpo);fill:var(--capa,#2c4b8c)}
+.persp-flag circle{fill:var(--capa,#2c4b8c)}

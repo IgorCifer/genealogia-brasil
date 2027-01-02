@@ -92,6 +92,31 @@ def outra_arvore(v, sem_vivos, avisos):
     return {'arquivo': arq, 'nome': nome}
 
 
+def perspectivas(v, sem_vivos, avisos, pos):
+    """Perspectivas parentais de uma ficha. Em página sem vivos, só aponta para páginas igualmente protegidas."""
+    if not v:
+        return []
+    if not isinstance(v, list):
+        avisos.append(f'{pos}: "perspectivas" precisa ser uma lista; foi ignorada')
+        return []
+    r = []
+    for x in v:
+        if not isinstance(x, dict):
+            avisos.append(f'{pos}: opção inválida em "perspectivas", foi ignorada')
+            continue
+        nome, arq = str(x.get('nome') or '').strip(), str(x.get('arquivo') or '').strip()
+        if not nome or not re.fullmatch(r'[\w][\w .-]*\.html', arq):
+            avisos.append(f'{pos}: opção de "perspectivas" precisa de nome e arquivo .html, foi ignorada')
+            continue
+        if sem_vivos and not arq.endswith('-sem-vivos.html'):
+            arq = arq[:-5] + '-sem-vivos.html'
+        r.append({'nome': nome, 'arquivo': arq})
+    if len(r) < 2:
+        avisos.append(f'{pos}: "perspectivas" precisa ter pelo menos duas opções válidas; o seletor não entrou')
+        return []
+    return r
+
+
 FORCA_NIVEL = {'provado': 4, 'certo': 4, 'provavel': 3, 'familia': 2, 'pista': 1}
 
 
@@ -1550,6 +1575,9 @@ def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=Fa
                 nomes_grupo.extend(ditos_assim(m.get('outros_nomes')))
             nomes_vivos.update({n: p.get('sexo') or canon.get('sexo') for n in nomes_grupo})
             ficha_viva = {'pos': pos, 'nome': p['nome'], 'sexo': p.get('sexo') or canon.get('sexo'), 'vivo': True, 'nivel': p['nivel'] if p.get('nivel') in NIVEIS else 'certo'}
+            opcoes = perspectivas(p.get('perspectivas'), sem_vivos, avisos, pos)
+            if len(opcoes) > 1:
+                ficha_viva['perspectivas'] = opcoes
             civis = de_registro([n for m in grupos[raiz_g] for n in lista(m.get('outros_nomes'))])
             if civis:
                 ficha_viva['outros_nomes'] = civis
@@ -1589,6 +1617,7 @@ def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=Fa
         p['fatos'] = fatos
         p['passo'] = p.get('passo') if isinstance(p.get('passo'), dict) else {}
         p['passo']['docs'] = [str(x) for x in lista(p['passo'].get('docs'))]
+        p['perspectivas'] = perspectivas(p.get('perspectivas'), sem_vivos, avisos, pos)
         if p.get('casamento') and not com_vivos and grupo_vivo[raiz_grupo[pos ^ 1]]:  # a data também é de quem está vivo
             p.pop('casamento')
         dos_lados(p, ('irmaos', 'pares', 'irmaos_e_filhos') + (('filhos',) if p.get('filhos') else ()))
@@ -1747,9 +1776,13 @@ def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=Fa
     vezes = [som(n) for n in ramos.values()]
     ramos = {r: n if escolhidos.get(str(r)) or vezes.count(som(n)) < 2 else f'{n} ({DE[r]})' for r, n in ramos.items()}
     curtos = bf.get('nomes_curtos') if isinstance(bf.get('nomes_curtos'), dict) else {}
-    familia = {'titulo': str(bf.get('titulo') or 'Nossa família'), 'ramos': {r: {'nome': n} for r, n in ramos.items()}, 'fora': sorted(fora),
+    familia = {'titulo': str(bf.get('titulo') or 'Nossa família'), 'perspectiva': str(bf.get('perspectiva') or bf.get('titulo') or 'Nossa família'), 'ramos': {r: {'nome': n} for r, n in ramos.items()}, 'fora': sorted(fora),
                'nomes_curtos': {k: str(v) for k, v in curtos.items() if str(k).isdigit() and (com_vivos or int(k) not in vivos)},
                'outra_arvore': outra_arvore(bf.get('outra_arvore'), sem_vivos, avisos), 'juntar_repetidos': bf.get('juntar_repetidos') is True, 'sem_vivos': bool(sem_vivos), 'com_vivos': bool(com_vivos), 'feita': datetime.date.today().strftime('%d/%m/%Y')}
+    for p in pessoas:
+        if p.get('perspectivas') and familia['perspectiva'] not in {x['nome'] for x in p['perspectivas']}:
+            avisos.append(f'{p["pos"]}: "familia.perspectiva" não corresponde a uma opção da ficha; seletor removido')
+            p['perspectivas'] = []
     titulos = bf.get('lados') if isinstance(bf.get('lados'), dict) else {}  # o título de quando a página mostra um lado só
     if any(titulos.get(k) for k in ('pai', 'mae')):
         familia['lados'] = {k: str(titulos[k]) for k in ('pai', 'mae') if titulos.get(k)}
