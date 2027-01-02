@@ -475,6 +475,30 @@ Exemplo inventado: Rita Curió nasceu em 1889 e só foi batizada em 1894. O asse
 
 *Engana* porque o índice do site é incompleto: em 1894 ele traz uns três nomes por imagem, e a página tem uns cinco. Zero no índice não vale. Filho natural costuma trazer só a mãe, e às vezes os avós maternos. Há imagens com cadeado e páginas que aparecem duas vezes. Testado em 30/12/2026: lidas na imagem as páginas de maio de 1894 a setembro de 1895. O livro seguinte só foi visto pelo índice, até outubro de 1899. Dica de [AndreeBurlamaqui](https://github.com/AndreeBurlamaqui).
 
+### Santo Amaro do Sul: batismos de 1842 a 1887, e que ano está em cada imagem
+Este é o volume anterior ao de 1894. Muitos batismos de filho legítimo dizem os pais e os quatro avós: dá para chegar a casais do começo do século 19. Como ele é longo, a tabela ajuda a pular direto para o ano.
+
+O [filme 004637152](https://www.familysearch.org/search/film/004637152) tem 862 imagens e pede conta grátis.
+
+| Imagem | O que está ali |
+|---|---|
+| perto da 35 | setembro de 1844 |
+| 450 | agosto de 1866 |
+| 493 | fevereiro e março de 1869 |
+| 517 | janeiro de 1871 |
+| 519 | o livro pula de janeiro para dezembro de 1871 |
+| 520 | janeiro de 1872 |
+| perto da 755 | dezembro de 1882 |
+
+1. Abra o filme e digite o número da imagem no alto, à esquerda.
+2. Feche o painel lateral e leia a margem: o nome da criança está ali. No texto, o nome do pai costuma vir sublinhado, e os avós vêm logo depois dos pais.
+3. Não achou? Avance alguns anos: havia criança batizada um, dois ou até cinco anos depois de nascer.
+4. Procura alguém de 1871? Uma nota a lápis na imagem 519 parece mandar ver os livros de Taquari. Não conferi se os batismos que faltam estão lá.
+
+Exemplo inventado: Rita Curió nasceu em 1867, e a família não sabe os avós. Você abre a imagem 450 e avança, lendo a margem. O batismo está em 1869 e diz os pais, Bento Jatobá e Ana Curió, e os quatro avós.
+
+*Engana* de quatro jeitos. Filho natural costuma trazer só a mãe. Avô de outra terra pode vir como "incógnito". As imagens 498 e 499 mostram a mesma folha. E a ordem não é perfeita: confira o ano no próprio texto. Testado em 31/12/2026 e 01/01/2027: lidas na imagem as de 493 a 520 e, soltas, a 450, uma de 1844 e uma de 1882. As outras não foram abertas, então pode haver mais falhas.
+
 ### Rio Grande: batismos que dizem os quatro avós
 Os batismos da Matriz de São Pedro do Rio Grande abrem no FamilySearch, com conta grátis, e têm transcrição automática ao lado. Foram vistos livros de 1776 a 1896. Os que foram lidos trazem os quatro avós, e os do século 18 dizem até de que ilha dos Açores cada um veio. Servem também para gente da Colônia do Sacramento.
 
