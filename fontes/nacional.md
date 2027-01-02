@@ -165,6 +165,13 @@ Exemplo de verdade, sem família nenhuma: em Itapeva, São Paulo, a lista tem qu
 
 **Tem uma certidão nova na mão?** Os seis primeiros números da matrícula são o código do cartório. Ponha os seis, sem ponto nem traço, no fim deste endereço e a ficha abre direto: `https://justicaaberta.cnj.jus.br/produtividade-serventia-extrajudicial/115857` é a de Itapeva.
 
+**O formulário não responde, ou o município não entra?** Há uma volta, testada em 01/01/2027:
+1. Feche primeiro o aviso de cookies, que trava os campos. Em **Configurações**, clique em **Somente necessários**.
+2. Escolha só a **UF** e clique em **Pesquisar**. Vem a lista do estado inteiro.
+3. Escreva a cidade na caixa **Pesquisar** que aparece logo acima da lista.
+
+Essa volta também acha o cartório que foi juntado a outro. Exemplo inventado: o código do registro civil da Vila do Ipê, tirado de uma lista antiga, responde "Nenhum dado do cartório encontrado". O filtro por "Vila do Ipê" mostra o Ofício Único que faz o registro civil hoje, com telefone e e-mail. Nos testes, com duas cidades do interior da Bahia, foi assim: os códigos da lista do Tribunal não abriram ficha, e o filtro trouxe o cartório atual das duas.
+
 *Engana:*
 - A **data de criação** é a do cartório que está ali hoje. Pode haver livro mais antigo, vindo de outro cartório, ou livro perdido.
 - O código do cartório fechado não abre ficha: responde "Nenhum dado do cartório encontrado".
