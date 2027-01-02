@@ -186,6 +186,20 @@ Serve para pedir a certidão certa sem pagar busca, e para descobrir em que cida
 
 Testado em 31/12/2026, em duas identidades lidas na imagem: a de depois de 1983 tinha o campo, com livro, folha, número e cidade, e a de antes não tinha. A certidão ainda não foi pedida.
 
+## O recibo do cemitério também diz o livro e a folha do óbito
+Serve para pedir a certidão de óbito quando a família não sabe o dia nem o cartório, mas guardou algum papel do enterro: recibo da sepultura, da funerária ou do sepultamento.
+
+1. Leia o recibo inteiro, também os carimbos e o que foi escrito à mão. Procure "Óbito", "Livro", "Fls." e "Cartório" ou "Dist.".
+2. Veja de que lugar é esse cartório. O distrito daquela época pode ser um município hoje: `python3 ferramentas/lugar.py "CIDADE, UF" --ano AAAA`.
+3. Ligue ou escreva para o cartório do lugar certo, com número, livro e folha.
+4. Anote também a sepultura, a quadra e a idade. A idade ajuda a conferir o nascimento.
+
+**Exemplo inventado:** o recibo de Bento Jatobá, de 1975, diz "Óbito 120, Livro C2, Fls. 40, Cartório 3º Dist.". O cemitério fica em Cedro, mas o 3º distrito virou o município da Vila do Ipê. O pedido vai para o cartório da Vila do Ipê.
+
+*Engana* de dois jeitos. A data do recibo é a do pagamento, e não a da morte. E livro com o mesmo nome existe em vários cartórios: abri no FamilySearch dois livros "C2" da cidade do cemitério, e nenhum era aquele. Recibo com nome de gente viva, como quem pagou, não vai para lugar público.
+
+Testado em 30/12/2026, com um recibo só, de 1977, da Baixada Fluminense: trazia número, livro, folha e distrito. Por telefone, o cartório do município que hoje ocupa o distrito confirmou que tem o registro. A certidão ainda não foi pedida. Dica de [rodrigoleonessa](https://github.com/rodrigoleonessa).
+
 ## Filho adotivo: onde está o papel, em cada época
 "Foi criado por outra família" muitas vezes nunca virou papel. Quando virou, o lugar depende do ano:
 
