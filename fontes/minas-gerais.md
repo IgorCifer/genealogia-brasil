@@ -233,6 +233,28 @@ O Acervo Minas Justiça só mostra parte dos processos. O índice do arquivo per
 
 **O que testei:** a busca, a pasta e as quatro comarcas que faltam, em 29/12/2026. Não testei o pedido de digitalização. Dica de [olucasfarias](https://github.com/olucasfarias), no [PR 616](https://github.com/jotage0410/genealogia-brasil/pull/616).
 
+### Processo "não digitalizado" no Tribunal? Procure a caixa no FamilySearch
+Muitos inventários, arrolamentos, partilhas e tutelas do Tribunal de Justiça de Minas estão fotografados no FamilySearch, em Imagens. Alguns aparecem como não digitalizados no índice do Tribunal. A lista do FamilySearch não mostra o nome da família. O que liga as duas coisas é a caixa: **a "Caixa COARPE" do índice é o "Volume" no FamilySearch**.
+
+1. No [Raízes de Minas](https://raizesmg.com.br/processos), ache o processo. Anote o número, a data e a **Caixa COARPE**.
+2. Entre na conta grátis do FamilySearch e abra os [volumes do Tribunal de Minas](https://www.familysearch.org/pt/records/images/search-results?creator=Tribunal%20de%20Justi%C3%A7a%20do%20Estado%20de%20Minas%20Gerais). Em "Refinar busca", escolha a cidade da comarca.
+3. No campo **Palavra-chave**, escreva só o número da caixa. Pelo endereço fica assim: `https://www.familysearch.org/pt/records/images/search-results?creator=Tribunal%20de%20Justi%C3%A7a%20do%20Estado%20de%20Minas%20Gerais&place=NÚMERO-DA-CIDADE&keyword=NÚMERO-DA-CAIXA`.
+4. A caixa vem partida em itens, cada um com uma data. Comece pelo item da data do seu processo.
+5. Abra a imagem e confira na capa o número do processo e os nomes. Não é ele? No índice, liste os outros processos da mesma caixa: eles dizem se você deve ir para a frente ou para trás.
+6. Achou? Leia o título de herdeiros e a partilha.
+
+**Exemplo inventado:** no índice, "Bento Jatobá, Rita Curió, arrolamento, 14/03/1908, caixa 9999", sem PDF. No FamilySearch, a cidade com a palavra-chave 9999 traz oito itens. O de março de 1908 abre na capa de Bento, e a folha seguinte lista os filhos.
+
+*Engana* de cinco jeitos:
+
+- **Nem toda caixa está lá.** Em Visconde do Rio Branco achamos 218 caixas, com uns 3.570 dos 12.234 processos do índice. Zero na caixa quer dizer "não está no site", e não "não existe".
+- **A caixa pode estar incompleta.** Numa caixa de Ponte Nova só vieram os processos de 1915 a 1924, e faltaram os dos anos 1930 e 1940 que o índice põe nela.
+- **A ordem muda.** Há caixa em ordem crescente de número, caixa em ordem decrescente e caixa misturada.
+- **A data do item pode estar errada.** Vale a da capa.
+- **Página com "Imagem com restrição" está fechada:** siga adiante. Outra folha aberta do mesmo processo, como a partilha, pode repetir os herdeiros.
+
+**O que testei, em 01/01/2027:** o criador trouxe 89.712 volumes no estado. Por cidade: Ubá 3.133, Muriaé 3.053, Ponte Nova 1.873 e Visconde do Rio Branco 1.032. Nas quatro, a caixa do índice levou ao volume certo, e li processos inteiros. Viçosa, Coimbra, Cajuri e Ervália deram zero com esse criador.
+
 ### Livro de presos da cadeia: idade e filiação de um adulto
 
 Serve para achar o pai ou a mãe de um homem adulto quando não há batismo. Os registros da Chefia de Polícia de Minas, no FamilySearch, têm presos de cadeias do interior, com colunas de idade, estado civil, naturalidade, profissão e filiação.
