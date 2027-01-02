@@ -74,11 +74,11 @@ Os registros de passaportes podem servir para investigar a passagem de uma famí
 
 O projeto acadêmico [Trânsitos no Brasil Imperial](https://www.tbrasilimperial.com/projecto-3), na seção **Documentos Digitalizados**, indica cinco livros de passaportes de Pernambuco digitalizados, com acesso por link externo. A busca por nome, na página **Banco de dados**, não inclui esses cinco livros. Escolha o volume pela referência do catálogo, examine os nomes e datas e anote a folha. Se não conseguir abrir, peça orientação ao arquivo com os códigos novo e antigo.
 
-**Atenção ao R.P. 1/3 (1830–1840):** na folha 245 verso, os registros saltam de 14/10/1831 para 12/04/1836 na mesma página manuscrita. Na cópia consultada, é a parte 4 de 6, página 73 do PDF (confira também as páginas 72 e 74). O intervalo do catálogo não garante que todos os anos estejam cobertos.
+**Atenção ao R.P. 1/3, de 1830 a 1840:** no verso da folha 245, os registros pulam de 14/10/1831 para 12/04/1836, na mesma página. Na cópia consultada, é a parte 4 de 6, página 73 do PDF (confira também as páginas 72 e 74). O intervalo do catálogo não garante que todos os anos estejam cobertos.
 
 Exemplo inventado: Bento Jatobá teria deixado o Recife em 1833. Confira a lacuna no R.P. 1/3 e procure também a correspondência dos juízes de paz e notícias de embarque e chegada nos jornais. O R.P. 2/8 só começa em 1838. A correspondência é uma fonte complementar, não um livro contínuo de passaportes.
 
-*Engana:* a emissão de um passaporte não prova que a viagem foi feita, e lacunas dentro de um volume ou entre volumes não excluem a viagem. Testado em 31/12/2026: conferi o catálogo original e a página do projeto, que lista cinco volumes, e examinei as páginas 72 a 74 da parte 4 do R.P. 1/3. Não examinei integralmente todos os volumes nem testei pedido ao arquivo.
+*Engana:* a emissão de um passaporte não prova que a viagem foi feita, e lacunas dentro de um volume ou entre volumes não excluem a viagem. Testado em 31/12/2026: conferi o catálogo original e a página do projeto, que lista cinco volumes, e examinei as páginas 72 a 74 da parte 4 do R.P. 1/3. Não li os volumes inteiros nem testei pedido ao arquivo.
 
 ## Diario de Pernambuco na Universidade da Flórida, sem código de verificação
 A Universidade da Flórida pôs na internet as edições antigas do *Diario de Pernambuco*. Serve para notícia, edital, aviso de fuga de pessoa escravizada, dono de engenho e venda de terra. O site é em inglês, e o jornal, em português. Procura depois dos anos 1920? O [Internet Archive](#diario-de-pernambuco-no-internet-archive-sem-código-de-verificação) vai até 1959.
@@ -124,9 +124,10 @@ Serve para o Recife depois de 1926, onde a coleção da Flórida já acabou. Al�
 
 **Letra miúda no leitor DocReader? Aumente a janela.** Quando a roda do mouse e o clique não ampliam a página:
 
-1. O leitor manda a imagem proporcional ao tamanho da janela. Numa janela de 1.100 por 950, a página vem com 587 pontos de largura e não se lê.
-2. Abra o leitor numa janela maior — por exemplo, 2.600 por 3.900 no modo de dispositivo do navegador — e recarregue. A imagem vem com 2.564 pontos.
-3. Faça a busca e leia só o trecho em volta da marca verde.
+1. O leitor manda a imagem do tamanho da janela. Numa janela de 1.100 por 950, a página vem com 587 pontos de largura e não se lê.
+2. Faça o navegador fingir uma tela maior. No Chrome, clique com o botão direito na página, escolha **Inspecionar** e depois o ícone de celular e tablet, no alto do painel. Escreva 2600 e 3900 nos dois campos de tamanho.
+3. Recarregue a página. A imagem vem com 2.564 pontos.
+4. Faça a busca e leia só o trecho em volta da marca verde.
 
 Exemplo inventado: Bento Jatobá aparece no "Foro" de uma edição de 1938. Na janela comum é um borrão; na janela grande, lê-se o número do processo. *Engana:* a marca verde pode cobrir a palavra, e o jornal cita gente que pode estar viva, cujo dado não se guarda. Testado em 31/12/2026, no *Diario da Manhã* de 1938, em 29 marcas de duas buscas, trecho a trecho.
 
@@ -142,13 +143,15 @@ Exemplo inventado: Bento Jatobá aparece no "Foro" de uma edição de 1938. Na j
 
 A [certidão narrativa de óbito da Emlurb](https://conecta.recife.pe.gov.br/servico/251) reúne informações dos sepultamentos em cemitérios municipais do Recife. Pode indicar a data do sepultamento e a referência do óbito civil (cartório, livro, folha e termo). O portal não informa os anos cobertos por cada cemitério.
 
-1. No portal, abra **Solicitar emissão de certidão narrativa de óbito** e confira **Requisitos para Acessar o Serviço**, **Valor** e **Forma de Prestação de Serviço**.
+1. Abra a página do serviço e confira o preço, os documentos e o endereço. Em 01/01/2027 custava R$ 39,99.
 2. Confirme o cemitério e a data de sepultamento. Com uma data aproximada, pergunte primeiro à Gerência de Necrópoles se há livro para aquele intervalo. A [Deliberação 009/2023 da Prefeitura do Recife](https://transparencia.recife.pe.gov.br/uploads/pdf/cgai%20emlurb-assinado-assinado_b8a5572747df7ed0c8062904d4fd17e3.pdf#page=2) explica que os registros são organizados por cemitério e data.
-3. Para solicitar a certidão, o portal orienta a comparecer à Gerência de Necrópoles com documento de identificação, nome da pessoa falecida e data do sepultamento. O atendimento é presencial e há taxa. Use o cartório, livro, folha e termo que vierem para localizar o registro civil.
+3. O pedido é presencial, na Gerência de Necrópoles, na sede da Emlurb. Leve documento seu, o nome do falecido e a data do sepultamento. Pagar e pedir é decisão da pessoa.
+4. Com o cartório, o livro, a folha e o termo que vierem, peça a certidão de óbito no cartório.
 
-**Exemplo inventado:** a família de Bento Jatobá só sabe que ele foi sepultado em um cemitério municipal na primeira quinzena de maio de 1912. Confirma se há livro para o cemitério naquele mês e procura precisar a data. Com a certidão narrativa em mãos, leva a referência do assento ao cartório.
+**Exemplo inventado:** a família de Bento Jatobá só sabe que ele foi sepultado em um cemitério municipal na primeira quinzena de maio de 1912. Ela pergunta se há livro daquele cemitério naquele mês e tenta achar o dia. Com a certidão narrativa na mão, leva o livro e a folha ao cartório.
 
-**Conferência em 01/01/2027:** li a ficha do serviço e a deliberação. Não consultei um livro nem solicitei certidão. Sem cemitério e data precisos, o atendimento pode não localizar o sepultamento. A ausência de resultado não prova que o óbito não foi registrado.
+**Conferência em 01/01/2027:** li a ficha do serviço e a deliberação. Não consultei um livro nem solicitei certidão. Sem cemitério e data precisos, o atendimento pode não localizar o sepultamento. Não achar ali não prova que o óbito não foi registrado.
+
 ## IAHGP: o Fundo Orlando Cavalcanti e como pedir
 
 **O que é.** O acervo de um juiz e genealogista (1919 a 1984), doado pela família ao instituto. Segundo a [página do arquivo](https://arqueologico.com.br/acervos/arquivo/), são cerca de 160 caixas de papéis judiciais e de cartório e cerca de 60 de cartas, notas e cópias.

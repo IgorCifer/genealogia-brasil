@@ -160,10 +160,10 @@ Serve para achar o sepultamento depois dos anos em que os livros do cartório pa
 
 **Exemplo inventado:** na ficha do túmulo da família de Bento Jatobá aparecem Bento, a mulher e um neto, cada um com o dia do enterro.
 
-**Quando engana:** a data pode ser a da mudança dos ossos ou do pagamento, e não a da morte. Há fichas recentes: não publique nome de gente viva. Testado em 31/12/2026: abri quatro fichas da Piedade, de casa, com conta grátis. Não tinham índice nem ordem alfabética. Os outros cemitérios só vi na lista.
+**Quando engana:** a data pode ser a da mudança dos ossos ou do pagamento, e não a da morte. Há fichas recentes: não copie nome de gente viva. Declaração de óbito traz a causa da morte: pegue só nome, datas, lugar e parentes. Testado em 31/12/2026: abri quatro fichas da Piedade, de casa, com conta grátis. Não tinham índice nem ordem alfabética. Os outros cemitérios só vi na lista.
 
 ### Leis da Câmara de Maceió: quem deu nome à rua
-Serve para ler a lei que deu nome a uma rua e pegar o número do projeto, onde costuma estar a biografia. O jeito geral está no caminho 120 do [roteiro](../metodos/01-caminhos.md). Aqui vai o endereço de Maceió.
+Serve para ler a lei que deu nome a uma rua e pegar o número do projeto, onde costuma estar a biografia. O jeito geral está em [o projeto de lei que deu o nome à rua](nacional.md#o-projeto-de-lei-que-deu-o-nome-à-rua). Aqui vai o endereço de Maceió.
 
 1. Abra as [leis da Câmara](https://www.maceio.al.leg.br/leis) e filtre por número, ano ou assunto.
 2. Clique em "Visualizar". Abre a lei digitalizada.

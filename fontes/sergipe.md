@@ -219,9 +219,10 @@ Livro-índice da paróquia de Santo Antônio e Almas. Traz a criança, os pais, 
 3. Anote o livro e a folha.
 4. Volte à lista da paróquia, abra os batismos daqueles anos e procure a folha.
 
-Exemplo inventado: "Bento, Simão Jatobá e Rita Curió, livro 31, folha 12" leva à folha 12 do livro 31.
+Exemplo inventado: na letra B de 1905 está "Bento, Simão Jatobá e Rita Curió, livro 31, folha 12". Você abre os batismos daquele ano, acha o livro 31 e lê os padrinhos na folha 12.
 
-*Engana* porque quem não tem pai no registro aparece só com a mãe, e o número da imagem não é o da folha. O título diz 1921, mas a letra que li vai até 1923. Algumas imagens têm cadeado. Não estar no índice não prova que não houve batismo. Testado em 01/01/2027: li uma letra inteira, de 1904 a 1923, e um batismo estava na folha indicada.
+*Engana* porque quem não tem pai no registro aparece só com a mãe, e o número da imagem não é o da folha. O título diz 1921, mas a letra que li vai até 1923. Algumas imagens têm cadeado. Não estar no índice não prova que não houve batismo. Quem nasceu de 1917 em diante e não tem óbito conta como vivo: não copie. Testado em 01/01/2027: li uma letra inteira, de 1904 a 1923, e um batismo estava na folha indicada.
+
 ### Ribeirópolis: era o Saco do Ribeiro, e a paróquia começa em 1936
 Ribeirópolis era um povoado de Itabaiana chamado **Saco do Ribeiro**. Virou distrito em 29/10/1927 e município em 18/12/1933, instalado em 01/01/1934 ([ficha do IBGE](https://biblioteca.ibge.gov.br/visualizacao/dtb/sergipe/ribeiropolis.pdf)). Serve para saber em que cidade procurar cada época.
 
@@ -240,9 +241,9 @@ Os livros da paróquia do Sagrado Coração de Jesus estão no [catálogo 148284
 3. Antes de 1936, procure a igreja em Itabaiana e em Frei Paulo.
 4. Antes de 1934, peça o registro civil em Itabaiana. Procure pelos dois nomes, Ribeirópolis e Saco do Ribeiro.
 
-**Exemplo inventado:** Rita Curió nasceu em 1944 e o batismo não abre. O casamento do irmão, de 1949, está no livro 2 e dá o nome dos pais dos dois.
+**Exemplo inventado:** Rita Curió, já falecida, nasceu em 1944, e o batismo não abre. O casamento de um irmão mais velho, também falecido, é de 1949. Está no livro 2 e dá o nome dos pais dos dois.
 
-*Engana* porque o livro 1 aparece com duas numerações, com dois números de diferença. A lista de nomes e o texto são automáticos e erram: não achar não prova que não casou. Testado em 28 e 29/12/2026: o livro 1 de casamentos foi percorrido inteiro pela lista de nomes, e o 2, pelo texto automático. Alguns termos foram lidos na imagem. Dica de [julioy1](https://github.com/julioy1).
+*Engana* porque o livro 1 aparece com duas numerações, com dois números de diferença. A lista de nomes e o texto são automáticos e erram: não achar não prova que não casou. Muita gente desses livros pode estar viva: use só para quem já morreu. Testado em 28 e 29/12/2026: o livro 1 de casamentos foi percorrido inteiro pela lista de nomes, e o 2, pelo texto automático. Alguns termos foram lidos na imagem. Dica de [julioy1](https://github.com/julioy1).
 
 ## Cuidados daqui
 - **Simão Dias já se chamou Anápolis**, de 1912 até o fim de 1943 ([ficha do IBGE](https://biblioteca.ibge.gov.br/visualizacao/dtb/sergipe/simaodias.pdf)). Papel dessa época que diz "Anápolis" pode ser daqui, e não de [Goiás](goias.md).

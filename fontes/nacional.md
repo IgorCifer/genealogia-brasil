@@ -146,7 +146,7 @@ Testado em 31/12/2026, com um casal: o começo da pensão bateu no dia com um í
 | [Diário Oficial da União](https://pesquisa.in.gov.br/imprensa/core/start.action) | Nomeação, aposentadoria, naturalização. **A [busca por texto](https://www.in.gov.br/consulta/-/buscar/dou) não acha nada de 1964 a 1990:** esses anos só se leem por data, página a página. Zero ali não quer dizer que a pessoa não saiu no diário | conferido. Em 28/12/2026, um nome de controle que saiu no diário nos anos 1970 deu zero de 1970 a 1990 e achou atos de 2018 a 2024 |
 | [*Brasil: Nunca Mais*](https://www.marxists.org/portugues/tematica/livros/nunca/03.htm), cópia em PDF dos tomos | Presos políticos e processos da Justiça Militar, 1964 a 1979: quadros com os denunciantes, os agentes citados e o número de cada processo ("BNM"), e trechos dos depoimentos. Serve para parente já falecido que foi preso, processado ou citado. Passo a passo em [Brasil: Nunca Mais](#brasil-nunca-mais-do-quadro-ao-depoimento) | pesquisado em 28/12/2026, com o site do BNM Digital fora do ar |
 | [Justiça Aberta, CNJ](https://justicaaberta.cnj.jus.br/produtividade-e-localizacao-de-serventias-extrajudiciais) | Todo cartório em funcionamento, inclusive os de distrito: endereço, telefone, e-mail, horário, **data de criação** e **que cartório fechado ele recolheu**. [Passo a passo](#justiça-aberta-para-onde-foi-o-livro-do-cartório-que-fechou) | testado em 29/12/2026. Grátis, sem login |
-| [CNEFE do IBGE](#cnefe-o-comércio-que-a-família-lembra) | Procurar um estabelecimento pelo nome ou pela rua nos censos de 2010 e 2022 | testado em 29/12/2026. Grátis, sem cadastro |
+| [CNEFE do IBGE](#cnefe-o-comércio-que-a-família-lembra) | Procurar um estabelecimento pelo nome ou pela rua nos censos de 2010 e 2022. Mostra também [onde fica um córrego ou uma fazenda](#cnefe-onde-fica-o-córrego-ou-a-fazenda-da-família) | testado em 29/12/2026. Grátis, sem cadastro |
 | [ViaCEP](https://viacep.com.br) | As ruas com o sobrenome da família, em cada cidade. A lei que deu o nome costuma vir com uma biografia. [Passo a passo](#viacep-a-rua-com-o-sobrenome-da-família) | testado em 28/12/2026. Grátis, sem login |
 | [Dicionários biográficos do CPDOC, FGV](https://cpdoc.fgv.br/acervo/dicionarios) | Parente com cargo público de 1889 para cá: deputado, senador, ministro, governador, diplomata, militar. O verbete costuma dar nascimento, pais, casamento e a carreira. [Passo a passo](#cpdoc-o-parente-que-teve-cargo-público) | testado em 29/12/2026. Grátis, sem login |
 
@@ -175,12 +175,12 @@ Exemplo de verdade, sem família nenhuma: em Itapeva, São Paulo, a lista tem qu
 
 **Tem uma certidão nova na mão?** Os seis primeiros números da matrícula são o código do cartório. Ponha os seis, sem ponto nem traço, no fim deste endereço e a ficha abre direto: `https://justicaaberta.cnj.jus.br/produtividade-serventia-extrajudicial/115857` é a de Itapeva.
 
-**O formulário não responde, ou o município não entra?** Há uma volta, testada em 01/01/2027:
+**O formulário não responde, ou o município não entra?** Procure pela lista do estado. Testado em 01/01/2027:
 1. Feche primeiro o aviso de cookies, que trava os campos. Em **Configurações**, clique em **Somente necessários**.
 2. Escolha só a **UF** e clique em **Pesquisar**. Vem a lista do estado inteiro.
 3. Escreva a cidade na caixa **Pesquisar** que aparece logo acima da lista.
 
-Essa volta também acha o cartório que foi juntado a outro. Exemplo inventado: o código do registro civil da Vila do Ipê, tirado de uma lista antiga, responde "Nenhum dado do cartório encontrado". O filtro por "Vila do Ipê" mostra o Ofício Único que faz o registro civil hoje, com telefone e e-mail. Nos testes, com duas cidades do interior da Bahia, foi assim: os códigos da lista do Tribunal não abriram ficha, e o filtro trouxe o cartório atual das duas.
+A lista do estado também mostra o cartório que foi juntado a outro. Exemplo inventado: o código do registro civil da Vila do Ipê, tirado de uma lista antiga, responde "Nenhum dado do cartório encontrado". O filtro por "Vila do Ipê" mostra o Ofício Único que faz o registro civil hoje, com telefone e e-mail. Nos testes, com duas cidades do interior da Bahia, foi assim: os códigos da lista do Tribunal não abriram ficha, e o filtro trouxe o cartório atual das duas.
 
 *Engana:*
 - A **data de criação** é a do cartório que está ali hoje. Pode haver livro mais antigo, vindo de outro cartório, ou livro perdido.

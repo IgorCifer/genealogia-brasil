@@ -16,8 +16,8 @@ Exemplo inventado: falta o batismo de Rita Curió. No resumo do inventário de S
 
 **Quando engana**
 - Os anos são os do nome do arquivo e juntam do mais antigo ao mais novo. Pode haver anos faltando no meio, e o nome pode estar errado.
-- Confira antes de dizer "não está aqui". Abra a primeira foto: o cartão do microfilme diz o tipo de registro e os anos de verdade, e às vezes uma pasta chamada "Casamentos" traz só batismos soltos. Depois olhe uma foto a cada cinco e anote o ano e o número da folha, no canto de cima. Se a folha pula (de 50 para 62) e o ano pula junto (de 1805 para 1825), faltam folhas no filme. Anote os anos que faltam no diário e procure-os em outro livro ou na paróquia vizinha. Exemplo inventado: o casamento de Bento Jatobá, de uns 1815, não aparece na pasta "Casamentos 1790-1840" de Vila do Ipê, mas a pasta vai da folha 50, de 1805, direto para a folha 62, de 1825. Isso não prova que ele não casou ali.
-- **"Óbitos" sem anos era cemitério, e não livro.** Em 14 cidades, o que há é índice de sepulturas, lista de sepultados ou foto de lápide. Macuco e Uberaba apareciam também com "batismos", por causa de um cemitério chamado São João **Batista**. Em 01/01/2027 abrimos as pastas das 14 e corrigimos a linha de cada uma. Lápide dá o nome, as datas e às vezes o cônjuge. Quase nunca dá os pais, e a mais antiga pode não se ler. Dica de [rarf](https://github.com/rarf).
+- **Confira antes de dizer "não está aqui".** Abra a primeira foto: o cartão do microfilme costuma dizer o tipo de registro e os anos. Confira também nas folhas, porque o cartão erra: às vezes uma pasta chamada "Casamentos" traz só batismos soltos. Depois olhe uma foto a cada cinco e anote o ano e o número da folha, no canto de cima. Se a folha pula (de 50 para 62) e o ano pula junto (de 1805 para 1825), faltam folhas ali. Anote os anos que faltam no diário e procure-os em outro livro ou na paróquia vizinha. Exemplo inventado: o casamento de Bento Jatobá, de perto de 1815, não aparece na pasta "Casamentos 1790-1840" de Vila do Ipê, mas a pasta vai da folha 50, de 1805, direto para a folha 62, de 1825. Isso não prova que ele não casou ali.
+- **"Óbitos" sem anos pode ser cemitério, e não livro.** Em várias cidades, o que há é índice de sepulturas, lista de sepultados ou foto de lápide. Em 01/01/2027 abrimos essas pastas, e a linha de cada cidade já diz o que tem. Lápide dá o nome, as datas e às vezes o cônjuge. Quase nunca dá os pais, e a mais antiga pode não se ler. Dica de [rarf](https://github.com/rarf).
 - Índice e relação não são o processo. A transcrição de Mombaça troca anos, como 1976 por 1876, e o texto automático do índice de Tauá junta linhas vizinhas.
 - Cidade fora da lista não prova que não haja documento: só foi fotografado o que alguém levou para lá.
 - Há papéis recentes, que podem citar gente viva. Não copie dado de quem está vivo.
@@ -32,30 +32,31 @@ Exemplo inventado: o índice de inventários da cidade de Rita Curió não abre.
 
 *Engana* porque só vale para arquivo público, e PDF ou foto dentro da pasta aparece só pelo nome. Índice grande demora a abrir: espere a página terminar antes de buscar, para não tomar por zero. Testado em 31/12/2026, sem login: quatro índices de Aracati abriram em texto, e as pastas do Ceará, em lista.
 
-### Livro com cadeado no FamilySearch? Veja se a mesma paróquia está aqui
-Serve para achar o batismo ou o casamento que está num livro de paróquia com "imagem restrita" no FamilySearch, quando a busca por nome não traz nada. Muitas fotos do BrasilisGen são desses mesmos livros. O nome de cada foto traz o código da imagem do filme do FamilySearch, e isso mostra que é o mesmo livro.
+### Livro de igreja daqui: de que filme ele é, e como ler pela margem
+Serve para não ler duas vezes o mesmo livro, para citar a fonte certa e para achar um nome sem índice. Muitas fotos do BrasilisGen são de livros que o FamilySearch também filmou. O nome da foto costuma trazer o código da imagem do filme, e isso mostra que é o mesmo livro.
 
-1. No FamilySearch, anote o número do filme e os anos do livro com cadeado.
-2. Aqui, abra o estado, a cidade e a pasta de registros da paróquia. Procure os mesmos anos e veja se o nome das fotos traz o número do filme.
-3. **Antes de abrir as fotos, pergunte à pessoa.** A cópia está aberta no Drive, mas a imagem original é restrita no FamilySearch. Quem decide se lê é ela.
-4. Com o sim, abra cada foto no tamanho original. A prévia do Drive é pequena demais para letra de 1830. Não precisa baixar.
+1. No FamilySearch, anote o número do filme e os anos do livro.
+2. Aqui, abra o estado, a cidade e a pasta de registros da paróquia. Procure os mesmos anos e veja se o nome das fotos traz o número do filme. Não traz? Ele pode estar [dentro da foto](#que-imagem-do-filme-é-esta-e-quais-faltam-na-pasta).
+3. **O livro tem cadeado no FamilySearch? Pare e conte à pessoa.** Esta pasta não serve para passar por cima do cadeado. O caminho é o [centro FamilySearch](../metodos/03-familysearch-buscar.md#porta-fechada) ou um pedido à paróquia ou à diocese. Abrir ou não a cópia que está no Drive é decisão dela, e não do Claude.
+4. Sem cadeado, ou com o sim dela, abra cada foto no tamanho original. A prévia do Drive é pequena demais para letra de 1830. Não precisa baixar.
 5. O padre escrevia o nome da criança na margem? Leia só a margem, página por página, e abra a entrada inteira quando o nome bate.
 6. Anote no diário as folhas desbotadas, que só deu para ler em parte.
 
-Exemplo inventado: o batismo de Rita Curió, de Vila do Ipê, 1831, está num filme com cadeado. Aqui há a pasta "Batismos 1828 a 1835" de Vila do Ipê, com 200 fotos cujos nomes trazem o número desse filme. Com o sim da pessoa, lendo só a margem, aparece "Rita" na foto 87. Aí se abre a entrada e se conferem os pais.
+Exemplo inventado: falta o batismo de Rita Curió, de 1831, em Vila do Ipê. Aqui há a pasta "Batismos 1828 a 1835", com 200 fotos, e o nome delas traz o número do filme. Lendo só a margem, aparece "Rita" na foto 87. Aí se lê a entrada inteira e se conferem os pais.
 
-*Engana* porque, antes de 1834, muitos padres não escreviam o nome na margem, e aí é preciso ler a entrada inteira. Há folhas marcadas "Página(s) Desbotada(s)" que não dá para ler inteiras. O fim do livro pode ter registros feitos com atraso, de anos anteriores. Nome igual na margem não quer dizer a mesma criança: confira os pais. Testado em 01/01/2027: um livro de batismos do Ceará de 1828 a 1835, com 213 fotos, foi lido inteiro, e umas 35 entradas do mesmo prenome foram conferidas. A pessoa procurada não estava. Lendo pela margem, foram uns 10 minutos para cada 20 fotos.
+*Engana* porque nem todo padre escrevia o nome na margem, sobretudo antes de 1834, e aí é preciso ler a entrada inteira. Há folhas marcadas "Página(s) Desbotada(s)" que não dá para ler inteiras. O fim do livro pode ter registros feitos com atraso, de anos anteriores. Nome igual na margem não quer dizer a mesma criança: confira os pais. Testado em 01/01/2027: um livro de batismos do Ceará de 1828 a 1835, com 213 fotos, foi lido inteiro, e umas 35 entradas do mesmo prenome foram conferidas. A pessoa procurada não estava. Lendo pela margem, foram uns 10 minutos para cada 20 fotos.
+
 ### Que imagem do filme é esta, e quais faltam na pasta
 Serve para pedir a imagem certa num centro do FamilySearch e para saber se o ano que falta existe no filme. Em pastas que vieram de microfilme, a foto guarda por dentro o número do filme e o da imagem.
 
 1. Baixe a **foto original**, pelo botão de baixar do Drive. A miniatura não serve: o Google apaga essa parte.
-2. Leia o comentário do arquivo JPEG. Peça ao Claude: "leia o comentário deste JPEG". Ele traz `film` e `frame`.
+2. Leia o comentário do arquivo JPEG. Peça ao Claude: "leia o comentário deste JPEG". Ele traz `film`, que é o filme, e `frame`, que é a imagem.
 3. Faça isso na primeira e na última foto de cada pasta da cidade, e ponha os números em ordem.
 4. Há um pulo entre uma pasta e outra? São as imagens que faltam. Anote filme e números e veja no centro.
 
 Exemplo inventado: a pasta de batismos da Vila do Ipê acaba na imagem 1293, e a seguinte começa na 1334. As 40 do meio estão no filme, mas não no Drive.
 
-*Engana* porque a folha pode ter sido pulada na própria filmagem, e aí nem no centro ela aparece: se a numeração não pula e o ano falta, aquele ano não está no filme. Testado em 31/12/2026 com seis filmes de Russas (CE): num deles faltavam 40 imagens nas pastas; noutro, de casamentos, não faltava nenhuma.
+*Engana* porque a folha pode ter sido pulada na própria filmagem, e aí nem no centro ela aparece: se a numeração não pula e o ano falta, ele não está naquele trecho do filme. Pode estar em outro item ou em outro filme. Testado em 31/12/2026 com seis filmes de Russas (CE): num deles faltavam 40 imagens nas pastas; noutro, de casamentos, não faltava nenhuma.
 
 ## Ceará
 **Do estado todo:** listas do que o Arquivo Público (APEC) guarda, com o acervo de cartórios (2023 e 2026) e os livros de terras; índices do cartório de órfãos (1717 a 1943); índice da Guarda Nacional (1850 a 1897); listas de inventários de várias cidades (1709 a 1964) e índice de testamentos (1825 a 1975) do NEDHIS; sesmarias; Acervo Studart; mapa das freguesias; índice da Diocese de Iguatu; donos de terra em 1920.
@@ -126,7 +127,7 @@ Exemplo inventado: a pasta de batismos da Vila do Ipê acaba na imagem 1293, e a
 | Quixeramobim | inventários (índice, relação ou livro) (1722 a 1949), processos de inventário ou testamento (1844 a 1858), terras (1855 a 1857) |
 | Redenção | inventários (índice, relação ou livro), outros documentos (1863 a 1940), casamentos (1890 a 1939). [A lista de noivos fica escondida](#redenção-a-lista-de-noivos-escondida-nos-autos-do-cartório) |
 | Reriutaba | inventários (índice, relação ou livro) |
-| Russas | inventários (índice, relação ou livro) (1719 a 1970), terras (1855), batismos (1730 a 1951), casamentos (1742 a 1955), óbitos (1737 a 1973), Guarda Nacional (1851 a 1891), outros documentos (1761 a 1764), livros e textos sobre o lugar |
+| Russas | inventários (índice, relação ou livro) (1719 a 1970), terras (1855), batismos (1730 a 1951), casamentos (1742 a 1955), óbitos (1737 a 1973), Guarda Nacional (1851 a 1891), outros documentos (1761 a 1764), livros e textos sobre o lugar. [O que há em cada pasta](#russas-ce-o-que-há-de-verdade-em-cada-pasta) |
 | Saboeiro | inventários (índice, relação ou livro) (1772 a 1943), processos de inventário ou testamento (1912), nascimentos (1889 a 1937), eleitores e censo (1897), livros e textos sobre o lugar |
 | Santa Quitéria | terras (1855 a 1858), Guarda Nacional (1852), livros e textos sobre o lugar |
 | Santana do Acaraú | inventários (índice, relação ou livro) (1891 a 1940), processos de inventário ou testamento (1861 a 1882), terras (1856 a 1859), livros e textos sobre o lugar |
@@ -194,13 +195,13 @@ Serve para saber onde o "não achei" não vale. A [pasta](https://drive.google.c
 | Casamentos, 1908 a 1924 | atos 610 a 884, sem os 625, 629 a 633, 669, 709 a 711 e 753 |
 | Nascimentos | folhas soltas de 1906 a 1921; depois, termos 1 a 369, de abril de 1921 a outubro de 1926 |
 
-1. Abra a pasta do tipo de registro. Nos óbitos, contando as fotos do zero, as de 13 a 68 são de 1930 a 1933, e as de 69 a 80, de 1904 e 1905.
+1. Abra a pasta do tipo de registro. Nos óbitos, conte a primeira foto como 0: as de 13 a 68 são de 1930 a 1933, e as de 69 a 80, de 1904 e 1905.
 2. Nos nascimentos, procure também o adulto: de 1918 a 1922, muita gente nascida entre 1880 e 1905 se registrou, e o termo traz os pais e os quatro avós.
 3. Morreu entre junho de 1905 e janeiro de 1930? Ali não há livro. Procure o óbito na igreja ou peça ao cartório.
 
 Exemplo inventado: Bento Jatobá nasceu em 1894 e não tem batismo achado. Em 1920 ele se registrou no cartório, e ali estão os pais e os avós.
 
-*Engana* porque há folhas rasgadas, cobertas, repetidas e fora de ordem. Testado em 31/12/2026: as 558 fotos de 1904 a 1933 dessas pastas foram lidas uma vez só, com ajuda de IA, e pode faltar nome. Os casamentos de 1900 a 1911 e de 1924 a 1931, em outras duas pastas, não foram abertos. Dica de [MagnusIIIBR](https://github.com/MagnusIIIBR).
+*Engana* porque há folhas rasgadas, cobertas, repetidas e fora de ordem. Quem nasceu de 1917 em diante e não tem óbito conta como vivo: não copie. Testado em 31/12/2026: as 558 fotos de 1904 a 1933 dessas pastas foram lidas uma vez só, com ajuda de IA, e pode faltar nome. Os casamentos de 1900 a 1911 e de 1924 a 1931, em outras duas pastas, não foram abertos. Dica de [MagnusIIIBR](https://github.com/MagnusIIIBR).
 
 ## Outros estados
 "Do estado" é a pasta de documentos gerais. Depois vêm as cidades.
@@ -387,12 +388,8 @@ Exemplo inventado: Bento Jatobá nasceu em 1894 e não tem batismo achado. Em 19
 - **Bom Jardim:** batismos
 - **Cabo Frio:** batismos (1675 a 1733), casamentos (1675 a 1733), óbitos (1678 a 1733), outros documentos (1900 a 1925), livros e textos sobre o lugar
 - **Cambuci:** batismos (1872 a 1894), casamentos (1878 a 1889), outros documentos (1949)
-- **Campos dos Goytacazes:** processos de inventário ou testamento (1721 a 1938), batismos (1720 a 1899), casamentos (1743 a 1900), óbitos, notas e escrituras (1841 a 1861), sesmarias (1798 a 1801), outros documentos (1823 a 1928), livros e textos sobre o lugar
-- **Cantagalo:** batismos (1833 a 1902), casamentos (1850 a 1957), óbitos (1780 a 1889). O índice de batismos e o de casamentos têm aqui só uma letra de cada: o [completo está em outro site](rio-de-janeiro.md#cantagalo-o-índice-da-igreja-letra-por-letra-e-três-filmes-que-são-da-capital)
-- **Carapebus:** óbitos, eleitores e censo (1887 a 1888), livros e textos sobre o lugar
-- **Conceição de Macabu:** óbitos, livros e textos sobre o lugar
 - **Campos dos Goytacazes:** processos de inventário ou testamento (1721 a 1938), batismos (1720 a 1899), casamentos (1743 a 1900), sepultamentos do cemitério de Morro do Coco (1875 a 1888), notas e escrituras (1841 a 1861), sesmarias (1798 a 1801), outros documentos (1823 a 1928), livros e textos sobre o lugar
-- **Cantagalo:** batismos (1833 a 1902), casamentos (1850 a 1957), óbitos (1780 a 1889)
+- **Cantagalo:** batismos (1833 a 1902), casamentos (1850 a 1957), óbitos (1780 a 1889). O índice de batismos e o de casamentos têm aqui só uma letra de cada: o [completo está em outro site](rio-de-janeiro.md#cantagalo-o-índice-da-igreja-letra-por-letra-e-três-filmes-que-são-da-capital)
 - **Carapebus:** 36 fotos do cemitério, eleitores e censo (1887 a 1888), livros e textos sobre o lugar
 - **Conceição de Macabu:** lista de sepultados da Capelinha do Amparo, com pai, mãe e cônjuge (cerca de 390 linhas), 63 fotos de três cemitérios, livros e textos sobre o lugar
 - **Itaboraí:** livros e textos sobre o lugar
@@ -528,7 +525,7 @@ Serve para Russas, São João do Jaguaribe, Tabuleiro do Norte, Limoeiro do Nort
 | Batismos (1799 a 1834) e Óbitos (1799 a 1834) | O mesmo livro, da capela do Tabuleiro da Areia, hoje Tabuleiro do Norte: batismos de 1800 a 1817, óbitos de 1799 a 1819, batismos de 1815 a 1834 fora de ordem. A foto 128 da primeira é a primeira da segunda |
 | Batismos (1803 a 1837) | Misturada. Fotos 1 a 18, matriz, 1803. 19 a 48, capela de São João, 1803 a 1805 e 1822 a 1823. 48 a 170, matriz, 1805 a 1808. 171 a 242, capela de São João, anos 1820 |
 | Batismos (1819 a 1840) | Matriz, só de 1819 a 1827 |
-| Batismos (1828 a 1840) | Capela de São João Batista |
+| Batismos (1828 a 1840) | Capela de São João Batista. [Como ler](ceara.md#russas-no-brasilisgen-o-livro-da-capela-de-são-joão-batista) |
 | Batismos de 1932 a 1951 | Formulário impresso, dez por foto, com dia do nascimento, pais e padrinhos. Matriz, Quixeré, Timbaúba, Cruz do Palhano, Santo Antônio, São Sebastião e Borges. Limoeiro e Tabuleiro tinham livros próprios |
 | Casamentos (1776 a 1835) | Capela de São João Batista. Pula de 1807 para 1825 |
 | Casamentos (1788 a 1846) | Batismos de Russas de 1789 a 1792 e folhas soltas de Fortaleza, Soure e Vila Viçosa |

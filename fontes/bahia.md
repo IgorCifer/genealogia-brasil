@@ -60,14 +60,14 @@ Exemplo inventado: Bento Jatobá se forma em 1870 e dedica a tese "à memória d
 - **O mesmo processo pode ter dois números (ID),** um para o marido e outro para a mulher. Compare estante, caixa, maço e documento: se tudo for igual, é um processo só, e basta um pedido.
 - **Data 30/12/1899, no índice de escrituras de Salvador, quer dizer "sem data".** Procure outras escrituras do mesmo tabelião e do mesmo livro: as datas delas dão o ano aproximado.
 
-### Terras de 1850: ponha o índice na ordem do livro
+## Terras de 1850: ponha o índice na ordem do livro
 O [índice dos registros eclesiásticos de terras](https://www.ba.gov.br/fpc/sites/site-fpc/files/2025-02/1_BasedeDadosSICRORegistrosEclesiasticosdeTerras_compressed.pdf) traz a freguesia, a terra, quem declarou, o livro, a folha e o número do registro. Dentro da freguesia, ele vem na ordem do nome da terra, e isso espalha a família por muitas páginas. Parente que foi ao vigário no mesmo dia costuma ter número vizinho.
 
 1. Baixe o PDF e tire o texto: `python3 ferramentas/pdf_texto.py terras.pdf terras.txt`.
 2. Separe as linhas da sua freguesia e anote o livro, a folha e o número de cada uma.
 3. Ponha essas linhas na ordem do número do registro, e não na do nome da terra.
 4. Ache o seu parente e leia os dez números de cima e os dez de baixo.
-5. Confira cada linha boa na imagem da página. Depois peça ao Arquivo a cópia da folha: é ela que pode dizer se a terra foi comprada ou herdada, e de quem.
+5. Confira cada linha boa na imagem da página. Depois leia a declaração inteira: é ela que pode dizer se a terra foi comprada ou herdada, e de quem. Veja se a freguesia já está transcrita no catálogo do Arquivo, na [primeira tabela](#pela-internet). Não está? Peça a cópia da folha.
 
 Exemplo inventado: Rita Curió declara a terra do Brejo, nº 40, e Bento Jatobá, a terra da Lagoa, nº 41. No índice estão a dez páginas um do outro. No livro estão na mesma folha, e um casamento de anos antes mostra que Bento é genro dela.
 

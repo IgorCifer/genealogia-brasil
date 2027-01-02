@@ -55,7 +55,7 @@ O [GeneaIndex](https://sites.google.com/view/geneaindex/elenco-comuni/Susegana) 
 
 Exemplo inventado: "Jatobá Bento, 1890, ato 12, pai Jatobá Simão, mãe Curió Rita" leva ao ato 12 de 1890.
 
-*Engana* porque faltam anos inteiros: os óbitos começam em 1900, e não vi casamentos antes de 1910. Alguns atos não trazem os pais, e na aba de óbitos há datas que aparecem como número. É índice: confira na imagem. Testado em 31/12/2026: quatro nascimentos já lidos na imagem estavam certos.
+*Engana* porque faltam anos inteiros: os óbitos começam em 1900, e não vi casamentos antes de 1910. Alguns atos não trazem os pais, e na aba de óbitos há datas que aparecem como número. É índice: confira na imagem. A planilha chega a 1941: quem nasceu há menos de 110 anos e não tem óbito conta como vivo, e não se copia. Testado em 31/12/2026: quatro nascimentos já lidos na imagem estavam certos.
 
 ### Pordenone: casamentos de Fontanafredda, Vigonovo e Nave
 Nilo Pes montou as famílias dessas paróquias a partir dos casamentos, desde o século 16. Há também gente de Sacile e Caneva. O [livro em PDF](https://nilopes.altervista.org/matrimoni/Matrimoni_di_cinque_secoli.pdf) é grátis e sem conta. Serve para ligar casais e filhos antes do registro civil italiano de 1871.
