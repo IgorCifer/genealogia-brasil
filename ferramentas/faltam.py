@@ -290,9 +290,11 @@ NOME_INTEIRO = re.compile(r"(?!filh|pai|m[ãa]e|vi[úu]v|casad|espos|irm)(?:.*:\
 
 
 def e_dela(b, nomes_dela):
-    """Uma linha do diário pode juntar várias pessoas, como "batismos: Bento Jatobá; Rita Curió". Aí o achado só vale para quem o resultado diz."""
+    """Uma linha do diário pode juntar várias pessoas, como "batismos: Bento Jatobá; Rita Curió". Aí o achado só vale para quem o resultado diz.
+
+    "Bento Jatobá; Bento Jathobá" são as grafias de uma pessoa só."""
     lista = [x for x in re.split(r"[;,|\n]", b["procurei"]) if NOME_INTEIRO.fullmatch(x.strip())]
-    return len(lista) < 2 or tem_nome(nomes_dela, b["resultado"])
+    return len(lista) < 2 or all(tem_nome(nomes_dela, x) for x in lista) or tem_nome(nomes_dela, b["resultado"])
 
 
 def situacao(tem, procuras, nomes_dela=()):
