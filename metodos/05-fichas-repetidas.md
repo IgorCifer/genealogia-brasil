@@ -104,5 +104,30 @@ Uma fonte pode continuar na lista de documentos e perder a ligação com o nasci
 
 **Teste de 29/12/2026.** Em dois arquivos fictícios com homônimos, o [programa nesta versão](https://github.com/rodoslovje/ged-merge/tree/1224d5595a46ec39620f860cc84a62b6e3efeff5) sugeriu o par com os mesmos pais. Sem escolher os campos, a nota recebida ficou de fora e só a primeira fonte continuou ligada ao nascimento. Com as duas escolhas acima, ficaram as duas notas e as duas referências. O teste usou as funções do programa. Os nomes dos botões foram conferidos no código da interface em inglês. Dica de [viniciusfoscaches](https://github.com/viniciusfoscaches), no [PR 237](https://github.com/jotage0410/genealogia-brasil/pull/237).
 
+## Siga o rastro de quem fez a ficha
+Achou na árvore coletiva uma ficha de falecido que pode ser da sua família? Quem a fez costuma ter subido também os pais, os irmãos e, às vezes, **a fonte que você nem sabia que existia**. Serve quando o índice dá zero e a ficha é a única pista.
+
+1. Abra a ficha e espere carregar tudo. Lida depressa, ela parece vazia.
+2. Em **Fontes**, abra cada uma. Anote o título, o dia e quem anexou. Interessa o livro ou a lista de onde saiu, e não só o nome.
+3. Em **Recordações**, veja fotos, papéis e histórias.
+4. Em **Últimas mudanças**, veja quem criou a ficha e o que foi alterado. Um nome trocado ou uma união desfeita conta muito.
+5. Vá aos **pais, irmãos, cônjuge e filhos** ligados a ela e repita os passos 2 a 4. Anote quem aparece de novo como autor.
+6. **Veja as outras cargas da mesma pessoa.** Quem é da família costuma subir a família inteira, em poucos dias. Nas fichas vizinhas, procure o mesmo autor e **datas próximas**: irmãos, tios e sogros postos na mesma semana são quase sempre do mesmo ramo, mesmo sem ligação entre si. Anote o que cada carga trouxe de fonte e de foto.
+7. Registro achado na busca com o sinal de "anexado"? Abra a ficha a que ele está ligado: é por ali que se entra na árvore do outro.
+8. Achou uma fonte nova? Volte a ela e leia **as páginas vizinhas**, atrás dos seus.
+9. Ficou sem resposta? Escreva a quem fez, como está logo abaixo.
+
+**Exemplo inventado:** a busca por Bento Jatobá na Vila do Cedro dá zero. Existe uma ficha de Simão Jatobá, feita por um desconhecido, com a nota "41 anos na lista de eleitores de 1890". Ninguém sabia dessa lista. Aberto o volume, Bento está duas linhas abaixo, com o nome do pai.
+
+**Cuidados:**
+
+- É olhar, e não mexer: não edite, não anexe e não junte fichas nesse passeio.
+- Leia o que a pessoa publicou sobre **falecidos**. Não pesquise quem ela é, não entre em ficha de vivo e não guarde o e-mail dela.
+- Não gaste tempo na ficha que a sua própria família fez: ela só repete o que você já sabe.
+
+**Quando engana:** ficha sem fonte é opinião, e árvore grande copia de outra árvore grande. Três fichas iguais da mesma pessoa valem uma. O que sobe de nível é o papel que você leu, e não a ficha.
+
+Testado em 31/12/2026 e 01/01/2027, em Minas: a nota de uma ficha alheia levou a uma lista de eleitores de 1895 que não vinha em nenhuma busca nossa por nome. Muitas outras fichas não tinham fonte nenhuma e ficaram só como pista.
+
 ## Escrever para quem fez
 Pode ser um primo com foto, certidão e história. Modelo em `modelos/MENSAGEM.md`. Quem manda lê e aprova o texto. Sem citar gente viva e sem pesquisar quem é a pessoa da conta.
