@@ -389,6 +389,24 @@ Exemplo inventado: para o batizado de Rita Curió, filha de Bento Curió, abra a
 Na dúvida, leia o termo de abertura, na primeira imagem do livro: a cidade e a data estão no fim. Nos assentos, "natural desta Corte" quer dizer cidade do Rio.
 
 *Engana* de dois jeitos. A cópia desse índice no [BrasilisGen](brasilisgen.md) traz só uma letra de cada tipo, e zero nela não prova nada. E outros grupos da mesma lista do FamilySearch podem ser mesmo de Cantagalo: não abri os de casamento. Testado em 31/12/2026: a página listou 23 PDFs de batizados e 21 de casamentos. Baixei quatro, e o texto deles pode ser buscado. No filme 004001482 li o termo de abertura e três folhas; nos outros dois, uma imagem de cada. Dica de [rodrigoleonessa](https://github.com/rodrigoleonessa).
+### Nova Friburgo e Duas Barras: cartório sem índice na busca
+Serve quando a busca por nome dá zero para um nascimento, casamento ou óbito da serra, de 1889 em diante. Os livros de cartório das duas cidades estão em imagem, mas a maior parte não tem nome indexado. O site não acha ninguém dentro deles.
+
+1. Abra a [coleção do registro civil do Rio, por cidade](https://www.familysearch.org/pt/search/image/index?owc=https://www.familysearch.org/service/cds/recapi/collections/1582573/waypoints&cc=1582573), com conta grátis. Escolha a cidade e o cartório. Também dá para abrir uma imagem qualquer do filme e clicar no nome do cartório, na trilha do alto.
+2. A lista mostra cada livro com o nome e os anos, como "Índice de Óbitos 1899, Nov-1901, Mar" e "Óbitos 1899, Nov-1901, Mar".
+3. **Nova Friburgo:** abra o "Índice de ..." do período. Ele está em ordem alfabética pelo **primeiro nome**, com a data e a folha. Vá à folha no livro dos mesmos anos. A sede aparece com o nome da paróquia, São João Batista.
+4. **Duas Barras:** os livros de óbito de 1889 a 1901 não têm índice: "Óbitos 1889, Jan-1893, Jan", "Óbitos 1893, Jan-1897, Jul" e "Óbitos 1897, Jul-1901, Dez", da sede, e "Óbitos 1891, Nov-1901, Jul", do 2º distrito. Cada imagem mostra duas páginas, com uns dois assentos em cada. O nome do morto está escrito na margem esquerda. Leia só as margens e abra o assento quando o nome servir. A numeração recomeça todo ano.
+
+Exemplo inventado: Bento Jatobá morreu em Nova Friburgo em 1898. No "Índice de Óbitos 1897, Jul-1899, Nov", na letra B, está "Bento Jatobá, 12-3-98, f. 140". Se tivesse morrido em Duas Barras, você leria as margens de 1898 no livro da sede até achar "Bento Jatobá".
+
+*Engana* de cinco jeitos:
+- Criança aparece no índice como "Fulana, filha de Beltrano". Procure também pelo nome do pai.
+- Há períodos sem índice. Em Nova Friburgo não há de março de 1901 a outubro de 1902: folheie o livro.
+- A primeira imagem de alguns livros tem cadeado. Não force: costuma ser só a abertura.
+- No livro de Duas Barras de 1889 a 1893, as imagens 177 a 189 repetem páginas de 1891. Alguns assentos de 1894 não têm nome na margem. Quando o visualizador demora, ele pode mostrar de novo a imagem anterior: confira o número do assento.
+- Se aproximar a imagem, o zoom fica nas seguintes, e o botão de voltar ao tamanho às vezes só pega na segunda vez. Confira antes de ler as margens.
+
+Testado em 01/01/2027: os índices de óbito de Nova Friburgo de 1889 a 1901, as 130 imagens de 1901-1902 e os quatro livros de óbito de Duas Barras, de 1889 a 1901, lidos inteiros.
 
 ## Presencial
 
@@ -426,6 +444,7 @@ O pedido ao arquivo da Cúria do Rio é só pelo formulário de [catedral.com.br
   3. Use o nome e a data da imagem, e anote que foi lido nela.
 
   Exemplo inventado: o índice dá "Rosa Jatobá Altero". A imagem diz "de D. Rosa Jatobá, solteiro". Um índice põe o casamento em 14 de agosto e o outro em 24; a imagem diz "vinte quatro". *Engana* porque existe sobrenome raro que parece palavra comum: só tire quando a imagem mostrar a palavra solta. Testado em 30/12/2026 em um casamento só, de 1935, lido na imagem. Dica de [FarmaciaAnalitica](https://github.com/FarmaciaAnalitica), na issue [831](https://github.com/jotage0410/genealogia-brasil/issues/831).
+- **Nova Friburgo, Duas Barras e Cantagalo não têm livro de igreja no FamilySearch.** No catálogo, quem busca pelo lugar Nova Friburgo vê "Registros paroquiais, 1725-1921" em "Church records", mas o autor é a paróquia de São Lourenço, em Niterói. Duas Barras e Cantagalo só têm registro civil. Batismo ou casamento católico dessas cidades antes de 1889 não está on-line: use o [registro civil](#nova-friburgo-e-duas-barras-cartório-sem-índice-na-busca), que em nascimento costuma dar os avós, e os inventários. Visto em 01/01/2027, no catálogo das três cidades.
 - **Vale do Paraíba e Baixada:** muitos municípios antigos do café (Vassouras, Valença, Barra Mansa, Paraíba do Sul, Campos, Cantagalo, Nova Friburgo) tiveram intensa imigração suíça, alemã, portuguesa e italiana, além de grande população escravizada nos inventários locais.
 - **Recenseamento de 1920:** só mostra quem era dono naquele dia. Quem vendeu antes, comprou depois, arrendava ou era empregado não aparece. Não traz pais nem idade. Confira de que município o distrito era em 1920 e leia também os vizinhos.
 - **Bom Jesus do Itabapoana não está no FamilySearch** (catálogo e imagens vistos em 27/12/2026). O lugar foi distrito de Itaperuna até [dezembro de 1938](https://biblioteca.ibge.gov.br/visualizacao/dtb/riodejaneiro/bomjesusdoitabapoana.pdf), mas os 161 livros de cartório de [Itaperuna](https://www.familysearch.org/pt/search/catalog/963252), de 1889 a 2000, são da sede, de Penha, Itajara e Boaventura. O zero na busca não quer dizer que a pessoa não nasceu ali. Procure o óbito e o casamento dos filhos nas cidades para onde a família foi, que dizem os pais, e depois peça a certidão ao cartório de Bom Jesus.
