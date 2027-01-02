@@ -108,7 +108,7 @@ Tem uma ideia nova? Leia antes os caminhos da linha dela: o mesmo pode estar esc
 48. Imagens, pelo lugar: mostra livros que o Catálogo esconde. O título do livro pode errar cidade e ano. Abrir uma página do começo, uma do meio e uma do fim.
 49. Contar 100 anos do nascimento e abrir o diário oficial daquele mês. Homenagem de centenário traz pais, cidade e filhos.
 50. Aniversário noticiado em jornal: comparar o dia com o do batismo.
-51. Boletim Eleitoral, 1946 a 1952: "título de eleitor falecido" dá a data da morte.
+51. Boletim Eleitoral, 1946 a 1954: "título de eleitor falecido" diz que a pessoa já tinha morrido, e onde votava. **A data é a da decisão, não a da morte** ([como ler](09-jornais.md#eleitor-falecido-e-eleitor-transferido)).
 52. Processo trabalhista antigo: carteira, certidões e procuração. `ferramentas/processo.py` monta o número novo.
 53. Registro de passaporte da polícia serve para viagem dentro do país. Estudante aparece ali, às vezes com o nome do pai.
 54. Sobrenome raro costuma virar um comum na leitura. Quando um papel mostrar a forma rara, reler com ela na mão todos os papéis antigos e buscar só por ela. Fazer também a lista de como ela pode sair errada: letra trocada, letra a mais, palavra partida no fim da linha. Buscar cada uma.
