@@ -54,11 +54,12 @@ class Contribuidores(unittest.TestCase):
     def test_le_todas_as_paginas(self):
         pedidas = []
 
-        def busca(url):
+        def resposta(url):  # o GitHub diz qual é a próxima. Pelo número da página, ele recusa depois de mil itens
             pedidas.append(url)
-            return json.dumps([item("sabia")] * (100 if len(pedidas) < 3 else 7))
-        self.assertEqual(len(c.le_tudo(busca)), 207)
-        self.assertEqual([u.rsplit("=", 1)[1] for u in pedidas], ["1", "2", "3"])
+            return json.dumps([item("sabia")] * (100 if len(pedidas) < 3 else 7)), f"https://exemplo/depois-de-{len(pedidas)}" if len(pedidas) < 3 else None
+        self.assertEqual(len(c.le_tudo(resposta)), 207)
+        self.assertEqual(pedidas[1:], ["https://exemplo/depois-de-1", "https://exemplo/depois-de-2"])
+        self.assertNotIn("&page=", pedidas[0])
 
     def test_sem_foto_fica_a_inicial(self):
         def cai(_):

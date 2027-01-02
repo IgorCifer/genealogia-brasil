@@ -28,23 +28,27 @@ CORES = {"claro": dict(fundo="#fffdf8", fio="#e4dccf", tinta="#23201b", leve="#6
          "escuro": dict(fundo="#1b1a17", fio="#3a362f", tinta="#f3ede2", leve="#b0a798", trilho="#2b2822", barra="#6fbf95")}
 
 
-def busca(url):
+def resposta(url):
     cab = {"User-Agent": "contribuidores", "Accept": "application/vnd.github+json"}
     if os.environ.get("GITHUB_TOKEN") and url.startswith("https://api.github.com/"):
         cab["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
     with urllib.request.urlopen(urllib.request.Request(url, headers=cab), timeout=30) as r:
-        return r.read()
+        m = re.search(r'<([^>]+)>; rel="next"', r.headers.get("Link") or "")
+        return r.read(), m and m[1]
 
 
-def le_tudo(busca=busca):
-    """Issues e pull requests, do mais antigo ao mais novo. Para o GitHub, os dois vêm na mesma lista."""
-    itens, n = [], 1
-    while True:
-        pagina = json.loads(busca(f"https://api.github.com/repos/{REPO}/issues?state=all&sort=created&direction=asc&per_page=100&page={n}"))
-        itens += pagina
-        if len(pagina) < 100:
-            return itens
-        n += 1
+def busca(url):
+    return resposta(url)[0]
+
+
+def le_tudo(resposta=resposta):
+    """Issues e pull requests, do mais antigo ao mais novo. Para o GitHub, os dois vêm na mesma lista.
+    Cada resposta diz o endereço da próxima: pedir pelo número da página dá erro depois de mil itens."""
+    itens, url = [], f"https://api.github.com/repos/{REPO}/issues?state=all&sort=created&direction=asc&per_page=100"
+    while url:
+        pagina, url = resposta(url)
+        itens += json.loads(pagina)
+    return itens
 
 
 def assuntos(titulos):
