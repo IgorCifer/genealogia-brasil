@@ -428,6 +428,17 @@ Exemplo inventado: Rita Curió nasceu em Sobral por volta de junho de 1860. No f
 
 *Engana* porque há assento copiado meses ou anos depois: não achou no mês, siga em frente. A máquina erra muito nome, então confira na imagem. E a busca por texto só com o número do filme deu zero no 005190620 para um prenome que está escrito na página. Páginas abertas em 29/12/2026; as datas vieram da transcrição automática, quase sempre de uma página só em cada trecho. Dica de [tsirlucas](https://github.com/tsirlucas), no [PR 572](https://github.com/jotage0410/genealogia-brasil/pull/572).
 
+### Santana do Acaraú: os batismos de 1843 a 1848 estão no livro de Acaraú
+Serve para quem acha que esses anos se perderam. O livro de batismos de Santana, de 1839 a 1856, pula de 1842 para 1849. Os batismos feitos na Capela de Sant'Anna nesse meio estão no livro de Acaraú, de 1843 a 1849: [filme 005190631](https://www.familysearch.org/pt/search/film/005190631), item 5, 207 folhas, com conta grátis.
+
+1. Procure primeiro o nome do pai no texto já transcrito, o livro L001 da coleção do Internet Archive, na seção abaixo.
+2. Não veio? Folheie o filme. Leia a capela em cada assento: o livro junta Acaraú e Santana.
+3. A folha parece em branco? Capture a tela, abra num editor de imagem, tire o cinza do fundo e aumente o contraste. Parte da letra volta.
+
+Exemplo inventado: Bento Jatobá nasceu em Santana em 1844 e não está no livro de Santana. Está no de Acaraú, batizado na Capela de Sant'Anna.
+
+*Engana* porque a tinta está quase apagada nas imagens 95 a 126 e 163 a 206: não achar ali não prova nada. Testado em 01/01/2027: folhas 88 a 106 vistas na imagem, e as outras pelo texto ou por amostra. O contraste trouxe de volta os pais em duas folhas que pareciam vazias, e não bastou em outra. Dica de [IgorCifer](https://github.com/IgorCifer).
+
 ## Vale do Acaraú: livros de igreja já transcritos, no Internet Archive
 
 Diego Carneiro pôs no Internet Archive a leitura automática dos livros de paróquias do vale do Acaraú. Cada livro é um arquivo com texto, e cada página traz o link da imagem no FamilySearch. Serve para procurar um nome em dezenas de livros antigos que nem sempre têm índice, e chegar à folha certa.
