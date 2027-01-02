@@ -136,6 +136,21 @@ Há edições em PDF em `hemeroteca-pdf.bn.gov.br/CODIGO/perCODIGO_ANO_EDICAO.pd
 
 **Quando engana:** o resumo do buscador junta linhas distantes da mesma página, então o nome e o lugar podem não ter relação nenhuma; e o índice do buscador cobre só parte do acervo. Dica de [gabrielfirminus-cmd](https://github.com/gabrielfirminus-cmd), no [PR 294](https://github.com/jotage0410/genealogia-brasil/pull/294).
 
+**Em 01/01/2027, baixar já funcionou.** Serve quando a busca do leitor não acha o nome numa edição que você conhece:
+
+1. No leitor, anote o código (o número depois de `bib=`), o ano e a edição. Eles aparecem na pasta, como "Ano 1901, Edição 00252".
+2. Monte o endereço e baixe só a edição de que precisa.
+3. Procure no texto do PDF um pedaço curto do nome, e não o nome inteiro: a máquina parte palavras em duas linhas e troca letras.
+4. Achou? Leia a página na imagem. O número da página do PDF costuma ser diferente do número impresso no papel.
+
+Vale também para revista com documentos antigos, como os *Anais da Biblioteca Nacional* (código `402630`, 1876 a 2022).
+
+**Exemplo inventado:** a busca do leitor não acha "Engenho Curupaiti". No PDF da edição, procurando só "Curup", aparece "Curupai-" no fim de uma linha e "ti" no começo da outra.
+
+**O que testamos:** em 01/01/2027, de uma rede de casa, quatro volumes dos *Anais* baixaram inteiros, de 5 a 16 MB, sem cadastro nem código. O mais longo tem 631 páginas, e todos vieram com o texto dentro. Edição com letra também responde no endereço, como `per402630_1881_A00009.pdf`; essa não baixamos.
+
+**Quando engana:** é preciso já saber o ano e a edição, porque o PDF não substitui a busca por nome no acervo todo. Ano ou edição errada dá erro 404, como vimos em dois testes. Nome que não aparece no texto pode estar na página, mal lido pela máquina.
+
 ## Opcional: pela rua ou pelo trabalho
 Gasta muito. Só use quando a busca pelo nome falhou **e** você já sabe, por um papel, a rua com número, a loja ou a fábrica. Com "lavrador" e nome de cidade não adianta.
 
