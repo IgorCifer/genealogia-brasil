@@ -123,8 +123,9 @@ function htmlSabemos(n, c, pos) {
   const nivelH = raiz ? '' : `<div class="cartaoP nivelP t${n.ramo ?? 0}"><h4>${selo(k, n.ramo ?? 0)}${NIVEIS[k].rot}</h4><p>${T(ps.por_que || (pos ? NIVEIS : null)?.[k].diz || DE_LADO[k])}</p>${prova.length ? `<div class="provaP">${prova.slice(0, 3).map(miniDoc).join('')}</div>` : ''}
     ${parte('O que pesa contra', ps.contra)}${par ? parte(`Por que não está como ${porSexo(n, 'pai', 'mãe')} de ${T(nome(par >>> 1))}`, c.por_que_nao) : ''}${parte(k === 'certo' ? 'Papel para guardar' : 'O que falta', ps.falta)}
     ${pos ? `<p class="passoP">Isto vale para o passo entre ${T(primeiro(pos))} e ${eMulher(pos >>> 1) ? 'a filha' : 'o filho'}, ${T(nome(pos >>> 1))}.</p>` : ''}</div>`;
+  const esp = (c.espera || []).map(x => `<h5>${T(x.quem)}</h5>${x.o_que ? `<p>${T(x.o_que)}</p>` : ''}${x.desde || x.cobrar ? `<p class="passoP">${T([x.desde && `Pedido em ${x.desde}.`, x.cobrar && `Cobrar a partir de ${x.cobrar}.`].filter(Boolean).join(' '))}</p>` : ''}`).join('');
   const duv = [c.alerta, ...(c.duvidas || [])].filter(Boolean);
-  return bloco('Como sabemos', nivelH + (duv.length ? `<div class="cartaoP"><h4>${icone('duvidas')}O que ainda está em aberto</h4><ul>${duv.map(x => `<li>${T(x)}</li>`).join('')}</ul></div>` : '') + htmlCaminho(n, pos), 'sabP');
+  return bloco('Como sabemos', nivelH + (esp ? `<div class="cartaoP"><h4><i class="espP"></i>À espera de resposta</h4>${esp}</div>` : '') + (duv.length ? `<div class="cartaoP"><h4>${icone('duvidas')}O que ainda está em aberto</h4><ul>${duv.map(x => `<li>${T(x)}</li>`).join('')}</ul></div>` : '') + htmlCaminho(n, pos), 'sabP');
 }
 
 /* ---------- O que esta pessoa é de outra ---------- */

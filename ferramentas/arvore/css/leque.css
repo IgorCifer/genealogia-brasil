@@ -12,6 +12,7 @@ body[data-modo=leque] .quadro.arrastando,body[data-modo=leque] .quadro.arrastand
 #svgLeque .casa.n-certo,#lequeLuz .casa.n-certo{stroke:none}
 #svgLeque .casa.n-familia,#lequeLuz .casa.n-familia{fill:var(--c2);fill-opacity:.55}
 #svgLeque .casa.n-pista,#lequeLuz .casa.n-pista{stroke:var(--t);stroke-opacity:.5;stroke-width:calc(1px*var(--px));stroke-dasharray:calc(3px*var(--px)) calc(3px*var(--px))}
+#svgLeque .casa.esp,#lequeLuz .casa.esp{stroke:var(--espera);stroke-opacity:1;stroke-width:calc(2px*var(--px));stroke-dasharray:calc(5px*var(--px)) calc(3.5px*var(--px))}
 #svgLeque .casa.n-vazia{fill:none}
 #svgLeque .disco{fill:transparent}
 .lqv{color:var(--c2)}.lqb{color:var(--c)}

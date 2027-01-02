@@ -155,6 +155,7 @@
 .cartaoP{padding:15px 18px 17px;border-radius:var(--rCartao);background:var(--folha2);font-size:15.5px;line-height:1.48}
 .cartaoP+.cartaoP{margin-top:10px}
 .cartaoP h4{display:flex;align-items:center;gap:9px;margin-bottom:5px;font:600 16px/1.35 var(--ui)}
+.cartaoP h4 .espP{width:20px;height:14px;flex:none;border:2px dashed var(--espera);border-radius:4px}
 .cartaoP h4 .selo-f{width:18px;height:18px}.cartaoP h4 .ic{width:20px;height:20px;margin-left:-1px;color:var(--tinta2)}
 .cartaoP h5{margin-top:13px;font:600 14.5px/1.4 var(--ui)}
 .cartaoP .passoP{margin-top:12px;font-size:13.5px;line-height:1.42;color:var(--tinta2)}
