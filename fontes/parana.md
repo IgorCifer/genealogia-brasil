@@ -180,6 +180,19 @@ Para registros anteriores a 1853, cruzar sempre acervos paulistas e coloniais (a
 | [Registros da Igreja Católica em São Paulo](https://www.familysearch.org/search/collection/2177299), FamilySearch (ID `2177299`) | Batismos, casamentos e óbitos (**1640 a 2013**) da jurisdição paulista | Conta grátis no navegador; útil para paróquias paranaenses ligadas à Diocese de SP até 1892 | não feito — exige login no navegador |
 | [Projeto Resgate](https://resgate.bn.gov.br/) ([catálogo São Paulo – Mendes Gouveia](https://www.gov.br/bn/pt-br/central-de-conteudos/projeto-resgate/catalogos-tematicos/historia-dos-povos-indigenas/sao-paulo-mendes-gouveia)), BN / AHU | Documentos coloniais do Arquivo Histórico Ultramarino (1618–1823): minas de Paranaguá, sesmarias, patentes e devassas | Grátis no navegador (`resgate.bn.gov.br` carrega como SPA/redirecionamento mínimo). Procurar sempre na rubrica **"Capitania de São Paulo"** (não existe pasta "Paraná" no período colonial) | não feito — exige navegador |
 
+**Listas de habitantes de Castro: leia a coluna de notas até o fim.** Serve para achar o nome da mãe da mulher, que a lista de moradores não mostra, e para ligar duas casas da mesma família.
+
+1. Com a conta aberta, abra o grupo de imagens [`008162428`](https://www.familysearch.org/pt/records/images/search-results?page=1&imageGroupNumbers=008162428). O item 5 é Castro, 1789 a 1803, com 788 imagens; o item 6, Castro, 1804 a 1806, com 353. Os itens 1 a 4 são de Antonina, 1804 a 1846. Outras listas de Castro, até 1847, estão no catálogo `koha:1124622`.
+2. Ache a casa pelo nome do dono e anote o número do fogo.
+3. Leia cada pessoa: nome, idade, estado civil e, às vezes, a terra do dono.
+4. Leia a coluna da direita inteira. Em 1804 ela conta o que mudou desde a lista anterior. Procure "nasceu", "falta nesta", "sogra", "genro", "exposta" e "se mudou para".
+5. Se a nota citar outra casa, procure o dono dela na mesma lista.
+6. Com o nome da sogra, busque o casamento dela. Se ficou viúva e casou de novo, o assento costuma dizer o nome do primeiro marido, que pode ser o pai da mulher.
+
+Exemplo inventado: na casa de Bento Jatobá, a nota diz que falta a sogra, Rita, que foi para a casa do genro Gil. O segundo casamento de Rita a chama de viúva de Simão Curió. Simão pode ser o pai da mulher de Bento: confirme no batismo dela.
+
+*Engana* porque a nota só dá o primeiro nome, e a idade é aproximada: no teste, errou uns quatro anos. Testado em 01/01/2027: uma casa de 1804 lida na imagem, que se ligou a dois casamentos. As listas dos outros anos não foram lidas na imagem.
+
 ## Centro-Oeste (Campo Mourão, Pitanga e Guarapuava)
 
 Pesquisar no Centro-Oeste do Paraná exige atenção redobrada aos desmembramentos de município e comarca — um registro antigo de quem morou na região de Campo Mourão frequentemente está guardado em outra cidade.
