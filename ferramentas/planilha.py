@@ -5,7 +5,7 @@
   python3 ferramentas/planilha.py ver minha-familia/familia.xlsx        confere a planilha e mostra a árvore, sem gravar
   python3 ferramentas/planilha.py montar minha-familia/familia.xlsx     grava em minha-familia/arvore/dados/
 
-Serve para a planilha que a tia já tem, também em .csv. Só a coluna "nome" é obrigatória. As outras são: sexo, nascimento, lugar
+Serve para a planilha que a tia já tem, também em .csv ou no "Texto Unicode" do Excel (.txt). Só a coluna "nome" é obrigatória. As outras são: sexo, nascimento, lugar
 de nascimento, casamento, morte, lugar da morte, pai, mãe, cônjuge e observações. A data pode ser "12/03/1880", "março de
 1880", "1880" ou "cerca de 1880". Pai e mãe vão pelo nome, igual ao da linha deles; quem não tem linha própria também entra.
 
@@ -29,6 +29,7 @@ from xml.sax.saxutils import escape
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
+import buscar_texto  # noqa: E402
 import datas  # noqa: E402
 import gedcom  # noqa: E402
 import nomes  # noqa: E402
@@ -143,11 +144,7 @@ def tabela(folha, textos, datas_de, epoca):
 
 
 def ler_csv(caminho):
-    bruto = Path(caminho).read_bytes()
-    try:
-        texto = bruto.decode("utf-8-sig")
-    except UnicodeDecodeError:
-        texto = bruto.decode("cp1252", errors="replace")
+    texto = buscar_texto.ler_texto(caminho)
     primeira = texto.split("\n", 1)[0]
     return [[c.strip() for c in x] for x in csv.reader(io.StringIO(texto, newline=""), delimiter=max(";\t,", key=primeira.count))]
 

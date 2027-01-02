@@ -63,6 +63,15 @@ class Planilha(unittest.TestCase):
         for morte in ("sim", "faleceu jovem", "não está mais viva", "viveu até 2020", "morreu em 2020, deixou viva a irmã"):
             self.assertIn("Rita Curió (nasceu 12/03/1950", ver(morte), morte)
 
+    def test_le_o_que_o_excel_salva(self):
+        certo = planilha.ler_csv(self.tabela)
+        self.assertEqual(certo[1][0], "Zelda Ximbica")
+        for arquivo, texto, letras in (("unicode.txt", CSV.replace(";", "\t"), "utf-16"), ("marca.csv", CSV, "utf-8-sig"), ("windows.csv", CSV, "cp1252")):
+            caminho = self.pasta / arquivo
+            caminho.write_bytes(texto.replace("\n", "\r\n").encode(letras))
+            self.assertEqual(planilha.ler_csv(caminho), certo, arquivo)
+        self.assertIn("pai: Bento Jatobá (nasceu 12/03/1890", self.roda("ver", self.pasta / "unicode.txt"))
+
     def test_montar_da_a_posicao_certa(self):
         self.roda("montar", self.tabela)
         por = {p["pos"]: p for p in json.loads((self.dados / "pessoas.json").read_text("utf-8"))["pessoas"]}
