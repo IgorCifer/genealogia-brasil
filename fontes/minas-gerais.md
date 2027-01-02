@@ -214,6 +214,36 @@ O Acervo Minas Justiça só mostra parte dos processos. O índice do arquivo per
 
 **O que testei:** a busca, a pasta e as quatro comarcas que faltam, em 29/12/2026. Não testei o pedido de digitalização. Dica de [olucasfarias](https://github.com/olucasfarias), no [PR 616](https://github.com/jotage0410/genealogia-brasil/pull/616).
 
+### Comarca do Rio das Mortes: o inventário e a caixa onde ele está
+Serve para quem tem família do Campo das Vertentes, do sul e de parte do centro-oeste de Minas. Os processos antigos dessa comarca não estão no arquivo do Tribunal: ficaram em São João del-Rei, no [Arquivo Histórico do IPHAN](https://www.gov.br/iphan/pt-br/superintendencias/minas-gerais/arquivo-historico-do-iphan-de-sao-joao-del-rei). Duas listas grátis, sem login, dizem que o processo existe e em que caixa está.
+
+**As planilhas do IPHAN.** Ficam no fim da página, em "arquivos para download".
+
+| Planilha | Linhas | Quase tudo entre | O que traz |
+|---|---|---|---|
+| Inventários - SJDR | cerca de 10.200 | 1730 e 1939 | inventariado, inventariante, ano, lugares e caixa |
+| Testamentos - SJDR | cerca de 7.800 | 1760 e 1929 | quem fez o testamento, testamenteiro, período, livro e folha, **naturalidade** e onde morava |
+| Inventários - AIURUOCA | cerca de 3.400 | 1790 e 1949 | inventariado, inventariante, ano, lugar e caixa |
+| Inventários - BAEPENDI | cerca de 3.500 | 1800 e 1959 | o mesmo |
+
+**O acervo da UFMG.** O [Arquivos Históricos](https://documenta.direito.ufmg.br/acervo/), da Faculdade de Direito, tem 29.211 fichas: 15.265 de São João del-Rei, 8.307 do Fórum de Oliveira, 4.809 do de Itapecerica e 827 do de Conselheiro Lafaiete. Há inventário, testamento, processo cível e processo criminal.
+
+1. Baixe a planilha e procure o sobrenome com Ctrl+F. Ele vem antes do nome: "JATOBÁ, Bento".
+2. Procure também na coluna do inventariante e na do testamenteiro. Costumam ser a viúva, um filho ou um genro.
+3. Repita a busca no acervo da UFMG. Abra a ficha: ela repete as pessoas, os lugares, o ano e a caixa.
+4. Na UFMG, marque "Disponível digitalmente" para ver só o que abre em casa.
+5. Não abre? Anote o fundo, o ano e a caixa, e marque a visita com o arquivo. A página do IPHAN diz que é preciso agendar e que o arquivo não faz digitalização.
+
+**Exemplo inventado:** "JATOBÁ, Bento" foi inventariado em 1788, e a inventariante é "CURIÓ, Rita". Em 1803, Rita foi inventariada, e quem aparece é "JATOBÁ, Simão". Simão pode ser o filho. Agora há duas caixas para pedir.
+
+**Quando engana:**
+- **A lista não diz o parentesco.** Inventariante e testamenteiro são pista. A prova está no processo.
+- **Quase nada tem imagem:** só 1.042 das 29.211 fichas da UFMG.
+- **As duas listas podem discordar.** Vimos o mesmo inventário com um número de caixa numa e outro na outra, e um primeiro nome no masculino numa lista e no feminino na outra. Leve as duas anotações.
+- O lugar é o nome da época: fazenda, aplicação (o território de uma capela) ou freguesia.
+
+Testado em 01/01/2027: as quatro planilhas foram baixadas e contadas, e a busca achou nas duas listas os inventários de um casal que já conhecíamos por outra fonte. Não pedimos cópia nem visitamos o arquivo. Dica de [julioy1](https://github.com/julioy1).
+
 ### Livro de presos da cadeia: idade e filiação de um adulto
 
 Serve para achar o pai ou a mãe de um homem adulto quando não há batismo. Os registros da Chefia de Polícia de Minas, no FamilySearch, têm presos de cadeias do interior, com colunas de idade, estado civil, naturalidade, profissão e filiação.
