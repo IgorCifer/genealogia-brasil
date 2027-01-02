@@ -384,3 +384,15 @@ Transcreva e separe o que a pessoa viu, o que ouviu contar e o que acha. Depois 
 *Engana:* nome próprio raro sai trocado (um apelido virou outra palavra). Confira cada nome com quem falou. Sotaque forte e barulho pioram. No Windows e no Linux há versões prontas na página do projeto (não testei).
 
 Testado em 31/12/2026, num Mac com chip M4: um áudio de WhatsApp de cerca de um minuto saiu em poucos segundos, quase todo certo.
+
+**O áudio pode já estar no FamilySearch.** Serve para ouvir um parente ou genealogista da família que já morreu: alguém gravou e pôs nas Recordações da ficha de um antepassado.
+
+1. Na ficha do antepassado, abra a aba **Recordações** ("Memories") e veja se há cartão de áudio. Olhe também a ficha dos pais e a dos avós dele.
+2. No menu de três pontos do áudio, use **Download**.
+3. Transcreva no próprio computador, como acima.
+4. Passe de novo só os trechos com nomes, sem dar à máquina dica de nome. Saiu igual? Dá para confiar mais.
+5. Confira cada data num papel.
+
+*Exemplo inventado:* numa gravação de 1988, a professora Clara Curió conta que o avô casou "na Vila do Ipê, no ano da seca". O livro de casamentos de lá traz o casal em 1877.
+
+*Engana:* quem fala repete o que os livros da família dizem, então áudio e livro contam como uma prova só. Ele pode citar gente viva: não copie esses trechos. Testado em 01/01/2027, num áudio de 20 minutos: uma data que ele dizia estava certa no livro impresso, e a filiação de uma pessoa foi contrariada por um batismo.
