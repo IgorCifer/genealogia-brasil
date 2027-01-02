@@ -218,6 +218,9 @@ def entender(linhas):
         sys.exit('Não achei a linha dos títulos. A planilha precisa de uma coluna "nome" e de mais uma, como "pai", "mãe" ou "nascimento".')
     inicio, onde = achou
     pessoas, avisos = {}, []
+    sobra = [c for i, c in enumerate(linhas[inicio]) if c and i not in onde.values() and any(x[i:i + 1] not in ([], [""]) for x in linhas[inicio + 1:])]
+    if sobra:
+        avisos.append(f"não li {'a coluna' if len(sobra) == 1 else 'as colunas'} {', '.join(sobra)}. Cada coisa vai em uma coluna só, com um destes títulos: {', '.join(TITULOS)}")
 
     def nova(nome, sexo="", linha=None):
         return {"nome": re.sub(r"\s+", " ", nome).strip(), "sexo": sexo, "linha": linha, "pai": "", "mae": "", "conjuge": [], "notas": "", **{k: "" for k in ("nasceu", "onde_nasceu", "casou", "morreu", "onde_morreu")}}

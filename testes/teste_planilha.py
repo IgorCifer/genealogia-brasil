@@ -111,6 +111,15 @@ class Planilha(unittest.TestCase):
         with self.assertRaises(SystemExit):
             self.roda("ver", self.tabela, "--raiz", "Quirino")
 
+    def test_coluna_que_nao_foi_lida_avisa(self):
+        self.assertNotIn("não li", self.roda("ver", self.tabela))
+        self.tabela.write_text("nome;dt. nasc.;morte;pai;obs;história;vazia;\nBento Jatobá;12/03/1850;1910;Simão Jatobá;Tropeiro;Veio de longe;;\n", "utf-8")
+        s = self.roda("ver", self.tabela)
+        self.assertIn("não li as colunas dt. nasc., história. ", s)
+        self.assertIn("nascimento, lugar de nascimento", s)
+        self.tabela.write_text("nome;nascimento;padrinhos\nBento Jatobá;1850;Lucas Curió\n", "utf-8")
+        self.assertIn("não li a coluna padrinhos. ", self.roda("ver", self.tabela))
+
     def test_data_com_hifen(self):
         for texto in ("1880-03-12", "1880-03-12 00:00:00", "1880-03-12T00:00:00", "12-03-1880"):
             self.assertEqual(planilha.data_ged(texto), ("12 MAR 1880", True), texto)
