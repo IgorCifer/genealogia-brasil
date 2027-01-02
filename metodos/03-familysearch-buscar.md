@@ -1137,6 +1137,17 @@ Exemplo inventado: Bento Jatobá procura um óbito de 1925. A imagem 50 está fe
 
 *Engana:* a seguinte também não abre? Pode ser o livro inteiro. Isto não abre a folha fechada: ela só se vê num centro do FamilySearch, se lá abrir. Testado em 29/12/2026, num livro de óbitos do Rio com 203 imagens: quatro estavam fechadas, e as outras abriram. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [367](https://github.com/jotage0410/genealogia-brasil/issues/367).
 
+### Cadeado falso: olhe a miniatura
+Serve para não dar como fechado um trecho inteiro que na verdade abre.
+
+1. Passou por uma folha fechada e o aviso "Imagem com restrição" continua aparecendo nas seguintes? Olhe a tira de miniaturas embaixo.
+2. A folha fechada mostra um cadeado no lugar da miniatura. A seguinte mostra a foto? Ela abre: recarregue a página no endereço dela.
+3. Lendo muitas folhas seguidas, confira a miniatura antes de virar e pule só a do cadeado.
+
+Exemplo inventado: Bento Jatobá lê um livro de 400 folhas. A 157 está fechada e o aviso continua até a 280. Na tira, só a 157 tem cadeado. Recarregando na 158, o resto abre.
+
+*Engana:* a miniatura demora a carregar; espere uns dois segundos. Isto não abre folha fechada: com cadeado, continua sendo caso de centro do FamilySearch ou de cartório. Testado em 31/12/2026: num filme de inventários de Pernambuco com 1.403 imagens, 124 folhas pareciam fechadas e só três estavam; num livro de casamentos, a tira inteira tinha cadeado, e ali era fechado mesmo.
+
 ### Livro que parece aberto
 Um livro pode abrir só em parte, e a busca não avisa. O zero dele vale só para a parte aberta.
 1. Procure o lugar no **Catálogo**, e não só em Imagens. O Catálogo mostra também livros fechados, mas nem sempre põe o cadeado.
