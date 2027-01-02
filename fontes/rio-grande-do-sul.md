@@ -8,6 +8,7 @@ Quem conferiu e quando: brunomartinsmv, dezembro de 2026. Os passo a passo com d
 |---|---|---|---|
 | [Pesquisa no Acervo do APERS](https://www.apers.rs.gov.br/pesquisa-no-acervo), Arquivo Público do Estado do RS | Inventários, testamentos, processos cíveis e criminais, escrituras de tabelionatos, cartas de alforria e livros de registro civil de dezenas de municípios | Grátis para consultar guias e pedir pesquisas. A página informa que boa parte do [acervo de registro civil](https://apers.rs.gov.br/acervo-registro-civil) não está digitalizada; cópias se pedem pelo serviço do arquivo. [Passo a passo da busca](#apers-achar-o-inventário-e-o-testamento-pelo-sobrenome) | busca feita em 28/12/2026: um sobrenome raro trouxe inventário, testamento e habilitações de casamento |
 | [Arquivo Histórico do Rio Grande do Sul (AHRS)](https://cultura.rs.gov.br/arquivo-historico-do-rs) | Registros de imigração (alemã, italiana, polonesa e outras), livros de entrada de colonos, sesmarias, terras públicas, códices militares e documentos da Revolução Farroupilha | Grátis para consultar inventários e orientações de pesquisa. Parte dos catálogos de imigração foi publicada e indexada; pedidos seguem pela página do arquivo | endereço abriu em 27/12/2026; falta busca de controle |
+| [Anais do Arquivo Histórico do RS, Coleção Varela](https://cultura.rs.gov.br/upload/arquivos/carga20210425/26112518-anais-ahrs-v-21.pdf) | Papéis da guerra dos Farrapos, de 1835 a 1845, já em letra impressa: cartas, ofícios, recibos de farda, listas de presos e de quem trocou de lado | Grátis, sem cadastro, em PDF com busca. [Passo a passo e os outros volumes](#guerra-dos-farrapos-1835-a-1845-os-papéis-publicados-em-livro) | testado em 01/01/2027, em sete volumes |
 | [Acervo da DRT-RS na UFPel](https://wp.ufpel.edu.br/acervosdocumentaisndh/delegacia-regional-do-trabalho/) | Cerca de 630 mil fichas de pedido de carteira de trabalho no RS (1933 a 1968), com pais, data e lugar de nascimento, estado civil, filhos, profissão, firma e foto | Parte (1933 a 1944, cerca de 46 mil fichas) está em banco de dados no Núcleo de Documentação Histórica da UFPel (Pelotas). Confirme se há atendimento à distância na página de contato | endereço abriu em 27/12/2026; não testado com pedido |
 | FamilySearch, Igreja Católica (1738 a 1952), Registro Civil (1810 a 2022) e Registros Diversos do RS (1748 a 1998) | Batismos, casamentos e óbitos católicos, livros civis (incluindo cópias de cartórios no APERS), escrituras e registros de escravizados | Conta grátis no navegador ([Pesquisar no FamilySearch](https://www.familysearch.org/pt/search/)). O RS tem cobertura forte tanto no civil quanto no paroquial; para colônias alemãs, procure também livros de igrejas evangélicas/luteranas no Catálogo | exige login no navegador; não testado aqui |
 | [Relação de colonos chegados e destinos](https://www.familysearch.org/search/film/008162683?cat=1148359), códice C234 do AHRS, no FamilySearch | Colonos chegados a Porto Alegre de 1857 a 1863: navio, dia, chefe da família, nacionalidade, religião, profissão, número de pessoas por sexo e idade, destino e quem trouxe | Conta grátis. [Passo a passo, com o índice por sobrenome](#colonos-chegados-a-porto-alegre-de-1857-a-1863) | lido em 28/12/2026: parte do índice e quatro páginas do livro |
@@ -15,7 +16,6 @@ Quem conferiu e quando: brunomartinsmv, dezembro de 2026. Os passo a passo com d
 | [Lista de colonos de São Leopoldo, 1848](https://www.familysearch.org/search/film/008162683?cat=1148359), no mesmo filme | Cada casa, por picada e lote: nome, idade, profissão, religião e país de todas as pessoas | Conta grátis. [Passo a passo](#colonos-de-são-leopoldo-em-1848-casa-por-casa) | lido em 28/12/2026: cerca de 25 imagens |
 | [Caminhos de Lomba Grande](https://caminhosdelombagrande.com.br/blog), site de história local | Lomba Grande, distrito de Novo Hamburgo que foi de São Leopoldo: lista de cerca de 120 povoadores alemães de 1824 a 1849 e artigos sobre famílias, alguns com aviso de morte traduzido | Grátis, sem conta. [Passo a passo](#lomba-grande-os-povoadores-alemães-de-1824-a-1849) | testado em 28/12/2026: vários sobrenomes já conhecidos no lugar estavam na lista |
 | Recenseamento de 1920, donos de terra do RS, na Biblioteca do IBGE: volumes [1](https://biblioteca.ibge.gov.br/visualizacao/livros/liv16383_v1.pdf) (de Alegrete a Erechim), [2](https://biblioteca.ibge.gov.br/visualizacao/livros/liv16383_v2.pdf) (de Estrela a Passo Fundo), [3](https://biblioteca.ibge.gov.br/visualizacao/livros/liv16383_v3.pdf) (de Pelotas a São João do Montenegro) e [4](https://biblioteca.ibge.gov.br/visualizacao/livros/liv16383_v4.pdf) (de São José do Norte a Viamão) | Nome do dono e da localidade, por município | Grátis, sem login. PDF com texto: use Ctrl+F só com o sobrenome. O nome e a localidade podem sair separados no texto, então confira na página | testado em 28/12/2026: voltaram sobrenomes esperados em Guaporé, no volume 2. Em 29/12/2026, de uma página lida na imagem vieram 13 de 23 nomes no volume 3 e 17 de 22 no 4. O 4 também está no [Internet Archive](https://archive.org/details/recenseamento1920rs4), com texto melhor: 21 de 22 |
-| FamilySearch, livros das colônias italianas da Serra | Guaporé: "Registros de migração", 1886 a 1888, e "Registros de colonização", de 1891 em diante. Veranópolis: nascimentos de 1889 a 1895 | Conta grátis. [Passo a passo](#colônias-italianas-chegada-lote-e-os-quatro-avós) | testado em 28/12/2026: voltaram duas famílias inteiras já conhecidas |
 | [Cadastro de lotes da Colônia de Santa Cruz](https://www.familysearch.org/search/catalog/1183806), do Arquivo Histórico do RS, no FamilySearch | Uma folha por lote, de 1876 a 1880: dono, família com idades, religião, porto, navio e ano da chegada, primeiro dono, vizinhos e valor da casa | Conta grátis. [Passo a passo](#santa-cruz-do-sul-o-cadastro-dos-lotes-com-a-família-e-o-navio) | testado em 01/01/2027: cerca de 55 folhas lidas, com famílias já conhecidas |
 | FamilySearch, livros das colônias italianas da Serra | Guaporé: "Registros de migração", 1886 a 1888, e "Registros de colonização", de 1891 em diante. Veranópolis: nascimentos de 1889 a 1895 | Conta grátis. [Passo a passo](#colônias-italianas-chegada-lote-e-os-quatro-avós). Caxias: [registro de colonos](#colônia-caxias-registro-dos-colonos-com-o-dia-da-chegada) (li uma página, com títulos de 1882) e [batismos no livro de Feliz](#feliz-batismos-de-colonos-de-caxias-que-dizem-os-quatro-avós), de 1877 a 1881 e de 1892 a 1898 | testado em 28/12/2026: voltaram duas famílias inteiras já conhecidas. Caxias, em 01/01/2027: lidos na imagem uma página do registro e dois batismos |
 | [Donos de lotes da colônia Santa Maria da Soledade, c. 1860](https://colonias.heuser.pro.br/proprietarios-de-santa-maria-da-soledade/), site de colônias de Heuser | Transcrição da planta da Sociedade Montravel, Silveiro e Cia (parte da colônia é hoje São Vendelino): distrito, número do lote, dono, viúva, fração do lote e nacionalidade presumida | Grátis, sem conta. Baixe o PDF, procure o sobrenome e anote o **distrito** junto com o lote, porque a numeração se repete em cada um. Exemplo inventado: "Distrito Coelho, 90, Bento Jatobá, 1/2" é metade do lote 90. *Engana:* não traz idade, aldeia nem família, e a nacionalidade é suposição de quem transcreveu. O site supõe que o original seja o códice C313 do AHRS: peça lá para conferir | PDF lido inteiro em 28/12/2026, e a busca por sobrenome funcionou; os mapas do site estão na linha abaixo. Dica de [henriquedpl](https://github.com/henriquedpl), no [PR 129](https://github.com/jotage0410/genealogia-brasil/pull/129) |
@@ -708,6 +708,20 @@ Exemplo inventado: "Bento Jatobá c/c Maria Curió. 456" leva ao verbete 456, qu
 
 *Engana* porque filho e neto citados dentro do verbete podem não estar no índice. As imagens 13 a 82 e as do fim não têm transcrição, e a busca de texto não as acha. A primeira imagem tem cadeado. Testado em 29/12/2026: li parte do índice na imagem e as letras de I a X na transcrição, e os números levaram aos verbetes certos. Dica de [bruschu](https://github.com/bruschu).
 
+### Guerra dos Farrapos, 1835 a 1845: os papéis publicados em livro
+Serve para saber se um antepassado esteve na guerra, de que lado e onde. Ajuda quando o livro da igreja dá um posto militar, ou uma testemunha conhecida da guerra, e não diz mais nada. Os *Anais do Arquivo Histórico do Rio Grande do Sul* publicaram, em letra impressa, papéis da época guardados na Coleção Varela.
+
+Volumes testados, grátis e sem cadastro: [16](https://cultura.rs.gov.br/upload/arquivos/carga20210405/27100547-anais-ahrs-v-16-1.pdf), [17](https://cultura.rs.gov.br/upload/arquivos/carga20210405/27100545-anais-ahrs-v-17-1.pdf), [18](https://cultura.rs.gov.br/upload/arquivos/carga20210405/27100543-anais-ahrs-v-18-1.pdf), [20](https://cultura.rs.gov.br/upload/arquivos/carga20210425/26112514-anais-ahrs-v-20.pdf), [21](https://cultura.rs.gov.br/upload/arquivos/carga20210425/26112518-anais-ahrs-v-21.pdf), [22](https://cultura.rs.gov.br/upload/arquivos/carga20210425/26112521-anais-ahrs-v-22.pdf) e [23](https://cultura.rs.gov.br/upload/arquivos/carga20210425/26112526-anais-ahrs-v-23.pdf).
+
+1. Abra o PDF do volume e procure com Ctrl+F (Command+F no Mac).
+2. Use as grafias antigas: Joze, Jozé, Souza, Roiz (Rodrigues).
+3. Veja também o índice de nomes, no fim. Ele traz "Sobrenome, Nome" e o número do documento, como CV-0000 ou só o número. Procure esse número no volume. No 23 não apareceu índice: use a busca.
+4. Leia a lista inteira em que o nome está. Padrinho, testemunha ou vizinho na mesma lista ajuda a separar de outro com o mesmo nome.
+
+Exemplo inventado: o índice dá dois documentos para Bento Jatobá. Num recibo de farda de 1843 está também Simão Curió, vizinho de Bento no inventário do sogro: deve ser o mesmo Bento. No outro papel só há o nome: fica como pista.
+
+*Engana* de quatro jeitos. Nome comum repete muito, e quase nunca há pais, idade ou mulher. "Bombeiro", nesses papéis, é espião. É transcrição: o original está no Arquivo Histórico, em Porto Alegre. E há outros volumes, então não achar nesses sete não fecha a busca. Testado em 01/01/2027: três nomes já vistos num livro de igreja apareceram, com posto, lugar ou lista. Dica de [marciomsantos-pmw](https://github.com/marciomsantos-pmw), na issue [1453](https://github.com/jotage0410/genealogia-brasil/issues/1453).
+
 ### Açorianos em Porto Alegre: o livro das famílias
 Serve para achar a ilha, os pais e os descendentes de um casal açoriano que passou por Porto Alegre, Viamão, Gravataí ou Taquari. Alguns ramos chegam a São Leopoldo.
 
@@ -790,6 +804,27 @@ Serve para não dar por perdido um casamento que só foi procurado nos filmes da
 Exemplo inventado: o casamento de Bento Jatobá e Rita Curió, de 1946, não está nos filmes da 1ª zona. Procure no 005350678 e, se moravam na área rural, no 107303573.
 
 *Engana* porque é letra de mão, e a transcrição erra nomes: zero não prova ausência. No 107303573, as imagens de 172 em diante estão fechadas. O 107303574 (1952 a 1957) estava fechado em todas as páginas que tentei. Quem casou nesses anos pode estar vivo: use só para quem já morreu. Testado em 29/12/2026: li a transcrição dos quatro filmes da tabela, menos as páginas fechadas. Dica de [bruschu](https://github.com/bruschu).
+
+### Registro de estrangeiro, de 1938 a 1983: o prontuário no Arquivo Nacional
+Serve para achar a chegada, a terra e a foto de imigrante que vivia no estado depois de 1938. Está no Arquivo Nacional, no fundo BR RJANRIO BP, da polícia marítima, aérea e de fronteiras do Rio Grande do Sul. São 310 metros de papel: livros de registro por município, com a data da chegada; prontuários por município, com requerimento e foto; e fichas por nome e por número. Os fichários são os de 167 a 173.
+
+**Primeiro, veja se a pessoa já morreu.** O fundo vai até 1983, e há gente viva nele. Quem nasceu há menos de 110 anos e não tem óbito conta como vivo: não se pesquisa, não se pede e não se copia. Vale também para cônjuge e filhos citados no prontuário.
+
+1. Entre no [SIAN](https://sian.an.gov.br), com o login grátis. Abra "Fundos/Coleções", "Pesquisa Livre". Em "Fundo", digite `BR RJANRIO BP`, escolha na lista e leia a ficha.
+2. Anote o município onde a pessoa morava.
+3. Entre em [consulta.an.gov.br](https://consulta.an.gov.br/) com o mesmo e-mail e a mesma senha. É outra entrada: estar no SIAN não basta.
+4. Em "Solicitar" há um campo só, de 5.000 letras. O Arquivo exige nome completo e variações, pai e mãe, data exata de nascimento, e cidade e estado onde morava. Ponha também o código do fundo.
+5. Releia antes de clicar em "Avançar": o pedido já vai, sem tela de conferência. O Claude prepara o texto, e quem envia é você. Clique uma vez só e guarde o número que aparece.
+
+Exemplo inventado: Bento Jatobá, português, nasceu em 1885, morreu em 1952 e morava em Pelotas em 1940. Peça o prontuário dele e a folha do livro de Pelotas.
+
+*Engana* de quatro jeitos:
+- **Os nomes não estão na busca.** Dois sobrenomes muito comuns deram zero dentro do fundo. Zero ali não quer dizer nada.
+- Trocar só o endereço da página não filtra o fundo. Escolha na lista.
+- O registro começou em 1938 e, pelo [Decreto 3.010](https://www2.camara.leg.br/legin/fed/decret/1930-1939/decreto-3010-20-agosto-1938-348850-publicacaooriginal-1-pe.html), valia para quem tinha mais de 18 e menos de 60 anos. Quem morreu ou se naturalizou antes de 1939, em regra, não tem.
+- Morava na capital ou na Grande São Paulo? Para esses, o Arquivo exige também o número do RNE (Registro Nacional de Estrangeiro), que se pede ao [arquivo público paulista](sao-paulo.md#da-ficha-de-registro-de-estrangeiro-ao-navio-e-daí-ao-pdf).
+
+Testado em 01/01/2027: lidas a ficha do fundo e a orientação do Arquivo. Um pedido saiu com número na hora, sem custo. A resposta ainda não chegou. Dica de [marciomsantos-pmw](https://github.com/marciomsantos-pmw), na issue [1413](https://github.com/jotage0410/genealogia-brasil/issues/1413).
 
 ## Presencial
 
@@ -917,6 +952,40 @@ Exemplo inventado: "F.30; Rita, filha de Bento Jatobá e de Rita Curió". Procur
 3. Leia também o batismo dos irmãos: um diz só a ilha, e o outro, a freguesia.
 
 Exemplo inventado: "Fl. 30; Rita, filha de Bento Jatobá". Procure perto da imagem 68. *Engana* porque folha rasgada vira [corr.], e a máquina gruda números. Testado em 29/12/2026: três batismos achados assim e lidos na imagem. Dica de [felipedavila](https://github.com/felipedavila), na issue [505](https://github.com/jotage0410/genealogia-brasil/issues/505).
+
+### Viamão, Passo do Sabão: óbitos do cartório, de 1977 a 1983
+Serve para quem morreu ali nesses anos: o óbito dá pais, cônjuge, filhos, endereço e se a pessoa deixou bens. Evita pagar busca nos cartórios da cidade. No FamilySearch, com conta grátis, está no filme 004211289, item 2. O título engana: diz "Escola Municipal de Ensino Infantil Querência", e na lista de resultados pode aparecer "Parque Harmonia, Viamão".
+
+1. No [texto completo](https://www.familysearch.org/pt/search/full-text), busque o nome da pessoa com o estado. Não escreva o bairro.
+2. Ou abra o livro: as primeiras imagens têm um índice de nomes, com o número da folha.
+3. Vá à folha e leia o óbito na imagem.
+
+Exemplo inventado: o índice diz "Bento Jatobá, 45". Na folha 45 estão os pais dele e o nome da viúva, Rita Curió.
+
+*Engana* porque é registro recente, e **cita gente viva**. Use só os dados de quem morreu. Não copie nem publique nada de viúva ou filho que nasceu há menos de 110 anos e não tem óbito. Testado em 01/01/2027: um nome voltou pelo texto completo, e a folha do índice levou à página. Dica de [marciomsantos-pmw](https://github.com/marciomsantos-pmw), na issue [1414](https://github.com/jotage0410/genealogia-brasil/issues/1414).
+
+### Guaíba: livros da igreja de 1842 a 1909, com o nome de Pedras Brancas
+Serve para família de Guaíba antes do registro civil. Os casamentos dão os pais dos noivos, e os batismos dão os avós. Estão em dois filmes do FamilySearch, com conta grátis.
+
+| Filme e item | O que é | Anos |
+|---|---|---|
+| 004637146, item 4 | batismos, casamentos e óbitos | 1842 a 1852 |
+| 004637146, itens 5 a 10 | batismos | 1860 a 1892 |
+| 004637147, item 1 | batismos | 1893 a 1897 |
+| 004637147, item 2 | batismos de pessoas escravizadas | 1860 a 1873 |
+| 004637147, item 3 | batismos dos filhos livres de mulheres escravizadas | 1872 a 1888 |
+| 004637147, item 4 | casamentos; os de escravizados vão até 1883 | 1860 a 1877 |
+| 004637147, item 5 | casamentos | 1877 a 1909 |
+| 004637147, item 6 | óbitos | 1859 a 1880 |
+| 004637147, item 7 | óbitos de pessoas escravizadas | 1860 a 1884 |
+
+1. No [catálogo](https://www.familysearch.org/pt/search/catalog/koha:400715), clique na câmera do filme e escolha o item no alto da tela.
+2. O item 10 do primeiro filme e o item 1 do segundo têm transcrição automática: dá para buscar o nome.
+3. Os casamentos do item 5 não têm. Folheie pela data.
+
+Exemplo inventado: Bento Jatobá e Rita Curió casaram em 1881. A busca não mostra, porque o item 5 não tem transcrição. Folheando até 1881, o casamento dá os pais dos dois.
+
+*Engana* de três jeitos. O texto diz Pedras Brancas, e não Guaíba. O título do item 10 diz 1883 a 1889, mas há batismo de 1891 nele. E o mesmo avô pode ter um sobrenome no casamento e outro no batismo do neto. Testado em 01/01/2027: abertas páginas dos itens 1, 5 e 10, com letra boa. Os outros são os do catálogo. Procura um casamento mais antigo? Veja o aviso sobre [São Francisco dos Casais](#cuidados-daqui). Dica de [marciomsantos-pmw](https://github.com/marciomsantos-pmw), na issue [1414](https://github.com/jotage0410/genealogia-brasil/issues/1414).
 
 ### Gravataí: qual livro de batismo abrir, de 1783 a 1805
 Serve para abrir logo o livro certo de Nossa Senhora dos Anjos, a antiga Aldeia dos Anjos. No FamilySearch, o filme 004637140 tem livros separados que cobrem os mesmos anos, e o título não diz que são de famílias diferentes. Grátis, com conta.
@@ -1049,6 +1118,17 @@ Exemplo inventado: Bento Jatobá batizou um filho no Rosário em 1852. A irmã R
 
 *Engana* porque a transcrição erra: zero na busca não prova ausência. "Faça sua busca novamente" é erro do site, não é zero. Testado em 29/12/2026: abri os cinco livros. No de 1850 a 1856 do Rosário, folheei quase todas as margens. No da Matriz, li cerca de 25 das 347 imagens. Nos de escravizados, só páginas de amostra. Dica de [bruschu](https://github.com/bruschu).
 
+### Porto Alegre: batismos da Catedral, de 1901 a 1906
+Serve também para quem morava perto: família de cidade vizinha podia batizar um filho na capital. O livro é da paróquia de Nossa Senhora Madre de Deus, mas o FamilySearch dá o título de "São Francisco dos Casais".
+
+1. Com a conta grátis, abra o [filme 004635550](https://www.familysearch.org/pt/search/film/004635550) e escolha o item 5.
+2. O índice por nome acha a criança. Não filtre por "Porto Alegre": com a cidade, o livro pode não vir.
+3. Confira no texto: "Cathedral, Parochia de N. S. Madre de Deus". Quem assina é o "Cura da Cathedral".
+
+Exemplo inventado: a família de Bento Jatobá morava numa cidade vizinha, e o batismo do filho, de 1903, não está no livro de lá. Ele aparece na Catedral.
+
+*Engana* porque o batismo traz pais e padrinhos, mas não os avós. Testado em 01/01/2027: o livro foi aberto e lido em parte. Dica de [marciomsantos-pmw](https://github.com/marciomsantos-pmw), na issue [1414](https://github.com/jotage0410/genealogia-brasil/issues/1414).
+
 ### Porto Alegre: casamentos de Belém guardados como batismos e óbitos
 Serve para achar famílias da antiga freguesia de Nossa Senhora de Belém, na zona sul de Porto Alegre, hoje Belém Velho. No FamilySearch, o filme 004016111 aparece só como "Porto Alegre", e dois livros de casamento estão com outro tipo no título. Gente de Viamão também casou e batizou ali. Grátis, com conta.
 
@@ -1126,7 +1206,7 @@ Exemplo inventado: Bento Jatobá casou em Caçapava por volta de 1830, e o livro
 - **Migração para Santa Catarina e Paraná (1910 a 1960):** muitas famílias gaúchas subiram para o Oeste de SC e Sudoeste/Centro-Oeste do PR. Se a família "veio do Paraná" ou "de Santa Catarina" nos anos 1940, o casamento ou batismo dos pais frequentemente está na Serra ou no Norte do RS.
 - **Sobrenomes italianos e alemães aportuguesados:** os escrivães de colônia mudavam letras com frequência (`Schmitt`/`Ximite`, `Bauer`/`Pauer`, `Zanetti`/`Zanete`, `Bianchi`/`Bianqui`). Teste todas as formas com `ferramentas/grafias.py`.
 - **Fronteira com o Uruguai e a Argentina:** na Campanha e nas Missões, famílias cruzavam a fronteira para batizar, casar ou trabalhar; se o registro some no lado brasileiro, confira paróquias de Rivera, Artigas, Salto, Cerro Largo ou Corrientes no FamilySearch. Para o Uruguai, veja [o que o índice não cobre](#fronteira-com-o-uruguai-o-que-o-índice-não-cobre).
-- **"São Francisco dos Casais" é Porto Alegre:** no FamilySearch, livros da Matriz e da Catedral de Porto Alegre aparecem com esse nome antigo no título (casamentos 1828 a 1839, batismos 1849 a 1858, entre outros). Não pule. Leia o lugar dentro do texto, porque um deles também traz casamentos de Pedras Brancas, hoje Guaíba.
+- **"São Francisco dos Casais" é Porto Alegre:** no FamilySearch, livros da Matriz e da Catedral de Porto Alegre aparecem com esse nome antigo no título (casamentos 1828 a 1839, batismos 1849 a 1858, [batismos 1901 a 1906](#porto-alegre-batismos-da-catedral-de-1901-a-1906), entre outros). Não pule. Leia o lugar dentro do texto, porque um deles também traz casamentos de Pedras Brancas, hoje [Guaíba](#guaíba-livros-da-igreja-de-1842-a-1909-com-o-nome-de-pedras-brancas).
 - **Havia um juiz ou promotor na história?** Procure o nome nos perfis do [Memorial do Ministério Público](https://www.mprs.mp.br/memorial/) e na [lista histórica de desembargadores do TJRS](https://tjrs.jus.br/site/poder_judiciario/historia/nominata_historica_de_desembargadores). Dão cidades e anos de trabalho. Não cobrem juiz distrital nem juiz de paz. Conferido em 28/12/2026.
 
 ### Camaquã: óbitos no cartório desde 1876

@@ -509,6 +509,25 @@ Serve para subir gerações no sul de Minas quando o casamento não diz os pais.
 
 Testado em 01/01/2027: lidas na imagem páginas de processos de seis ou mais anos, entre 1844 e 1922, e uma do volume misto. O resto desse volume foi lido só no texto automático. Os outros filmes da tabela vieram da busca ou do catálogo, e nenhum foi lido inteiro. Dica de [julioy1](https://github.com/julioy1).
 
+### Manhuaçu: seis habilitações de casamento de 1884 a 1893, fora do texto completo
+Habilitação é o processo que os noivos abriam para casar. A petição diz quem são eles e, em muitos casos, pais, idade, de onde vieram e onde moravam. Serve para família do leste de Minas, antes do registro civil ou no começo dele. São seis processos avulsos no FamilySearch, com conta grátis, só em imagem.
+
+| Ano | Grupo de imagens |
+|---|---|
+| 1884 | 112119279 |
+| 1887 | 112300515 e 112300525 |
+| 1888 | 112300538 |
+| 1889 | 112095716 |
+| 1893 | 119053432 |
+
+1. Abra a [lista de casamentos de Manhuaçu em Imagens](https://www.familysearch.org/pt/records/images/search-results?place=3053676&lifeEvent=102860) e clique no número do grupo.
+2. Vá à imagem 3 ou 4, onde está a petição. As primeiras e a última podem ter cadeado.
+3. Anote os noivos, os pais e o lugar de onde vieram.
+
+Exemplo inventado: a busca por Bento Jatobá em Manhuaçu dá zero. Na imagem 3 do processo de 1888, ele pede licença para casar com Rita Curió, órfã, e diz de que freguesia veio.
+
+*Engana* de dois jeitos. Zero no texto completo não quer dizer que o nome não está em Manhuaçu, porque estes seis grupos não aparecem naquela busca. E quase todos são de órfão ou menor: não é o livro de casamentos. A cidade tem 2.105 conjuntos em Imagens, quase todos documentos legais, e só estes seis estão marcados como casamento. Testado em 01/01/2027, de casa: a petição dos seis foi aberta, e os noivos, lidos. No texto completo, pelo número de cada grupo, João, Maria, Antonia e Francisco deram zero nos seis. Dica de [beniciot](https://github.com/beniciot), na issue [1254](https://github.com/jotage0410/genealogia-brasil/issues/1254).
+
 ## Presencial
 
 **Arquivo Público Mineiro (APM)**, em Belo Horizonte ([arquivopublico.mg.gov.br](https://www.arquivopublico.mg.gov.br), página abriu em 27/12/2026). Guarda os fundos da Secretaria de Governo da Capitania e da Província, listas nominativas, registros de terras e processos criminais. Confira agendamento e regras de consulta na página oficial antes de viajar.
@@ -693,6 +712,22 @@ No mesmo filme, o título engana também em outros itens:
 Exemplo inventado: um termo de 1794 diz "Bento, filho legítimo de Gaspar Jatobá, neto pela parte materna de Inácio Sabiá, da freguesia de Santa Maria, Arcebispado de Braga".
 
 *Engana* a transcrição, que erra muito nome e mistura as duas páginas abertas. Há páginas apagadas, e zero não prova nada. Testado em 31/12/2026: as imagens 5 a 183 do item 7 lidas na transcrição, e quatro na imagem. Dos itens 1, 8 e 9, só algumas folhas; o 6, não abrimos. Dica de [gustoleao](https://github.com/gustoleao), na issue [1188](https://github.com/jotage0410/genealogia-brasil/issues/1188).
+
+### Macaúbas, em Santa Luzia: os batismos de 1898 a 1916 aparecem como Lagoa Santa
+Serve para achar filhos, pais e padrinhos da região de Santa Luzia e Lagoa Santa, perto de Belo Horizonte. O livro vai de março de 1898 a abril de 1916. Quem busca por Macaúbas pode não ver nada, porque o índice e o texto completo dizem "Nossa Senhora da Saúde, Lagoa Santa". Conta grátis.
+
+**Pela lista de livros, onde o nome está certo:**
+1. Abra a [coleção da igreja de Minas](https://www.familysearch.org/search/collection/2177275) e peça para ver as imagens.
+2. Escolha Macaúbas, depois Nossa Senhora da Conceição, depois "Batismos 1898, Mar-1916, Abr". São 56 imagens.
+
+**Pela busca, onde o nome está trocado:**
+1. No texto completo, filtre o lugar por Lagoa Santa.
+2. Procure o nome do pai e o da mãe, cada um entre aspas e com `+` na frente.
+3. Abra a imagem e leia. O texto do batismo diz a capela ou o curato de Macaúbas.
+
+Exemplo inventado: o filho de Bento Jatobá e Rita Curió foi batizado na capela de Macaúbas em 1910. Com o filtro de Lagoa Santa, `+"Bento Jatobá" +"Rita Curió"` traz o batismo.
+
+*Engana:* o índice pode errar o ano de nascimento, e pôs 1706 num batismo de 1910. Confira na imagem também o sexo da criança. Lagoa Santa tem livros próprios, e não se sabe se algum outro está trocado. Testado em 01/01/2027, de casa: um casal trouxe batismos de 1908, 1910 e 1916, todos com o rótulo de Lagoa Santa, e os de 1910 e 1916 dizem Macaúbas no próprio texto. Uma página foi lida na imagem, e as outras, na transcrição. Dica de [beniciot](https://github.com/beniciot), na issue [1298](https://github.com/jotage0410/genealogia-brasil/issues/1298).
 
 ### Porteirinha: os batismos de 1882 a 1903
 

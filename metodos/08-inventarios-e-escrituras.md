@@ -240,6 +240,7 @@ O índice costuma dar livro e folha. A data final é, muitas vezes, a da morte: 
 - O livro pode ter três números: no índice, na capa e no catálogo. Confirme pela folha e pelo tabelião.
 - A folha pode ter dois números, a tinta e a lápis. Não achou? Olhe as vizinhas.
 - Cada imagem é um lado da folha. Abra uma no meio, leia o número e calcule.
+- **O livro de notas pode ter ata de eleição**, às vezes do município vizinho. O tabelião copiava ali os mesários, os votados e, em algumas, a lista de quem votou. Não achou a pessoa no livro da cidade dela? Folheie também o da cidade ao lado. Exemplo inventado: Bento Jatobá, de uma vila, aparece como mesário num livro da vila vizinha. *Engana:* a ata não diz idade nem pais. Visto em 01/01/2027, em dois livros de [Araci, na Bahia](../fontes/bahia.md#fora-de-salvador). Dica de [felipefjo](https://github.com/felipefjo), na issue [1232](https://github.com/jotage0410/genealogia-brasil/issues/1232).
 
 ### Escritura de lugar sem livro: procure dentro dos processos da comarca
 Serve quando o distrito não tem nenhum livro de igreja nem de cartório no FamilySearch, no começo do século 20. Quem vendeu terra, recebeu doação ou passou procuração aparece copiado dentro de um processo do fórum da comarca, mesmo sem ser herdeiro. O traslado traz os nomes inteiros, quem é marido de quem, quem é pai de quem e onde cada um mora.

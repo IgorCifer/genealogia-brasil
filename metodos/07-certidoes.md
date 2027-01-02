@@ -3,6 +3,8 @@
 ## Quando começou
 O registro civil passou a valer em todo o país em **1º de janeiro de 1889** ([Decreto 10.044, de 1888](https://www2.camara.leg.br/legin/fed/decret/1824-1899/decreto-10044-22-setembro-1888-542833-publicacaooriginal-52347-pe.html)). Algumas cidades têm livros antes disso, por causa do [regulamento de 1874](https://legis.senado.leg.br/norma/566340/publicacao/15778226). Antes, o papel é o da igreja.
 
+**Casal que não era católico, antes de 1889?** Pelo [Decreto 3.069, de 1863](https://www2.camara.leg.br/legin/fed/decret/1824-1899/decreto-3069-17-abril-1863-555008-publicacaooriginal-74026-pe.html), o casamento ia para um livro da Câmara Municipal, a cargo do secretário. Nascimento e óbito ficavam com o escrivão do juiz de paz. Em colônia, os livros podiam ficar com o diretor (artigo 19). Vale para qualquer cidade: pergunte no arquivo municipal. Exemplo inventado: Bento Jatobá, evangélico, casou em 1870 e não está na igreja católica. Procure o livro da Câmara. *Engana:* a lei mandava ter o livro, mas ele pode não ter sobrado. Só a lei foi lida, em 01/01/2027. Na capital do Império, veja também a [Igreja Evangélica Fluminense](../fontes/rio-de-janeiro.md#evangélicos-da-cidade-do-rio-a-igreja-evangélica-fluminense-desde-1858). Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [1275](https://github.com/jotage0410/genealogia-brasil/issues/1275).
+
 Muita gente nasceu e só foi registrada décadas depois. Registro tardio erra mais: veja a data em que foi feito e quem declarou.
 
 ## Registrado depois de grande: em que anos procurar

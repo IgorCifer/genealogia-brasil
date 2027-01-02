@@ -77,7 +77,7 @@ Exemplo inventado: a carteira de Bento Jatobá parecia dizer que ele chegou em 1
 3. No filtro **COD DE REFERENCIA**, ponha o código da polícia marítima do estado. `BR DFANBSB E1` é o do Amazonas. Outros fundos parecidos (E3, E5, E8) aparecem nos resultados, e o nome diz o estado.
 4. Clique em "Arquivo Digital". O PDF tem de 4 a 7 páginas.
 
-Exemplo inventado: "Jatobá" sozinho traz milhares de papéis de outros órgãos. Com o código do Amazonas, vêm só as fichas dos Jatobá de lá, com a aldeia e os pais. *Engana* porque quem já era naturalizado em 1938 não fez a ficha. Testado em 29/12/2026: 133 fichas de um sobrenome no Amazonas, e duas lidas na imagem. Dica de [saidph32](https://github.com/saidph32), na issue [478](https://github.com/jotage0410/genealogia-brasil/issues/478).
+Exemplo inventado: "Jatobá" sozinho traz milhares de papéis de outros órgãos. Com o código do Amazonas, vêm só as fichas dos Jatobá de lá, com a aldeia e os pais. *Engana* porque quem já era naturalizado em 1938 não fez a ficha. Testado em 29/12/2026: 133 fichas de um sobrenome no Amazonas, e duas lidas na imagem. Dica de [saidph32](https://github.com/saidph32), na issue [478](https://github.com/jotage0410/genealogia-brasil/issues/478). No Rio Grande do Sul os nomes não estão na busca, e o prontuário [se pede por formulário](../fontes/rio-grande-do-sul.md#registro-de-estrangeiro-de-1938-a-1983-o-prontuário-no-arquivo-nacional).
 
 **A folha da hospedaria traz outra família?** O índice de São Paulo pode ter dado o livro errado.
 1. Leia a data escrita no alto da folha. Compare com o dia da chegada que o índice dá.
@@ -248,6 +248,7 @@ O seu país não está na tabela, ou você quer mais sites? Veja [Europa: onde p
 | Holanda | [Open Archives](#holanda-quem-morreu-no-porto-antes-de-embarcar): óbito de emigrante que morreu no porto. [Alemães anotados na fronteira](#holanda-alemães-anotados-na-fronteira-de-1823-a-1828), de 1823 a 1828 |
 | França | [FranceArchives](#frança-uma-busca-só-em-muitos-arquivos), uma busca por nome em muitos arquivos |
 | Inglaterra | [FreeREG](#inglaterra-o-batismo-no-freereg-sem-conta), batismos, casamentos e enterros transcritos, sem conta |
+| Irlanda | Séculos 17 e 18: [escrituras, licenças de casamento e testamentos de Dublin](../fontes/internacionais/ilhas-britanicas.md#irlandês-dos-séculos-17-e-18-os-pais-pela-escritura-e-pelo-testamento) |
 | Polônia | [Geneteka e GenBaza](#polônia-do-índice-ao-livro), índices e livros da Mazóvia. Outras regiões: [três impérios, três arquivos](#polônia-e-ucrânia-que-império-era) |
 | Hungria | [Aldeias alemãs do Bakony](#hungria-aldeias-alemãs-do-bakony-em-veszprém), livros de igreja. Mapas, jornais, anuários e papéis de arquivo: [Hungaricana](https://library.hungaricana.hu/hu/), na [lista](../fontes/lista.md) |
 | Ucrânia | [Que império era](#polônia-e-ucrânia-que-império-era). Achou dois livros do mesmo ato? [Veja a diferença](06-leitura-de-documentos.md#quando-há-dois-livros-do-mesmo-ato) |

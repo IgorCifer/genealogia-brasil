@@ -546,6 +546,19 @@ Serve quando o padre escreveu "ignoram-se os avós", ou quando a máquina leu ma
 - *Testado* em 01/01/2027: 61 imagens seguidas de um livro de batismos de 1919, em uns 40 minutos. Antes, num livro de casamentos, conferi que o nome, quando está na folha, vem grifado.
 - *Engana:* às vezes o painel da transcrição fecha sozinho ao trocar de imagem, e sem painel não há grifo. Parece zero, mas não é: confira que ele está aberto. Contracapa e folha em branco não têm texto. Se a máquina leu a letra como outra palavra, o grifo não vem; zero aqui quer dizer "a transcrição não leu", e não "o nome não está no livro".
 
+### O filme inteiro em texto, com a lista dos livros
+Serve quando a busca por nome dá zero, ou quando o livro não aparece na lista da cidade. Você folheia o texto do começo ao fim, e vê também que livros há no mesmo filme.
+
+1. Abra qualquer folha do livro pela busca de texto completo.
+2. No endereço, acrescente `&cat=true` depois de `view=fullText` e recarregue. A tela passa a mostrar o filme todo, com um campo para o número da imagem.
+3. Abra **Ver grupo de imagens**. Ali está a lista dos livros do filme, com a faixa de imagens de cada um.
+4. Vá de imagem em imagem e procure os sobrenomes no texto, também nas formas erradas que a máquina costuma criar. `python3 ferramentas/grafias.py SOBRENOME --mal-lido` dá a lista.
+5. Anote as imagens que leu e um nome conhecido que a leitura achou de volta. Sem isso, o zero não vale.
+
+**Exemplo inventado:** a busca por Bento Jatobá dá zero. Lido o livro inteiro, ele aparece como "Bento Jatabá", casado em 1912.
+
+*Engana* porque folha sem texto passa em branco: confira na imagem as que vierem curtas. "Imagem com restrição" é para parar e anotar. E o casamento civil não está no livro da igreja. Testado em 01/01/2027, com conta grátis, em livros de casamento de São Luís, do começo do século 20: vieram três parentes que a busca por nome não trazia. Dica de [victorfontenelleadv](https://github.com/victorfontenelleadv), na issue [1395](https://github.com/jotage0410/genealogia-brasil/issues/1395).
+
 ### Folheie pelo índice de cada folha
 Serve para achar um casamento que a busca por nome não traz (veja também o caminho 163 de [01-caminhos.md](01-caminhos.md)) e, de passagem, os irmãos e primos do mesmo livro. Em algumas coleções, como [Brasil, Casamentos](https://www.familysearch.org/pt/search/collection/1500709), o visor tem o painel "Índice de imagens", com noivos, pais e data dos assentos daquela folha.
 
@@ -570,6 +583,9 @@ O zero pode ser de coisas diferentes. Escolha o teste:
 | Esse tipo de livro está no índice da cidade? | [a busca sem nome](#antes-de-anotar-o-zero-esse-tipo-de-registro-existe-no-índice-daquele-lugar) |
 | O livro tem índice nesses anos? | [período por período](#ler-o-índice-inteiro-de-um-livro-período-por-período) |
 | A máquina leu o texto? | [Maria](#o-teste-da-maria-a-máquina-leu-este-livro-e-até-que-ano), num livro, e [Silva](#texto-completo-uma-cidade-só-pelo-endereço-e-o-teste-do-silva), numa cidade |
+| O nome pode ter sido mal lido, ou o livro não aparece na lista? | [o filme inteiro em texto](#o-filme-inteiro-em-texto-com-a-lista-dos-livros) |
+| O livro daquele ano chegou a ser filmado? | [os livros da paróquia em ordem](#o-livro-daquele-ano-foi-filmado-ponha-os-livros-da-paróquia-em-ordem) |
+| O livro tem páginas com cadeado? | [compare os dois totais](#livro-que-parece-aberto) |
 | Falta parte do filme, ou há outra filmagem? | [a parte fora da lista](#o-zero-é-falso-a-parte-do-filme-que-você-quer-não-está-na-lista) e [a outra cópia](#folha-que-falta-procure-a-outra-cópia) |
 
 **A página terminou de carregar?** A busca de texto completo mostra (0) enquanto ainda procura, às vezes por mais de 20 segundos. Barras cinzas no lugar da lista querem dizer "espere". O zero de verdade traz uma frase dizendo que não há resultados, na língua da página ("No Results Found", em inglês). Visto em 28/12/2026. Dica de [henriquedpl](https://github.com/henriquedpl), no [PR 85](https://github.com/jotage0410/genealogia-brasil/pull/85).
@@ -645,6 +661,19 @@ Isso também serve ao contrário: dá para usar de casa o índice de um filme cu
 Exemplo inventado: o casamento de Bento Jatobá deu zero no filme de 1904 a 1916, e o filme não tinha lupa.
 
 *Engana:* o filme com lupa pode ter só uma parte indexada. Testado em 30/12/2026, em Lavras da Mangabeira (CE): o casamento de controle, de 1900, apareceu no filme com lupa. Dica de [rckmath](https://github.com/rckmath).
+
+### O livro daquele ano foi filmado? Ponha os livros da paróquia em ordem
+Serve para achar o buraco entre um livro e outro, antes de gastar horas procurando um ano que não está no site.
+
+1. Abra uma folha de um livro da paróquia.
+2. Tire `view=fullText` do endereço. No alto aparece a trilha da coleção: o estado, a cidade e a paróquia.
+3. Clique no nome da paróquia. O site lista os livros dela naquela coleção, com o tipo e os anos.
+4. Separe só os casamentos, ou só os batismos, e ponha em ordem de data. O intervalo sem livro é o buraco.
+5. Anote o buraco. Ali, "não achei" quer dizer "não está nesta lista". O caminho passa a ser o inventário, o testamento ou o arquivo da diocese.
+
+**Exemplo inventado:** Rita Curió casou por volta de 1850, e a lista da paróquia pula de 1801 para 1872. Não adianta continuar ali.
+
+*Engana* porque a lista repete os títulos errados do catálogo, e livro com o nome de outra cidade não aparece nela. Confira também [pelo número do filme](../fontes/maranhao.md#são-luís-século-18-casamentos-da-catedral-guardados-como-rosário). Testado em 01/01/2027, com conta grátis, na Catedral de São Luís: a lista não tem casamentos entre fevereiro de 1801 e agosto de 1872. Dica de [victorfontenelleadv](https://github.com/victorfontenelleadv), na issue [1395](https://github.com/jotage0410/genealogia-brasil/issues/1395).
 
 ### Antes de anotar o zero: esse tipo de registro existe no índice daquele lugar?
 Serve antes de escrever "não achei o nascimento de fulano em tal cidade". O índice de uma cidade pode ter
@@ -777,6 +806,19 @@ Testado em 28/12/2026, uma vez: duas buscas por nome, lugar e década tinham dad
 **Olhe também a aba Colaborar da ficha.** Quem pesquisou antes pode ter deixado ali a transcrição de um registro com o link da imagem, sem anexar nada em Fontes. Exemplo inventado: a ficha de Rita Curió não tem fonte nenhuma, mas uma nota em Colaborar copia o batismo dela e dá o endereço da foto. *Engana* porque a transcrição é de outra pessoa: abra a imagem. Visto em 29/12/2026, em uma ficha. Dica de [Avila237](https://github.com/Avila237).
 
 **E a aba Memórias.** Ali os parentes sobem fotos de páginas de livro, de inventário e de jornal, e histórias copiadas de livros da região, às vezes com a página citada. Abra cada foto em tamanho grande (as setas no alto passam para a seguinte) e clique na história para ler o texto inteiro. Faça o mesmo na ficha dos pais e dos filhos. Exemplo inventado: a ficha de Bento Jatobá tem 2 fontes e 9 memórias; quatro são fotos das páginas 30 a 33 de um livro sobre a vila, grifadas, e dizem onde os filhos nasceram e com quem a viúva casou de novo. *Engana* de três jeitos: foto de livro é fonte secundária e vale o que o autor apurou; memória sem título nem página não dá para citar; e memória anexada não prova que a ficha juntou a pessoa certa, então confira se o papel fala mesmo dela. Visto em 31/12/2026, em uma ficha com 12 fontes e 13 memórias: três páginas de um livro estavam só em Memórias.
+
+### A fonte que outro parente anexou mostra a busca que ele fez
+Serve para descobrir em que tipo de papel a sua cidade aparece, e procurar ali os outros ramos da família. Às vezes a ficha tem uma fonte que não é de igreja nem de cartório, como uma nomeação de polícia ou uma lista de escravizados libertos. Em geral o parente achou pela busca de texto completo, e o link da fonte guarda essa busca.
+
+1. Na Árvore Familiar, abra a ficha e a aba **Fontes**. Ligue "Visualização detalhada".
+2. Veja o campo "Página do site". Tem `view=fullText` e `keywords=` no link? A fonte veio do texto completo. O título diz o arquivo e a série.
+3. Na [busca de texto completo](https://www.familysearch.org/pt/search/full-text), procure a cidade com cada sobrenome da família, com `+` na frente: `+Cedro +Curió`.
+4. Em **Filtros**, abra **Ano** e marque "1800 d.C.". Sem isso, vêm muitos óbitos recentes de outras cidades.
+5. Abra a imagem e leia a folha inteira. A máquina erra nomes, e o papel pode citar mais de uma pessoa da família.
+
+**Exemplo inventado:** na ficha de Bento Jatobá há uma fonte de 1875, de um livro da polícia da província. Repetindo a busca com `+Cedro +Curió`, aparece o avô de Rita Curió num papel da mesma província.
+
+*Engana* porque nem todo livro tem transcrição, e zero não prova nada. Há muito homônimo: nome igual só vale com lugar e época batendo. O filtro de ano usa datas lidas pela máquina, às vezes erradas. E fonte anexada não prova que a ficha está certa. Testado em 01/01/2027, com uma cidade do sertão da Bahia e conta grátis: com o filtro de 1800, cada sobrenome deu de 0 a 23 resultados, e deu para ler todos. Vieram papéis do Governo da Província, sobre polícia, escolas e escravizados. Dois foram conferidos na imagem, e numa das folhas havia um segundo nome da família que a busca não tinha mostrado. Dica de [felipefjo](https://github.com/felipefjo), na issue [1262](https://github.com/jotage0410/genealogia-brasil/issues/1262).
 
 ## O índice deste livro serve? Faça a conta
 Antes de aceitar um zero, veja quanto do livro está no índice:
@@ -1351,7 +1393,16 @@ Um livro pode abrir só em parte, e a busca não avisa. O zero dele vale só par
 
 Exemplo: a lista oferece 90 imagens e o visor diz 360. A parte livre acaba em 1950. O casamento de Rita Curió, de 1955, pode estar no resto.
 
-Engana porque um filme pode juntar vários livros: a diferença nem sempre é cadeado. Abra uma imagem de fora da lista para ver o aviso.
+Engana porque um filme pode juntar vários livros: a diferença nem sempre é cadeado. Abra uma imagem de fora da lista para ver o aviso. O número do visor é do rolo inteiro: some os itens do rolo antes de comparar.
+
+**Há cadeados? O zero vale só para as páginas abertas.** Serve para não descartar cedo um livro de nascimentos.
+1. Toque em **Exibir grade** e veja quantas páginas têm cadeado.
+2. Anote no diário "zero só das páginas abertas", e não "não achei".
+3. Deixe o livro na fila: [centro FamilySearch](#porta-fechada) ou cartório.
+
+Para adulto registrado tarde, nascido por volta de 1920 ou antes, a busca continua útil: no teste, essas páginas costumavam estar abertas.
+
+Exemplo inventado: Bento Jatobá nasceu em 1956 e morreu em 1981. A busca no livro de 1956 dá zero. A lista mostra 15 imagens, mas o rolo tem 201, quase todas com cadeado. A página dele pode estar trancada: o caminho é pedir ao cartório. Testado em 31/12/2026, num rolo de nascimentos do norte do Espírito Santo com esses mesmos números: "Maria" só trouxe páginas abertas. *Engana:* que a busca só leia as páginas abertas é suposição, pelo que apareceu nesse rolo. Dica de [beniciot](https://github.com/beniciot), na issue [1253](https://github.com/jotage0410/genealogia-brasil/issues/1253).
 
 **Nascimentos dos anos 1940 e 1950: o cadeado pode ser página por página.** Serve para achar os avós de quem nasceu antes de 1926 e só foi registrado adulto.
 1. Abra o livro pelo Catálogo e escolha a visão em grade.

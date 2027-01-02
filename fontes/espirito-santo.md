@@ -1,6 +1,6 @@
 # Espírito Santo
 
-Quem testou e quando: [maissaber-dev](https://github.com/maissaber-dev), em 29/12/2026. Guia curto: por enquanto, os donos de terra de 1920, o registro civil no FamilySearch e o catálogo dos livros de cartório do Arquivo Público.
+Quem testou e quando: [maissaber-dev](https://github.com/maissaber-dev), em 29/12/2026. Guia curto: por enquanto, os donos de terra de 1920, o registro civil no FamilySearch, os cartórios de três lugares do norte e o catálogo dos livros de cartório do Arquivo Público.
 
 ## Pela internet
 
@@ -29,6 +29,38 @@ Serve para saber em que lugar a família tinha terra e para achar possíveis irm
 Exemplo inventado: a ficha do imigrante traz Pietro Curiolli, com os filhos Carlo e Dante. Na lista de 1920, procure também "Curioli". Se os três nomes aparecem no mesmo município, é uma boa pista de que a família ficou ali. Deu zero nos três? Antes de concluir, procure no mesmo arquivo `Bini`, `Rigoni` e `Sabatini`: se esses aparecem, a leitura funciona, e o zero pesa mais. Ainda não prova: a máquina pode ter errado justo aquele nome.
 
 Testado em 01/01/2027 em oito municípios (São Pedro do Itabapoana, Cachoeiro do Itapemirim, Itapemirim, Ponte do Itabapoana, São José do Calçado, São João de Muqui, Alegre e Rio Novo). O de São Pedro do Itabapoana tem 726 propriedades e 594 nomes legíveis; o de Cachoeiro, 1.476 propriedades. No teste da leitura vieram 71 sobrenomes italianos, entre eles Capisconi, Bini, Rigoni, Bernardi, Sabatini, Capettini, Mascini, Pelicioni e Macini.
+
+## Norte do estado: cartórios de Mantenópolis, Barra de São Francisco e Cotaxé
+Serve para achar os pais, e às vezes os avós, de quem casou ou morreu na divisa com Minas. Os livros de nascimento têm muitos registros tardios de adultos, com pais, avós e estado de origem. Estão no FamilySearch, com conta grátis.
+
+**São livros de 1937 a 1967, e citam gente viva.** Quem nasceu há menos de 110 anos e não tem óbito conta como vivo: não se pesquisa nem se copia. Use para óbitos e para adultos registrados tarde.
+
+| Lugar | Filme | O que é | Anos | Imagens |
+|---|---|---|---|---|
+| Mantenópolis | 106323606 | óbitos, em 4 itens | fevereiro de 1959 a janeiro de 1967 | 706 |
+| Mantenópolis | 106323491 | nascimentos | 1954 a 1958 | 39 |
+| Mantenópolis | 106324400 | nascimentos e casamentos, fora de ordem | 1954 a 1966 | 15 |
+| Barra de São Francisco | 106236892 | casamentos e óbitos | 1937 a 1948 | 707 |
+| Barra de São Francisco | 106236907 | óbitos | 1946 a 1949, com o filme seguinte | 707 |
+| Barra de São Francisco | 106236908 | óbitos | 1946 a 1949, com o filme anterior | 321 |
+| Barra de São Francisco | 106323459 | casamentos e óbitos | casamentos de 1948 a 1950, óbitos de 1949 a 1956 | 401 |
+| Barra de São Francisco | 106217408 | casamentos e óbitos | 1950 a 1953 | 361 |
+| Barra de São Francisco | 106236879 | óbitos | 1953 a 1961 | 198 no item listado |
+| Barra de São Francisco, distrito de Paulista | 106185288 | nascimentos | 1950 a 1955 | 74 |
+| Cotaxé (escolha Ecoporanga) | 106236882 | nascimentos, em 5 itens | fevereiro de 1953 a dezembro de 1956 | 117 listadas, de 201 no rolo |
+
+1. Em [Imagens](https://www.familysearch.org/pt/records/images/), digite a cidade e clique na sugestão da lista.
+2. Para buscar por dentro do livro, use o texto completo só com o número do filme: `https://www.familysearch.org/pt/search/full-text/results?q.text=Jatobá&q.groupName=106236892`. Troque o sobrenome e o número.
+3. Abra a imagem e leia. Os casamentos trazem os pais dos noivos.
+
+Exemplo inventado: Bento Jatobá morreu em Mantenópolis em 1961. No filme 106323606, o óbito dele diz os pais e de que cidade de Minas ele veio.
+
+*Engana:*
+- **O lugar mudou de dono.** Mantenópolis só virou [distrito em 1948](https://cidades.ibge.gov.br/brasil/es/mantenopolis/historico): antes, procure em Barra de São Francisco. Barra de São Francisco é [distrito desde 1935 e município desde 1943](https://cidades.ibge.gov.br/brasil/es/barra-de-sao-francisco/historico): antes, procure em São Mateus.
+- Cotaxé aparece sob duas cidades. Parte do filme 106236879, catalogado em Barra de São Francisco, foi assinada em Cotaxé.
+- A leitura automática erra muito nome, e há páginas com cadeado: [o zero vale só para as abertas](../metodos/03-familysearch-buscar.md#livro-que-parece-aberto).
+
+Testado em 31/12/2026: as três listas apareceram. "Maria", buscada dentro de sete dos filmes, trouxe resultado em todos, de 13 a 504. Nem todas as imagens foram abertas. Dica de [beniciot](https://github.com/beniciot), na issue [1255](https://github.com/jotage0410/genealogia-brasil/issues/1255).
 
 ## Livro de cartório com cadeado: ache a caixa e peça ao Arquivo Público
 Serve quando o FamilySearch mostra que o livro existe, mas a imagem está restrita, ou para saber se o livro está no Arquivo antes de escrever.

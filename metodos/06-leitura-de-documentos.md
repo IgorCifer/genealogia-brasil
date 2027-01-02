@@ -48,6 +48,18 @@ Serve quando você tem um batismo com o nome certo e os pais certos, mas falta p
 
 *Engana* quando o padre não anotava: margem vazia não quer dizer que a pessoa não casou. A nota traz só o nome do cônjuge, sem os pais dele. Ela fica entre dois assentos, então confira de qual batismo é. E o livro pode ser cópia, sem as notas do original. Testado em 31/12/2026, num livro de batismos de 1912 a 1916 de uma paróquia do sul de Minas: a nota estava na margem do batismo procurado, e a transcrição automática do FamilySearch trouxe só o começo dela, sem o nome do cônjuge.
 
+### Nota entre as linhas do batismo: o livro e a folha do casamento dos pais
+Serve para achar o casamento religioso dos pais, e por ele os avós, quando o índice não traz o casal. A nota da seção de cima fala do casamento da criança. Esta fala do casamento dos pais dela.
+
+1. Abra a imagem do batismo de um filho, de preferência um dos mais velhos. Amplie a margem e o espaço entre as linhas, em cima do nome do pai.
+2. Procure uma anotação curta, às vezes a lápis, como "Cas. 3.112 15.5.72". Ela quer dizer: casamento, livro 3, folha 112, dia 15/05/1872. Um "v" depois da folha é o verso.
+3. No FamilySearch, abra o livro de casamentos da mesma igreja e daqueles anos, e vá pulando imagens até a folha.
+4. No casamento, olhe de novo entre as linhas. Pode haver outras notas, como a morte e as datas de cópias tiradas depois.
+
+**Exemplo inventado:** no batismo de Rita Curió, de 1875, há "Cas. 3.112" em cima do nome do pai. No livro 3, folha 112, está o casamento de Bento Curió, com os nomes dos pais dos dois noivos.
+
+*Engana* porque a nota é de outra pessoa, feita décadas depois. No teste, livro, folha e dia bateram, mas outra nota, no casamento, não batia com os registros da época: confira cada uma em outro papel. E muito batismo não tem nota nenhuma. Testado em 01/01/2027, em um livro do Rio Grande do Sul: o índice não dava o casamento, e a nota levou à folha certa. Dica de [marciomsantos-pmw](https://github.com/marciomsantos-pmw), na issue [1415](https://github.com/jotage0410/genealogia-brasil/issues/1415).
+
 ## Abreviações e palavras
 
 | No papel | Quer dizer |
@@ -272,7 +284,7 @@ Exemplo inventado: numa página de 1888 só se vê uma mancha clara. Depois da c
 
 *Engana* de quatro jeitos:
 - Não traz de volta a tinta que sumiu.
-- Mancha pequena e letra do verso também escurecem e parecem traço.
+- Mancha pequena e letra do verso também escurecem e parecem traço. Para a letra do verso, veja [tinta que atravessou a folha](#tinta-que-atravessou-a-folha-separe-os-dois-lados).
 - Junto da borda escura do livro, a letra some. Leia esse pedaço na foto original.
 - Só funciona se o site deixar o programa ler a foto. Não deixou? Não force.
 
@@ -280,7 +292,7 @@ Testado em 31/12/2026, no navegador do aplicativo do Claude, em fotos do [Brasil
 
 ## Tinta que atravessou a folha: separe os dois lados
 
-Serve para página de livro antigo em que a escrita do outro lado passou pelo papel e as duas se cruzam. Contraste não resolve, porque escurece as duas. Mas o outro lado da mesma folha também foi fotografado: dá para virar essa foto no espelho, encaixar uma na outra e ver, traço por traço, de que lado a tinta é mais forte.
+Serve para página de livro antigo em que a escrita do outro lado passou pelo papel e as duas se cruzam. Contraste não resolve, porque escurece as duas. Mas o outro lado da mesma folha também foi fotografado: dá para virar essa foto no espelho, encaixar uma na outra e ver, traço por traço, de que lado a tinta é mais forte. Só tem a foto desta página, e ela é colorida? Vá para o [canal vermelho](#só-a-foto-desta-página-e-colorida-use-o-canal-vermelho).
 
 1. Ache a foto do outro lado. Em livro aberto, com duas páginas por foto: a **página da esquerda** tem o verso na foto **anterior**; a **da direita**, na foto **seguinte**.
 2. Baixe as duas no maior tamanho que o site der.
@@ -306,6 +318,38 @@ Exemplo inventado: num batismo de 1809, o nome do padrinho está embaixo de uma 
 Anote a leitura como imagem tratada, e guarde a foto original junto.
 
 Testado em 01/01/2027 num livro de casamentos do século XVIII, de microfilme, do [BrasilisGen](../fontes/brasilisgen.md). Em 20 páginas, a folha certa deu nota de 0,37 a 0,85 (só uma folha ficou abaixo de 0,5), e a errada, no máximo 0,18. Nomes que estavam cobertos pelo verso deram leitura; alguns continuaram sem dar, e página muito apagada continuou apagada. Não testado em foto colorida nem no FamilySearch.
+
+### Só a foto desta página, e colorida? Use o canal vermelho
+Serve para o mesmo problema, quando falta a foto do outro lado da folha ou o encaixe deu nota baixa. Só funciona com **foto colorida**.
+
+Toda foto colorida é a soma de três: uma vermelha, uma verde e uma azul. A tinta que vazou costuma ser marrom, e a da frente, quase preta. Na parte vermelha, que se chama canal vermelho, o marrom fica claro e o preto continua escuro.
+
+1. Baixe a foto no maior tamanho que o site der e trabalhe numa cópia.
+2. Peça ao Claude para salvar o código abaixo como `limpar_verso.py` e rodar: `python3 limpar_verso.py foto.jpg limpa.png`. Ele precisa dos mesmos dois pacotes do programa de cima, `opencv-python-headless` e `numpy`.
+3. Ainda sobra letra do verso? Baixe `claro` para .72. Sumiu letra da frente? Suba para .85.
+4. Leia as duas fotos lado a lado e confirme cada nome na original.
+
+```python
+import cv2, numpy as np, sys
+
+foto = cv2.imread(sys.argv[1])
+papel = np.dstack([
+    cv2.medianBlur(cv2.morphologyEx(foto[..., c], cv2.MORPH_CLOSE,
+                                    np.ones((25, 25), np.uint8)), 51)
+    for c in range(3)]).astype(np.float32)
+letra = np.clip(foto / np.maximum(papel, 1), 0, 1).astype(np.float32)
+cinza = .75 * letra[..., 2] + .25 * letra[..., 1]  # quase só o vermelho
+cinza = cv2.bilateralFilter(cinza, 7, .12, 3)
+escuro, claro = .38, .78
+saida = np.clip((cinza - escuro) / (claro - escuro), 0, 1)
+cv2.imwrite(sys.argv[2], (saida * 255).astype(np.uint8))
+```
+
+Exemplo inventado: num casamento de 1821, a margem parece dizer "Be?to Ja?obá", com riscos do verso por cima. Na foto limpa os riscos clareiam, e lê-se "Bento Jatobá".
+
+*Engana* de três jeitos. Não traz de volta papel furado nem tinta que sumiu. Se a tinta da frente também é marrom, ela clareia junto. E pode apagar traço fino e fazer uma letra parecer outra: a prova é sempre a foto original.
+
+Testado em 01/01/2027, em seis fotos coloridas de um livro de casamentos de igreja da Bahia, de 1819 a 1822, no Internet Archive. Antes só dava para ler parte das margens. Com a foto ampliada e limpa, deu para ler todas as margens e a maior parte do texto. Três páginas de tinta muito pesada continuaram com trechos sem leitura. Parte do ganho veio de ampliar a foto, e não só da limpeza. Dica de [felipefjo](https://github.com/felipefjo), na issue [1303](https://github.com/jotage0410/genealogia-brasil/issues/1303).
 
 ## Varrer um livro inteiro pela coluna da margem
 

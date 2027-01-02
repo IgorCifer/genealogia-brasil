@@ -169,13 +169,50 @@ Dão o livro e a folha em minutos, sem ler centenas de páginas. Conta grátis n
 | Índice | Onde | Como está |
 |---|---|---|
 | Casamentos, 1803 a 1850 | [filme 004004096](https://www.familysearch.org/pt/search/film/004004096), item 3 | Datilografado, por ano e primeiro nome do noivo, com noiva, data, livro e folha |
-| Batismos, século 18 ao 19, livros 2 a 13 | [filme 004626446](https://www.familysearch.org/pt/search/film/004626446), item 2 | À mão, por nome da criança e, dentro dele, o do pai. O catálogo diz 1751 a 1765, mas vai até o século 19. A primeira imagem está fechada: comece pelas seguintes |
+| Batismos, século 18 ao 19, livros 2 a 13 | [filme 004626446](https://www.familysearch.org/pt/search/film/004626446), item 2 | À mão, por nome da criança e, dentro dele, o do pai. O catálogo diz 1751 a 1765, mas o índice vai até 1874, pelo que se viu em 01/01/2027. A primeira imagem está fechada: comece pelas seguintes |
 
 **Faltou uma página no índice de casamentos? Leia pelo verso.** Algumas folhas foram puladas na filmagem. Amplie a página da esquerda da imagem seguinte, que parece em branco: o texto do outro lado aparece fraco e ao contrário. Espelhe a foto num editor de imagem para ler.
 
 Exemplo inventado: Bento Jatobá casou em 1830, e a página da letra B não está lá. Na imagem seguinte, o verso mostra o nome dele ao contrário, com a data e a folha.
 
 *Engana* porque quem casou ou batizou ali com licença de outra freguesia pode ter o termo só na freguesia de casa: dois casos assim não estavam no índice. Testado em 30/12/2026: partes dos dois índices e as folhas puladas de vários anos, lidas na imagem. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [1058](https://github.com/jotage0410/genealogia-brasil/issues/1058).
+
+### Cidade do Rio: batismos de dez freguesias, de 1819 a 1879, com o filme de cada livro
+Serve para achar um batismo na capital, no século 19, sem saber a freguesia. Com o número do filme, dá para buscar o nome dentro de um livro só, e para ler o livro quando o índice não acha. Conta grátis no FamilySearch.
+
+| Freguesia | Batismos | Filme |
+|---|---|---|
+| Sacramento | 1852 a 1860 | 004004085 |
+| Sant'Ana | 1855 a 1861 | 004001844 |
+| Santa Rita | 1852 a 1868 | 004004099 |
+| São José | 1847 a 1871; 1857 começa na imagem 440, e 1858, na 461 | 004626346 |
+| Glória | 1854 a 1857 | 004001852, item 6 |
+| Glória | 1857 a 1874, a partir da imagem 55 | 004001853 |
+| Engenho Velho | 1846 a 1859 | 004626217 |
+| Engenho Velho | 1859 a 1872 | 004626234 |
+| Lagoa | 1854 a 1863 | 004001863 |
+| Candelária | 1819 a 1858 | 004625066 |
+| Candelária | 1858 a 1879 | 004001840 |
+| Santo Antônio dos Pobres | 1855 a 1873 | 004001974 |
+| São Cristóvão | 1857 a 1867 | 004001986 |
+
+**Índices feitos à mão, por nome da criança:** o do Sacramento, de 1847 a 1859, diz pai ou mãe, livro e folha, e está no filme 004626433, item 1. O de Santa Rita está na [seção de cima](#cidade-do-rio-freguesia-de-santa-rita-dois-índices-de-igreja).
+
+1. Busque o nome dentro do filme: `https://www.familysearch.org/pt/search/record/results?q.givenName=Bento&q.surname=Jatobá&q.filmNumber=004004085`. Estes livros têm índice por nome no site, mesmo os que o catálogo mostra sem índice. Depois, busque só pelo nome da mãe.
+2. Não veio? Abra `https://www.familysearch.org/pt/search/film/004004085`, com os nove algarismos do filme. Aparecem as miniaturas.
+3. Miniatura sem cadeado abre com dois cliques. Muitas vezes só a capa está fechada. As que têm cadeado ficam para um [centro FamilySearch](../metodos/03-familysearch-buscar.md#porta-fechada).
+4. Achou livro e folha no índice à mão? No livro 18 do Sacramento, a folha da direita de número N está na imagem 266 mais N. No livro de Santa Rita de 1852 a 1861, fica perto da imagem N mais 34.
+
+Exemplo inventado: Bento Jatobá foi batizado no Sacramento em 1859, livro 18, folha 100. É a imagem 366 do filme 004004085.
+
+*Engana:*
+- A lista mostra até cem resultados, e a página seguinte pode falhar. Troque a busca, por exemplo para o nome da mãe.
+- "Try Your Search Again" é falha do site, e não zero. Repita.
+- O índice do site erra sobrenomes e, às vezes, até a paróquia. Nos índices à mão, às vezes só há o pai ou só a mãe.
+- **Livro só de pessoas escravizadas.** Em São José, o que o catálogo chama de "Batismos 1849-1875" (filme 004003472, item 1) é um desses, nas três páginas abertas. O índice da Glória de 1835 a 1888 também.
+- O índice à mão de Sant'Ana que apareceu vai só de A a J. O da Lagoa, de J a Z, tem cadeado.
+
+Testado em 31/12/2026 e 01/01/2027. Folheados os anos de 1856 a 1858 em Sant'Ana, Santa Rita, São José e Glória. As quinze crianças de um mesmo nome achadas assim em Santa Rita, em São José e num livro da Glória estavam no índice do site, que trouxe mais uma. Engenho Velho, Candelária, Lagoa, Santo Antônio e São Cristóvão, só pelo índice. A busca pela mãe na Candelária de 1858 a 1879 deu erro. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [1274](https://github.com/jotage0410/genealogia-brasil/issues/1274).
 
 ### Petrópolis: os livros do site são dos outros distritos
 Serve para não concluir que a pessoa "não nasceu em Petrópolis". Na lista de nascimentos de 1899 a 1912, em Imagens, no FamilySearch, não achamos nenhum livro do 1º distrito, o Centro.
@@ -491,7 +528,7 @@ Testado em 01/01/2027: os índices de óbito de Nova Friburgo de 1889 a 1901, as
 2. Cadastre-se em [consulta.an.gov.br](https://consulta.an.gov.br/) e abra a solicitação.
 3. Diga de onde veio a informação (jornal, dia, página) e peça o fundo e a série, não só o nome.
 
-Exemplo inventado: um jornal de 1938 diz que Bento Jatobá respondeu a processo de expulsão. Peça de uma vez o processo na justiça, o do Ministério da Justiça e o registro de entrada. *Engana:* o Fala.BR, que aparece no site, é para acesso à informação e reclamação, e não para pesquisa. Consultar é grátis; cópia e transcrição são pagas, por tabela. Lido nas páginas oficiais em 29/12/2026; ainda não testamos um pedido até o fim. Dica de [armand1m](https://github.com/armand1m).
+Exemplo inventado: um jornal de 1938 diz que Bento Jatobá respondeu a processo de expulsão. Peça de uma vez o processo na justiça, o do Ministério da Justiça e o registro de entrada. *Engana:* o Fala.BR, que aparece no site, é para acesso à informação e reclamação, e não para pesquisa. Consultar é grátis; cópia e transcrição são pagas, por tabela. Lido nas páginas oficiais em 29/12/2026. Em 01/01/2027, um pedido sobre estrangeiro do Rio Grande do Sul recebeu número na hora, sem custo, e a resposta ainda não chegou ([como foi](rio-grande-do-sul.md#registro-de-estrangeiro-de-1938-a-1983-o-prontuário-no-arquivo-nacional)). Dica de [armand1m](https://github.com/armand1m).
 
 **A carteira de estrangeiro do Rio tem um processo atrás dela.** É o prontuário do registro de estrangeiro (SRE), e pode trazer o ano e o porto da chegada, os pais, a foto e certidões anexas. Ache na carteira o número do S.R.E. e procure no SIAN. Não veio? Peça o prontuário pelo formulário, com o nome e o número. Exemplo inventado: a carteira de Bento Jatobá diz S.R.E. 100.001; peça o BR RJANRIO BO.0.PNT.100001. Niterói tem fundo próprio, o BR RJANRIO BT. *Engana* porque foi a própria pessoa quem declarou, e a terra pode vir só como "Itália". Testado em um caso, em 29/12/2026: a busca pelo nome não mostrou nada, e o pedido trouxe 13 páginas. Dica de [yan-provenzano](https://github.com/yan-provenzano), na issue [456](https://github.com/jotage0410/genealogia-brasil/issues/456).
 
@@ -506,6 +543,18 @@ A Diocese de São Sebastião do Rio de Janeiro foi criada em **1676** (Arquidioc
 Na capital, a **Cúria Metropolitana do Rio de Janeiro** concentra livros antigos e processos matrimoniais de muitas freguesias históricas. Antes de procurar no cartório, identifique a **freguesia** onde a família morava: na cidade do Rio do século 19, o bairro costuma corresponder a uma freguesia específica (Sacramento, Candelária, Santa Rita, São José, Santana, Santo Antônio, Glória, Lagoa, Engenho Velho, São Cristóvão, Inhaúma, Irajá, Jacarepaguá, Campo Grande, Guaratiba ou Ilha do Governador).
 
 O pedido ao arquivo da Cúria do Rio é só pelo formulário de [catedral.com.br/arquivo](https://catedral.com.br/arquivo), com prazo informado de até 45 dias. Por e-mail, foi recusado. Visto em dezembro de 2026; ainda sem resposta. Dica de [erickbretas](https://github.com/erickbretas), na issue [477](https://github.com/jotage0410/genealogia-brasil/issues/477).
+
+### Evangélicos da cidade do Rio: a Igreja Evangélica Fluminense, desde 1858
+Serve para achar família evangélica do século 19, que não está nos livros católicos. A igreja guarda o acervo no Centro de Memória Viva, Biblioteca Fernandes Braga, na rua Camerino, 102, no Centro. Há atas de membros, pastores e diáconos, lista dos primeiros membros, pastas de famílias, arquivo de membros ativos, falecidos e desligados, diários do casal Kalley, jornais evangélicos e fotos.
+
+1. Leia o [artigo de 2025](https://revistaagcrj.rio.br/index.php/ojs/article/view/495) que descreve o acervo, grátis, para ver o que há em cada sala.
+2. Peça a consulta. O artigo diz que é com hora marcada. Leve o nome, o ano aproximado e o papel que cita a igreja.
+3. Pergunte também pela certidão de casamento do pastor. Pelo [Decreto 3.069, de 1863](https://www2.camara.leg.br/legin/fed/decret/1824-1899/decreto-3069-17-abril-1863-555008-publicacaooriginal-74026-pe.html), artigo 37, ela devia dizer os nomes dos pais e das mães dos noivos.
+4. Não achou? O mesmo decreto, artigo 19, punha o livro de casamentos de não católicos a cargo do secretário da Câmara Municipal. Pergunte no arquivo municipal.
+
+Exemplo inventado: um registro civil diz que Bento Jatobá e Rosa Curió casaram "na Igreja Protestante Fluminense". Peça o casamento à biblioteca da igreja.
+
+*Engana* de quatro jeitos. O artigo não cita livro de casamentos. A falta do nome dos pais não anulava o casamento (artigo 38), então a certidão pode não trazer. A digitalização estava em andamento, e nada apareceu aberto na internet. E os telefones e e-mails da igreja variam de uma lista para outra: confira antes. O arquivo de membros também tem gente viva: peça só quem já morreu. Lidos o artigo e o decreto em 01/01/2027. A consulta ao acervo não foi testada. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [1275](https://github.com/jotage0410/genealogia-brasil/issues/1275).
 
 ## Cuidados daqui
 

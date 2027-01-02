@@ -13,10 +13,10 @@
 - [bahia.md](bahia.md): o guia mais completo, porque foi onde este método nasceu. Serve de exemplo para os outros.
 - [ceara.md](ceara.md): guia curto, montado pelo Claude. Mostra que dá para começar com pouco.
 - [distrito-federal.md](distrito-federal.md): guia curto, feito por [t1zzo](https://github.com/t1zzo). Quem morava ali antes de Brasília: a que município de Goiás cada fazenda pertencia, e onde estão os livros de igreja desde 1749.
-- [espirito-santo.md](espirito-santo.md): guia curto. Donos de terra de Cachoeiro do Itapemirim em 1920, com o passo a passo para ler o PDF, e o catálogo dos livros de cartório do Arquivo Público.
+- [espirito-santo.md](espirito-santo.md): guia curto. Donos de terra de Cachoeiro do Itapemirim em 1920, com o passo a passo para ler o PDF, o catálogo dos livros de cartório do Arquivo Público e os cartórios de Mantenópolis, Barra de São Francisco e Cotaxé.
 - [goias.md](goias.md) e [sergipe.md](sergipe.md): guias curtos, de issues de [heitordelima](https://github.com/heitordelima). Jornais, donos de terra, inventários dos Tribunais de Justiça, qual cartório procurar em Anápolis e em Aracaju, e os batismos de Riachão do Dantas.
 - [mato-grosso-do-sul.md](mato-grosso-do-sul.md): guia curto. Jornais do Instituto Histórico, com proclamas e pedidos de terra, a página de cada município no livro dos donos de terra de 1920 e os livros da diocese de Três Lagoas.
-- [maranhao.md](maranhao.md): guia curto, começado por Viana. Registro civil, inventários e testamentos no FamilySearch, com os anos que há e os que faltam.
+- [maranhao.md](maranhao.md): guia curto, começado por Viana. Registro civil, inventários e testamentos no FamilySearch, com os anos que há e os que faltam. Em São Luís e no Rosário, os livros de igreja guardados com o nome de outra cidade.
 - [mato-grosso.md](mato-grosso.md): guia curto. Como procurar no catálogo do Arquivo Público e no Diário Oficial desde 1967, os moradores de Cuiabá em 1890 e a página de cada município no livro dos donos de terra de 1920.
 - [para.md](para.md): guia curto, começado por uma indicação de fora. Uma issue já basta para um estado entrar.
 - [paraiba.md](paraiba.md): guia curto, feito por [ednancosta](https://github.com/ednancosta). Traz livros de terra, relatórios e as igrejas do sertão.
