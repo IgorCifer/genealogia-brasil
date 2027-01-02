@@ -673,6 +673,34 @@ A mesma entrada tem cartório de Rio Preto, Cedral, Uchoa, Nova Aliança, Tanabi
 
 Exemplo inventado: `"Rita Maria do Curió"`, entre aspas, no livro 004634152. *Engana* porque faltam os batismos de 1890 a 1895, algumas folhas têm cadeado e o título do livro erra os anos. Testado em 30/12/2026: abri os batismos e os casamentos; dos livros 004634153 em diante, só vi os anos na lista.
 
+### Santa Cruz do Rio Pardo e Palmital: casamentos dentro de um filme só
+Serve para achar os pais e a origem de quem casou no oeste paulista entre 1912 e 1926, inclusive imigrante. Os casamentos da **capela de Palmital** estão num filme cujo título só fala em Santa Cruz do Rio Pardo, Bernardino de Campos e Timburi. Quem procura por "Palmital" na lista de livros não o encontra.
+
+No [filme 004594909](https://www.familysearch.org/pt/search/film/004594909), com conta grátis:
+
+| Imagens | O que tem |
+|---|---|
+| 6 a 97 | casamentos da capela de Santa Cruz do Palmital, 1915 a 1926; índice à mão, pelo nome do marido, nas imagens 6 a 12 |
+| 102 a 211 | matriz de Santa Cruz do Rio Pardo, abril a dezembro de 1912 |
+| 217 a 333 | matriz, 1913 |
+| 339 a 380 | matriz, 1914 |
+| 381 a 431 | matriz, 1915; depois segue 1916 |
+
+1. Use a busca de texto completo, presa ao filme: `https://www.familysearch.org/pt/search/full-text/results?q.groupName=004594909&q.text=SOBRENOME`.
+2. Não veio? Folheie pela data, com a tabela acima. Os registros da matriz trazem idade, pais, lugar de batismo e testemunhas.
+3. Para antes de abril de 1912, faça a mesma busca no filme 004594908, que tem casamentos de Santa Cruz e de Bernardino de Campos.
+
+**Exemplo inventado:** Bento Jatobá casou em Santa Cruz em maio de 1913, e a busca comum não o mostra. A busca presa ao filme, com `Jatobá`, traz a página. Se a máquina leu "Jatolá", abra a imagem 217 e avance até maio.
+
+**Quando engana:**
+- A máquina erra nomes. Zero na busca não prova nada: folheie.
+- No filme 004594908 não vimos as folhas 117 a 128 do livro 5, de fevereiro e março de 1912.
+- Há imagens com cadeado entre um livro e outro, e o visualizador trava nelas. Volte à grade e abra a imagem seguinte.
+- Depois de várias buscas seguidas, o site pode mostrar "Faça sua busca novamente". Pare e volte mais tarde.
+- Campos Novos Paulista, ali perto, não tem casamentos de 1910 a 1915 no site. Da igreja de lá, o [catálogo](https://www.familysearch.org/pt/search/catalog/koha:212026) só traz batismos de 1910 a 1912 e de 1943 a 1944.
+
+Testado em 01/01/2027: folheamos a matriz de abril de 1912 a dezembro de 1915. Um sobrenome raro lido num casamento de 1915 não veio na primeira página da busca comum, mas veio na de texto completo presa ao filme. De Palmital, só lemos parte do índice à mão.
+
 ### Itaporanga e Coronel Macedo: a igreja abre, o cartório tem cadeado
 Serve para famílias do sudoeste do estado, na divisa com o Paraná. Coronel Macedo foi distrito de Itaporanga até 1964, então os batismos da capela de lá estão nos livros de Itaporanga.
 
