@@ -282,6 +282,17 @@ Exemplo inventado: você procura Jacinto, nascido por volta de 1840. Em 60 image
 
 *Engana* porque há muitos meninos com o mesmo nome (confira sempre os pais no assento), o nome é pequeno numa tela cheia e passa batido (releia a tela antes de avançar), e "não vi" não prova que não está. Testado em 29/12/2026, num livro de batismos português do começo do século 19, no [Digitarq](https://digitarq.arquivos.pt): 60 imagens vistas em 12 telas, e o assento procurado apareceu, confirmado pelos nomes dos pais. Dica de [erickrusty](https://github.com/erickrusty), no [PR 642](https://github.com/jotage0410/genealogia-brasil/pull/642).
 
+**A margem não ajuda? Leia só a primeira linha de cada assento.** Serve quando a margem está vazia, cortada ou traz um nome comum demais. No século 19 a primeira linha do batismo costuma dizer a criança, o pai e a mãe.
+
+1. Confira em três ou quatro páginas que o padre segue essa ordem.
+2. Peça ao Claude um programa pequeno que endireite a foto, ache o vão em branco antes de cada assento, corte a primeira linha e junte 60 linhas numa folha, cada uma com o número da foto.
+3. **Antes de confiar, conte.** Em cinco ou seis páginas, compare o número de assentos com o de linhas cortadas.
+4. Leia as folhas e abra a página inteira só quando os pais baterem.
+
+Exemplo inventado: o batismo de Bento Jatobá, num livro de 260 fotos e uns 4 mil assentos, aparece na folha 31 de 70.
+
+*Engana* porque página torta e lombada escura fazem o programa pular assentos sem avisar. No primeiro teste, em sete páginas contadas à mão, faltavam 19 de 49; endireitar a página antes de cortar resolveu quase tudo. Sem essa conta, não escreva "não está no livro". Testado em 31/12/2026, em dois livros da mesma paróquia, com fotos abertas: dois batismos achados.
+
 ## Quando há dois livros do mesmo ato
 
 Uma cópia enviada a outra repartição pode resumir o registro. Se faltar o nome do pai, procure o livro da própria igreja. Os números dos assentos podem mudar de uma versão para outra.
