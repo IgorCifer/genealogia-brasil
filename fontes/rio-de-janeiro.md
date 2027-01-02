@@ -87,6 +87,36 @@ Serve para achar um nascimento na capital quando a busca por nome dá zero. São
 
 Testado em 30/12/2026 na 8ª: o índice "1906, Ago-1908, Fev" trouxe um nascimento que a busca por nome não mostrava, e o termo foi lido no livro. Também na 8ª, parte do índice de 1904 abriu; ali o nome procurado não estava. Das outras circunscrições, só vi os títulos, em 31/12/2026. Cascadura e Olaria não mostram índice de nascimento. Há também índices de casamento e de óbito nas 13, que não testei. Dica de [raffasoares-a11y](https://github.com/raffasoares-a11y).
 
+### Cidade do Rio: o índice das fichas de casamento do CBG
+O Colégio Brasileiro de Genealogia fichou casamentos da cidade do Rio. Segundo o [site](https://cbg.org.br/fichas-matrimoniais-do-rio-de-janeiro), são mais de 19 mil fichas do século 18, 80 mil casamentos do 19 e 12 mil fichas do 20. A busca é grátis e sem conta. Serve para saber se há ficha de um casal e ver o nome completo da noiva.
+
+1. Abra a página e desça até o campo de busca.
+2. Digite um nome e um sobrenome, sem aspas, e envie.
+3. Veja a tabela de noivas e noivos.
+4. Achou? A ficha é só para sócios. Ela traz pelo menos a paróquia, o livro e a folha, e às vezes pais e filhos. Sem ser sócio, procure o casamento nos livros da igreja com o nome completo.
+
+Exemplo inventado: "Jatobá Curió" mostra Ana Curió com Bento Jatobá.
+
+*Engana* porque a grafia foi modernizada: "Vianna" quase não acha nada, e "Viana" acha; "Christina" dá zero, e "Cristina" acha. A tabela não mostra o ano nem os pais. Testado em 01/01/2027: três casamentos que eu já conhecia estavam lá.
+
+### Jornais e Almanak Laemmert sem código de verificação
+O Internet Archive tem jornais do Rio que abrem sem conta e sem código. Servem quando a Hemeroteca da Biblioteca Nacional não abre, ou quando você já sabe o dia.
+
+| O que | Endereço |
+|---|---|
+| *Correio da Manhã*, número a número | [coleção](https://archive.org/details/correio-da-manha-newspaper) |
+| *Diário Carioca* | [coleção](https://archive.org/details/diario-carioca) |
+| *O Comércio do Porto*, com listas de portugueses mortos no Rio | [edições do século 19](https://archive.org/details/ocomerciodoporto) |
+| *Almanak Laemmert*. Usei de 1856 a 1889 | [volumes](https://archive.org/details/1884-idx_202605) |
+
+1. No *Correio da Manhã*, o endereço tem o ano e o número da edição, como em [CorreioDaManha_RJ_1950_17500](https://archive.org/details/CorreioDaManha_RJ_1950_17500).
+2. Abra uma edição, veja a data na primeira página e some ou tire números até chegar ao dia.
+3. Leia na imagem os avisos de missa, os inventários, os atos da Prefeitura e as pensões do Montepio.
+
+Exemplo inventado: o aviso de missa por Rita Curió é assinado pelo marido, Bento Jatobá, e pelos filhos Ana e Simão.
+
+*Engana* porque o texto automático erra letras e parte os nomes no fim da linha: um despacho que estava na página não apareceu na busca. Zero ali não prova nada. Testado em 31/12/2026: achei pensão, missa e um resumo de testamento, lidos na imagem.
+
 ### Cidade do Rio, freguesia de Santa Rita: dois índices de igreja
 Dão o livro e a folha em minutos, sem ler centenas de páginas. Conta grátis no FamilySearch, só imagem, sem busca por nome.
 
