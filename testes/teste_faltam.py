@@ -123,6 +123,11 @@ class Faltam(unittest.TestCase):
         self.assertEqual(self.item(self.le(self.bento(), diario=[busca(procurei="Bento Jatobá", anos="1840-1850", resultado="não achei")]), 2, "nascimento")["situacao"], "nunca", "outros anos")
         self.assertEqual(self.item(self.le(self.bento(), diario=[busca(procurei="óbito de Bento Jatobá", resultado="erro, fora do ar")]), 2, "óbito")["situacao"], "metade")
 
+    def test_frase_que_o_guia_manda_anotar_nao_e_achado(self):
+        for resultado, falta, quer in (("não está no livro", "", "zero"), ("não localizado", "", "zero"), ("não foi encontrado", "", "zero"), ("não deu para ver", "abril a agosto de 1901", "metade")):
+            i = self.item(self.le(self.bento(), diario=[busca(procurei="batismo de Bento Jatobá", anos="1900-1902", falta=falta, resultado=resultado)]), 2, "nascimento")
+            self.assertEqual(i["situacao"], quer, i["frase"])
+
     def janela(self, fato, *pessoas, pos=2):
         i = self.item(self.le([ficha(1, "Clara Jatobá", vivo=True), *pessoas]), pos, fato)
         return i["de"], i["ate"], faltam.quando(i)
