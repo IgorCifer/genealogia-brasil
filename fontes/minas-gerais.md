@@ -409,6 +409,35 @@ Em [Imagens, Campo Belo](https://www.familysearch.org/pt/records/images/search-r
 
 Visto em 30/12/2026: na lista há inventários de 1903, 1904 e 1914. Não abri nenhum.
 
+### Três Pontas, Campos Gerais e Córrego do Ouro: inventários, batismos e processos de casamento
+Serve para subir gerações no sul de Minas quando o casamento não diz os pais. Os inventários dali estão no [texto completo](https://www.familysearch.org/pt/search/full-text) do FamilySearch, com conta grátis, e as páginas que lemos abriram em casa, salvo algumas com restrição.
+
+**Comece pela jurisdição.** Campos Gerais era a freguesia do Carmo do Campo Grande, do termo de Três Pontas. Nos papéis que lemos, o Córrego do Ouro era freguesia do termo de Três Pontas em 1879 e distrito de Campos Gerais em 1915. Inventário antigo de Campos Gerais se procura em Três Pontas. Os do século 20 já aparecem com o título "Campos Gerais": vimos processos de 1907 a 1922, cada um num filme curto só dele.
+
+| Filme | O que é |
+|---|---|
+| [109258382](https://www.familysearch.org/search/film/109258382) | Três Pontas, inventários, título de 1844 |
+| [109294332](https://www.familysearch.org/search/film/109294332) | Três Pontas, inventários, 689 imagens; vimos 1865 |
+| [109295019](https://www.familysearch.org/search/film/109295019) | Três Pontas, inventários, título de 1870 |
+| [109258265](https://www.familysearch.org/search/film/109258265) e [109295022](https://www.familysearch.org/search/film/109295022) | Três Pontas, inventários, títulos de 1879 |
+| [109258269](https://www.familysearch.org/search/film/109258269) | Três Pontas, inventários, testamentos e partilhas de 1855 a 1899, 914 imagens |
+| [109295023](https://www.familysearch.org/search/film/109295023) | Três Pontas, divisões de terra, com papéis de 1857 |
+| [004349219](https://www.familysearch.org/search/film/004349219) | Córrego do Ouro, batismos de janeiro de 1920 a agosto de 1932; a imagem que tentamos tem restrição |
+| [008161433](https://www.familysearch.org/search/film/008161433) | Campos Gerais, cartório: item 8, casamentos de 1890 a 1939; item 10, óbitos de 1900 a 1939. As imagens que tentamos não abriram em casa |
+
+1. No texto completo, ponha `+` antes de cada nome e escreva "Três Pontas" no lugar.
+2. Deu pouco? Repita com "Campos Gerais" e com cada grafia do sobrenome.
+3. Achou o processo? Volte à primeira folha e leia até o título de herdeiros.
+4. Não veio nada? Abra o filme do ano e vá de capa em capa. Cada item é um processo.
+
+**O livro "Misto 1877-1899" não é livro de batismo nem de casamento.** O título da busca, "Campos Gerais, Misto 1877-1899", engana. O catálogo o descreve como "Processos matrimoniais": são os papéis que os noivos entregavam ao padre, com dispensas de parentesco. Um deles trazia os pais **e os quatro avós** dos noivos.
+
+**Exemplo inventado:** o casamento de Bento Jatobá, de 1887, não aparece. No volume misto está o pedido de dispensa dele com Rita Curió, prima em segundo grau. Para explicar o parentesco, o padre escreveu o nome dos avós dos dois.
+
+**Quando engana:** o título do filme traz um ano só, mas há processos de outros anos dentro dele. O ano do catálogo também não é o da morte: o processo pode começar bem depois. O índice do cartório dá anos impossíveis, como 1820 num livro que começa em 1890. Campos Gerais também aparece no lugar de outras cidades.
+
+Testado em 01/01/2027: lidas na imagem páginas de processos de seis ou mais anos, entre 1844 e 1922, e uma do volume misto. O resto desse volume foi lido só no texto automático. Os outros filmes da tabela vieram da busca ou do catálogo, e nenhum foi lido inteiro. Dica de [julioy1](https://github.com/julioy1).
+
 ## Presencial
 
 **Arquivo Público Mineiro (APM)**, em Belo Horizonte ([arquivopublico.mg.gov.br](https://www.arquivopublico.mg.gov.br), página abriu em 27/12/2026). Guarda os fundos da Secretaria de Governo da Capitania e da Província, listas nominativas, registros de terras e processos criminais. Confira agendamento e regras de consulta na página oficial antes de viajar.
