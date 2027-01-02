@@ -53,6 +53,18 @@ python3 ferramentas/arvore/monta.py minha-familia/arvore/dados minha-familia/arv
 
 O programa nunca muda os seus dados. O que estiver fora do formato é pulado, e um aviso aparece na tela. Leia os avisos.
 
+### Fotos em arquivos separados
+
+Para servir uma árvore com muitas fotos em um site, use `--midia-externa`. Sem essa opção, continua saindo um HTML só para abrir sem internet ou mandar como arquivo.
+
+```sh
+python3 ferramentas/arvore/monta.py exemplo/arvore/dados --sem-vivos --midia-externa
+```
+
+O exemplo gera `arvore-sem-vivos.html` e a pasta `arvore-sem-vivos.html-midia` ao lado. Sirva os dois juntos no mesmo endereço do site, por HTTP ou HTTPS. O navegador baixa as fotos conforme precisa. O programa tira os metadados das fotos como na versão de arquivo único e grava uma cópia só de cada imagem igual.
+
+Se sobram fotos da montagem anterior, o programa para, mesmo ao voltar para o HTML único. Monte em uma pasta nova ou mova a pasta de mídia anterior para fora do site. Ao atualizar a publicação, retire também os arquivos da versão antiga. Use `--sem-vivos` para compartilhar e confira os dados e as fotos antes. Nunca publique uma versão feita com `--com-vivos`.
+
 ## Quem está vivo
 
 A página protege quem está vivo:

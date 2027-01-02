@@ -4,6 +4,7 @@
   python3 teste_monta.py
 """
 import base64, contextlib, datetime, io, json, pathlib, re, shutil, struct, subprocess, sys, tempfile, unittest, zlib
+from urllib.parse import unquote
 
 AQUI = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
@@ -1100,9 +1101,14 @@ class FotoLimpa(Base):
         return b'\xff\xd8' + parte(0xE0, b'JFIF\0\1\1\0\0\1\0\1\0\0') + parte(0xE1, b'Exif\0\0' + self.exif(vira)) + parte(0xE1, b'http://ns.adobe.com/xap/1.0/\0APARELHO') + parte(0xE2, b'ICC_PROFILE\0\1\1COR') + \
             parte(0xFE, b'COMENTARIO') + parte(0xDB, b'\0' * 65) + parte(0xDA, b'\1\1\0\0\x3f\0') + b'IMAGEM\xff\x00\xff\xd0MAIS' + b'\xff\xd9' + b'VIDEO-ESCONDIDO'
 
-    def png(self):
+    def png(self, medida=None):
         parte = lambda tipo, dados: len(dados).to_bytes(4, 'big') + tipo + dados + zlib.crc32(tipo + dados).to_bytes(4, 'big')
-        return b'\x89PNG\r\n\x1a\n' + parte(b'IHDR', b'\0' * 13) + parte(b'tEXt', b'Autor\0APARELHO') + parte(b'eXIf', self.exif()) + parte(b'IDAT', b'IMAGEM') + parte(b'IEND', b'')
+        cabeca, imagem = b'\0' * 13, b'IMAGEM'
+        if medida:
+            w, h = medida
+            cabeca = struct.pack('>2I5B', w, h, 8, 6, 0, 0, 0)
+            imagem = zlib.compress((b'\0' + b'\xff\x00\x00\x80' * w) * h)
+        return b'\x89PNG\r\n\x1a\n' + parte(b'IHDR', cabeca) + parte(b'tEXt', b'Autor\0APARELHO') + parte(b'eXIf', self.exif()) + parte(b'IDAT', imagem) + parte(b'IEND', b'')
 
     def webp(self):
         parte = lambda tipo, dados: tipo + struct.pack('<I', len(dados)) + dados + b'\0' * (len(dados) % 2)
@@ -1142,6 +1148,59 @@ class FotoLimpa(Base):
         self.assertNotIn(b'SECRETA', dentro)
         self.assertIn(b'IMAGEM', dentro)
         self.assertEqual((self.fotos / 'a.jpg').read_bytes(), self.jpeg(), 'o arquivo da pessoa não muda')
+
+    def monta_arquivo(self, saida, *opcoes):
+        with contextlib.redirect_stdout(io.StringIO()):
+            monta.main([str(self.dados), str(self.fotos), str(saida), *opcoes])
+        return dados_de(saida.read_text('utf-8'))
+
+    def test_midia_externa_grava_as_mesmas_fotos_limpas_uma_vez(self):
+        jpeg = self.jpeg().replace(b'\xff\xda', b'\xff\xc0\x00\x0b\x08\x00\x20\x00\x30\x01\x01\x11\x00\xff\xda', 1)
+        png = self.png((40, 20))
+        webp = self.webp()
+        fotos = {'retrato.png': jpeg, 'copia.jpg': jpeg + b'outra sobra', 'transparente.png': png, 'papel.webp': webp}
+        for nome, b in fotos.items():
+            (self.fotos / nome).write_bytes(b)
+        self.grava(pessoas=[{'pos': 1, 'nome': 'Bento Jatobá', 'anos': '1840 a 1901'}],
+                   documentos=[{'slug': f'foto-{i}', 'titulo': 'Retrato', 'tipo': 'foto', 'ano': 1890, 'foto': nome}
+                               for i, nome in enumerate(fotos)])
+        saida = self.pasta / 'árvore #1.html'
+        pasta = saida.with_name(saida.name + '-midia')
+        dentro = self.monta_arquivo(saida)
+        self.assertFalse(pasta.exists())
+        self.assertNotIn('medidas_fotos', dentro)
+        fora = self.monta_arquivo(saida, '--midia-externa')
+        self.assertEqual(fora['fotos']['retrato.png'], fora['fotos']['copia.jpg'])
+        self.assertEqual(len(list(pasta.iterdir())), 3)
+        self.assertEqual(fora, self.monta_arquivo(saida, '--midia-externa'))
+        for nome, (ext, medidas) in zip(fotos, [('jpg', [32, 48]), ('jpg', [32, 48]), ('png', [20, 40]), ('webp', [1, 1])]):
+            with self.subTest(nome):
+                url = fora['fotos'][nome]
+                self.assertRegex(url, r'^%C3%A1rvore%20%231\.html-midia/[0-9a-f]{64}\.' + ext + '$')
+                b = (saida.parent / unquote(url)).read_bytes()
+                self.assertEqual(b, base64.b64decode(dentro['fotos'][nome].split(',')[1]))
+                self.assertNotIn(b'APARELHO', b)
+                self.assertEqual(fora['medidas_fotos'][url], medidas)
+                self.assertEqual((self.fotos / nome).read_bytes(), fotos[nome])
+
+    def test_midia_externa_nao_mistura_as_fotos_das_versoes(self):
+        (self.fotos / 'perfil.png').write_bytes(self.png())
+        self.grava(pessoas=[{'pos': 1, 'nome': 'Rita Curió', 'vivo': True, 'retrato': 'perfil.png'}])
+        publica, privada = (self.pasta / n for n in ('publica.html', 'privada.html'))
+        comum = self.monta_arquivo(publica, '--midia-externa')
+        self.assertFalse(comum['fotos'])
+        dados = self.monta_arquivo(privada, '--midia-externa', '--com-vivos')
+        url, = dados['fotos'].values()
+        foto = self.pasta / url
+        self.assertTrue(foto.is_file())
+        antes = privada.read_bytes()
+        with self.assertRaisesRegex(SystemExit, 'já tem outros arquivos'):
+            self.monta_arquivo(privada, '--midia-externa', '--sem-vivos')
+        with self.assertRaisesRegex(SystemExit, 'ficaram fotos de uma montagem anterior'):
+            self.monta_arquivo(privada, '--sem-vivos')
+        self.assertEqual(privada.read_bytes(), antes)
+        self.assertFalse(self.monta_arquivo(publica, '--midia-externa', '--sem-vivos')['fotos'])
+        self.assertFalse(list((self.pasta / 'publica.html-midia').iterdir()))
 
 
 class SemPrograma(Base):
