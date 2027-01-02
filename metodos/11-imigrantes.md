@@ -714,6 +714,32 @@ prova nada. A invocação pode ter mudado, ou a igreja pode ter sido capela de o
 registro: veja [toponímia e desmembramentos](19-toponimia-e-desmembramentos.md). E o catálogo da diocese
 mostra a paróquia de hoje, não a de 1850.
 
+### Portugal: a freguesia certa pode estar no batismo do sobrinho
+Serve quando os papéis da sua linha dizem só "do Porto", ou trazem um lugar que não existe. Cada padre escrevia a terra do avô português de um jeito.
+
+1. Liste os irmãos do seu antepassado, filhos do mesmo português.
+2. Leia os batismos dos filhos de **cada um**, nos anos em que o padre escrevia os quatro avós.
+3. Ponha lado a lado como cada padre escreveu a terra do avô. Um dá só o nome da terra; outro dá o santo da igreja.
+4. Procure a freguesia no [tombo.pt](https://tombo.pt), pelo santo e pelo nome.
+5. Aldeia pequena? Folheie batismos, casamentos e óbitos juntos: costumam caber em poucas fotos.
+
+Exemplo inventado: num batismo, o avô Gaspar Sabiá é "do Concelho de Pitangueira". No de uma sobrinha é "da freguesia de Santa Luzia do Cedro, Bispado do Porto". Essa existe, e o batismo dele está lá.
+
+*Engana* porque "Arcebispado de Braga" não quer dizer distrito de Braga, e há freguesias de mesmo nome com santos diferentes. Testado em 01/01/2027, em livros do século 18 do Ceará: duas vezes a freguesia só saiu certa no batismo de um parente de lado.
+
+### Portugal: achou o batismo do emigrado? Leia a morte da mãe antes de subir
+Serve para saber se o menino de mesmo nome e data boa é mesmo quem veio para o Brasil.
+
+1. No batismo, pegue o nome da mãe.
+2. Procure o óbito dela nos 50 anos seguintes, na mesma freguesia.
+3. Leia o testamento, mesmo o falado. Ele diz quem ficou de herdeiro, quem está solteiro e quem está ausente.
+4. Compare com o que o seu antepassado fazia no Brasil naquele ano.
+5. Só depois suba para os avós.
+
+Exemplo inventado: Gaspar, batizado em 1702, parecia o avô que casou no Recife em 1731. Em 1745 a mãe morre na aldeia e deixa a casa ao "filho Gaspar, solteiro, que vive com ela". Não é ele.
+
+*Engana* porque pode haver dois irmãos com o mesmo nome, quando o primeiro morreu menino. Testado em 01/01/2027, em um caso: o óbito da mãe derrubou três gerações que eu já tinha subido.
+
 ### Açores: a família já montada e o passaporte
 Serve quando o papel do Brasil diz só a ilha, ou quando a foto do livro não abre.
 
