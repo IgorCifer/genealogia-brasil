@@ -33,12 +33,12 @@ Os caminhos de 72 em diante estão na ordem em que chegaram. Esta tabela junta t
 | **Cristão-novo**, Inquisição | 102, 109 |
 | **Padre** na família | 27, 73 |
 | **Jornal**, diário oficial, almanaque | 22, 23, 24, 50, 92, 100, 110, 120, 125, 127 |
-| **Terra**, inventário, escritura | 21, 25, 37, 55, 65, 136, 145, 175 |
+| **Terra**, inventário, escritura | 21, 25, 37, 55, 65, 136, 145, 175, 177 |
 | **Livro, tese** ou folheto sobre a família | 26, 61, 62, 64, 68, 114, 127 |
 | Nome de **rua**, homenagem | 49, 120 |
 | **Ficha da árvore coletiva**: repetida, errada, filho que falta | 3, 19, 58, 70, 77, 78, 118, 134 |
 | Árvore ou **site de outra pessoa** | 28, 135 |
-| **Pedir** a cartório, cúria ou arquivo | 33, 69, 79, 90, 106, 152 |
+| **Pedir** a cartório, cúria ou arquivo | 33, 69, 79, 90, 106, 152, 177 |
 | **Já tentei tudo** | 72, 92, 93, 94, 124 |
 
 Tem uma ideia nova? Leia antes os caminhos da linha dela: o mesmo pode estar escrito com outras palavras. Ideia de [almeidafb](https://github.com/almeidafb), na [issue 676](https://github.com/jotage0410/genealogia-brasil/issues/676).
@@ -245,5 +245,7 @@ Tem uma ideia nova? Leia antes os caminhos da linha dela: o mesmo pode estar esc
 
 176. Deu zero numa cidade e você já testou o estado inteiro? O estado quase sempre responde, então esse teste não separa filtro quebrado de acervo que não existe. Refazer a **mesma** busca, com o **mesmo** filtro, numa cidade **vizinha** de porte parecido: se a vizinha responde e a sua não, o zero deve ser de acervo, ou a sua cidade está no site com outro nome; se as duas dão zero, o problema é o filtro ou a grafia do lugar. Exemplo inventado: casamentos Jatobá em Vila do Cedro dão zero, e com o sobrenome mais comum também, o que parece filtro quebrado; o mesmo filtro em Vila das Pedras devolve 33 casamentos, e o Cedro é que não tem nada indexado. Engana quando a vizinha era de outro município, comarca ou diocese na época. Passo a passo em [FamilySearch](03-familysearch-buscar.md#teste-de-cobertura-a-cidade-vizinha-diz-mais-que-o-estado-inteiro). Testado em 31/12/2026, em dois municípios vizinhos do interior do Rio de Janeiro. Dica de [amenoarnt](https://github.com/amenoarnt).
 177. Faltam os pais de alguém, ou o nome certo do cônjuge, e o batismo, o casamento e o óbito da pessoa não aparecem? Parar de procurar a pessoa e buscar o **batismo de cada filho**, na paróquia onde a família morava. Ali os pais são declarados poucos meses depois do parto, e alguns padres anotavam também os avós. Exemplo: o casamento de Bento Jatobá e Rita Curió não está em lugar nenhum, e o batismo do filho Gaspar, em 1882, nomeia os dois. Engana: o batismo do filho prova quem são os pais **dele**; só chega aos pais de Bento quando traz os avós. Filho natural ou exposto pode vir sem o pai. Testado em 31/12/2026: três passos que estavam como prováveis ficaram provados assim.
+
+177. Vai pedir um testamento ou uma escritura e não sabe que livros o cartório tem? Ler antes a **ata de correição**, o relatório da fiscalização que a corregedoria do tribunal faz no cartório. No Paraná, há atas abertas em PDF. Buscar na internet `site:tjpr.jus.br` com "correição", "Tabelionato de Notas" e o nome da comarca, e depois trocar por "Ofício Cível". No PDF, procurar "testamento" e anotar o número do livro em uso e a data do ato examinado. Número baixo quer dizer poucos livros: o nº 1 pode ser antigo, e é por ele que se pergunta. Olhar também a ata da vara cível, que pode ter outro livro, o de registro de testamentos. Exemplo inventado: o óbito de 1912 diz que Bento Jatobá deixou testamento. A ata de 2019 mostra o tabelionato no livro 2 de testamentos. O pedido vai direto ao livro 1, com o óbito junto, porque a ata lembra que a certidão só sai com prova da morte de quem testou. Engana: a ata não diz em que ano o livro começou, a numeração pode ter recomeçado, e ela não prova que o testamento existe. Testado em 01/01/2027, em três atas de uma comarca do interior do Paraná: as três citam livro de testamentos. Nenhum pedido foi respondido ainda. Em outros estados, não testei.
 
 Descobriu outro? Entra aqui, com o próximo número. Ponha o número também na tabela [Achar pelo assunto](#achar-pelo-assunto).
