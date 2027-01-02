@@ -113,6 +113,17 @@ Exemplo inventado: Bento Jatobá foi batizado em Castro em 1855. O livro não es
 
 *Engana* porque o filme vizinho pode ser de outra cidade: leia na folha o nome da vila. Testado em 29/12/2026: no `005702147`, os assentos dizem "Matriz desta Villa de Castro" e citam bairros de lá, e a busca por um nome de mãe trouxe batismos que li na imagem. Dos outros dois números só vi o catálogo, não abri. Algumas imagens do começo do livro são restritas. Dica de [otavioxfran](https://github.com/otavioxfran), no [PR 449](https://github.com/jotage0410/genealogia-brasil/pull/449).
 
+**Castro e Tibagi: há dispensas de casamento de 1861 guardadas como "Leme, São Paulo".** Serve quando o casamento diz que os noivos eram parentes e você quer saber por qual avó ou avô. O processo conta o que o assento não diz.
+
+1. No casamento, procure a palavra "dispensados" e o grau, como "terceiro grau de consanguinidade".
+2. Com a conta aberta, abra o grupo de imagens [`004004615`](https://www.familysearch.org/pt/records/images/search-results?page=1&imageGroupNumbers=004004615): "Leme. Registros de casamento 1861, Dispensas matrimoniais 1861", 722 imagens, do Arquivo da Cúria Metropolitana de São Paulo.
+3. Para procurar por nome, use o texto completo preso ao grupo: `https://www.familysearch.org/pt/search/full-text/results?q.surname=Jatoba&q.groupName=004004615&count=100`. Sem prender ao grupo, marque São Paulo, e não Paraná, no lugar.
+4. Achou a folha? Leia o processo inteiro. Ele junta petição, certidões de batismo, testemunhas e sentença. A petição explica de quem cada noivo descende.
+
+Exemplo inventado: o casamento de Bento Jatobá e Rita Curió diz só "segundo grau". A petição conta que a mãe dele, Ana, e a mãe dela, Lina, eram irmãs.
+
+*Engana* porque só um processo foi lido, e era de Tibagi e Castro: o resto do volume pode ser de outros lugares. Filtro de ano na busca fez o site recusar o pedido, e a recusa parece zero. Testado em 01/01/2027: a petição foi lida na imagem; as outras folhas do processo, só na transcrição. Um sobrenome comum, preso ao grupo, trouxe 67 folhas.
+
 **Piraí do Sul: livros de igreja que aparecem como "Piraí, Rio de Janeiro".** Serve para quem procura batismo ou casamento em Piraí do Sul e não acha os livros com o nome certo. Serve também para quem é do sul fluminense não tomar por seu um registro do Paraná.
 
 1. Na busca por texto do FamilySearch, procure o nome sem marcar o Paraná. O livro vem com o título "Piraí, Rio de Janeiro", entre 1860 e 1926.
