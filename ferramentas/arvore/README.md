@@ -393,6 +393,8 @@ O botão "Copiar o texto" leva a história inteira como texto, com negrito e it�
 
 `quem` diz quem aparece no alto da história. `liga` diz em que fichas ela aparece.
 
+`anos` é texto livre e põe as histórias em ordem, da mais antiga para a mais nova. Vale a primeira data escrita: `1908 a 1927`, `década de 1950`, `cerca de 1950 em diante`, `antes de 1437`. Século vale em romano ou em número e conta do primeiro ano dele: `século XVII` é 1601. História sem data vai para o fim, e no empate fica a ordem do arquivo.
+
 Tipos de bloco:
 
 | `t` | O que é | Campos |
@@ -574,10 +576,10 @@ python3 ferramentas/arvore/teste_monta.py
 
 Se houver Node no computador, ele também confere quem é parente de quem na página (`js/1b-familia.js`).
 
-O recorte de um lado só e o lugar dos primos têm testes que só precisam do Node:
+O recorte de um lado só, o lugar dos primos e a ordem das histórias têm testes que só precisam do Node:
 
 ```sh
-node --test ferramentas/arvore/testes/testa_recorte.mjs ferramentas/arvore/testes/testa_sobrinhos.mjs
+node --test ferramentas/arvore/testes/testa_recorte.mjs ferramentas/arvore/testes/testa_sobrinhos.mjs ferramentas/arvore/testes/testa_ordem_historias.mjs
 ```
 
 O teste da página abre um navegador de verdade e precisa do Node e do Playwright:
