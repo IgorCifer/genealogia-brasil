@@ -243,6 +243,31 @@ Serve para quem casou na igreja em Tibiriçá, hoje distrito de Bauru, e não ap
 
 Testado em 01/01/2027: li na imagem um casamento da capela, de 1932, e a transcrição automática de novembro de 1925 a junho de 1926. O resto do livro não folheei.
 
+### Taquaritinga e Jurema: onde cada livro de casamento começa e termina
+Jurema, hoje Jurupema, era capela da paróquia de São Sebastião de Taquaritinga. Os casamentos das duas estão em dois filmes do [catálogo 166856](https://www.familysearch.org/pt/search/catalog/koha:166856) do FamilySearch. Serve para não dar por lido um livro que continua no outro filme.
+
+| Filme | Imagens | O que é |
+|---|---|---|
+| [004633140](https://www.familysearch.org/search/film/004633140) | até a 666 | Matriz de Taquaritinga, casamentos de 1899 até maio de 1921 |
+| [004633141](https://www.familysearch.org/search/film/004633141), item 1 | 5 a 62 | continuação da matriz, de 19/05/1921 a 21/10/1922. Inclui atos da capela de Santa Ernestina |
+| [004633141](https://www.familysearch.org/search/film/004633141), itens 2 e 3 | | óbitos de 1912 a 1920, segundo o catálogo |
+| [004633141](https://www.familysearch.org/search/film/004633141), itens 4 e 5 | 235 a 311 | Jurema, casamentos de 04/01/1913 a 11/12/1920. Muitos foram na capela de Santo Antônio de Pádua, e alguns citam Fernando Prestes ou Cândido Rodrigues |
+
+1. Entre na conta grátis e abra o filme pelo ano do casamento.
+2. Leia o nome dos noivos na margem. É mais rápido que o texto do termo.
+3. Casou em 1921? Veja o fim do primeiro filme e o começo do segundo.
+4. Não achou na matriz? Procure em Jurema, e o contrário também.
+
+**Exemplo inventado:** Bento Jatobá casou em junho de 1921. O filme 004633140 termina em maio, e parece que o casamento não existe. Ele está no outro filme, no item 1.
+
+**Quando engana:**
+- Algumas imagens têm cadeado: 562 a 566 e 668 a 670 no primeiro filme; 1 a 4 e 63 no segundo.
+- Há tinta apagada perto do fim do primeiro filme.
+- O texto automático erra nomes: um casamento que está no livro pode não aparecer na busca.
+- Neste catálogo não há livro de Jurema depois de 11/12/1920, nem da matriz depois de 21/10/1922.
+- O cartório de Jurema (filme 008152569, de 1912 a 1922) não abriu em casa.
+
+Testado em 29 e 30/12/2026: percorridos os casamentos de janeiro de 1919 a outubro de 1922 na matriz e os de 1918 a 1920 em Jurema, quase todos pelo texto automático. Lemos na imagem cerca de dez páginas, entre elas as do começo e do fim dos livros. O resto não foi folheado. Dica de [julioy1](https://github.com/julioy1).
 
 ### Cerquilho: o livro que aparece como Tupã
 
