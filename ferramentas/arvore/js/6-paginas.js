@@ -290,7 +290,7 @@ function eventos() {
     for (const [c, v, r1, r2] of [['nasc', 'Nasce', /nasc/i, /registrad|^quem nasceu/i], ['morte', 'Morre', /morr|óbito|falec/i, /falecid|finad|^quem (?:já )?(?:morreu|faleceu)/i]]) {
       const z = p[c]; if (!z || !z.ano || tem(z.ano, r1) || temDoc(z.ano, r2)) continue;
       if (c === 'nasc' && /^batizad/i.test(z.texto || '') && (tem(z.ano, /batizad/i) || temDoc(z.ano, /batizad/i))) continue; // só se sabe o batismo, e ele já está na lista
-      const limite = /^(?:(?:nasceu|morreu|(?:foi )?(?:batizad|registrad|sepultad|enterrad)[oa])\s+)?(?:entre|antes|depois)\b/i.test(z.texto || ''); // "antes de 12/11/1870" não é o dia
+      const limite = /^(?:(?:nasceu|morreu|(?:foi )?(?:batizad|registrad|sepultad|enterrad)[oa])\s+)?(?:(?:entre|antes|depois|após|a partir)\b|(?:na )?d[ée]cada de|(?:em )?(?:(?:cerca|por volta) de )?(?:\d{1,2}\/){0,2}\d{4}\s+ou\s+(?:\d{1,2}\/){0,2}\d{4})/i.test(z.texto || ''); // "antes de 12/11/1870" não é o dia
       ev.push({ ano: z.ano, data: limite ? '' : (/\d{2}\/\d{2}\/\d{4}/.exec(z.texto) || [''])[0], titulo: `${v} ${nomeCru(p.pos)}`, gente: [p.pos], lugar: z.lugar, obs: limite || /cerca|por volta|provável|segundo|\?/.test(z.texto || '') ? z.texto : '' });
     }
   }
