@@ -198,6 +198,31 @@ Exemplo inventado: o batismo de Bento Jatobá está numa imagem coberta de azul,
 
 *Engana* porque não abre imagem com cadeado, e não se deve tentar: imagem fechada é no [centro FamilySearch](03-familysearch-buscar.md#porta-fechada). O endereço é interno do site e pode mudar sem aviso; se parar de funcionar, volte ao visor e tente ler aproximando a imagem. Testado em 30/12/2026, numa imagem aberta de um livro de batismos de 1925 da Diocese de Registro (SP): no visor o realce cobria os três assentos da página, e pela foto sozinha os três ficaram legíveis.
 
+## Ler não é supor: como tentar derrubar a própria leitura
+
+Em letra antiga, tinta fraca ou borrão, quem já sabe o nome esperado acaba "vendo" esse nome. Um nome suposto vira pessoa, e a pessoa ganha pais e avós que nunca existiram.
+
+1. **Amplie antes de ler.** Foto da tela inteira não serve para conferir nome.
+2. **Leia sem olhar a resposta.** Ficha da paróquia, índice e árvore de outra pessoa ficam fechados até a transcrição acabar.
+3. **Dê uma nota a cada nome, e não ao papel inteiro:** **claro** (dá para apontar cada letra), **parcial** (parte das letras; diga quais) ou **ilegível**.
+4. **Procure outras leituras.** Para cada nome, escreva pelo menos uma alternativa que caiba nas mesmas letras e compare com a mesma letra em outra palavra da página.
+5. **Releia outro dia, ou com outro leitor, às cegas.** `python3 ferramentas/verificar.py reler "NOME"` dá o pedido sem a resposta.
+6. **As leituras discordam?** Vale a dúvida, não a mais bonita. Escreva as duas.
+7. **Compare com a ficha só no fim.** Ela pode apoiar um nome parcial, e então a prova é "parcial, com apoio da ficha". Ela não transforma ilegível em lido.
+
+| Nota do nome | Até onde pode ir |
+|---|---|
+| claro, em duas leituras, uma delas às cegas | provado |
+| parcial, com outro papel independente que diz o mesmo | provável |
+| parcial, só com ficha, índice ou árvore de apoio | pista |
+| ilegível | nada: a pessoa não entra |
+
+**Exemplo inventado.** No casamento de 1690 lê-se "filho de M... Jat...". A árvore da internet diz Manoel Jatobá. Às cegas, outro leitor escreve "M[ilegível] Jat[ilegível]". Manoel, Miguel e Mathias cabem nas mesmas letras. O pai fica como pista, e não como Manoel Jatobá provado.
+
+*Engana* quando os dois leitores são o mesmo programa: podem errar igual. Nome que segura um ramo inteiro pede os olhos de uma pessoa, ou um segundo papel.
+
+Testado em 01/01/2027, em 94 papéis de igreja dos séculos 16 a 19, quase todos já lidos uma vez por quem sabia os nomes. Leitores às cegas, todos agentes de IA, leram na imagem. De 158 pessoas, 148 estavam como provadas; com a regra, ficaram 126. Dois prenomes não se liam, e as pessoas saíram da árvore: um deles só aparecia na ficha da paróquia. Um casamento anotado como dia 20, igual ao das árvores da internet, dizia "vuyto" (oito). E, em seis casos, o nome apagado se firmou em outro papel da mesma família, quase sempre o de um irmão: procure esse papel antes de desistir.
+
 ## Letra muito inclinada: endireite a imagem
 Serve quando a foto está nítida, mas a letra é tão deitada que nem você nem a transcrição automática leem. Antes de achar que a página está espelhada ou perdida, incline a imagem para o lado contrário.
 

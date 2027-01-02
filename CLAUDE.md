@@ -133,6 +133,12 @@ Sempre diga:
 
 Árvore on-line e índice são pista. Nome igual não é a mesma pessoa. Detalhes em `metodos/02-prova.md`.
 
+**Leitura não é suposição.** Vale para todo documento, e mais ainda para os antigos. Nome só conta como lido quando as letras estão ali, e não porque "devia ser" aquele.
+- Leia e releia, ampliado, e tente derrubar a própria leitura: escreva que outros nomes cabem nas mesmas letras.
+- Uma das leituras é às cegas, por quem não sabe o nome esperado.
+- Não deu para discernir? Escreva `[ilegível]`. Não complete com ficha da paróquia, índice ou árvore de outra pessoa.
+- Pessoa cujo nome não foi reconhecido nas letras **não entra na árvore** nem em página da família. O passo a passo está em `metodos/06-leitura-de-documentos.md`.
+
 ## Todo dia
 
 - Achado vai para a proposta do ramo, com link, palavras exatas e nível.
