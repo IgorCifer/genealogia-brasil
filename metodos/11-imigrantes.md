@@ -874,6 +874,32 @@ Serve para achar família de povoado, que some no meio de milhares de resultados
 
 **Quando engana:** no fim da lista voltam nomes parecidos de outros lugares. Ano tirado do processo é provável, não provado: dois casais podem ter o mesmo nome. Em livro de antes de 1700 o índice lê os nomes muito errado, e só a imagem resolve. As que tentamos só abrem num centro do FamilySearch. Testado em 31/12/2026: com o povoado vieram 8 fichas de um casal; só com "Granada", milhares.
 
+### Espanha: País Basco, subir pelos dois sobrenomes
+Serve quando você já sabe que a pessoa nasceu no País Basco e quer os pais, os avós e os irmãos. O [índice dos livros de igreja](https://www.artxibo.euskadi.eus/webartxi00-container/es/ad53aArchivoHistoricoWar/sacramentales/maintSimple?locale=es) é grátis, sem conta, e traz os **dois** sobrenomes do pai e da mãe. O segundo sobrenome é o da avó, e vira a chave da busca seguinte.
+
+1. Procure o batismo pelos dois sobrenomes da pessoa. Anote os dois do pai e os dois da mãe.
+2. Procure agora pelos dois sobrenomes do pai. Vêm os irmãos dele e, às vezes, o batismo dele.
+3. Repita com os dois sobrenomes do avô.
+4. Teste as grafias: *b* e *v*, *r* e *rr*, *i* e *y*, com e sem *h*.
+5. Veja também as abas de casamento e de óbito.
+6. O índice acabou? Procure um processo de fidalguia (*expediente de hidalguía*). Nele a pessoa provava de quem descendia, e o papel pode trazer pais e avós. Os da Biscaia podem estar no Archivo Histórico Provincial de Bizkaia, em Bilbao.
+
+**Exemplo inventado:** Bento Jatobá Curió, batizado em 1801, é filho de Simão Jatobá Sabiá. A busca "Jatobá" e "Sabiá" traz Simão, batizado em 1770, e três irmãos. Os pais de Simão dão os dois sobrenomes seguintes.
+
+**Quando engana:** o índice não mostra a imagem, então o que sai dele é pista até ler o livro. Em algumas paróquias ele começa tarde: veja de que ano é o registro mais antigo antes de acreditar no zero. Na primeira busca pode aparecer um aviso laranja: clique de novo em **Buscar**. Testado em 31/12/2026, em uma família da Biscaia: três gerações pelo índice. O processo de fidalguia nós vimos só em resumo. Dica de [dantaspg](https://github.com/dantaspg).
+
+### Espanha: Biscaia, gente comum no catálogo do Arquivo Foral
+Serve para achar a pessoa fora da igreja: processos, escrituras, comércio, famílias e câmaras. O [catálogo do Archivo Histórico Foral de Bizkaia](https://apps.bizkaia.eus/ARIT/) é grátis, sem conta, e traz um resumo de cada documento. O resumo pode dizer os pais, a mulher, o ofício e onde a pessoa estava.
+
+1. Escreva nome e sobrenome em **Texto** e clique em **Buscar**. Ele junta as palavras.
+2. O resultado vem separado por seções. Abra uma de cada vez.
+3. Anote a *signatura*: é o código para pedir a cópia ao arquivo.
+4. O desenho de uma câmera mostra o que tem imagem.
+
+**Exemplo inventado:** "Bento Jatobá" traz, na seção *Judicial*, a cobrança de uma dívida. O resumo dá o nome da mulher, Rita Curió, e diz que ele morava em outra vila.
+
+**Quando engana:** sobrenome basco também é nome de bairro, e homônimo é comum. Só separa as pessoas o resumo que cita mulher, pais ou lugar. Testado em 31/12/2026: buscas por nome e sobrenome, com os resumos abertos em seis seções. A maioria dos documentos não tinha imagem. Dica de [dantaspg](https://github.com/dantaspg).
+
 ### Espanha: Ronda (Málaga), o índice de nascimentos com pai e mãe, de 1841 a 1871
 Serve para achar os pais de quem nasceu em Ronda antes do registro civil, sem folhear o livro inteiro.
 
