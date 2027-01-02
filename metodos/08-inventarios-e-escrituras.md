@@ -136,6 +136,18 @@ Quando um herdeiro morava longe ou ninguém sabia dele, o juiz mandava chamar pe
 Exemplo inventado: Bento Jatobá morreu em 1930 na Vila do Ipê. Um edital de 1972 chama, no inventário dele, "Rita Jatobá Curió e seu marido". Rita era filha de Simão Jatobá, já morto. É apoio para dizer que Simão era filho de Bento, e os autos podem confirmar.
 
 *Engana* porque o edital quase nunca diz se o herdeiro é filho, neto ou sobrinho, e só chama quem estava ausente: a lista não é a família toda. A data do edital não é a da morte: prova só que a pessoa já tinha morrido. Herdeiro de edital recente pode estar vivo, e o nome dele não vai para página pública. Testado em 01/01/2027, no texto automático de 740 volumes do diário oficial da Bahia, com a imagem aberta nos achados: um inventário ainda corria 44 anos depois da morte, e uma sobrepartilha, 79 anos depois. Num terceiro, os seis herdeiros chamados tinham os nomes de seis filhos já conhecidos. Pedido dos autos, não testei.
+### O óbito não diz a mãe? Ela pode estar entre os herdeiros
+Serve para subir uma geração quando o óbito diz "filiação ignorada", o que acontece muito quando quem avisou foi um vizinho. Quem fazia testamento podia deixar uma parte dos bens a quem quisesse, mesmo tendo filhos, e às vezes deixava para a mãe ou o pai. Essa parte era a **terça**, um terço. O [Decreto 1.839](https://www2.camara.leg.br/legin/fed/decret/1900-1909/decreto-1839-31-dezembro-1907-580742-publicacaooriginal-103597-pl.html), de 31/12/1907, art. 2º, passou para a metade.
+
+1. No [texto completo](https://www.familysearch.org/pt/search/full-text), procure o inventário pelo nome do **viúvo** ou da **viúva**, que costuma ser quem abre o processo.
+2. Leia a declaração dele, nas primeiras folhas. Ela diz se houve testamento e quem são os herdeiros.
+3. Procure "terça", "sua mãe", "sua sogra" e "seu sogro".
+4. Vá à partilha, no fim. O mesmo nome tem de voltar ali.
+5. Procure o testamento dentro do processo: ele pode dizer a terra da família.
+
+Exemplo inventado: o óbito de Rita Curió, de 1890, diz "filiação ignorada". No inventário, o viúvo Bento declara que ela deixou a filha Clara e "a terça a sua mãe Eulália Jatobá". Na partilha, Eulália aparece como "sogra do inventariante".
+
+*Engana* porque "sua mãe" e "sua sogra" dependem de quem está falando: leia desde o começo da frase. O nome do pai pode não aparecer. E sem testamento, com filhos vivos, a mãe não costuma entrar na lista. Testado em 31/12/2026, num inventário só, do Rio, de 1893: o nome da mãe estava na declaração do viúvo e de novo na partilha, e o óbito, copiado no mesmo processo, dizia filiação ignorada. O testamento ainda não foi achado. Dica de [rodrigoleonessa](https://github.com/rodrigoleonessa).
 
 ### Sem inventário na família? Leia o de quem emprestava dinheiro
 Padre e comerciante costumavam emprestar na vila. O inventário deles lista quem devia, e mostra quem vivia ali e quando.
