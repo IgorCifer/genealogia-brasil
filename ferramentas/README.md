@@ -97,6 +97,37 @@ Depois, o Claude lê o PDF com ela. Funciona em qualquer sistema, sem programa d
 
 Achou? Abra a imagem da página. A leitura automática troca letra e data.
 
+## Já usa o Gramps? Leve a árvore para cá
+
+O [Gramps](https://gramps-project.org) é um programa grátis de genealogia, que guarda a árvore no seu computador. Quem já o usa não precisa digitar tudo de novo: o arquivo GEDCOM dele entra no `gedcom.py`.
+
+1. No Gramps, faça antes uma cópia de segurança da árvore.
+2. Exporte a árvore no formato GEDCOM, pelo menu do programa. Ou, com o Gramps fechado, pelo terminal:
+
+```sh
+gramps -O "NOME DA ÁRVORE" -e familia.ged
+```
+
+3. Veja o que veio, sem gravar nada:
+
+```sh
+python3 ferramentas/gedcom.py ver familia.ged
+```
+
+4. Importe. Troque `@I0001@` pelo código da pessoa em quem a árvore começa, que o comando anterior mostra:
+
+```sh
+python3 ferramentas/gedcom.py importar familia.ged --para-nomes minha-familia/nomes.csv --para-arvore minha-familia/arvore/dados --raiz @I0001@
+```
+
+5. Compare a contagem de pessoas com a do Gramps.
+
+Exemplo inventado: a árvore de Bento Jatobá, Rita Curió e do filho Simão saiu do Gramps com três pessoas, e as três entraram em `nomes.csv`, com pais, cônjuge e lugares.
+
+*Engana* a data aproximada. "Depois de 1940" entrou em `nomes.csv` como 1940, e "entre 1874 e 1876", como 1876: o problema está na [issue 1359](https://github.com/jotage0410/genealogia-brasil/issues/1359). Confira essas datas no Gramps, que continua sendo o original. Fotos e documentos não vão no `.ged`. Guarde o arquivo fora do git, porque ele tem os dados de todo mundo.
+
+Testado em 01/01/2027 com o Gramps 6.0.8, no Windows, e uma família inventada de três pessoas: a exportação e a importação foram pelo terminal. O caminho de volta, do kit para o Gramps, não foi testado. Dica de [julioy1](https://github.com/julioy1).
+
 ## Conferir um GEDCOM antes de mostrar
 
 `exportar ... --sem-vivos` troca o nome de quem está vivo por "Pessoa viva" e tira os dados dele. Antes de mandar o arquivo a alguém, releia o que saiu:
