@@ -35,6 +35,21 @@ Pistas boas, com página para conferir. Os autores copiam uns dos outros: duas o
 
 Blogs de história local de Acaraú e de Bela Cruz às vezes citam livro e folha da freguesia. Use a citação para achar a imagem, não como prova.
 
+### Blog História e Genealogia do Baixo Acaraú
+O [blog](https://genealogiabaixoacarau.blogspot.com/p/indice-de-capitulos.html) de Diego Carneiro cobre Acaraú, Bela Cruz, Cruz, Marco, Morrinhos, Santana do Acaraú e vizinhança. Serve para saber quem morava em cada fazenda e em que livro uma família aparece, sem comprar o livro.
+
+- **História dos sítios e fazendas**, com trechos de inventário, de registro de terras e de livros.
+- **Sumários genealógicos:** a lista de nomes de livros da região, como os de Nicodemos Araújo e o da família Ferreira Gomes. Procure pelo marcador "Sumário Genalógico", escrito assim no blog.
+- **[Donos de terra de Santana em 1920](https://genealogiabaixoacarau.blogspot.com/2025/06/proprietarios-de-terras-de-santanna.html)**, com Morrinhos e Marco, tirados do recenseamento.
+
+1. Use a busca do blog com o sobrenome raro, sem aspas e depois com aspas.
+2. Abra a postagem e use Ctrl+F. Anote o livro e a folha que ela cita.
+3. Procure o registro citado na imagem.
+
+Exemplo inventado: o sumário de um livro traz Bento Jatobá casado com Rita Curió. Você pede só as páginas deles à biblioteca.
+
+*Engana* porque é pesquisa de um autor, e pista até achar o papel. Sumários e listas novas trazem gente viva, e esses dados não se copiam. Testado em 01/01/2027: a busca por palavra em 111 postagens achou famílias de 1768 a 1935, mas não a que procurávamos. Dica de [IgorCifer](https://github.com/IgorCifer).
+
 ### Livros de história municipal, em PDF, da Assembleia Legislativa
 O Inesp, editora da Assembleia do Ceará, dá em PDF livros sobre municípios do estado. Servem para achar filhos, cônjuge e sítio de famílias do interior que não estão em índice nenhum.
 
