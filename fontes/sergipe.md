@@ -199,6 +199,18 @@ Exemplo inventado: "Rita, Jé Jatobá e Mª Curió, livro 18, folha 40" aqui é 
 
 *Engana* porque começa na letra E de 1914 e acaba na J de 1922. As imagens 68 e 69 (letra D de 1917) não abrem, e delas a seta não passa: digite outro número a partir de uma página que abre. Não estar no índice não prova que não houve batismo. O índice irmão, de 1872 a 1931, abriu até a imagem 114, que está em 1882; as nove que testei adiante estavam fechadas. Testado em 29/12/2026: folheadas as outras 198 imagens atrás de um casal. A soma do livro bateu em duas crianças. Dica de [jadsonalmeidac2-netizen](https://github.com/jadsonalmeidac2-netizen), no [PR 490](https://github.com/jotage0410/genealogia-brasil/pull/490).
 
+### Itabaiana: índice de batismos de 1893 a 1923
+Livro-índice da paróquia de Santo Antônio e Almas. Traz a criança, os pais, o livro e a folha. Serve para achar um batismo sem folhear o livro inteiro.
+
+1. Entre na conta grátis e abra a [coleção da igreja de Sergipe](https://www.familysearch.org/pt/search/collection/2177298). Nas imagens, escolha Itabaiana, Santo Antônio e Almas, e "Índice de Batismos 1893-1921".
+2. Vá à letra do primeiro nome da criança e, dentro dela, ao ano.
+3. Anote o livro e a folha.
+4. Volte à lista da paróquia, abra os batismos daqueles anos e procure a folha.
+
+Exemplo inventado: "Bento, Simão Jatobá e Rita Curió, livro 31, folha 12" leva à folha 12 do livro 31.
+
+*Engana* porque quem não tem pai no registro aparece só com a mãe, e o número da imagem não é o da folha. O título diz 1921, mas a letra que li vai até 1923. Algumas imagens têm cadeado. Não estar no índice não prova que não houve batismo. Testado em 01/01/2027: li uma letra inteira, de 1904 a 1923, e um batismo estava na folha indicada.
+
 ## Cuidados daqui
 - **Simão Dias já se chamou Anápolis**, de 1912 até o fim de 1943 ([ficha do IBGE](https://biblioteca.ibge.gov.br/visualizacao/dtb/sergipe/simaodias.pdf)). Papel dessa época que diz "Anápolis" pode ser daqui, e não de [Goiás](goias.md).
 - O título do processo no acervo do Tribunal nem sempre traz todos os herdeiros.
