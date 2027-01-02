@@ -364,6 +364,18 @@ Exemplo inventado: Rita Curió morava em Minas e não está nos óbitos de lá. 
 
 *Engana* porque o índice trocou a cidade do óbito, e o título do rolo trazia outra: vale o que está no papel. Cônjuge e filhos não estavam no formulário: isso se vê na certidão. Testado em 30/12/2026 com um só, dos anos 1980, que abriu de casa. Dica de [stormofsteel](https://github.com/stormofsteel), na issue [670](https://github.com/jotage0410/genealogia-brasil/issues/670).
 
+### Birigui: a ficha do cemitério traz o nome da mãe
+A [consulta de falecidos](https://pmbirigui01.smarapd.com.br/smarit/#!/consultafalecido) da prefeitura cobre os cemitérios da Saudade e da Consolação. É grátis e sem conta. Serve para achar irmãos: a ficha traz a mãe, o nascimento, a morte e a idade.
+
+1. Abra no navegador e clique em "Falecido/CPF".
+2. Digite **parte** do sobrenome e aperte Enter. A lista mostra cinco por vez.
+3. Clique no olho, ao lado do nome, para abrir a ficha.
+4. Compare a mãe de todas as fichas do mesmo sobrenome.
+
+Exemplo inventado: "JATOB" traz Bento Jatobá e Ana Jatobá Curió. As duas fichas dizem mãe Rita Canário: devem ser irmãos.
+
+*Engana* porque a mãe só aparece dentro da ficha, e não dá para buscar por ela. O nome dela muda de uma ficha para outra. A data do sepultamento pode ser a da mudança de túmulo. Vi mortes de 2006 a 2019 e não sei o ano da mais antiga. A ficha mostra o CPF: não copie. Testado em 01/01/2027: a busca juntou irmãos pelo nome da mãe.
+
 ### Piracicaba: notas de falecimento e um dicionário de moradores
 Serve para subir uma geração a partir de quem morreu há pouco, sem esperar a certidão. Os três sites são grátis e abrem sem login.
 
