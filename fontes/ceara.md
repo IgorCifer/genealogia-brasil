@@ -147,6 +147,17 @@ Exemplo inventado: Bento Jatobá nasceu em 1905 num sítio de Ubaúna, em Corea�
 
 *Engana* de três jeitos. Só entra cartório que ficou vago alguma vez, e o mesmo pode estar em mais de uma linha. Há cartório extinto: pergunte na sede quem ficou com os livros. E a lista tem erro: numa linha de Coreaú, a criação vem depois da vacância. Visto em 30/12/2026, na lista de 26/06/2026, só nas linhas de Coreaú. O ofício da sede está nela e não está na planilha de WhatsApp.
 
+### Relatórios de inspeção: que livros o cartório tem
+Serve para saber, antes de pedir uma certidão, se existe cartório no distrito, qual é o código nacional dele, em que número de livro ele estava e em que estado está o acervo. A Corregedoria publicou os [relatórios de inspeção, de 2012 a 2014](https://www.tjce.jus.br/corregedoria/posts/relatorios-serventias-extrajudiciais/), comarca por comarca. Grátis, sem cadastro.
+
+1. Abra a página e baixe o PDF da comarca. Distrito pequeno está dentro da comarca de que fazia parte.
+2. Procure o nome do distrito. O PDF pode ser foto: aí passe um leitor de texto.
+3. Anote o nome do cartório, o código e o número do livro, e ponha isso no pedido.
+
+Exemplo inventado: a família diz que Rita Curió foi registrada "no Cedro", e não aparece cartório com esse nome. O relatório da comarca mostra um cartório no distrito do Cedro, com o livro de nascimentos A-12 em uso.
+
+*Engana* porque os relatórios têm mais de dez anos: o cartório pode ter fechado ou passado o acervo para outro. Confira na [planilha do tribunal](#contatos-dos-cartórios-do-ceará). Testado em 26/12/2026 em duas comarcas do Vale do Jaguaribe: nas duas apareceram cartórios de distrito.
+
 ## No Arquivo Público, em Fortaleza
 [Página oficial](https://www.ce.gov.br/secult/2013/01/02/arquivo-publico/) e [ficha no CONARQ](https://www.gov.br/conarq/pt-br/servicos-1/consulta-as-entidades-custodiadoras-de-acervos-arquivisticos-cadastradas/entidades-custodiadoras-no-estado-do-ceara/arquivo-publico-do-estado-do-ceara), com telefone e e-mail.
 - Inventários, processos, sesmarias, papéis das câmaras municipais e da Guarda Nacional.
