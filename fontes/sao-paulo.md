@@ -185,6 +185,38 @@ Serve para família que passou pelo café da região de Ribeirão Preto e só ap
 Testado em 31/12/2026: busca de texto nos filmes 004618128, 004618131, 004618132, 004618133 e 004618134, e leitura folha por folha de cerca de 150 imagens dos casamentos de Cravinhos, de 1898 a 1906. Os casamentos que li dizem os pais dos noivos. Dica de [LeAlencar](https://github.com/LeAlencar).
 
 
+### Caconde, Tambaú e Santa Rosa de Viterbo: livros de cartório que abrem em casa
+Na coleção "Brasil, São Paulo, Registro Civil, 1925-2023" há muitos **talões**: a certidão que o cartório escrevia no dia e mandava para o arquivo do estado. Trazem os pais, a idade e a terra de cada um. Estes abriram em casa, com conta grátis.
+
+| Cidade | Filme | O que é |
+|---|---|---|
+| Caconde | [102473299](https://www.familysearch.org/search/film/102473299) | casamentos, de maio de 1929 a outubro de 1931 |
+| Caconde | [102680733](https://www.familysearch.org/search/film/102680733) | óbitos; vimos 1934 |
+| Caconde | [103208878](https://www.familysearch.org/search/film/103208878) | óbitos, de dezembro de 1935 a dezembro de 1936 |
+| Caconde | [103596008](https://www.familysearch.org/search/film/103596008) | óbitos, de abril a dezembro de 1940 |
+| Caconde | [102681999](https://www.familysearch.org/search/film/102681999) | casamentos; vimos 1945 |
+| Caconde | [102708238](https://www.familysearch.org/search/film/102708238) | casamentos; vimos 1947 |
+| Caconde | [103068908](https://www.familysearch.org/search/film/103068908) | óbitos; vimos 1951 |
+| Tambaú | [103240193](https://www.familysearch.org/search/film/103240193) | casamentos; vimos 1934 |
+| Tambaú | [103354470](https://www.familysearch.org/search/film/103354470) | óbitos, de abril de 1971 a junho de 1973 |
+| Santa Rosa de Viterbo | [102708943](https://www.familysearch.org/search/film/102708943) | óbitos; vimos 1943 |
+| Santa Rosa de Viterbo | série com o título "São Simão", de maio de 1929 a junho de 1932 | casamentos; vimos um de Santa Rosa, de 1931 |
+
+1. Busque o nome na coleção. Diz "Imagem indisponível"? Não pare aí.
+2. Veja na tabela se há talão daquele ano e abra o filme.
+3. Vá pela data. Os termos estão quase sempre em ordem.
+4. Leia o talão: ele diz o livro, a folha e o termo, que servem para pedir a certidão.
+
+**Exemplo inventado:** o índice do casamento de Bento Jatobá, de 1931, não mostra a imagem. No filme 102473299, pela data, está o talão, com os pais dos noivos e o número do livro.
+
+**Quando engana:**
+- **Santa Rosa aparece como São Simão.** O distrito saiu de lá. Leia o nome do cartório no alto da folha.
+- O índice erra o ano e o nome: confira sempre na imagem.
+- Há buracos. Na lista de imagens de Tambaú não vimos óbitos de 1945 a 1948; uma ficha de 1946, de outra série, só abria em centro do FamilySearch. Um casamento de Caconde de 1955 também não abriu.
+- Os livros mais novos citam gente viva. Use só para quem já morreu.
+
+Testado em 31/12/2026 e 01/01/2027: uma ou mais páginas de cada filme, lidas na imagem. Nenhum foi folheado inteiro, e pode haver outros. Dica de [julioy1](https://github.com/julioy1).
+
 ### Jaboticabal: o livro que guarda a capela de Pitangueiras
 
 Serve para quem nasceu ou casou em Pitangueiras no fim do século 19. Na igreja de lá, os casamentos que estão no FamilySearch começam em 1902 e os batismos em 1904. Antes, o lugar era uma capela, e o padre anotava no livro de Jaboticabal.
