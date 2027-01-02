@@ -560,6 +560,21 @@ O catálogo (`/search/catalog`, campo Lugar) e a busca de Imagens (`/records/ima
 
 **Quando engana:** livro listado no catálogo pode estar sem imagem on-line, ou só abrir num centro do FamilySearch. E nenhum dos dois mostra o que a paróquia ou o cartório nunca deixou filmar. Dica de [araujogbs](https://github.com/araujogbs), no [PR 245](https://github.com/jotage0410/genealogia-brasil/pull/245).
 
+### Quem produziu o papel: o filtro por criador
+Serve para achar listas que não são de igreja nem de cartório: eleitores, alunos, imigração, polícia, processos. Muitas estão guardadas só com o nome do estado, e por isso a busca pela cidade dá zero.
+
+1. Em [Imagens](https://www.familysearch.org/pt/records/images/search-results), com a conta grátis aberta, abra "Refinar busca".
+2. Em **Criador**, escreva o nome do arquivo ou do tribunal do estado e clique em **Atualizar**. Pelo endereço: `https://www.familysearch.org/pt/records/images/search-results?creator=NOME-DO-ARQUIVO`, com `%20` no lugar dos espaços.
+3. Deixe o lugar vazio na primeira vez. Percorra a lista e anote tipo, anos e número de cada volume que pode servir.
+4. Repita com o lugar preenchido. A diferença entre as duas listas são os volumes que a busca pela cidade não mostra.
+5. Abra o volume e procure a folha de rosto de cada caderno: é ela que diz o distrito e o município.
+
+**Exemplo inventado:** "Vila do Cedro" em Imagens só traz igreja. Pelo criador "Arquivo Público", sem lugar, aparece "Eleitores, 1890". No meio do volume começa o caderno da Vila do Cedro, com Bento Jatobá, 41 anos, lavrador, filho de Simão.
+
+**Quando engana:** o nome do criador tem de estar como no site, com acento. O mesmo arquivo pode aparecer com mais de um nome. O rótulo do volume mente: um "Viçosa, 1900" juntava listas de muitos municípios. E a primeira imagem pode ser uma capa com restrição, com o resto aberto: avance uma ou duas antes de desistir.
+
+**O que testei, em 01/01/2027:** [Arquivo Público Mineiro](https://www.familysearch.org/pt/records/images/search-results?creator=Arquivo%20P%C3%BAblico%20Mineiro), 1.379 volumes, com eleitores, escolas, imigração e polícia; quase todos dizem só "Minas Gerais". Li listas de eleitores com idade e nome do pai em volumes que a busca pela cidade não trazia. Também testei o [Tribunal de Justiça de Minas](../fontes/minas-gerais.md). Não testei outros estados.
+
 ### Na lista de Imagens, o botão de abrir pode levar a outro livro
 Na lista de resultados da busca de Imagens, o botão "Abrir imagens" de uma linha às vezes abre outro grupo da lista, em geral o primeiro. Quem não olha o título lê o livro errado achando que é o certo.
 
