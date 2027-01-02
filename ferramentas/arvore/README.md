@@ -511,6 +511,23 @@ O título vira "Título: lado da mãe". Para escolher outro, ponha no `familia.j
 "lados": { "pai": "Família Jequitibá", "mae": "Família Aroeira" }
 ```
 
+##### Um arquivo só com um lado, para mandar
+
+O menu muda a tela, e o arquivo continua com a família inteira. Para mandar aos primos do lado do pai uma página **sem nada da família da mãe**, monte com `--lado`:
+
+```sh
+python3 ferramentas/arvore/monta.py minha-familia/arvore/dados --lado pai
+python3 ferramentas/arvore/monta.py minha-familia/arvore/dados --lado mae
+```
+
+Saem `arvore-lado-do-pai-sem-vivos.html` e `arvore-lado-da-mae-sem-vivos.html`.
+
+- A posição 1 continua embaixo. Do outro lado fica só o nome do pai ou da mãe: nem ficha, nem parente, nem papel, foto, lugar ou história.
+- Papel que é dos dois, como o casamento dos pais, fica. Papel só da posição 1 também.
+- Quem aparece nos dois lados, por casamento entre primos, fica, com quem está acima.
+- Sai **sempre sem os nomes de quem está vivo**, e não aceita `--com-vivos`.
+- Um texto que ficou pode citar alguém do outro lado. O programa avisa quem é: **leia antes de mandar**. Foto de papel ele não lê.
+
 #### Quem tem dois casais de pais
 
 Foi criado por um casal e nasceu de outro? Faça duas páginas, uma para cada família, com um botão que leva de uma para a outra.
@@ -526,6 +543,17 @@ python3 ferramentas/arvore/monta.py minha-familia/arvore/dados-de-sangue minha-f
 ```
 
 Exemplo inventado: Rita Curió nasceu de Serafina Imbuia e foi criada por Bento e Joana Jatobá. Uma página sobe pelos Jatobá, a outra pelos Imbuia.
+
+**E se a dúvida é de um avô, ou há mais de duas linhas?** O botão do alto vale para a página inteira. Para pôr a escolha na ficha de uma pessoa, use `perspectivas` nela, em `pessoas.json`, com todas as linhas, e em todas as páginas:
+
+```json
+{ "pos": 4, "nome": "Otávio Jequitibá", "perspectivas": [
+  { "nome": "Pelos Jequitibá", "arquivo": "arvore.html" },
+  { "nome": "Pelos Imbuia", "arquivo": "arvore-pelos-imbuia.html" }
+] }
+```
+
+No `familia.json` de cada página, diga qual das linhas é a dela: `"perspectiva": "Pelos Jequitibá"`. A ficha ganha o bloco **Linhas de pais**, com um botão para cada uma das outras páginas. São precisas duas linhas ou mais, e só vale arquivo da mesma pasta. Com `--sem-vivos`, os botões levam só para páginas sem os vivos. Ideia e primeira versão de [douglascas](https://github.com/douglascas).
 
 Com `--sem-vivos`, o botão procura o arquivo com `-sem-vivos` no fim, como `arvore-de-sangue-sem-vivos.html`. Assim a página sem os nomes nunca leva para a que tem. Para o botão funcionar, mande os dois arquivos juntos. Antes de mostrar a alguém, pergunte à família: essa história pode ainda não ter sido contada.
 
@@ -593,7 +621,6 @@ Se houver Node no computador, ele também confere quem é parente de quem na pá
 
 Ao combinar alterações ou remendos em `js/`, rode `python3 ferramentas/arvore/teste_monta.py` com tudo aplicado junto. Como os arquivos JavaScript entram no HTML montado, um nome fictício escrito num comentário de código pode coincidir com os nomes que o teste de privacidade procura. Se o teste acusar ocorrência no HTML, verifique antes a origem: se vier de um comentário de exemplo, troque o texto do comentário e mantenha o teste de privacidade intacto.
 
-O recorte de um lado só e o lugar dos primos têm testes que só precisam do Node:
 O recorte de um lado só, o lugar dos primos e a ordem das histórias têm testes que só precisam do Node:
 
 ```sh

@@ -84,6 +84,7 @@
 .leva>span{flex:1;min-width:0}.leva small{display:block;font-size:13px;color:var(--tinta2)}
 .leva>.ic{color:var(--tinta2)}.leva>.ic:last-child{width:16px;height:16px;opacity:.7}
 .leva:active{transform:scale(.985)}
+.persP .leva{margin-top:10px}
 .histP .leva{margin-top:14px}.histP .leva span{font:600 16px/1.3 var(--nome)}.histP .leva small{font:13px/1.35 var(--ui)}
 .maisP{display:block;margin-top:6px;padding:8px 14px;border-radius:999px;background:var(--folha2);color:var(--acao);font-size:14.5px;font-weight:500;transition:transform .12s var(--sai),background-color .15s}
 .maisP:active{transform:scale(.97)}

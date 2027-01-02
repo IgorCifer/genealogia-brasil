@@ -38,6 +38,6 @@ python3 ferramentas/arvore/monta.py minha-familia/arvore/dados minha-familia/arv
 
 **Conte a ela o que dá para fazer na página**, em duas linhas, sem lista de botões: tocar em alguém para ver a família dessa pessoa, tocar os anos para ver quem vivia em cada época, e anotar um parente que falta pelo **+** (fica só no aparelho dela até mandar a lista).
 
-**Para mostrar no grupo da família**, a imagem de **Compartilhar** resolve quase sempre: já sai sem o nome de quem está vivo. Para mandar a árvore inteira, monte com `--sem-vivos` e outro nome de arquivo. No iPhone, o arquivo abre só como prévia e a página não funciona: ali, mande a imagem. Mesmo assim, avise: a página tem dados da família e não deve ir para site aberto.
+**Para mostrar no grupo da família**, a imagem de **Compartilhar** resolve quase sempre: já sai sem o nome de quem está vivo. Para mandar a árvore inteira, monte com `--sem-vivos` e outro nome de arquivo. Para mandar aos parentes de um lado só, `--lado pai` ou `--lado mae`: o arquivo não leva nada da outra família. No iPhone, o arquivo abre só como prévia e a página não funciona: ali, mande a imagem. Mesmo assim, avise: a página tem dados da família e não deve ir para site aberto.
 
 **Reunião da família?** `python3 ferramentas/descendentes.py "NOME DO ANTEPASSADO"` lista os descendentes dele, com número por geração.

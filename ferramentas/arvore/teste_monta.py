@@ -1203,6 +1203,109 @@ class FotoLimpa(Base):
         self.assertFalse(list((self.pasta / 'publica.html-midia').iterdir()))
 
 
+class LinhasDePais(Base):
+    """"perspectivas": a mesma pessoa em mais de uma página, como a de quem criou e a de quem é de sangue."""
+    LINHAS = [{'nome': 'De criação', 'arquivo': 'arvore.html'}, {'nome': 'De sangue', 'arquivo': 'arvore-de-sangue.html'}]
+
+    def com(self, linhas, sem_vivos=False, familia=None):
+        self.grava(pessoas=[{'pos': 1, 'nome': 'Rita Curió', 'vivo': True, 'perspectivas': linhas}, {'pos': 2, 'nome': 'Bento Jatobá', 'anos': '1840 a 1901', 'perspectivas': linhas}],
+                   familia={'titulo': 'Família Jatobá', 'perspectiva': 'De criação'} if familia is None else familia)
+        _, d, avisos, _ = self.monta(sem_vivos)
+        return d, [a for a in avisos if 'perspectivas' in a]
+
+    def test_entram_na_ficha_e_sem_vivos_so_leva_para_pagina_sem_vivos(self):
+        d, avisos = self.com(self.LINHAS)
+        self.assertEqual([x['perspectivas'] for x in d['pessoas']], [[{'arquivo': x['arquivo'], 'nome': x['nome']} for x in self.LINHAS]] * 2)
+        self.assertEqual((d['familia']['perspectiva'], avisos), ('De criação', []))
+        d = self.com(self.LINHAS, True)[0]
+        self.assertEqual([x['arquivo'] for x in d['pessoas'][0]['perspectivas']], ['arvore-sem-vivos.html', 'arvore-de-sangue-sem-vivos.html'])
+        self.assertNotIn('Rita', json.dumps(d, ensure_ascii=False))
+
+    def test_o_que_nao_serve_sai_com_aviso(self):
+        for ruim in ([self.LINHAS[0]], [self.LINHAS[0], {'nome': 'X', 'arquivo': 'https://exemplo.org/x.html'}], [self.LINHAS[0], {'nome': 'X', 'arquivo': '../x.html'}], 'texto'):
+            d, avisos = self.com(ruim)
+            self.assertNotIn('perspectivas', d['pessoas'][0], ruim)
+            self.assertNotIn('perspectiva', d['familia'])
+            self.assertTrue(avisos, ruim)
+        self.assertIn('Diga em familia.json', self.com(self.LINHAS, familia={'titulo': 'Família Jatobá'})[1][0])
+        self.assertNotIn('perspectivas', self.com(None)[0]['pessoas'][0])
+
+
+class RotulosDoLeque(unittest.TestCase):
+    def test_o_css_nao_diz_o_tamanho(self):
+        """O leque calcula o tamanho de cada rótulo para o zoom. Um tamanho no CSS venceria, e o rótulo cresceria com o desenho."""
+        css = ''.join(f.read_text('utf-8') for f in [AQUI / 'estilo.css', *(AQUI / 'css').glob('*.css')])
+        self.assertNotRegex(css, r'\.gera\b[^{}]*\{[^}]*font(?:-size)?:')
+
+
+class UmLadoSo(Base):
+    """--lado: o arquivo que vai para os parentes do pai não leva nada da família da mãe, e o contrário."""
+    def setUp(self):
+        super().setUp()
+        morto = lambda pos, nome, **x: {'pos': pos, 'nome': nome, 'nivel': 'provado', 'anos': '1840 a 1901', **x}
+        (self.fotos / 'pai.png').write_bytes(PNG)
+        (self.fotos / 'mae.png').write_bytes(PNG + b'outra')
+        papel = lambda slug, *quem, **x: {'slug': slug, 'titulo': slug, 'tipo': 'batismo', 'ano': 1850, 'papeis': [{'pos': q, 'papel': 'citado'} for q in quem], **x}
+        self.grava(
+            pessoas={'pessoas': [
+                {'pos': 1, 'nome': 'Clara Sabiá', 'vivo': True, 'irmaos': [{'nome': 'Lia Peroba', 'sexo': 'F', 'anos': '1870 a 1930', 'lado': 'mae', 'par': 'Hugo Peroba'}, {'nome': 'Davi Cedro', 'sexo': 'M', 'anos': '1872 a 1931', 'lado': 'pai', 'par': 'Dora Cedro'}]},
+                morto(2, 'Bento Jatobá'), morto(3, 'Joana Imbuia', historia=['Era filha de ferreiro.'], irmaos=[{'nome': 'Otto Imbuia', 'sexo': 'M', 'anos': '1850 a 1900'}]),
+                morto(4, 'Zeca Jatobá', nasc={'ano': 1810, 'lugar': 'serra'}, irmaos=[{'nome': 'Nina Jatobá', 'sexo': 'F', 'anos': '1815 a 1890'}]), morto(6, 'Raul Imbuia', nasc={'ano': 1812, 'lugar': 'praia'}), morto(7, 'Serafina Angico')],
+                'descartados': [{'nome': 'Outro Zeca', 'docs': ['batismo-pai']}, {'nome': 'Outro Raul', 'docs': ['batismo-mae']}]},
+            documentos={'documentos': [papel('batismo-pai', 4, foto='pai.png'), papel('batismo-mae', 6, foto='mae.png'), papel('casamento', 2, 3), papel('da-rita-com-a-avo', 1, 7)]},
+            historias={'historias': [{'slug': 'do-pai', 'titulo': 'A roça', 'liga': [4], 'blocos': [{'t': 'p', 'x': ['Plantou com Raul Imbuia.']}]}, {'slug': 'da-mae', 'titulo': 'A oficina', 'liga': [1, 6], 'blocos': [{'t': 'p', 'x': ['Fez a oficina.']}]}]},
+            lugares={'lugares': [{'slug': 'serra', 'nome': 'Serra do Ipê', 'lat': -12, 'lon': -40}, {'slug': 'praia', 'nome': 'Praia do Curió', 'lat': -13, 'lon': -39}]},
+            parentes={'parentes': [{'slug': 'tome', 'nome': 'Tomé Ipê', 'sexo': 'M', 'anos': '1812 a 1880', 'casou_com': [{'com': 'p4>Nina'}]}, {'slug': 'ivo', 'nome': 'Ivo Aroeira', 'sexo': 'M', 'anos': '1849 a 1901', 'irmao_de': 'p7'}]},
+            familia={'titulo': 'Jatobá e Imbuia', 'lados': {'mae': 'Família Imbuia'}, 'outra_arvore': {'nome': 'Outra', 'arquivo': 'outra.html'}})
+
+    def um(self, lado):
+        pagina, avisos, _ = monta.monta(self.dados, self.fotos, True, hoje=HOJE, lado=lado)
+        return pagina, dados_de(pagina), avisos
+
+    def test_lado_do_pai(self):
+        pagina, d, avisos = self.um('pai')
+        p = {x['pos']: x for x in d['pessoas']}
+        self.assertEqual(sorted(p), [1, 2, 3, 4])
+        self.assertEqual([x['nome'] for x in p[1]['irmaos']], ['Davi Cedro'])
+        self.assertEqual((p[3]['nome'], p[3]['historia'], p[3]['irmaos']), ('Joana Imbuia', [], []))
+        self.assertEqual([x['titulo'] for x in d['documentos']], ['batismo-pai', 'casamento'])
+        self.assertEqual([x['titulo'] for x in d['historias']], ['A roça'])
+        self.assertEqual([x['nome'] for x in d['parentes']], ['Tomé Ipê'])
+        self.assertEqual([x['slug'] for x in d['lugares']], ['serra'])
+        self.assertEqual([x['nome'] for x in d['descartados']], ['Outro Zeca'])
+        self.assertEqual([base64.b64decode(x.split(',')[1]) for x in d['fotos'].values()], [monta.sem_rastro(PNG)], 'só a foto do lado dele')
+        self.assertEqual((d['familia']['titulo'], d['familia']['outra_arvore'], d['familia']['fora'], sorted(d['familia']['ramos'])), ('Jatobá e Imbuia: lado do pai', None, [6, 7], ['4', '5']))
+        for n in ('Serafina', 'Otto', 'Lia Peroba', 'Ivo Aroeira', 'Praia do Curió', 'oficina', 'ferreiro', 'Clara Sabiá', 'Família Imbuia'):
+            self.assertNotIn(n, json.dumps(d, ensure_ascii=False), n)
+        self.assertEqual([a for a in avisos if 'do outro lado' in a], ['os textos ainda citam Raul Imbuia, que é do outro lado. Leia antes de mandar'])
+
+    def test_lado_da_mae(self):
+        _, d, _ = self.um('mae')
+        self.assertEqual(sorted(x['pos'] for x in d['pessoas']), [1, 2, 3, 6, 7])
+        self.assertEqual(d['familia']['titulo'], 'Família Imbuia')
+        self.assertEqual([x['nome'] for x in d['parentes']], ['Ivo Aroeira'])
+        self.assertEqual([x['titulo'] for x in d['documentos']], ['batismo-mae', 'casamento', 'da-rita-com-a-avo'])
+        for n in ('Zeca', 'Nina', 'Davi Cedro', 'Tomé Ipê', 'Serra do Ipê'):
+            self.assertNotIn(n, json.dumps(d, ensure_ascii=False), n)
+
+    def test_primos_que_casaram_ficam_dos_dois_lados(self):
+        gente = [{'pos': q, 'nome': n, 'nivel': 'certo', 'anos': '1800 a 1870'} for q, n in ((1, 'Ana Ipê'), (2, 'Bento Ipê'), (3, 'Rita Cedro'), (4, 'Caio Ipê'), (6, 'Davi Cedro'), (8, 'Simão Jatobá'), (16, 'Gaspar Jatobá'), (12, 'Simão Jatobá'))]
+        gente[-1]['mesmo_que'] = 8
+        self.grava(pessoas={'pessoas': gente}, documentos=[], historias=[], parentes=[], familia={})
+        d = self.um('mae')[1]
+        self.assertEqual({x['pos']: x['nome'] for x in d['pessoas']}, {1: 'Ana Ipê', 2: 'Bento Ipê', 3: 'Rita Cedro', 6: 'Davi Cedro', 12: 'Simão Jatobá', 24: 'Gaspar Jatobá'})
+        self.assertNotIn('mesmo_que', next(x for x in d['pessoas'] if x['pos'] == 12))
+
+    def test_sai_sempre_sem_os_vivos(self):
+        with self.assertRaises(ValueError):
+            monta.monta(self.dados, self.fotos, hoje=HOJE, lado='pai')
+        with self.assertRaises(SystemExit):
+            monta.main([str(self.dados), str(self.fotos), '--lado', 'pai', '--com-vivos'])
+        with contextlib.redirect_stdout(io.StringIO()):
+            monta.main([str(self.dados), str(self.fotos), '--lado', 'pai'])
+        self.assertNotIn('Clara Sabiá', (self.pasta / 'arvore-lado-do-pai-sem-vivos.html').read_text('utf-8'))
+
+
 class SemPrograma(Base):
     """A prévia de arquivo do iPhone e do Mac não roda a página. No lugar de uma tela vazia, tem de haver o que fazer."""
 

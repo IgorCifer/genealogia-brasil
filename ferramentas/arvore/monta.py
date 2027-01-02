@@ -2,7 +2,7 @@
 """Junta modelo, css, js, dados e fotos em um arquivo HTML só, que abre sem internet.
 
 Uso:
-  python3 monta.py [pasta_dos_dados] [pasta_das_fotos] [saida] [--sem-vivos] [--midia-externa]
+  python3 monta.py [pasta_dos_dados] [pasta_das_fotos] [saida] [--sem-vivos] [--midia-externa] [--lado pai|mae]
 
 Se faltar um caminho, vale: dados = ./dados, fotos = ../fotos (ao lado da pasta dos dados),
 saida = arvore.html, também ao lado da pasta dos dados. Com --sem-vivos, a saída padrão é arvore-sem-vivos.html.
@@ -99,6 +99,20 @@ def outra_arvore(v, sem_vivos, avisos):
     if sem_vivos and not arq.endswith('-sem-vivos.html'):  # a página sem os nomes nunca leva para a que tem
         arq = arq[:-5] + '-sem-vivos.html'
     return {'arquivo': arq, 'nome': nome}
+
+
+def perspectivas(v, sem_vivos, avisos, pos):
+    """As páginas das outras linhas de pais de uma pessoa, como a de quem criou e a de quem é de sangue. Menos de duas não é escolha."""
+    certas = []
+    for x in lista(v):
+        o = outra_arvore(x, sem_vivos, [])
+        if o:
+            certas.append(o)
+        else:
+            avisos.append(f'{pos}: linha de "perspectivas" pulada. Cada uma precisa de "nome" e de "arquivo", que é o nome de um .html da mesma pasta')
+    if len(certas) == 1:
+        avisos.append(f'{pos}: "perspectivas" só tem uma linha que vale. São precisas duas ou mais, contando a desta página')
+    return certas if len(certas) > 1 else []
 
 
 FORCA_NIVEL = {'provado': 4, 'certo': 4, 'provavel': 3, 'familia': 2, 'pista': 1}
@@ -1390,10 +1404,12 @@ def quem_vive(dados, hoje=None):
     return monta(dados, '.', hoje=hoje, so_nomes=True)
 
 
-def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=False, fotos_max=None, *, pasta_midia=None):
+def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=False, fotos_max=None, *, pasta_midia=None, lado=None):
     """Lê a pasta dos dados e devolve (html, avisos, conta). so_nomes: para antes, e devolve quem_vive()."""
     if sem_vivos and com_vivos:
         raise ValueError('sem_vivos e com_vivos pedem coisas contrárias: escolha um.')
+    if lado and not sem_vivos:  # é página para mandar a outras pessoas
+        raise ValueError('a página de um lado só sai sempre sem os nomes de quem está vivo.')
     dados, fotos = pathlib.Path(dados), pathlib.Path(fotos)
     hoje = hoje or datetime.date.today().year
     avisos = []
@@ -1581,6 +1597,9 @@ def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=Fa
                 nomes_grupo.extend(ditos_assim(m.get('outros_nomes')))
             nomes_vivos.update({n: p.get('sexo') or canon.get('sexo') for n in nomes_grupo})
             ficha_viva = {'pos': pos, 'nome': p['nome'], 'sexo': p.get('sexo') or canon.get('sexo'), 'vivo': True, 'nivel': p['nivel'] if p.get('nivel') in NIVEIS else 'certo'}
+            linhas = perspectivas(p.pop('perspectivas', None), sem_vivos, avisos, pos)  # é link para outra página, e não dado da pessoa
+            if linhas:
+                ficha_viva['perspectivas'] = linhas
             civis = de_registro([n for m in grupos[raiz_g] for n in lista(m.get('outros_nomes'))])
             if civis:
                 ficha_viva['outros_nomes'] = civis
@@ -1619,6 +1638,9 @@ def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=Fa
             else:
                 avisos.append(f'{pos}: fato pulado, sem texto')
         p['fatos'] = fatos
+        linhas = perspectivas(p.pop('perspectivas', None), sem_vivos, avisos, pos)
+        if linhas:
+            p['perspectivas'] = linhas
         p['passo'] = p.get('passo') if isinstance(p.get('passo'), dict) else {}
         p['passo']['docs'] = [str(x) for x in lista(p['passo'].get('docs'))]
         if p.get('casamento') and not com_vivos and grupo_vivo[raiz_grupo[pos ^ 1]]:  # a data também é de quem está vivo
@@ -1785,6 +1807,11 @@ def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=Fa
     familia = {'titulo': str(bf.get('titulo') or 'Nossa família'), 'ramos': {r: {'nome': n} for r, n in ramos.items()}, 'fora': sorted(fora),
                'nomes_curtos': {k: str(v) for k, v in curtos.items() if str(k).isdigit() and (com_vivos or int(k) not in vivos)},
                'outra_arvore': outra_arvore(bf.get('outra_arvore'), sem_vivos, avisos), 'juntar_repetidos': bf.get('juntar_repetidos') is True, 'sem_vivos': bool(sem_vivos), 'com_vivos': bool(com_vivos), 'feita': datetime.date.today().strftime('%d/%m/%Y')}
+    if any(p.get('perspectivas') for p in pessoas):
+        familia['perspectiva'] = str(bf.get('perspectiva') or bf.get('titulo') or 'Nossa família')  # qual das linhas é a desta página
+        for p in pessoas:
+            if p.get('perspectivas') and familia['perspectiva'] not in {x['nome'] for x in p['perspectivas']}:
+                avisos.append(f'{p["pos"]}: nenhuma das "perspectivas" tem o nome desta página ("{familia["perspectiva"]}"). Diga em familia.json, em "perspectiva", qual delas é esta')
     titulos = bf.get('lados') if isinstance(bf.get('lados'), dict) else {}  # o título de quando a página mostra um lado só
     if any(titulos.get(k) for k in ('pai', 'mae')):
         familia['lados'] = {k: str(titulos[k]) for k in ('pai', 'mae') if titulos.get(k)}
@@ -1842,6 +1869,8 @@ def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=Fa
         d['cita_vivo'] = bool(d.pop('_vivo', None)) or foto_sem_leitura(d, hoje - IDADE)  # a página não mostra a foto dele quando os nomes estão escondidos
         d.pop('_nasc', None)
         d.pop('_era', None)
+    if lado:  # depois de tudo protegido: quem está vivo do outro lado também já saiu dos textos
+        familia, pessoas, parentes, docs, lugares, historias, descartados, arqs = so_um_lado({'pai': 2, 'mae': 3}[lado], familia, pessoas, parentes, docs, lugares, historias, descartados, arqs, avisos)
 
     css = '\n'.join(f.read_text('utf-8') for f in [AQUI / 'estilo.css', *sorted((AQUI / 'css').glob('*.css'))])
     js = '\n'.join(f.read_text('utf-8') for f in sorted((AQUI / 'js').glob('*.js')))
@@ -1895,6 +1924,138 @@ def monta(dados, fotos, sem_vivos=False, hoje=None, com_vivos=False, so_nomes=Fa
              'parentes': len({gente.c(k) for k in gente.nos} - {f'p{q}' for q in vistos}),
              'lados_vivos': len({gente.c(k) for k, v in gente.vivo.items() if v} - {f'p{q}' for q in vistos}), 'linhas': gente.conta, 'anotados': de_onde}
     return pagina, avisos, conta
+
+
+
+def so_um_lado(r, familia, pessoas, parentes, docs, lugares, historias, descartados, arqs, avisos):
+    """r: 2 (pai) ou 3 (mãe). Só o que é deste lado vai para o arquivo. Do outro, fica o nome do pai ou da mãe.
+    É a conta de recorta(), em js/1-base.js, mas aqui ninguém muda de lugar: a posição 1 continua embaixo."""
+    par, por, qual = r ^ 1, {p['pos']: p for p in pessoas}, ('do pai', 'da mãe')[r - 2]
+    acima = lambda q, c: q > c and q >> (q.bit_length() - c.bit_length()) == c
+    m = {q: q for q in por if q in (1, r) or acima(q, r)}
+    for _ in por:  # a mesma pessoa dos dois lados, com a ficha principal no outro: ela vem para cá, com quem está acima dela
+        p = next((p for p in pessoas if p['pos'] in m and p.get('mesmo_que') in por and p['mesmo_que'] not in m), None)
+        if not p:
+            break
+        c, v = p['mesmo_que'], m[p['pos']]
+        m = {q: x for q, x in m.items() if not acima(q, p['pos'])}
+        m[c] = v
+        for q in por:
+            if acima(q, c) and q not in m:
+                n = q.bit_length() - c.bit_length()
+                m[q] = (v << n) + q - (c << n)
+    novo = lambda q: m.get(q, 0)
+    outro, fica = ('mae', 'pai')[r - 2], {}
+    for i, x in enumerate(por[1].get('irmaos') or [] if 1 in por else []):  # o meio-irmão que é só do outro lado sai, e a conta dos endereços anda
+        if x.get('lado') != outro:
+            fica[i] = len(fica)
+
+    def R(v):
+        """O endereço de um parente de lado (ver js/1b-familia.js), no lugar novo. '' é de fora."""
+        cru = str(v or '')
+        mais = '+' if cru.endswith('+') else ''
+        a = re.fullmatch(r'p?(\d+)|(\d+):(.+)', cru[:-1] if mais else cru)
+        if not a:
+            return cru
+        pos, resto = int(a[1] or a[2]), a[3]
+        if pos == par:
+            return '' if resto else f'p{par}{mais}'
+        if pos == 1 and resto and resto[0].isdigit():
+            i, *fim = resto.split('/')
+            return f'1:{"/".join([str(fica[int(i)]), *fim])}{mais}' if int(i) in fica else ''
+        q = novo(pos)
+        return (f'{q}:{resto}' if resto else f'p{q}') + mais if q else ''
+
+    def gente_de_lado(x):
+        y = dict(x)
+        for k, junto in (('par_id', 'par'), ('mesmo_que', None)):
+            if y.get(k) is not None and not isinstance(y[k], int):
+                y[k] = R(y[k])
+                if not y[k]:
+                    y.pop(k)
+                    y.pop(junto, None)
+        for k in ('irmaos', 'pares', 'filhos'):
+            if y.get(k):
+                y[k] = [gente_de_lado(z) for z in y[k]]
+        return y
+
+    ficam = []
+    for p in pessoas:
+        q = novo(p['pos'])
+        if not q or p.get('mesmo_que') and novo(p['mesmo_que']) == q:
+            continue
+        ali = next((o for o in pessoas if o is not p and o.get('mesmo_que') == p['pos'] and novo(o['pos']) == q), None)  # o passo é o de quem estava neste lugar
+        x = {**p, **({k: ali[k] for k in ('passo', 'nivel') if k in ali} if ali else {}), 'pos': q}
+        if x.get('passo'):
+            x['passo'] = {**x['passo'], 'filho_pos': q >> 1}
+        if x.get('mesmo_que'):
+            x['mesmo_que'] = novo(x['mesmo_que'])
+        x.pop('perspectivas', None)  # leva para outra página, que pode ter o outro lado
+        if q == 1:
+            x['irmaos'] = [y for i, y in enumerate(x.get('irmaos') or []) if i in fica]
+        for k in ('irmaos', 'pares', 'filhos'):
+            if x.get(k):
+                x[k] = [gente_de_lado(y) for y in x[k]]
+        ficam.append(x)
+    if par in por:
+        p = por[par]
+        so = {'pos': par, 'nome': p['nome'], 'sexo': p.get('sexo'), 'vivo': bool(p.get('vivo')), 'nivel': p.get('nivel') or 'certo'}
+        ficam.append(so if so['vivo'] else {'titulo': None, 'outros_nomes': [], 'id': None, 'nasc': None, 'morte': None, 'anos': None, 'historia': [], 'fatos': [], 'irmaos': [], 'pares': [], 'irmaos_e_filhos': [],
+                                            'duvidas': [], 'alerta': None, **so, 'passo': {'filho_pos': 1, 'por_que': None, 'contra': None, 'falta': None, 'docs': []}})
+    ficam.sort(key=lambda p: p['pos'])
+
+    # parentes de fora das fichas: fica quem se liga a alguém que ficou, mesmo passando por outro parente
+    todos, conj = [], f'p{par}'
+    for x in parentes:
+        y = {**gente_de_lado(x), 'id': R(x['id'])}
+        if str(x['id']).endswith('+') and not y.get('mesmo_que') or not y['id']:
+            continue
+        pais = [R(v) for v in x.get('filho_de') or []]
+        if x.get('filho_de'):
+            y['filho_de'] = [v for v in pais if v and (v != conj or f'p{r}' in pais)]
+        if x.get('irmao_de'):
+            y['irmao_de'] = R(x['irmao_de'])
+            if y['irmao_de'] in ('', conj):
+                y.pop('irmao_de')
+        if x.get('casou_com'):
+            y['casou_com'] = [z for z in ({**u, 'com': R(u.get('com'))} for u in x['casou_com']) if z['com'] not in ('', conj)]
+        todos.append(y)
+    ids = {y['id'] for y in todos}
+    dono = lambda v: v if v in ids else v.split('/')[0] if v.split('/')[0] in ids else ''
+    ligas = {y['id']: [str(v) for v in [*(y.get('filho_de') or []), y.get('irmao_de'), *(u['com'] for u in y.get('casou_com') or []), y.get('mesmo_que')] if v] for y in todos}
+    daqui, n = {i for i, l in ligas.items() if any(not dono(v) for v in l)}, -1
+    while n != len(daqui):
+        n = len(daqui)
+        for i, l in ligas.items():
+            for v in filter(None, map(dono, l)):
+                if i in daqui or v in daqui:
+                    daqui |= {i, v}
+    lados = [y for y in todos if y['id'] in daqui]
+
+    # histórias e papéis: os que falam de alguém deste lado, e os papéis citados neles. A posição 1 é dos dois lados: junto dela e de alguém de lá, não basta
+    daqui_mesmo = lambda qs: any(q != 1 and novo(q) for q in qs) or bool(qs) and set(qs) == {1}
+    hs = [{**h, 'liga': [novo(q) for q in h.get('liga') or [] if novo(q)], 'quem': [[novo(q), t] for q, t in h.get('quem') or [] if novo(q)]} for h in historias if daqui_mesmo([*(h.get('liga') or []), *(q for q, _ in h.get('quem') or [])])]
+    texto, citados = json.dumps(hs, ensure_ascii=False), set()
+    for x in [y for p in ficam + lados for y in cada(p)]:
+        for l in (x.get('docs'), (x.get('retrato') or {}).get('docs'), (x.get('passo') or {}).get('docs'), *(f.get('docs') for f in x.get('fatos') or [])):
+            citados.update(map(str, l or []))
+    ds = [{**d, 'papeis': [{**z, 'pos': novo(z['pos'])} if z.get('pos') else z for z in d['papeis'] if not z.get('pos') or novo(z['pos'])], '_daqui': daqui_mesmo([z['pos'] for z in d['papeis'] if z.get('pos')])} for d in docs]
+    ds = [d for d in ds if d.pop('_daqui') or d['slug'] in citados or f'[[{d["slug"]}|' in texto or f'"{d["slug"]}"' in texto]
+    tem = {d['slug'] for d in ds}
+    desc = [x for x in descartados if tem & set(map(str, lista(x.get('docs'))))]
+    tudo = json.dumps([ficam, lados, ds, hs], ensure_ascii=False)
+    fotos = {d['foto'] for d in ds if d.get('foto')} | {y['retrato'].get('foto') for p in ficam + lados for y in cada(p) if y.get('retrato')}
+    titulo = (familia.get('lados') or {}).get(('pai', 'mae')[r - 2]) or f'{familia["titulo"]}: lado {qual}'
+    fam = {**{k: v for k, v in familia.items() if k not in ('lados', 'perspectiva')}, 'titulo': titulo, 'outra_arvore': None, 'ramos': {q: n for q, n in familia['ramos'].items() if int(q) >> 1 == r},
+           'nomes_curtos': {str(novo(int(k))): v for k, v in familia['nomes_curtos'].items() if novo(int(k))},
+           'fora': sorted({novo(q) for q in familia['fora'] if novo(q)} | {2 * par, 2 * par + 1})}  # os pais de quem é do outro lado não estão faltando: só não entram aqui
+
+    # o texto que ficou pode citar alguém de lá, como a história do casamento. Quem decide é a pessoa
+    nomes = lambda l: {str(y['nome']) for p in l for y in cada(p) if y.get('nome') and len(str(y['nome']).split()) > 1}
+    so_la, t = nomes(pessoas + parentes) - nomes(ficam + lados), dobra(json.dumps([ficam, lados, ds, hs, desc, fam], ensure_ascii=False))
+    for nome in sorted(x for x in so_la if re.search(rf'\b{re.escape(dobra(x))}\b', t)):
+        avisos.append(f'os textos ainda citam {nome}, que é do outro lado. Leia antes de mandar')
+    return fam, ficam, lados, ds, [l for l in lugares if f'"{l["slug"]}"' in tudo], hs, desc, {k: f for k, f in arqs.items() if k in fotos}
 
 
 DENTRO = ('irmaos', 'pares', 'filhos', 'irmaos_e_filhos', 'outro_lado')
@@ -2364,26 +2525,31 @@ def main(argv=None):
     a.add_argument('saida', nargs='?', help='arquivo que será criado (padrão: arvore.html, ao lado da pasta dos dados)')
     a.add_argument('--sem-vivos', action='store_true', help='troca o nome de quem está vivo por "Pessoa viva" dentro do próprio arquivo')
     a.add_argument('--com-vivos', action='store_true', help='põe também as datas, os lugares, os documentos e os retratos de quem está vivo. Só para guardar em casa: nunca em site aberto')
+    a.add_argument('--lado', choices=['pai', 'mae'], help='um arquivo só com o lado do pai, ou só com o da mãe, para mandar aos parentes de lá. Sai sempre sem os nomes de quem está vivo')
     a.add_argument('--midia-externa', action='store_true', help='grava as fotos numa pasta ao lado do HTML, para servir os dois pelo mesmo site. O padrão é um arquivo só')
     o = a.parse_args(argv)
     dados = pathlib.Path(o.dados).resolve()
     fotos = pathlib.Path(o.fotos) if o.fotos else dados.parent / 'fotos'
     if o.sem_vivos and o.com_vivos:
         raise SystemExit('--sem-vivos e --com-vivos pedem coisas contrárias: escolha uma.')
-    saida = pathlib.Path(o.saida) if o.saida else dados.parent / ('arvore-sem-vivos.html' if o.sem_vivos else 'arvore.html')
+    if o.lado and o.com_vivos:
+        raise SystemExit('--lado é para mandar a outras pessoas, e sai sempre sem os nomes de quem está vivo. Tire --com-vivos.')
+    o.sem_vivos = o.sem_vivos or bool(o.lado)
+    saida = pathlib.Path(o.saida) if o.saida else dados.parent / ({'pai': 'arvore-lado-do-pai-sem-vivos.html', 'mae': 'arvore-lado-da-mae-sem-vivos.html'}[o.lado] if o.lado else 'arvore-sem-vivos.html' if o.sem_vivos else 'arvore.html')
     if hasattr(sys.stdout, 'reconfigure'):
         sys.stdout.reconfigure(encoding='utf-8', errors='replace')
     pasta_midia = saida.with_name(saida.name + '-midia')
     if not o.midia_externa and pasta_midia.is_dir() and any(re.fullmatch(r'[0-9a-f]{64}\.(jpg|png|webp)', f.name) for f in pasta_midia.iterdir()):
         raise SystemExit(f'Não gravei: ficaram fotos de uma montagem anterior em {pasta_midia}. Escolha outra saída ou mova a pasta antiga.')
-    pagina, avisos, n = monta(dados, fotos, o.sem_vivos, com_vivos=o.com_vivos, pasta_midia=pasta_midia if o.midia_externa else None)
+    pagina, avisos, n = monta(dados, fotos, o.sem_vivos, com_vivos=o.com_vivos, pasta_midia=pasta_midia if o.midia_externa else None, lado=o.lado)
     saida.write_text(pagina, 'utf-8')
     print(f'{saida}  {len(pagina.encode()) / 1048576:.1f} MB. Pessoas: {n["pessoas"]}, documentos: {n["documentos"]}, fotos: {n["fotos"]}, lugares: {n["lugares"]}, histórias: {n["historias"]}.')
     print(f' {n["vivos"]} {"pessoa viva" if n["vivos"] == 1 else "pessoas vivas"}: ' + ('os nomes não estão no arquivo.' if o.sem_vivos else 'com os dados, por causa de --com-vivos. NÃO ponha este arquivo em site aberto.' if o.com_vivos else 'só o nome, o sexo e o lugar na família estão no arquivo. Para mostrar a outras pessoas, use --sem-vivos.'))
     if o.midia_externa:
         print(f' Fotos em {pasta_midia}. Mantenha a pasta ao lado do HTML ao servir a página.')
     c = n['linhas']
-    print(f' Parentes de lado: {n["parentes"]}, com {n["lados_vivos"]} {"pessoa viva" if n["lados_vivos"] == 1 else "pessoas vivas"}.' + (f' Em irmaos_e_filhos há {c["linhas"]} linhas, com {c["nomes"]} nomes: {c["juntaram"]} já estavam na árvore, {c["entraram"]} {"entrou" if c["entraram"] == 1 else "entraram"} agora e {len(c["fora"])} {"ficou" if len(c["fora"]) == 1 else "ficaram"} só na ficha.' if c['linhas'] else ''))
+    if not o.lado:  # a conta é da família inteira
+        print(f' Parentes de lado: {n["parentes"]}, com {n["lados_vivos"]} {"pessoa viva" if n["lados_vivos"] == 1 else "pessoas vivas"}.' + (f' Em irmaos_e_filhos há {c["linhas"]} linhas, com {c["nomes"]} nomes: {c["juntaram"]} já estavam na árvore, {c["entraram"]} {"entrou" if c["entraram"] == 1 else "entraram"} agora e {len(c["fora"])} {"ficou" if len(c["fora"]) == 1 else "ficaram"} só na ficha.' if c['linhas'] else ''))
     if n['anotados']:
         print(f' Anotados na página: {", ".join(n["anotados"])}.')
     for x in c['fora']:

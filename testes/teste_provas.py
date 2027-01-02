@@ -162,6 +162,15 @@ class NivelEPapel(Base):
                             "transcrição automática": ("só o índice ou o resumo", False), "": ("sem dizer como foi lido", False), None: ("sem dizer como foi lido", False), "não": ("ainda não lido", False), "no arquivo": ("lido: no arquivo", True)}.items():
             self.assertEqual(provas.leitura({"lido": lido}), certo)
 
+    def test_provado_so_na_transcricao(self):
+        """Continua valendo, mas com aviso próprio: ninguém sabe se a transcrição é de gente ou da máquina."""
+        self.assertEqual(self.situacoes([papel("Batismo", "batismo", self.BATISMO, "transcrição")], "provado"), {8: "abre_imagem", 9: "abre_imagem"})
+        s = self.roda()
+        self.assertIn("PROVADO, MAS LIDO SÓ NA TRANSCRIÇÃO: 2", s)
+        self.assertIn("NENHUM PAPEL LIDO DIZ ISSO: 1", s, "só o passo que não tem papel nenhum")
+        casamento = papel("Casamento", "casamento", {"o noivo": 4, "a noiva": 5, "pai do noivo": 8}, ano=1905)
+        self.assertEqual(self.situacoes([papel("Batismo", "batismo", self.BATISMO, "transcrição"), casamento], "provado"), {8: "", 9: "abre_imagem"})
+
     def test_ressalva_nao_vale_como_papel_lido(self):
         doc = papel("Batismo", "batismo", {"o batizado": 4, "pai?": 8, "mãe, só com o primeiro nome": 9})
         self.assertEqual(self.situacoes([doc], "provado"), {8: "confere", 9: "confere"})
