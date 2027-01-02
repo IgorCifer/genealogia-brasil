@@ -397,6 +397,33 @@ Serve para saber, antes de procurar, o que dá para ler em casa nessas três cid
 Exemplo inventado: Rita Curió nasceu em Magé em 1933. Comece pela letra R do índice que abre; se ela não estiver lá, ainda pode estar nos livros restritos.
 
 *Engana* de três jeitos. A restrição muda com o tempo, e restrito não quer dizer que o nome não está no livro. **Sem entrar na conta, a busca por nome devolve zero falso**, com um aviso de login fácil de não ver. E, no índice de Magé, a encadernação corta a primeira letra de alguns nomes. Visto um por um em 01/01/2027, com conta grátis: no índice de Magé li duas letras na imagem, e em Meriti folheei parte dos dois livros de 1949. Nos restritos, abri e vi o aviso. Os demais livros dessas cidades não foram testados.
+### Serra, Macaé e São Fidélis: índices de igreja de 12 paróquias, letra por letra
+Serve para achar batizado e casamento do interior sem folhear o livro, e para paróquia que o FamilySearch não tem, como a de Trajano de Moraes. A [página de fontes do Rio](http://www.marcopolo.pro.br/genealogia1/paginas/fontprim_rj.shtml), no site Genealogia Fluminense, traz os índices em PDF, um por letra, grátis e sem login. Cada linha dá os nomes, o dia, o livro e a folha.
+
+| Município de hoje | Paróquia | Índices |
+|---|---|---|
+| Bom Jardim | São José do Ribeirão | [batizados](http://www.marcopolo.pro.br/genealogia1/paginas/sjribeirao_serrj2.shtml), [casamentos](http://www.marcopolo.pro.br/genealogia1/paginas/sjribeirao_serrj1.shtml) |
+| Cantagalo | Santíssimo Sacramento | [batizados](http://www.marcopolo.pro.br/genealogia1/paginas/cantag_serrj2.shtml), [casamentos](http://www.marcopolo.pro.br/genealogia1/paginas/cantag_serrj1.shtml), [óbitos](http://www.marcopolo.pro.br/genealogia1/paginas/cantag_serrj3.shtml) |
+| Cantagalo | Santa Rita do Rio Negro, hoje Euclidelândia | [batizados](http://www.marcopolo.pro.br/genealogia1/paginas/euclid_serrj2.shtml), [casamentos](http://www.marcopolo.pro.br/genealogia1/paginas/euclid_serrj1.shtml) |
+| Carmo | Nossa Senhora do Carmo | [batizados](http://www.marcopolo.pro.br/genealogia1/paginas/carmo_serrj2.shtml), [casamentos](http://www.marcopolo.pro.br/genealogia1/paginas/carmo_serrj1.shtml) |
+| Duas Barras | Nossa Senhora da Conceição | [batizados](http://www.marcopolo.pro.br/genealogia1/paginas/indBatDuasBarras.shtml), [casamentos](http://www.marcopolo.pro.br/genealogia1/paginas/indCasDuasBarras.shtml) |
+| Macaé | Santa Rita e Nossa Senhora das Neves | [batizados](http://www.marcopolo.pro.br/genealogia1/paginas/indBatNeves1.shtml), [casamentos](http://www.marcopolo.pro.br/genealogia1/paginas/neves_serrj1.shtml) |
+| Macaé | São João Batista | [batizados](http://www.marcopolo.pro.br/genealogia1/paginas/indBatSJoaoMacae.shtml) |
+| Nova Friburgo | São João Batista | [casamentos](http://www.marcopolo.pro.br/genealogia1/paginas/nfrib_serrj1.shtml) |
+| Santa Maria Madalena | Santa Maria Madalena | [batizados](http://www.marcopolo.pro.br/genealogia1/paginas/indBatSMMad.shtml), [casamentos de 1855 a 1940](http://www.marcopolo.pro.br/genealogia1/paginas/indCasSMMad.pdf) |
+| São Fidélis | São Fidélis de Sigmaringa | [casamentos](http://www.marcopolo.pro.br/genealogia1/paginas/indCasSaoFidelis.shtml) |
+| São Sebastião do Alto | São Sebastião do Alto | [batizados](http://www.marcopolo.pro.br/genealogia1/paginas/ssebastiaoalto_serrj2.shtml), [casamentos](http://www.marcopolo.pro.br/genealogia1/paginas/ssebastiaoalto_serrj1.shtml) |
+| Trajano de Moraes | São Francisco de Paula | [batizados](http://www.marcopolo.pro.br/genealogia1/paginas/sfpaula_serrj2.shtml), [casamentos de 1848 a 1947](http://www.marcopolo.pro.br/genealogia1/paginas/sfpaula_serrj1.shtml) |
+
+1. Veja de que município era o lugar naquele ano. `python3 ferramentas/lugar.py "Trajano de Moraes, RJ" --ano 1880` responde que era distrito de Santa Maria Madalena, com o nome de Francisco de Paula. É esse o nome da paróquia.
+2. No casamento, abra a letra do primeiro nome do **noivo**. No batizado, a do primeiro nome do **pai**, e não a da criança.
+3. Procure com Ctrl+F. Não achou nem um nome que você está vendo na tela? Aquele PDF é só desenho, como os de casamento de Trajano de Moraes até 1925: leia com os olhos.
+4. Anote o livro e a folha. O índice não diz os pais dos noivos: isso está no livro, na paróquia ou na diocese.
+5. Veja também os batizados dos filhos do casal. Ali o nome da mãe pode vir mais completo do que em qualquer outro papel.
+
+Exemplo inventado: o óbito de Rita diz só "filha de Bento Jatobá e de Ana C. Jatobá". No índice de casamentos, letra B, está "Bento Jatobá, Ana da Silva Curió, 1879, livro 3, folha 100". O C. era de Curió.
+
+*Engana* porque é cópia feita por pessoas, quase tudo por Darli Bertazzoni Barbosa: vale como índice, e não como o registro lido. A grafia foi modernizada: "Mello" vira "Melo". Zero vale só para a paróquia e os anos do livro. Testado em 01/01/2027: abri as páginas das 12. Em Trajano de Moraes, li os índices inteiros e achei um casamento dos anos 1880 e o batizado de um filho. O casal era conhecido, e o sobrenome da mulher só aparecia abreviado. Dica de [rarf](https://github.com/rarf).
 
 ### Baixada Fluminense: até que ano vão os batismos
 Serve para não gastar tempo procurando no FamilySearch um batismo que só está na paróquia ou na cúria.
