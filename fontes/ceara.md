@@ -256,6 +256,18 @@ Exemplo inventado: Rita Curió morreu em Fortaleza em 1962. O filtro não traz l
 
 *Engana* porque a data vem do catálogo e pode estar errada. Quem filtra 1963 recebe um grupo marcado "1905—1980", mas o título dele diz óbitos de abril a julho de 1981. E caixa de documentos diversos pode ter outros anos. Nos livros novos há dado de gente viva, como filhos e quem declarou a morte: não copie. Testado em 31/12/2026: a lista inteira foi lida, e um óbito dos anos 1980 do Norões Milfont abriu.
 
+### Atestados do IML de Fortaleza: quem saiu do interior e morreu na capital
+Entre os óbitos há um grupo com o título *Cartório Vitor Moraes/IML, fichas de óbito*. São atestados do Instituto Médico Legal. O volume visto vai de maio a agosto de 1976 e tem 795 imagens. Cada ficha pode trazer pai, mãe, naturalidade, idade, estado civil, profissão e endereço, também de gente nascida no interior. Serve para achar quem foi para a capital e sumiu dos livros da cidade dele.
+
+1. Entre na conta grátis e abra a [busca de registros](https://www.familysearch.org/pt/search/record/results).
+2. Ponha o primeiro nome e marque "exato". Ponha o primeiro nome da mãe, uns anos em volta do nascimento e o lugar `Ceará, Brasil`.
+3. Não escreva o sobrenome inteiro. O índice troca letras, e o filho podia usar o nome do avô como sobrenome.
+4. Abra a imagem e leia a ficha toda, porque o índice pode deixar o pai de fora.
+
+Exemplo inventado: a família procura Gaspar Jatobá e não acha. Com "Gaspar", a mãe "Rita" e o nascimento de 1918 a 1922, vem "Gaspar Bentivo". Na imagem está Gaspar Bento, nome do avô, e o pai é Pedro Jatobá.
+
+*Engana* porque o IML recebe morte violenta ou sem médico, e não todas as mortes da cidade: não achar ali não diz nada. A ficha mostra a causa da morte. Avise a família com cuidado antes de mostrar, e não escreva a causa em árvore pública. O papel é recente e pode trazer nome de gente viva: não copie. Testado em 01/01/2027: uma ficha foi achada assim e lida na imagem; o índice tinha errado o sobrenome e a profissão, e não trazia o pai. O volume não foi folheado inteiro.
+
 ## Secretarias paroquiais da Arquidiocese de Fortaleza
 A [lista oficial por região episcopal](https://www.arquidiocesedefortaleza.org.br/arquidiocese/regioes/) (capital, região metropolitana, litoral e serra) traz endereço, telefone, WhatsApp e e-mail das secretarias das paróquias. Serve para pedir certidão ou conferência direta nos livros físicos de batismo, casamento e óbito que continuam guardados na matriz quando o microfilme do FamilySearch tem lacuna, folha apagada ou imagem fechada. Conferido em 28/12/2026: abrimos a ficha de uma matriz do século 19 na região serrana, com telefone e WhatsApp da secretaria; não enviamos pedido. Dica de [davimaciel1](https://github.com/davimaciel1), no [PR 180](https://github.com/jotage0410/genealogia-brasil/pull/180).
 
