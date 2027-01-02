@@ -1,5 +1,13 @@
 /* Histórias: uma capa para cada uma e, dentro, a leitura: o texto, as palavras do papel, as fotos e o que ainda é só versão de um lado */
-const HIST = D.historias || [], HORD = [...HIST].sort((a, b) => parseInt(a.anos, 10) - parseInt(b.anos, 10)); // da mais antiga para a mais nova
+/* O ano que põe a história na ordem, tirado do texto livre de `anos`. Vale a primeira data escrita, em qualquer posição: "1908 a 1927" é 1908, "década de 1950" é 1950.
+   Século conta do primeiro ano dele, em romano ou arábico: "século XVII" e "século 17" são 1601. "Antes de" e "até" ficam logo antes do ano, "depois de" e "após" logo depois.
+   Sem data nenhuma, vai para o fim. No empate, fica a ordem do arquivo. */
+const anoDaHist = s => {
+  const m = /(?:(?<!\p{L})(?:(antes|até)|(depois|após))(?:\s+(?:d?[eoa]s?|anos?|cerca))*\s+)?(?:(?<![\d.])(\d{4})(?!\d)|(?<!\p{L})s[ée]c(?:ulos?|s?\.)\s*(?:(\d{1,2})(?!\d)|([ivx]+)(?![\p{L}\d])))/iu.exec(String(s ?? '').normalize('NFC')); if (!m) return 9999;
+  const rom = r => [...r.toUpperCase()].map(c => ({ I: 1, V: 5, X: 10 })[c]).reduce((t, v, i, l) => t + (v < (l[i + 1] || 0) ? -v : v), 0);
+  return (m[3] ? +m[3] : ((+m[4] || rom(m[5])) - 1) * 100 + 1) + (m[1] ? -.5 : m[2] ? .5 : 0);
+};
+const HIST = D.historias || [], HORD = [...HIST].sort((a, b) => anoDaHist(a.anos) - anoDaHist(b.anos)); // da mais antiga para a mais nova
 let histSel = HIST.length === 1 ? HIST[0].slug : null; // sem escolha, a página mostra as capas
 const { pagHistorias, vaiHist } = (() => {
   const sec = $('#aba-historias'), comLinks = s => T(s).replace(/\[\[([\w-]+)\|([^\]]+)\]\]/g, (_, k, t) => pagina.elo(k, t)), paras = l => l.map(x => `<p>${comLinks(x)}</p>`).join(''), so1 = HIST.length === 1;
