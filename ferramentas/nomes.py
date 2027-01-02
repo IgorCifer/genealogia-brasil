@@ -596,7 +596,10 @@ class Pessoa:
     def __init__(self, dados):
         self.dados = dados
         self.nome, self.tipo = dados["nome"], dados["tipo"]
-        self.nasceu, self.morreu = ano_de(dados["nasceu"]), ano_de(dados["morreu"])
+        regras = regras_da_arvore()
+        # só o que o papel pode desmentir: "antes de 1880" não diz desde quando, e "depois de 1900" não diz até quando
+        self.nasceu = None if re.match(r"\W*antes\b", dados["nasceu"], re.I) else regras.ano_de(dados["nasceu"])
+        self.morreu = regras.morreu_ate({"texto": dados["morreu"], "ano": regras.ano_de(dados["morreu"])})
         self.formas = [palavras(n) for n in [self.nome, *partes(dados["outras_formas"])]]
         self.formas = [f for f in self.formas if f]
         if dados["sexo"] != "M":  # mulher aparece com o sobrenome do marido
