@@ -211,6 +211,19 @@ O batismo de filho natural cala o pai, mas muitas vezes diz os avós maternos. C
 
 *Engana* porque mostra que as famílias eram ligadas, não que aquele homem é o pai: podia ser outro irmão. E os avós podem ter o mesmo nome de outro casal do lugar. O passo sobe de pista para **provável** e para ali, até um papel juntar os dois. Testado em 31/12/2026, em uma paróquia do Rio Grande do Sul, de 1877 a 1893: casamento e batismo lidos na imagem, óbito pela transcrição automática.
 
+## A mãe some dos livros: procure o óbito dos bebês dela
+O livro de óbitos da igreja registra também recém-nascidos, com o nome da mãe. Uma mulher pobre ou solteira deixa pouco papel próprio, mas os filhos que ela perdeu mostram onde vivia, em que ano e que nome usava. Serve quando ela aparece num batismo e depois some, ou quando o sobrenome dela muda de um papel para outro.
+
+1. Abra um óbito daquela paróquia e anote o número do filme.
+2. No FamilySearch, em texto completo, busque só o **primeiro nome da mãe**, com o número do filme no campo do grupo de imagens. O sobrenome muda e a máquina lê mal.
+3. Abra todas as páginas que vierem, também aquelas em que o morto é outro: ela aparece como "filho natural de" ou "filho legítimo de".
+4. Repita com o sobrenome das irmãs e da mãe dela. Uma irmã adulta pode vir com o nome dos pais.
+5. Compare a data com os batismos dos filhos já conhecidos. Dois partos com poucos meses de diferença desmentem.
+
+**Exemplo inventado.** Em 1893, Rita é batizada como filha natural de Inês Curió. No casamento de Rita, a mãe é Inês **Clara** Jatobá. São a mesma? O livro de óbitos da paróquia traz Tomé, recém-nascido, filho natural de Inês Clara Jatobá, morto em 1892, um ano antes do batismo. Havia ali uma Inês com o segundo nome, na época certa e também solteira.
+
+*Engana* porque o óbito de bebê quase nunca diz os avós: pode ser outra mulher com o mesmo nome, e nome comum pede ainda mais cuidado. Dá apoio, não prova: o passo fica **provável**. E não achar nenhum bebê não diz nada. Testado em 01/01/2027, em uma paróquia do Rio Grande do Sul, óbitos de 1878 a 1882: a busca pelo óbito da mãe não o achou, mas trouxe um recém-nascido de mãe com o mesmo nome e uma irmã adulta com os dois pais, lidos na imagem.
+
 ## O zero
 "Não achei" só vale com a lista do que foi procurado: palavras, grafias, anos e livros. Teste a busca com um registro que você sabe que existe, **no mesmo livro ou filme**, incluindo as letras trocáveis (`B`/`P`, `C`/`K`, `F`/`V`). Número de filme digitado errado também dá zero, e a tela é igual. Conte quantos registros de um sobrenome comum há naquele ano: sem cobertura, a ausência não diz nada. **Amostra não é varredura:** folhear páginas soltas (uma a cada cinco, por exemplo) e não achar nada não prova ausência; anote sempre como amostra no diário.
 
