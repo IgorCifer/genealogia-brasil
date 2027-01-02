@@ -68,6 +68,16 @@ Quando o pai aparece, ele também serve de busca: sobrenome mais o primeiro nome
 
 **Quando engana:** não tem imagem, o pai quase nunca aparece e o nome da mãe vem com erro. Quando o pai aparece, o nome dele vem com erro tão grande quanto o da mãe, e **muda de ficha para ficha entre os próprios irmãos**: num grupo de três, o mesmo pai estava escrito de três jeitos, trocando uma letra no meio do nome em cada uma. Por isso, uma letra diferente no nome do pai não separa irmãos. E sobrenome igual, sozinho, não junta: confira também a mãe, o lugar e as datas. Testado em 31/12/2026, num grupo de três irmãos com óbito entre 2015 e 2017, mesmo estado e mesma mãe. Às vezes falta o dia da morte, ou o sexo vem trocado. Muita gente não está nela. A ficha pode citar gente viva: use só para quem já morreu. Testado em 30/12/2026, com cinco pessoas: uma data bateu com outro papel oficial, e outra ficou dois dias antes.
 
+**A anotação não tem cartório, livro nem folha? Trate a data como pista.** Algumas fichas trazem só a sigla do estado. Nelas, a data e o estado da morte podem estar errados.
+
+1. Abra a ficha e olhe a anotação. Tem cartório, livro, folha e termo? A data vem do registro, e dá para pedir a certidão.
+2. Só tem o estado? Não lance a data. Procure outro papel: a lápide, o aviso da missa, a certidão de um filho.
+3. Na busca, não marque "exato": num teste deu zero para quem estava lá.
+
+**Exemplo inventado:** Benta Jatobá aparece morta em 2009 em outro estado, e a ficha não diz o cartório. A lápide, na cidade dela, diz 2005.
+
+**Quando engana:** a amostra é pequena, e não sei de onde vem a data dessas fichas. Testado em 31/12/2026: quatro fichas sem cartório, de pessoas diferentes, traziam todas o mesmo mês e ano; numa delas, outros dois sites davam a morte mais de dois anos antes e em outro estado.
+
 **A cidade do óbito pode estar errada.** Ela vem do cadastro do cartório, e o cadastro pode estar trocado. Não descarte um parente só porque a cidade não bate, nem conclua que a família era de lá.
 
 1. Copie o CNPJ da anotação e veja a cidade dele na [consulta da Receita Federal](https://solucoes.receita.fazenda.gov.br/servicos/cnpjreva/cnpjreva_solicitacao.asp).
