@@ -140,6 +140,19 @@ Testado em 31/12/2026, com um casal: o começo da pensão bateu no dia com um í
 | [ViaCEP](https://viacep.com.br) | As ruas com o sobrenome da família, em cada cidade. A lei que deu o nome costuma vir com uma biografia. [Passo a passo](#viacep-a-rua-com-o-sobrenome-da-família) | testado em 28/12/2026. Grátis, sem login |
 | [Dicionários biográficos do CPDOC, FGV](https://cpdoc.fgv.br/acervo/dicionarios) | Parente com cargo público de 1889 para cá: deputado, senador, ministro, governador, diplomata, militar. O verbete costuma dar nascimento, pais, casamento e a carreira. [Passo a passo](#cpdoc-o-parente-que-teve-cargo-público) | testado em 29/12/2026. Grátis, sem login |
 
+### Guia das paróquias de 1960: que igreja servia cada lugar
+Há no FamilySearch um guia impresso das dioceses do Brasil, de 1960. Para cada paróquia ele dá o santo, o município, o endereço, o padre e quantas capelas havia. Serve para saber a que diocese pedir o livro, e se o povoado já tinha paróquia própria ou era capela de outra.
+
+1. Abra o [texto completo](https://www.familysearch.org/pt/search/full-text), com a conta grátis.
+2. Escreva três cidades vizinhas, cada uma com `+` na frente: `+CIDADE1 +CIDADE2 +CIDADE3`.
+3. Procure na lista o resultado chamado **"United States. Genealogies 1960"**. O título está errado: é o guia brasileiro.
+4. Abra. As primeiras páginas da diocese dão os municípios com um código (M1, M2). Depois vêm as paróquias, em ordem de letra, cada uma com o código do município.
+5. Avance pelas setas até a letra do seu lugar.
+
+**Exemplo inventado:** Rita Curió nasceu na Vila do Cedro. No guia, a Vila do Cedro tem a paróquia de Santo Antônio, com uma capela, no município do Ipê. O pedido de batismo vai para lá e, se o ano for antigo, também para o Ipê.
+
+*Engana:* é o retrato de 1960. Ele **não diz quando a paróquia foi criada**: antes disso, os livros podem estar na paróquia-mãe. A leitura automática troca letras e números, então confira na imagem. Testado em 01/01/2027, só na Arquidiocese de Mariana, em cinco páginas. Não abri as outras dioceses.
+
 ### Justiça Aberta: para onde foi o livro do cartório que fechou
 Serve quando a certidão ou a família cita o cartório de um distrito, e ele não existe mais. O cadastro do Conselho Nacional de Justiça diz quem ficou com os livros.
 
