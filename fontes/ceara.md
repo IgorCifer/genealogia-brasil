@@ -407,6 +407,22 @@ Exemplo inventado: Rita Curió, filha de Reginaldo Jatobá, não aparece com ess
 
 *Engana* porque a máquina erra muito nome, junta palavras e corta linhas: não achar ali não prova que o registro não exista. Os anos são os do nome do arquivo e podem ter buracos ou estar errados. Há folha fotografada duas vezes, com leituras diferentes: compare. Os livros mais novos podem citar gente viva, e esses dados não se copiam. Testado em 31/12/2026: um batismo dos anos 1850 que já tínhamos lido na imagem estava no texto. Anos e quantidades vêm dos nomes dos arquivos; os livros não foram abertos um a um.
 
+**Santana do Acaraú: o ano do nome do arquivo engana.** Serve para não pular o livro certo.
+
+| Arquivo | O que diz | O que vimos dentro |
+|---|---|---|
+| S39, casamentos | 1882 a 1895 | casamentos dos anos 1850 a 1881. No FamilySearch, o mesmo livro se chama "Matrimônios 1852, Ago-1885, Set" |
+| S53, óbitos | 1852 a 1874 | também óbitos dos anos 1880, como de 1885 e 1889 |
+
+1. Procura um casamento de 1866 a 1881? Abra o S39, e não só o S38, que para em janeiro de 1866.
+2. Busque o nome raro do noivo com uma letra trocada: o mesmo homem saiu com "i" num livro e com "e" no outro.
+3. O link da folha vem **depois** do texto dela, na linha "Referência". O link que está acima é o da folha anterior.
+4. Abra a imagem no FamilySearch e confira os pais dos dois noivos.
+
+Exemplo inventado: Bento Jatobá casou com Rita Curió em 1868. Não há livro com esse ano no nome. Ele está no S39.
+
+*Engana* porque, nas folhas rasgadas dos anos 1860, a máquina quase não lê: zero ali não prova nada. Testado em 01/01/2027: um casamento dos anos 1860, um batismo dos anos 1870 e um óbito dos anos 1880, achados no texto, foram conferidos na imagem. Dica de [IgorCifer](https://github.com/IgorCifer).
+
 ## Icapuí e Areias (Ibicuitaba): que livros existem e quais não têm índice
 Serve para não confiar num zero do índice e para chegar ao centro do FamilySearch sabendo que livro pedir. Os anos são os do catálogo: [igreja de Icapuí](https://www.familysearch.org/pt/search/catalog/koha:762441) e [registro civil de Icapuí](https://www.familysearch.org/pt/search/catalog/koha:970108). O registro civil inclui Areias, hoje Ibicuitaba.
 

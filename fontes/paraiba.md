@@ -136,12 +136,23 @@ No mesmo [filme 004117329](https://www.familysearch.org/pt/search/film/004117329
 Exemplo inventado: num óbito de 1927 a mãe é "Rita Jatobá", igual ao marido. Em outro, de 1933, é "Rita Curió da Silva". O segundo leva ao casamento de uma irmã dela, com os pais das duas.
 
 *Engana* porque a tinta do índice de 1923 é fraca, e o pai pode ter os dois primeiros nomes trocados de um papel para outro. Muita gente casava só na igreja. **Nascimentos de dez/1922 a dez/1932:** todas as folhas vistas têm cadeado. **Igreja:** na [coleção católica da Paraíba](https://www.familysearch.org/search/collection/2177286) não há paróquia de Uiraúna. Há Sousa, com batismos até 1899 e casamentos até 1902, e Cajazeiras, com batismos até 1901 e casamentos até 1912. Testado em 01/01/2027, com conta grátis: índices de 1913 a 1924 e o livro de 1925 a 1930 lidos na imagem; dos outros, só algumas folhas. Dica de [IgorCifer](https://github.com/IgorCifer).
+### Uiraúna: o óbito de quem morreu velho diz os pais, e a busca pelos pais acha quem a busca pelo nome não achou
+Serve para quem nasceu por volta de 1905, depois do fim dos livros de batismo de Sousa que estão no FamilySearch. O óbito dos anos 1980 dá a idade, onde nasceu, o estado civil, os pais e quem declarou.
+
+1. Abra a busca de registros com `q.fatherGivenName=` e `q.motherGivenName=`, o lugar de falecimento Uiraúna e `f.collectionId=2015754`. Deixe o nome da pessoa em branco.
+2. Abra a imagem e leia tudo. Compare o **estado civil** e o sobrenome com o que você sabe do marido ou da mulher.
+3. Só depois procure o óbito do pai, que pode dizer os avós.
+
+Exemplo inventado: a busca por Bento Jatobá dá zero. A busca pelos pais, Simão e Rita, traz o óbito dele, de 1984.
+
+*Engana* porque o papel pode não dizer o nome do cônjuge. Vimos uma mulher "casada" anos depois da morte do homem que a árvore coletiva dava como marido: pode ser outra pessoa de mesmo nome. Testado em 01/01/2027, com conta grátis: três óbitos, de 1933 a 1989, foram lidos na imagem. Dica de [IgorCifer](https://github.com/IgorCifer).
 
 ### Sousa e a região de Uiraúna: batismos de 1876 a 1898 em um filme só
 
 O [filme 004016089](https://www.familysearch.org/pt/search/full-text/results?q.groupName=004016089), do FamilySearch, tem 830 imagens, com batismos de Sousa de 1876 a 1888 e de 1892 a 1898. Entram também capelas e altares da região de Uiraúna, então Belém. Diz os pais, os padrinhos e se eram solteiros ou casados.
 
 1. Na busca de texto completo, use `q.groupName=004016089`, sem o lugar.
+   Procura gente de Uiraúna? Busque `+Belem` nesse filme: vieram 40 folhas, com batismos feitos no Belém por um padre de lá. Veja as folhas vizinhas, porque a máquina também lê "Belém" errado. Há batismos em sítios, como Quixaba, no livro da matriz. Visto em 01/01/2027.
 2. Busque pela mãe, se o nome dela for raro. O do pai muda de um filho para outro.
 3. Abra cada folha e leia os padrinhos: costumam ser parentes.
 
