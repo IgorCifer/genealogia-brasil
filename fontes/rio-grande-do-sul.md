@@ -829,6 +829,22 @@ Exemplo inventado: Bento Jatobá casou em Santiago em 1915. Abra as caixas que t
 
 Na mesma lista estão os livros de casamento. No de julho de 1922 a janeiro de 1926 (grupo 004101294, item 1), as últimas imagens são um índice pelo **primeiro** nome do noivo, uma letra por página, com a folha. Li as letras D, E, G e J. Dica de [brunoomf1](https://github.com/brunoomf1), no [PR 547](https://github.com/jotage0410/genealogia-brasil/pull/547).
 
+**Santiago, registro civil de 1889 a 1924: o rótulo engana.** Na mesma lista, os livros do cartório vêm com três enganos. Lidos em 01/01/2027:
+
+| O que a lista diz | O que está dentro |
+|---|---|
+| Grupo 004101292, item 8: "Ernesto Alves, Registros de óbito, dez. 1902 a nov. 1915" | Óbitos da **vila** (sede) de Santiago do Boqueirão. Tem texto automático. No fim há um índice de nomes, incompleto: para perto da folha 131 |
+| Grupo 004101292, item 9: "Ernesto Alves, Registros de óbito, jul. 1913 a mar. 1924" | **Casamentos** feitos na vila, e não óbitos |
+| Grupo 004101293, item 5: "Santiago, Registros de óbito, jan. 1901 a jul. 1922" | Óbitos do **3º distrito**, e não da vila |
+
+1. Procura gente da vila? Abra também os itens que dizem "Ernesto Alves": no grupo 004101292, casamentos, nascimentos e óbitos trazem atos feitos "n'esta Villa de Santiago do Boqueirão".
+2. Antes de folhear, leia o começo de um termo e veja o distrito: "n'esta Villa" é a sede, "neste terceiro districto" não é.
+3. Óbito da vila de dezembro de 1915 a 1924: não achei livro na lista. Peça ao cartório de Santiago.
+
+Exemplo inventado: Bento Jatobá, comerciante da vila, morreu por volta de 1910. O óbito está no item que a lista chama de "Ernesto Alves", e não no que ela chama de "Santiago".
+
+*Engana* porque só conferi uma página de cada item trocado; outros itens da lista podem ter o mesmo problema. A busca de texto por filme funciona no grupo 004101292 e dá zero nos grupos 004101293 e 004101294, mas neles cada imagem tem a transcrição ao lado (ponha `?view=fullText` no endereço).
+
 **Santa Maria:** em Imagens, o lugar ["Santa Maria da Boca do Monte"](https://www.familysearch.org/pt/records/images/search-results?place=10980636) tem habilitações de cerca de 1890 a 1942, em caixas. Não há índice, nem ordem de nome ou de data.
 
 1. A coluna **Volume** diz a caixa e a letra, que é a do **sobrenome do noivo**. Exemplo inventado: Bento Jatobá e Rita Curió estão na letra J.
@@ -845,6 +861,20 @@ Na mesma lista estão os livros de casamento. No de julho de 1922 a janeiro de 1
 Exemplo inventado: para o casamento de Bento Jatobá, em 1912, bastam as capas com "Habilitação" impresso no meio, em vez das mil imagens da caixa.
 
 *Engana* porque os anos das capas são aproximados, e processo sem capa ou imagem com cadeado escapam. Em cinco caixas, a busca de texto por um sobrenome comum deu zero. E nem todo processo traz certidão de nascimento: às vezes a idade foi só jurada por testemunhas. Testado em 29/12/2026: seis caixas da letra P, cerca de 7.200 miniaturas; o processo procurado, de 1913, estava na sexta. Dica de [AndreeBurlamaqui](https://github.com/AndreeBurlamaqui), no [PR 564](https://github.com/jotage0410/genealogia-brasil/pull/564).
+
+### Porto Alegre, cartórios dos anos 1920: o índice de nomes está no começo do livro
+Serve para achar um casamento ou um óbito de Porto Alegre sem depender do índice do site nem do texto automático, que leem mal a letra. Cada livro do registro civil traz, nas primeiras imagens, um índice alfabético feito pelo escrivão.
+
+1. Com a conta aberta, abra a [busca de imagens de Porto Alegre](https://www.familysearch.org/pt/records/images/search-results?place=11262042&startDate=1924&endDate=1924&pageSize=100) e troque o ano no endereço.
+2. Abra o item do tipo e da época. A imagem 1 é uma ficha que diz a **zona** e o tipo, como "2ª Zona de Porto Alegre, Matrimonios". O rótulo da lista não diz a zona.
+3. As imagens seguintes, mais ou menos da 3 à 25, são o índice: uma letra por página, pelo **primeiro nome**. Em óbito, é o nome de quem morreu. Em casamento, o noivo "e" a noiva. Em nascimento, o nome da criança com o sobrenome entre parênteses. Ao lado vem a folha.
+4. Vá à letra, ache o nome, anote a folha e abra o termo.
+
+Dois filmes que conferi pela ficha da imagem 1: o 004103756 é da 4ª Zona, óbitos de julho de 1924 a 1927, em doze livros; o 004103296, itens 5 a 13, é da 2ª Zona, casamentos de julho de 1919 a novembro de 1924.
+
+Exemplo inventado: no índice de um livro de óbitos, na letra B, está "Bento Jatobá 44". O termo está na folha 44.
+
+*Engana* de quatro jeitos. A letra procurada pode cair numa imagem com cadeado, e aí o índice daquele livro não serve: não tente abrir, peça a certidão ao cartório da zona. A posição das letras muda de livro para livro, então confira a letra da página vizinha. Criança que morreu sem nome não entra pelo nome. E a cidade tinha várias zonas: não achar numa não diz nada das outras. Os livros de nascimento de 1926 a 1931 que abri estavam quase todos com cadeado. Testado em 31/12/2026 e 01/01/2027: nove nomes achados pelo índice e conferidos no termo; letra C lida em doze livros de óbito.
 
 ### Porto Alegre: qual livro de batismo abrir, 1844 a 1858
 Serve para não procurar a criança no livro errado, nem concluir que o livro não existe. A Matriz (Madre de Deus) e o Rosário tinham livros separados para crianças livres e para escravizadas, e o título no FamilySearch não avisa.
