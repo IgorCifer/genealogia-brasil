@@ -30,6 +30,20 @@ Exemplo inventado: o índice de inventários da cidade de Rita Curió não abre.
 
 *Engana* porque só vale para arquivo público, e PDF ou foto dentro da pasta aparece só pelo nome. Índice grande demora a abrir: espere a página terminar antes de buscar, para não tomar por zero. Testado em 31/12/2026, sem login: quatro índices de Aracati abriram em texto, e as pastas do Ceará, em lista.
 
+### Livro com cadeado no FamilySearch? Veja se a mesma paróquia está aqui
+Serve para achar o batismo ou o casamento que está num livro de paróquia com "imagem restrita" no FamilySearch, quando a busca por nome não traz nada. Muitas fotos do BrasilisGen são desses mesmos livros. O nome de cada foto traz o código da imagem do filme do FamilySearch, e isso mostra que é o mesmo livro.
+
+1. No FamilySearch, anote o número do filme e os anos do livro com cadeado.
+2. Aqui, abra o estado, a cidade e a pasta de registros da paróquia. Procure os mesmos anos e veja se o nome das fotos traz o número do filme.
+3. **Antes de abrir as fotos, pergunte à pessoa.** A cópia está aberta no Drive, mas a imagem original é restrita no FamilySearch. Quem decide se lê é ela.
+4. Com o sim, abra cada foto no tamanho original. A prévia do Drive é pequena demais para letra de 1830. Não precisa baixar.
+5. O padre escrevia o nome da criança na margem? Leia só a margem, página por página, e abra a entrada inteira quando o nome bate.
+6. Anote no diário as folhas desbotadas, que só deu para ler em parte.
+
+Exemplo inventado: o batismo de Rita Curió, de Vila do Ipê, 1831, está num filme com cadeado. Aqui há a pasta "Batismos 1828 a 1835" de Vila do Ipê, com 200 fotos cujos nomes trazem o número desse filme. Com o sim da pessoa, lendo só a margem, aparece "Rita" na foto 87. Aí se abre a entrada e se conferem os pais.
+
+*Engana* porque, antes de 1834, muitos padres não escreviam o nome na margem, e aí é preciso ler a entrada inteira. Há folhas marcadas "Página(s) Desbotada(s)" que não dá para ler inteiras. O fim do livro pode ter registros feitos com atraso, de anos anteriores. Nome igual na margem não quer dizer a mesma criança: confira os pais. Testado em 01/01/2027: um livro de batismos do Ceará de 1828 a 1835, com 213 fotos, foi lido inteiro, e umas 35 entradas do mesmo prenome foram conferidas. A pessoa procurada não estava. Lendo pela margem, foram uns 10 minutos para cada 20 fotos.
+
 ## Ceará
 **Do estado todo:** listas do que o Arquivo Público (APEC) guarda, com o acervo de cartórios (2023 e 2026) e os livros de terras; índices do cartório de órfãos (1717 a 1943); índice da Guarda Nacional (1850 a 1897); listas de inventários de várias cidades (1709 a 1964) e índice de testamentos (1825 a 1975) do NEDHIS; sesmarias; Acervo Studart; mapa das freguesias; índice da Diocese de Iguatu; donos de terra em 1920.
 
