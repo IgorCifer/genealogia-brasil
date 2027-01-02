@@ -1929,7 +1929,7 @@ A [página da WGfF Trier](https://www.wgff.de/trier/ABC-Liste.php) tem 179 índi
 Testado em 31/12/2026: abrimos 13 índices. Em dois, casais que já conhecíamos por registros do Brasil estavam lá, com o ano e a aldeia batendo. Em um deles, dois irmãos tinham o ano trocado em relação à lista de emigrantes, e um óbito no Brasil dava razão ao índice. Nos outros 11, os nossos casais não apareceram. Não vimos nenhum livro completo.
 
 ### Alemanha: Reno, Mosela e Sarre, cinco listas só de quem foi para o Brasil
-Serve quando a família veio do Hunsrück, do Mosela, da região de Trier ou do Sarre, e falta a aldeia. São duas fontes em alemão, grátis e sem conta, da associação de genealogia WGfF.
+Serve quando a família veio do Hunsrück, do Mosela, da região de Trier ou do Sarre, e falta a aldeia. São duas fontes em alemão, grátis e sem conta, da associação de genealogia WGfF. Para conferir uma família da lista, há uma terceira, o APERTUS: está no fim desta parte.
 
 **1. As cinco listas para o Brasil.** São PDFs escritos à mão, com letra clara, tirados dos processos de emigração do arquivo de Koblenz e de listas locais. Estão separados por aldeia. Trazem o ano da saída e, em muitos casos, nascimento, ofício, mulher, filhos e até a colônia de destino.
 
@@ -1954,9 +1954,21 @@ Serve quando a família veio do Hunsrück, do Mosela, da região de Trier ou do 
 
 **Exemplo inventado:** o óbito de Bento Curiomann diz só "Prússia". No índice da lista de Simmern, Curiomann está na página 12. Ali aparece "1846 Curiomann Benedikt, com mulher e 2 filhos", debaixo do nome da aldeia. Com a aldeia, procure o batismo dele no livro da igreja.
 
-*Engana* de quatro jeitos. São resumos, e não o papel. Pedir licença não prova que embarcou, e muita gente saiu sem pedir: zero não prova nada. As listas têm também gente que foi para os Estados Unidos. E o "Trier" da lista é o distrito, com muitas aldeias, e não só a cidade.
+**A mãe da lista não é a mãe que está nos papéis do Brasil?** Não conclua que é madrasta. Quem copiou pode ter posto os filhos debaixo da mulher errada.
+
+1. Na lista, na mesma aldeia e no mesmo ano, leia as linhas de cima e de baixo. Há uma viúva "com filhos" (*Witwe; mit Kindern*), sem o nome deles? Compare o sobrenome dela com o da mãe nos papéis do Brasil, aceitando letra trocada.
+2. Abra o [APERTUS](https://apertus.rlp.de/), dos arquivos da Renânia-Palatinado, grátis e sem conta. Em *Erweiterte Suche*, escreva o sobrenome do marido, marque só *Auswandererdatenbank* (o banco de emigrantes) e clique em *Suche starten*. Não achou? Repita com o sobrenome de solteira e com outras grafias.
+3. O banco tem gente de muitas aldeias e de muitos destinos. Fique só com as fichas da mesma aldeia e do mesmo ano.
+4. Abra a ficha de cada mulher. A observação (*Bemerkung*) pode dizer *Witwe des*, "viúva de", com o nome do marido. Nas que lemos, os parentes que iam junto também estavam lá, com a data de nascimento.
+5. Separe as famílias por esses parentes. A ficha traz ainda o número do processo, mas duas famílias podem estar no mesmo: ele sozinho não junta ninguém.
+
+**Exemplo inventado:** a lista diz "1851 Canarimann Rosa, geb. Ipêmann, com os filhos Johann e Karl" e, na linha de baixo, "1851 viúva Cedromann, com filhos". No Brasil, o casamento de João Canarimann diz que a mãe dele era Ana Cedromann. Nas fichas, Ana é *Witwe des Peter Canarimann* e viaja com Johann e Karl. Rosa era viúva de outro Canarimann e tinha outros filhos.
+
+*Engana* de cinco jeitos. São resumos, e não o papel. Pedir licença não prova que embarcou, e muita gente saiu sem pedir: zero não prova nada. As listas têm também gente que foi para os Estados Unidos. O "Trier" da lista é o distrito, com muitas aldeias, e não só a cidade. E a cópia à mão pode juntar duas famílias ou ter uma data errada.
 
 Testado em 30/12/2026. Nas listas, abrimos os cinco PDFs e lemos o começo e o fim do índice; nas páginas que conferimos, o número do índice é o mesmo da página do PDF. Na MigraBase, `Brasilien` trouxe 15 registros e `%Brasilien%` trouxe 2.184; `Simmern` deu zero e `%Simmern%` deu 27. Não vimos os papéis em Koblenz. Dica de [Avila237](https://github.com/Avila237).
+
+Em 01/01/2027 comparamos duas famílias da lista com as fichas do APERTUS. Numa, a lista juntava duas viúvas de mesmo sobrenome de casada; as fichas separavam, e três registros de igreja no Brasil davam razão às fichas. Nas duas famílias, uma data de nascimento da lista tinha um mês de diferença da ficha. A ficha também é resumo, e não vimos os processos.
 
 ### Alemanha: é a mesma família? Conte as pessoas
 Serve quando a lista de chegada do Brasil só traz o nome do chefe e quantas pessoas vieram, e o nome é comum. É o caso das páginas de 1857 dos [colonos chegados a Porto Alegre](../fontes/rio-grande-do-sul.md#colonos-chegados-a-porto-alegre-de-1857-a-1863). O resumo do pedido para emigrar, nas listas alemãs, diz quem eram essas pessoas.
