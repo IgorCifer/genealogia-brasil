@@ -340,7 +340,7 @@ Em `irmaos_e_filhos`, a `relacao` pode ser "filha", "filho, provável", "filho, 
 ```
 
 - `foto`: o nome do arquivo na pasta de fotos (JPG, PNG ou WebP), ou `null`. A página funciona sem foto nenhuma.
-- `papeis`: quem aparece no documento. Use `pos` para quem está na árvore e `nome` para os outros.
+- `papeis`: quem aparece no documento. Use `pos` para quem está na árvore e `nome` para os outros. O papel só dá o nome do pai ou da mãe, e a pessoa já tinha morrido? Escreva "citado como pai" ou "citada como mãe": assim o `auditar.py` não avisa que a data não bate.
 - `lido`: como o papel foi lido. Vale `foto` (a imagem do original), `resumo` (o índice de um site), `transcricao` ou `jornal`.
 - `tipo`: por exemplo batismo, casamento, óbito, nascimento, certidão, inventário, testamento, jornal, imigração, passaporte, carta, escritura.
 
