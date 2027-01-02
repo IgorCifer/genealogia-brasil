@@ -237,6 +237,18 @@ Exemplo inventado: a lista de 1878 diz "Bento Jatobá, 41 annos, casado, lavrado
 
 Exemplo inventado: Simão Jatobá está na revisão de 1890 em Olinda e numa lista de 1904 no Recife. Se for o mesmo homem, mudou de cidade nesse meio tempo. *Engana* porque nome igual pode ser outra pessoa, e a lista não ajuda a separar. Quem não aparece não estava por isso morto nem ausente: mulher e analfabeto ficavam de fora. Testado em 29/12/2026, em jornais de Alagoas: o mesmo nome apareceu em duas listas, de 1883 e de 1905. Dica de [armand1m](https://github.com/armand1m).
 
+### Eleição brigada: a lista de eleitores saiu no jornal da capital
+Serve para achar, com posto e profissão, os homens de posse de uma paróquia do interior no tempo do Império.
+
+1. No Internet Archive, em "Text contents", busque o nome antigo do lugar entre aspas e a palavra `eleição`.
+2. Houve briga ou morte? Leia o número da notícia e os dez seguintes. A primeira notícia costuma vir errada, e a correção pode trazer a mesa e a lista completa de eleitos.
+3. Passe a lista inteira por `python3 ferramentas/nomes.py`.
+4. Procure o lugar nos discursos da Câmara nos meses seguintes: a eleição brigada costumava ser discutida lá.
+
+Exemplo inventado: o jornal dá Bento Jatobá como morto numa eleição. Seis dias depois, corrige: está vivo e foi eleito, e o irmão Pedro também está na lista.
+
+*Engana:* a lista não traz idade nem parentesco, e ata de eleição podia ser falsa. O nome na lista não prova que a pessoa votou. Testado em 31/12/2026, numa eleição de 1860 em Pernambuco: a lista de trinta e um nomes trouxe cinco parentes de uma mesma família.
+
 ## Sociedade de socorro mútuo: o dia da morte e quem era sócio
 Serve para achar o dia da morte quando o óbito não aparece, e para descobrir nomes em volta da família. Entre o fim do século 19 e os anos 1940, muita gente pagava a uma sociedade para a família receber um dinheiro quando o sócio morresse, o **pecúlio**. Para cobrar a cota dos outros, a sociedade punha um aviso no jornal.
 
