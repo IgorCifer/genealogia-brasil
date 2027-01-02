@@ -151,6 +151,17 @@ Serve quando o óbito ou o nascimento não tem cidade conhecida. A busca do [reg
 
 **O que testei, em 31/12/2026:** busca de óbito em Minas Gerais, R$ 5,00 por busca de 10 anos, Pix sem taxa (cartão tem). A minha voltou sem resultado; não vi como aparece um registro achado. *Engana:* o próprio portal avisa que há cartórios sem todos os registros na base. Zero não prova que o registro não existe.
 
+## O índice de falecidos erra o cartório, mas o livro e o termo estão certos
+Às vezes o índice de falecidos do FamilySearch aponta um cartório de uma cidade, ou de um estado, onde a família nunca morou. Não descarte: o **livro, a folha e o termo** costumam estar certos, e é com eles que se acha a certidão.
+
+1. Anote do índice o **livro, a folha e o termo**.
+2. Peça ou procure a certidão no cartório da cidade **onde a família morava**, com esses números.
+3. Na certidão nova, a **matrícula repete os mesmos números**: cartório (6 dígitos), ano, livro (5), folha (3) e termo (7). É assim que se confere se é o mesmo registro.
+
+Exemplo inventado: o índice diz que Bento Sabiá morreu em 2010 e põe o cartório em outro estado, livro 7, folha 20, termo 1500. A certidão pedida na cidade dele vem com a matrícula `... 2010 4 00007 020 0001500`.
+
+*Engana:* foi um caso só. Sem a certidão na mão, cartório distante também pode ser simplesmente **outra pessoa de mesmo nome**. Testado em 31/12/2026: livro, folha, termo e data bateram, e o cartório do índice estava em outro estado. Dica de [rckmath](https://github.com/rckmath).
+
 ## A matrícula diz onde está o livro
 A certidão nova traz 32 números. Eles são o endereço do registro:
 
