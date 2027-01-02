@@ -258,6 +258,13 @@ class Faltam(unittest.TestCase):
         texto_com_papel = "\n".join(faltam.resumo(faltam.da_lista((bento, rita), indice=[casamento], hoje=2026)))
         self.assertIn("casamento   1 de 1 em casa", texto_com_papel)
 
+    def test_ano_mais_ou_menos_na_lista_e_no_indice(self):
+        r = faltam.da_lista([nomes.linha("Rita Curió", nasceu="c1880"), nomes.linha("Tomé Vivo", nasceu="c1960")], hoje=2026)
+        self.assertEqual(([p["nome"] for p in r["pessoas"]], r["vivos"], r["sem_data"]), (["Rita Curió"], 1, 0))
+        batismo = {"arquivo": "batismo.jpg", "tipo": "batismo", "pessoas": "Rita Curió", "ano": "c1870", "lido": "imagem"}
+        acha = lambda ano: len(faltam.do_indice(["Rita Curió"], "nascimento", [batismo], ano, ano))
+        self.assertEqual((acha(1872), acha(1905)), (1, 0), "o batismo de c1870 não é de quem nasceu em 1905")
+
     def test_sem_arvore_usa_a_lista_de_nomes(self):
         linhas = [nomes.linha("Bento Jatobá", nasceu="1870", morreu="1930", lugares="Vila do Ipê, BA", pais="Tomé Jatobá e Ana Ipê"), nomes.linha("Rita Curió", nasceu="1880"),
                   nomes.linha("Tomé Vivo", nasceu="1960"), nomes.linha("Sem Data"), nomes.linha("Padre Ciro", nasceu="1850", morreu="1900", tipo="ligado")]

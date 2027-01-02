@@ -175,7 +175,7 @@ def data_ged(texto):
     duas = re.fullmatch(r"(\d{4}) ou (\d\d/\d\d/\d{4})", t)
     if duas:  # célula de data do Excel: em 1597 é mais fácil ser 15/05/1904
         return data_ged(duas[2] if int(duas[1]) < 1700 else duas[1])[0], False
-    antes = next((g for rx, g in ((r"^(?:cerca de|c\.|ca\.?|por volta de|aprox\w*\.?|uns|~)\s*", "ABT "), (r"^antes de\s*", "BEF "), (r"^(?:depois de|apos)\s*", "AFT ")) if re.match(rx, t)), "")
+    antes = next((g for rx, g in ((r"^(?:cerca de|c(?:\.|(?= ?\d))|ca\.?|por volta de|aprox\w*\.?|uns|~)\s*", "ABT "), (r"^antes de\s*", "BEF "), (r"^(?:depois de|apos)\s*", "AFT ")) if re.match(rx, t)), "")
     m = re.fullmatch(r"(\d{4})-(\d\d)-(\d\d)(?:[ t].*)?", texto.strip().lower())  # no texto como veio: o limpo() junta "1880-03-12" em "18800312"
     lidas = [] if m else [x for x in datas.ler(texto) if x["de"]]
     try:

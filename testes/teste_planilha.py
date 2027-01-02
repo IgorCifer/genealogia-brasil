@@ -90,6 +90,10 @@ class Planilha(unittest.TestCase):
         self.assertIn("pai: Bento Jatobá (nasceu entre 1880 e 1885)", s)
         self.assertNotIn("não entendi", s)
 
+    def test_c_antes_do_ano(self):
+        for texto in ("c1880", "c 1880", "c. 1880", "ca. 1880", "cerca de 1880"):
+            self.assertEqual(planilha.data_ged(texto), ("ABT 1880", True), texto)
+
     def test_duas_avos_com_o_mesmo_nome_avisa(self):
         self.tabela.write_text("nome;sexo;nascimento;morte;pai;mãe\nBento Jatobá;M;1850;1900;Simão Jatobá;Maria de Jesus\nRita Curió;F;1855;1910;Lucas Curió;Maria de Jesus\n", "utf-8")
         self.assertIn("São duas?", self.roda("ver", self.tabela, "--raiz", "Bento Jatobá"))
