@@ -1370,6 +1370,21 @@ Exemplo inventado: Bento Jatobello chegou em 1888 com um tio e dois primos. Busc
 
 **A ficha pode dizer que ele emigrou.** Em "Leggi tutto", procure *Segnalazione dell'emigrazione* (por exemplo, "Brasile") e o ano, nas notas. Quando aparece, separa a família que veio para cá dos homônimos. Dica de [Takasss](https://github.com/Takasss), na issue [466](https://github.com/jotage0410/genealogia-brasil/issues/466).
 
+### Itália: Veneza no FamilySearch, os irmãos de quem nasceu antes de 1871
+Serve quando o antepassado nasceu na província de Veneza antes do registro civil e você não sabe quem eram os irmãos dele. A coleção [Itália, Veneza, Venezia, Registro Civil (Tribunale), 1871-1930](https://www.familysearch.org/pt/search/collection/2043809) tem índice por nome. O irmão que morreu ou casou de 1871 em diante pode estar lá, e o papel dele costuma dizer os pais. A conta é grátis.
+
+1. Abra a coleção. Escreva só o sobrenome em **Sobrenomes**. Em **Ano do nascimento (período)**, ponha de 1800 até 1870, e clique em **Pesquisar**.
+2. Leia a lista pela linha **Pais**, e não pelo nome. Anote todos os que têm os mesmos pais.
+3. Repita com cada grafia do sobrenome. Basta uma letra trocada para a pessoa não vir.
+4. Abra a imagem de cada um, pelo ícone da câmera, antes de aceitar.
+5. **O óbito é uma cópia?** Quem morria no hospital de outra cidade tinha o óbito feito lá e copiado depois no comune onde morava. Repita a busca **sem escolher a coleção**: o papel do hospital pode estar na província vizinha. Ele pode trazer a idade com meses e dias, e a conta para trás dá o nascimento.
+
+Exemplo inventado: o óbito de Simão Jatobá, no comune dele, é cópia de um papel do hospital. Na busca sem coleção aparece o original, de 10/03/1879, que diz "61 anos, 2 meses e 5 dias". Ele nasceu por volta de 05/01/1818. Na lista do sobrenome, Rita Jatobá, morta em 1892, tem o mesmo pai e a mesma mãe: é irmã de Simão.
+
+*Engana* o índice. No teste, ele pôs uma mulher como homem, tirou dez anos de uma idade e errou o ano de um óbito. Engana também o nome da mãe: se o pai e o sobrenome dela batem, mas o primeiro nome não, o irmão é provável, e não provado. Quem morreu antes de 1871 não aparece, então zero não quer dizer filho único.
+
+Testado em 01/01/2027, logado, num comune da província, com três sobrenomes. Vieram oito irmãos e filhos, todos lidos na imagem: quatro eram desconhecidos, e quatro estavam na árvore sem prova. O óbito original de um hospital estava na coleção de Rovigo, com a idade em anos, meses e dias.
+
 ### Itália: o ano que falta no Trentino
 
 Se o papel brasileiro diz “Áustria” e a aldeia fica no Trentino, consulte o [Nati in Trentino](https://www.natitrentino.mondotrentino.net/) (1815 a 1923). Antes de mudar a grafia do sobrenome, procure a paróquia em [I registri mancanti](https://www.natitrentino.mondotrentino.net/I-registri-parrocchiali/I-registri-mancanti). Leia *Anni mancanti* (anos que faltam). Em Campi di Riva faltam 1815 a 1823 e um ano isolado, 1844. Encontrar irmãos em 1843 e 1845 não resolve essa lacuna.

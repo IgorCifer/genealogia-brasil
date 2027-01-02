@@ -9,7 +9,7 @@ Os caminhos de 72 em diante estão na ordem em que chegaram. Esta tabela junta t
 
 | O que você procura | Caminhos |
 |---|---|
-| **Óbito** que não aparece, ou sem data | 46, 47, 51, 55, 56, 76, 93, 112, 115, 118, 131, 139, 146, 147 |
+| **Óbito** que não aparece, ou sem data | 46, 47, 51, 55, 56, 76, 93, 112, 115, 118, 131, 139, 146, 147, 177 |
 | **Casamento** que não aparece | 7, 36, 113, 115, 118, 119, 132, 140, 143, 147, 151, 155, 160, 165, 170, 173 |
 | **Nascimento ou batismo** que não aparece | 57, 58, 111, 133, 138, 141, 153, 154, 159, 163, 166, 170 |
 | Não sei quem são **os pais** | 10, 11, 14, 42, 45, 88, 111, 124, 125, 148, 149, 168, 169, 174 |
@@ -18,7 +18,7 @@ Os caminhos de 72 em diante estão na ordem em que chegaram. Esta tabela junta t
 | **Mulher** que muda de nome | 9, 44, 60, 160 |
 | Dois com **o mesmo nome** | 29, 38, 39, 59, 85, 86, 87, 110, 135, 173 |
 | **Nome escrito errado** ou trocado | 5, 43, 54, 82, 85, 116, 133, 144, 148, 153, 161, 165 |
-| **Data ou idade** que não bate | 32, 57, 66, 91, 104, 129, 146, 171 |
+| **Data ou idade** que não bate | 32, 57, 66, 91, 104, 129, 146, 171, 177 |
 | De que **cidade** ele era | 45, 48, 80, 100, 103, 107, 114, 132, 136, 142, 159, 162, 172 |
 | A **busca deu zero** no FamilySearch | 15, 16, 80, 81, 82, 83, 111, 126, 137, 153, 154, 161, 163, 170, 176 |
 | Livro **sem índice**, fora de ordem ou com ano errado | 17, 74, 90, 119, 122, 128, 130, 143, 144, 150, 157, 163, 166, 170, 171 |
@@ -26,7 +26,7 @@ Os caminhos de 72 em diante estão na ordem em que chegaram. Esta tabela junta t
 | Anos **sem livro** nenhum | 2, 72, 90, 130, 136 |
 | **Imigrante**, qualquer país | 95, 114, 116, 117, 137, 152, 155, 156, 158, 159, 162, 167, 172, 175 |
 | Veio de **Portugal**, Açores ou Madeira | 76, 96, 97, 98, 105, 169 |
-| Veio da **Itália** | 121, 151, 164, 168 |
+| Veio da **Itália** | 121, 151, 164, 168, 177 |
 | Veio da **Espanha** | 106, 123 |
 | **Pessoa escravizada** ou liberta | 78, 89, 114 |
 | Antepassado **indígena** | 108 |
@@ -244,5 +244,7 @@ Tem uma ideia nova? Leia antes os caminhos da linha dela: o mesmo pode estar esc
 175. O registro diz o número da colônia ou do lote, mas o sobrenome da família não está no índice dos colonos? Procurar pelo **lote**, e não pelo nome. Numa planta da linha ou do travessão, ver de quem era o lote. Levar esse nome ao índice do livro e abrir a página dele: quem tinha dois lotes pode estar uma vez só, na página de outra linha. Ler a casa toda, com "enteado" e "enteada", e a coluna de observações do lado direito. Exemplo inventado: Bento Jatobá mora na colônia 12, e não há Jatobá no índice. Na planta, o 12 é de um Curió. Na página de Curió, a mulher é viúva de um Jatobá, Bento é enteado, e a observação diz que o lote é dela e dos filhos. Engana porque enteado aparece sem sobrenome: falta outro papel, como o óbito ou o nascimento de um irmão. A planta é cópia, pode não ter data e troca letras: numa delas, o nome da mulher virou nome de homem. Testado em 31/12/2026, em Caxias do Sul, com uma planta e um livro do [arquivo histórico](../fontes/rio-grande-do-sul.md): a página trouxe a família inteira do lote.
 
 176. Deu zero numa cidade e você já testou o estado inteiro? O estado quase sempre responde, então esse teste não separa filtro quebrado de acervo que não existe. Refazer a **mesma** busca, com o **mesmo** filtro, numa cidade **vizinha** de porte parecido: se a vizinha responde e a sua não, o zero deve ser de acervo, ou a sua cidade está no site com outro nome; se as duas dão zero, o problema é o filtro ou a grafia do lugar. Exemplo inventado: casamentos Jatobá em Vila do Cedro dão zero, e com o sobrenome mais comum também, o que parece filtro quebrado; o mesmo filtro em Vila das Pedras devolve 33 casamentos, e o Cedro é que não tem nada indexado. Engana quando a vizinha era de outro município, comarca ou diocese na época. Passo a passo em [FamilySearch](03-familysearch-buscar.md#teste-de-cobertura-a-cidade-vizinha-diz-mais-que-o-estado-inteiro). Testado em 31/12/2026, em dois municípios vizinhos do interior do Rio de Janeiro. Dica de [amenoarnt](https://github.com/amenoarnt).
+
+177. O óbito do antepassado é cópia de um papel feito em outra cidade, como o do hospital onde ele morreu? Procurar o **original** no livro daquela cidade, com a busca sem lugar e sem coleção, porque ele pode estar na província ou no estado vizinho. O original pode trazer a idade com meses e dias, e a conta para trás dá o nascimento. Exemplo inventado: a cópia diz que Simão Jatobá tinha 61 anos; o original, de 10/03/1879, diz "61 anos, 2 meses e 5 dias", e ele nasceu por volta de 05/01/1818. Engana: a conta pode errar um ou dois dias. Passo a passo, com a busca dos irmãos, em [imigrantes](11-imigrantes.md#itália-veneza-no-familysearch-os-irmãos-de-quem-nasceu-antes-de-1871). Testado em 01/01/2027, num caso só, na Itália.
 
 Descobriu outro? Entra aqui, com o próximo número. Ponha o número também na tabela [Achar pelo assunto](#achar-pelo-assunto).
