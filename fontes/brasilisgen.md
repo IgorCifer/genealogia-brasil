@@ -483,6 +483,35 @@ Servem também para Uiraúna e São João do Rio do Peixe, lugares que aparecem 
 
 Leia todas as folhas, e não só as do ano que procura. Exemplo inventado: Rita Curió, batizada em Sousa, casou em Cajazeiras em 1936; o aviso diz os pais e as testemunhas. *Engana:* há folhas rasgadas ou repetidas, e parte das notificações foi fotografada sem o alto da página. Testado em 31/12/2026: as três vistas na imagem, os óbitos em leitura rápida.
 
+### Russas (CE): o que há de verdade em cada pasta
+Serve para Russas, São João do Jaguaribe, Tabuleiro do Norte, Limoeiro do Norte, Morada Nova, Alto Santo e Quixeré. Várias [pastas de Registros Vitais](https://drive.google.com/drive/folders/116sIvzmifEFPqqhtA5c-K7Gjx7R-jFr1) guardam outra coisa do que diz o título, ou o livro de uma capela.
+
+| Pasta | O que tem |
+|---|---|
+| Batismos (1761 a 1766) | Matriz. **Traz os quatro avós**, com a freguesia de cada um, também em Portugal |
+| Batismos (1765 a 1783) | Matriz. Em 1765 e 1766, os quatro avós. De 1778 em diante, nos que abri, só os pais |
+| Batismos (1777 a 1798) | Capela de São João Batista, hoje São João do Jaguaribe |
+| Batismos (1795 a 1798) | Casamentos de 1797 e 1798, e folhas repetidas de 1786 |
+| Batismos (1799 a 1834) e Óbitos (1799 a 1834) | O mesmo livro, da capela do Tabuleiro da Areia, hoje Tabuleiro do Norte: batismos de 1800 a 1817, óbitos de 1799 a 1819, batismos de 1815 a 1834 fora de ordem. A foto 128 da primeira é a primeira da segunda |
+| Batismos (1803 a 1837) | Misturada. Fotos 1 a 18, matriz, 1803. 19 a 48, capela de São João, 1803 a 1805 e 1822 a 1823. 48 a 170, matriz, 1805 a 1808. 171 a 242, capela de São João, anos 1820 |
+| Batismos (1819 a 1840) | Matriz, só de 1819 a 1827 |
+| Batismos (1828 a 1840) | Capela de São João Batista |
+| Batismos de 1932 a 1951 | Formulário impresso, dez por foto, com dia do nascimento, pais e padrinhos. Matriz, Quixeré, Timbaúba, Cruz do Palhano, Santo Antônio, São Sebastião e Borges. Limoeiro e Tabuleiro tinham livros próprios |
+| Casamentos (1776 a 1835) | Capela de São João Batista. Pula de 1807 para 1825 |
+| Casamentos (1788 a 1846) | Batismos de Russas de 1789 a 1792 e folhas soltas de Fortaleza, Soure e Vila Viçosa |
+| Casamentos e óbitos (1763 a 1803) | Casamentos da matriz; os de 1772 a 1776 podem trazer os avós. Nas fotos 278 a 302, batismos de julho de 1791 a junho de 1792 |
+| [Justificativas (1761 a 1764)](https://drive.google.com/drive/folders/1z92Kt-Aue9HRWYpQSWoOGdgQOReMvmud) | Fotos 1 a 11: gente que provou o próprio batismo por testemunhas, com pais, ano, capela e padrinhos. Serve para batismo de antes de 1741. Fotos 12 a 22: batismos de janeiro a setembro de 1764, com os quatro avós |
+| [PDF em cores, último item da lista](https://drive.google.com/file/d/1DR5Vjy2OCoOmdXHfRlaDT0-6h35FqiC8/view) | Livro da capela de São João, 1742 a 1798, 139 páginas, bem melhor que o microfilme. Casamentos nas páginas 57 a 73 (1746 a 1762), óbitos nas 94 a 121, batismos no resto |
+
+1. **Quer os avós?** Procure qualquer irmão do seu antepassado batizado de 1761 a 1766. Os avós são os mesmos.
+2. **Microfilme ruim ou com foto pulada?** Liste a pasta inteira, até o fim, e procure arquivo `.pdf`. Ele fica fora da ordem e pode ser o livro inteiro, em cores.
+3. **Família de Limoeiro?** O oratório de lá só aparece em quantidade nos batismos de 1834 em diante, nas pastas (1828 a 1835), (1835 a 1837) e (1839 a 1843).
+4. Casamentos da matriz de junho de 1803 a 1834 não estão em pasta nenhuma que abri. Para esses anos, tente os padrinhos do livro do Tabuleiro: o padre às vezes escrevia "seus avós" ou "seus tios".
+
+Exemplo inventado: o casamento de Bento Jatobá, em 1780, só diz os pais. Um irmão, Simão, foi batizado em 1763, e ali estão os quatro avós, com a freguesia de cada um.
+
+*Engana:* a pasta pode ser arrumada depois, e então esta lista muda. No PDF em cores faltam as folhas 36 e 37 (fim de 1755 a meados de 1757), e as páginas 54 e 61 repetem as anteriores. Quem nasceu nos anos 1930 e 1940 pode estar vivo: use só para quem já morreu. Visto na imagem em 31/12/2026 e 01/01/2027: o livro do Tabuleiro (210 fotos) e as Justificativas (22) foram vistos inteiros; as outras pastas, por amostra.
+
 ### Itapipoca (CE), terras de 1857 e 1858: não confie só no índice
 O índice à mão deixa donos de fora. Um declarante do nº 849 e os dos nº 1495 e 1496 não foram vistos nele e estão na [transcrição de 298 páginas](https://drive.google.com/file/d/1ZG_AxeXYwoMp_rqy0rSFICXKEvzP_4Eh/view).
 
