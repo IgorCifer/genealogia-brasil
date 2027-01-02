@@ -40,7 +40,7 @@ Testado: as leis, lidas em 29/12/2026. E um livro paulista de nascimentos, lido 
 
 Exemplo inventado: a busca mostra Bento Jatobá, nascido em 1907 e registrado em 1932, com os quatro avós.
 
-*Engana* porque só acha livro que está no site e já tem transcrição, e o oficial pode ter escrito o número por extenso. O sobrenome do oficial e o das testemunhas também contam: num cartório, o oficial tinha o sobrenome procurado e encheu a lista. Tirar a cidade com o sinal de menos não funcionou. Testado em 01/01/2027, com nomes e estados diferentes: vieram registros tardios de Pernambuco, Rio Grande do Sul, São Paulo, Rio de Janeiro e Pará. Quem eu procurava não estava.
+*Engana* porque só acha livro que está no site e já tem transcrição, e o oficial pode ter escrito o número por extenso. O sobrenome do oficial e o das testemunhas também contam: num cartório, o oficial tinha o sobrenome procurado e encheu a lista. Tirar a cidade com o sinal de menos não funcionou. Testado em 01/01/2027, com nomes e estados diferentes: vieram registros tardios de Pernambuco, Rio Grande do Sul, São Paulo, Rio de Janeiro e Pará.
 
 **O casamento antigo se perdeu? Veja o registro tardio de um irmão.** O nascimento no cartório pode trazer os quatro avós. Um irmão que nasceu antes, mas só foi registrado nos anos 1930 ou 1940, pode dar os avós que faltam. Procure os irmãos no índice e olhe os que têm o registro muito depois do nascimento. Veja também "outras pessoas neste registro": as testemunhas podem ser parentes. Exemplo inventado: Rita Curió se registrou aos quarenta anos, com o irmão Bento de testemunha, e o índice traz três nomes que não são os pais dela. São os avós. *Engana* porque o índice mistura os campos e põe avós em "pais": sem a imagem, é pista. Testado em 29/12/2026 em um registro do oeste paulista, só no índice. Dica de [benjenheiro](https://github.com/benjenheiro), na issue [398](https://github.com/jotage0410/genealogia-brasil/issues/398).
 
@@ -151,8 +151,8 @@ Serve quando o óbito ou o nascimento não tem cidade conhecida. A busca do [reg
 
 **O que testei, em 31/12/2026:** busca de óbito em Minas Gerais, R$ 5,00 por busca de 10 anos, Pix sem taxa (cartão tem). A minha voltou sem resultado; não vi como aparece um registro achado. *Engana:* o próprio portal avisa que há cartórios sem todos os registros na base. Zero não prova que o registro não existe.
 
-## O índice de falecidos erra o cartório, mas o livro e o termo estão certos
-Às vezes o índice de falecidos do FamilySearch aponta um cartório de uma cidade, ou de um estado, onde a família nunca morou. Não descarte: o **livro, a folha e o termo** costumam estar certos, e é com eles que se acha a certidão.
+## O índice de falecidos pode errar o cartório e acertar o livro e o termo
+Às vezes o índice de falecidos do FamilySearch aponta um cartório de uma cidade, ou de um estado, onde a família nunca morou. Não descarte logo: o **livro, a folha e o termo** podem estar certos, e é com eles que se acha a certidão.
 
 1. Anote do índice o **livro, a folha e o termo**.
 2. Peça ou procure a certidão no cartório da cidade **onde a família morava**, com esses números.

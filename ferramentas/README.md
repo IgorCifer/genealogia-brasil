@@ -125,7 +125,7 @@ python3 ferramentas/gedcom.py importar familia.ged --para-nomes minha-familia/no
 
 Exemplo inventado: a árvore de Bento Jatobá, Rita Curió e do filho Simão saiu do Gramps com três pessoas, e as três entraram em `nomes.csv`, com pais, cônjuge e lugares.
 
-*Engana* a data aproximada. "Depois de 1940" entrou em `nomes.csv` como 1940, e "entre 1874 e 1876", como 1876: o problema está na [issue 1359](https://github.com/jotage0410/genealogia-brasil/issues/1359). Confira essas datas no Gramps, que continua sendo o original. Fotos e documentos não vão no `.ged`. Guarde o arquivo fora do git, porque ele tem os dados de todo mundo.
+*Engana* a data aproximada. "Depois de 1940" entrou em `nomes.csv` como 1940, e "entre 1874 e 1876", como 1876: o problema está na [issue 1359](https://github.com/jotage0410/genealogia-brasil/issues/1359). Confira essas datas no Gramps, que continua sendo o original. Fotos e documentos não vão no `.ged`. O `.ged` tem os dados de todo mundo, também dos vivos: guarde em `minha-familia/` e não mande a ninguém.
 
 Testado em 01/01/2027 com o Gramps 6.0.8, no Windows, e uma família inventada de três pessoas: a exportação e a importação foram pelo terminal. O caminho de volta, do kit para o Gramps, não foi testado. Dica de [julioy1](https://github.com/julioy1).
 

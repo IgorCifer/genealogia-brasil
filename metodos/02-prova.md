@@ -22,7 +22,7 @@ O caminho até um antepassado vale o que vale o passo mais fraco dele. Para ver 
 **Prova por dedução.** Um assento chama Ana de "filha" de João. Outro chama a mesma Ana de "irmã" de Tomé. João **pode** ser o pai de Tomé, mas os dois podem ser irmãos só por parte de mãe. Exemplo inventado: Ana Curió é filha de João Curió e Rita Sabiá. João morreu, Rita casou com Simão Jatobá e teve Tomé. Ana é irmã de Tomé, e João não é o pai dele. A mesma dúvida vale para a mãe. Anote como hipótese e procure um papel que diga quem são os pais de Tomé. Correção de [pjfpl-prog](https://github.com/pjfpl-prog), no [PR 647](https://github.com/jotage0410/genealogia-brasil/pull/647).
 
 ## Armadilhas que encontramos de verdade
-1. **Padrinho confundido com pai.** O índice lista todo mundo do batismo. E o contrário: no óbito tardio, quem declara pode dar os padrinhos como pais. Leia a margem e o batismo ([caminho 177](01-caminhos.md)).
+1. **Padrinho confundido com pai.** O índice lista todo mundo do batismo. E o contrário: no óbito tardio, quem declara pode dar os padrinhos como pais. Leia a margem e o batismo ([caminho 180](01-caminhos.md)).
 2. **Batismo do afilhado anexado ao filho.** Criança com o mesmo nome, e o casal da família como padrinhos.
 3. **O índice junta dois assentos.** O pai de um batismo e a mãe do batismo de baixo viram casal.
 4. **A transcrição automática inventa sobrenome.** Se é esquisito e aparece uma vez só, abra a imagem.
@@ -152,6 +152,7 @@ Serve para não subir pela linha errada quando o termo põe os pais da mãe no l
 **Exemplo inventado:** Bento Jatobá registra um filho, e o termo dá o casal Curió como avós paternos. Três dias depois ele registra mais três, e os Curió passam a avós maternos.
 
 **Quando engana:** o filho podia usar só o sobrenome da mãe. Sem o segundo papel, a troca é hipótese. Testado em 31/12/2026, em dois termos do mesmo pai, com três dias de diferença, lidos na imagem.
+
 ### "Sua mãe" em vez de "sua mulher": pode ser filho fora do casamento
 Serve para não inventar um segundo casamento, nem um homônimo, quando o mesmo homem aparece com outra mulher. Em alguns livros antigos, o padre escreve "filho de Fulano e de sua mulher Beltrana" para pais casados, e "de Fulano e de sua mãe Beltrana" quando não eram.
 
@@ -192,6 +193,27 @@ Serve para achar o pai **provável** de alguém, quando o casamento e o batismo 
 **Exemplo inventado:** Bento Ipê batiza três filhos na Vila do Cedro, entre 1820 e 1826. Tomé Sabiá é padrinho de um e testemunha de outro. Nos batismos dos filhos de Raimundo Ipê, da mesma vila, Tomé aparece duas vezes, e o casamento dele mostra que a mulher é filha de Raimundo. Raimundo passa a candidato a pai de Bento.
 
 **Quando engana:** testemunha que volta em muitos batismos da mesma igreja pode ser o sacristão. Procure o nome dela sozinho antes de contar. O candidato pode ser tio ou irmão mais velho, e não pai. Por isso o cruzamento dá **provável**, nunca provado. Testado em 01/01/2027, num caso de Granada do século 18, com seis batismos e dois casamentos, lidos nas fichas do índice.
+
+### Cinco casais podem ser os pais? Risque pela lista de herdeiros
+Serve quando você sabe o nome do antepassado e a região, o sobrenome é comum e não há batismo. Em vez de procurar o casal certo, você elimina os errados.
+
+1. No índice de processos da comarca, liste todos os casais com aquele sobrenome, nos anos em que os pais dele podem ter morrido.
+2. Abra o inventário ou arrolamento de cada um e leia o **título de herdeiros** inteiro.
+3. Anote, para cada casal: o dia da morte, os filhos com idade, os genros e os filhos já mortos representados por netos.
+4. O seu não está? Risque o casal, com o número do processo ao lado.
+5. Está? Confira idade, lugar e cônjuge antes de comemorar.
+6. Guarde a lista dos riscados no dossiê. Ela evita refazer a busca e mostra quem sobrou.
+
+**Exemplo inventado:** Bento Jatobá, nascido por volta de 1875, pode ser filho de quatro casais. Três inventários listam todos os filhos, e nenhum é Bento. Sobra Simão e Clara, sem inventário achado. Simão vira **pista**, e não prova: pode haver um quinto casal.
+
+*Engana* de quatro jeitos:
+
+- **Filho pode faltar na lista:** o que morreu sem filhos, o que já tinha recebido a parte dele, o natural não reconhecido. Por isso "riscado" quer dizer improvável.
+- **O mesmo homem casou duas vezes?** São duas listas. Leia as duas.
+- **Homônimo aparece no caminho.** Um filho com o nome de outro antepassado seu não é ele só por isso. Anote idade e pais e deixe de lado.
+- **Sobrar um só não prova.** O casal só entra na árvore quando um papel disser que ele é o pai.
+
+Testado em 01/01/2027, numa comarca de Minas: cinco casais do mesmo sobrenome riscados pela leitura dos herdeiros, três deles conferidos na imagem. O pai certo ainda não apareceu.
 
 ## Para não trocar de pessoa
 Todos com família inventada.
@@ -256,27 +278,6 @@ Dois erros frequentes copiados em árvores on-line merecem conferência direta n
 
 *Engana:* dois casais com nomes parecidos podem casar na mesma semana; confira pais, profissão, testemunhas e moradia antes de descartar. Testado em 29/12/2026, em dois assentos paroquiais europeus lidos na imagem. Dica de [joaoschlickmann](https://github.com/joaoschlickmann), no [PR 409](https://github.com/jotage0410/genealogia-brasil/pull/409).
 
-### Cinco casais podem ser os pais? Risque pela lista de herdeiros
-Serve quando você sabe o nome do antepassado e a região, o sobrenome é comum e não há batismo. Em vez de procurar o casal certo, você elimina os errados.
-
-1. No índice de processos da comarca, liste todos os casais com aquele sobrenome, nos anos em que os pais dele podem ter morrido.
-2. Abra o inventário ou arrolamento de cada um e leia o **título de herdeiros** inteiro.
-3. Anote, para cada casal: o dia da morte, os filhos com idade, os genros e os filhos já mortos representados por netos.
-4. O seu não está? Risque o casal, com o número do processo ao lado.
-5. Está? Confira idade, lugar e cônjuge antes de comemorar.
-6. Guarde a lista dos riscados no dossiê. Ela evita refazer a busca e mostra quem sobrou.
-
-**Exemplo inventado:** Bento Jatobá, nascido por volta de 1875, pode ser filho de quatro casais. Três inventários listam todos os filhos, e nenhum é Bento. Sobra Simão e Clara, sem inventário achado. Simão vira **pista**, e não prova: pode haver um quinto casal.
-
-*Engana* de quatro jeitos:
-
-- **Filho pode faltar na lista:** o que morreu sem filhos, o que já tinha recebido a parte dele, o natural não reconhecido. Por isso "riscado" quer dizer improvável.
-- **O mesmo homem casou duas vezes?** São duas listas. Leia as duas.
-- **Homônimo aparece no caminho.** Um filho com o nome de outro antepassado seu não é ele só por isso. Anote idade e pais e deixe de lado.
-- **Sobrar um só não prova.** O casal entra como certo quando um papel disser que ele é o pai.
-
-Testado em 01/01/2027, numa comarca de Minas: cinco casais do mesmo sobrenome riscados pela leitura dos herdeiros, três deles conferidos na imagem. O pai certo ainda não apareceu.
-
 ## O batismo não diz o pai: siga as irmãs da mãe
 O batismo de filho natural cala o pai, mas muitas vezes diz os avós maternos. Com esses dois nomes se acham as irmãs da mãe. Se uma delas casou com um irmão do suposto pai, as duas famílias já conviviam. Serve quando o nome do pai só aparece anos depois, no papel de um neto, e falta saber se aquele homem é mesmo da mesma gente.
 
@@ -302,6 +303,7 @@ O livro de óbitos da igreja registra também recém-nascidos, com o nome da mã
 **Exemplo inventado.** Em 1893, Rita é batizada como filha natural de Inês Curió. No casamento de Rita, a mãe é Inês **Clara** Jatobá. São a mesma? O livro de óbitos da paróquia traz Tomé, recém-nascido, filho natural de Inês Clara Jatobá, morto em 1892, um ano antes do batismo. Havia ali uma Inês com o segundo nome, na época certa e também solteira.
 
 *Engana* porque o óbito de bebê quase nunca diz os avós: pode ser outra mulher com o mesmo nome, e nome comum pede ainda mais cuidado. Dá apoio, não prova: o passo fica **provável**. E não achar nenhum bebê não diz nada. Testado em 01/01/2027, em uma paróquia do Rio Grande do Sul, óbitos de 1878 a 1882: a busca pelo óbito da mãe não o achou, mas trouxe um recém-nascido de mãe com o mesmo nome e uma irmã adulta com os dois pais, lidos na imagem.
+
 ## O casamento dela se perdeu: procure quando foi madrinha
 Serve para provar o pai de uma mulher do século 18 quando o casamento dela não existe mais. Ao anotar uma madrinha moça, o padre costumava escrever "solteira, filha de fulano".
 

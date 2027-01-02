@@ -93,7 +93,7 @@ O [Internet Archive](https://archive.org) guarda livros, almanaques, censos, jor
 
 Exemplo inventado: a busca comum por "Bento Jatobá" dá zero. Na aba Text Contents, aparece um casamento de 1936 em que o noivo é filho legítimo de Bento. É um filho que ninguém conhecia, num livro que não estava na lista.
 
-**Livro de casamento transcrito? Procure os netos e leia a dispensa.** O padre anotava o grau de parentesco dos noivos. "Terceiro grau atingente ao segundo" quer dizer que um está a três gerações do antepassado comum e o outro a duas. Serve para testar se dois homens eram irmãos, quando nenhum papel diz. Confira sempre se o laço não vem pelo outro lado da família.
+**O livro é de casamentos? Leia também a dispensa.** O grau de parentesco dos noivos ajuda a ver se dois homens eram irmãos: [como ler](06-leitura-de-documentos.md#parentesco-na-dispensa-de-casamento).
 
 *Engana:*
 - "The search engine encountered an error" é falha do site, e não zero. Espere e refaça.

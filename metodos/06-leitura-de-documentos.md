@@ -212,16 +212,16 @@ Em letra antiga, tinta fraca ou borrão, quem já sabe o nome esperado acaba "ve
 
 | Nota do nome | Até onde pode ir |
 |---|---|
-| claro, em duas leituras, uma delas às cegas | provado |
+| claro, em duas leituras, uma delas às cegas | pode ser provado, se o papel diz o parentesco |
 | parcial, com outro papel independente que diz o mesmo | provável |
 | parcial, só com ficha, índice ou árvore de apoio | pista |
-| ilegível | nada: a pessoa não entra |
+| ilegível | nada: por esse papel a pessoa não entra |
 
-**Exemplo inventado.** No casamento de 1690 lê-se "filho de M... Jat...". A árvore da internet diz Manoel Jatobá. Às cegas, outro leitor escreve "M[ilegível] Jat[ilegível]". Manoel, Miguel e Mathias cabem nas mesmas letras. O pai fica como pista, e não como Manoel Jatobá provado.
+**Exemplo inventado.** No casamento de 1690 lê-se "filho de M... Jat...". A árvore da internet diz Manoel Jatobá. Às cegas, outro leitor escreve "M[...] Jat[...]". Manoel, Miguel e Mathias cabem nas mesmas letras. O pai fica como pista, e não como Manoel Jatobá provado.
 
 *Engana* quando os dois leitores são o mesmo programa: podem errar igual. Nome que segura um ramo inteiro pede os olhos de uma pessoa, ou um segundo papel.
 
-Testado em 01/01/2027, em 94 papéis de igreja dos séculos 16 a 19, quase todos já lidos uma vez por quem sabia os nomes. Leitores às cegas, todos agentes de IA, leram na imagem. De 158 pessoas, 148 estavam como provadas; com a regra, ficaram 126. Dois prenomes não se liam, e as pessoas saíram da árvore: um deles só aparecia na ficha da paróquia. Um casamento anotado como dia 20, igual ao das árvores da internet, dizia "vuyto" (oito). E, em seis casos, o nome apagado se firmou em outro papel da mesma família, quase sempre o de um irmão: procure esse papel antes de desistir.
+Testado em 01/01/2027, em 94 papéis de igreja dos séculos 16 a 19, relidos na imagem por agentes de IA, às cegas. De 158 pessoas, 148 estavam como provadas; com a regra, ficaram 126. Um casamento anotado como dia 20, igual ao das árvores da internet, dizia "vuyto" (oito). E, em seis casos, o nome apagado estava legível em outro papel da mesma família, quase sempre o de um irmão: procure esse papel antes de desistir.
 
 ## Letra muito inclinada: endireite a imagem
 Serve quando a foto está nítida, mas a letra é tão deitada que nem você nem a transcrição automática leem. Antes de achar que a página está espelhada ou perdida, incline a imagem para o lado contrário.
@@ -338,7 +338,7 @@ Exemplo inventado: você procura Jacinto, nascido por volta de 1840. Em 60 image
 
 **A margem não ajuda? Leia só a primeira linha de cada assento.** Serve quando a margem está vazia, cortada ou traz um nome comum demais. No século 19 a primeira linha do batismo costuma dizer a criança, o pai e a mãe.
 
-1. Confira em três ou quatro páginas que o padre segue essa ordem.
+1. Confira em três ou quatro páginas que o padre segue essa ordem. Use só fotos que o site deixa baixar, e só do livro de que precisa. Nada de programa que baixa tudo sozinho: [os termos do FamilySearch](03-familysearch-buscar.md#antes-os-termos-do-site) não aceitam.
 2. Peça ao Claude um programa pequeno que endireite a foto, ache o vão em branco antes de cada assento, corte a primeira linha e junte 60 linhas numa folha, cada uma com o número da foto.
 3. **Antes de confiar, conte.** Em cinco ou seis páginas, compare o número de assentos com o de linhas cortadas.
 4. Leia as folhas e abra a página inteira só quando os pais baterem.
@@ -346,6 +346,7 @@ Exemplo inventado: você procura Jacinto, nascido por volta de 1840. Em 60 image
 Exemplo inventado: o batismo de Bento Jatobá, num livro de 260 fotos e uns 4 mil assentos, aparece na folha 31 de 70.
 
 *Engana* porque página torta e lombada escura fazem o programa pular assentos sem avisar. No primeiro teste, em sete páginas contadas à mão, faltavam 19 de 49; endireitar a página antes de cortar resolveu quase tudo. Sem essa conta, não escreva "não está no livro". Testado em 31/12/2026, em dois livros da mesma paróquia, com fotos abertas: dois batismos achados.
+
 **Uma página por foto? O texto muda de lado.** Nos livros portugueses do [Digitarq](https://digitarq.arquivos.pt), cada foto pode trazer uma página só. Na página da direita, o texto fica no meio da imagem; na da esquerda, fica encostado à esquerda. Quem corta a tira sempre no mesmo lugar perde metade do livro, e página cheia parece página em branco.
 
 1. Em cada foto, ache onde o texto começa e corte a partir dali.
@@ -380,6 +381,13 @@ Serve quando o ano está manchado, ou quando a cópia datilografada e o manuscri
 
 Exemplo inventado: o casamento de Bento Jatobá e Rita Curió foi numa segunda, 12 de fevereiro. A cópia diz 1789, e a letra pode ser 1787. Em 1789 o dia 12 caiu numa quinta. Em 1787, numa segunda. O ano é 1787.
 
+*Engana* de três jeitos:
+- **O mesmo dia volta.** 12 de fevereiro também foi segunda em 1781 e em 1798. A conta escolhe entre anos próximos, não acha o ano sozinha.
+- **O escrivão errava.** Nenhum ano bateu? Releia o dia e o mês. Não invente um ano.
+- **O calendário era outro.** A conta vale para Brasil, Portugal e Espanha depois de outubro de 1582. A Inglaterra só mudou em 1752 e a Rússia, em 1918.
+
+Dica de [gustafonciuu](https://github.com/gustafonciuu), na [issue 20](https://github.com/jotage0410/genealogia-brasil/issues/20), testada em duas datas do mesmo casal. Nós refizemos a conta do exemplo.
+
 **Folhinha ou calendário sem o ano?** Calendário de armazém, de paróquia ou de cooperativa às vezes conta a história de uma fazenda ou de uma família, e a foto corta o ano. Dá para achar pela grade dos dias:
 
 1. Veja em que coluna caiu o dia 1º de janeiro.
@@ -388,13 +396,6 @@ Exemplo inventado: o casamento de Bento Jatobá e Rita Curió foi numa segunda, 
 4. Apareceu a Páscoa ou outra festa que muda de dia? Use para confirmar.
 
 Exemplo inventado: a folhinha da Fazenda Jatobá tem 1º de janeiro na terça e 2 de março no domingo. Entre 1990 e 2020, só 2008 serve. O texto foi escrito muito depois dos fatos: vale como lembrança impressa, e não como registro. Testado em 01/01/2027, em um calendário.
-
-*Engana* de três jeitos:
-- **O mesmo dia volta.** 12 de fevereiro também foi segunda em 1781 e em 1798. A conta escolhe entre anos próximos, não acha o ano sozinha.
-- **O escrivão errava.** Nenhum ano bateu? Releia o dia e o mês. Não invente um ano.
-- **O calendário era outro.** A conta vale para Brasil, Portugal e Espanha depois de outubro de 1582. A Inglaterra só mudou em 1752 e a Rússia, em 1918.
-
-Dica de [gustafonciuu](https://github.com/gustafonciuu), na [issue 20](https://github.com/jotage0410/genealogia-brasil/issues/20), testada em duas datas do mesmo casal. Nós refizemos a conta do exemplo.
 
 ## Assentos paroquiais em latim: detalhes que mudam a filiação
 Serve ao ler batismos e casamentos católicos europeus em latim, nos séculos XVIII e XIX. Pequenas marcas gramaticais e assinaturas evitam erros de filiação e separações falsas de pessoas.

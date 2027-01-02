@@ -1,29 +1,31 @@
-# Fontes da Lituânia e da antiga gubérnia de Suwałki
+# Fontes da Lituânia e da antiga província de Suwałki
 
-Legenda: **conferido** = endereço ou regra de acesso conferido em 30/12/2026 (não significa que todo livro está indexado). **bloqueado para programa** = pede navegador, JavaScript, verificação humana ou conta — nunca confundir com "não há registros".
+Aqui está o que cada site faz e como abrir. O passo a passo é [Lituânia: nomes da cidade e onde abrir o livro](../metodos/11-imigrantes.md#lituânia-nomes-da-cidade-e-onde-abrir-o-livro). Outros endereços do país estão em [Europa](europa.md#lituânia).
 
-Antes de procurar na Europa do Leste, leia [Imigrantes](../metodos/11-imigrantes.md), a seção de Lituânia e antiga gubérnia de Suwałki, e a tabela geral de arquivos da Europa em [Imigrantes](../metodos/11-imigrantes.md#lá-fora). Quase toda busca de nascimento e casamento lá depende do **nome histórico da cidade** e do **ano**.
+Endereços e regras conferidos em 30/12/2026. **Só no navegador** quer dizer que a pessoa abre, e o Claude, por programa, não consegue. Isso não é "não há registros".
+
+Quase toda busca depende do **nome antigo da cidade** e do **ano**.
 
 ## Índices e história das comunidades
 
-| Fonte | Para quê | Acesso | Situação |
-|---|---|---|---|
-| [LitvakSIG — All Lithuania Database (ALD)](https://www.litvaksig.org/all-lithuania-database/) e [formulário de busca](https://www.jewishgen.org/databases/jgform.php) | Índices traduzidos de nascimentos, casamentos, óbitos, listas de revisão, passaportes e listas de contribuintes da Lituânia | Grátis, sem conta para as consultas básicas. A ficha da LitvakSIG pede busca manual, sem robô, com 10 s entre consultas. Telas de detalhe podem passar por Cloudflare | conferido. Cobertura varia por cidade e ano: muitos livros do início do século XX ainda não estão indexados. Antes de confiar num zero, procure só a cidade e o tipo de registro sem sobrenome |
-| [JewishGen — bancos de dados](https://www.jewishgen.org/databases/) | Índices de registros vitais lituanos e de outras origens judaicas | Conta grátis para buscar nos bancos. O `robots.txt` pede 2 s entre pedidos e fecha partes a robôs; páginas de busca podem pedir navegador | conferido. Abra a página de cobertura de cada banco e leia cidade e anos antes de buscar sobrenome: um distrito pode ter só casamentos de 1922 a 1939 e nada de 1906. Controle positivo: busque só a cidade e o tipo de registro |
-| [JewishGen Communities](https://www.jewishgen.org/Communities/) e [KehilaLinks](https://kehilalinks.jewishgen.org/) | História das comunidades judaicas, população em censos antigos e links de pesquisa de cada cidade | Grátis. Páginas do KehilaLinks abriram por consulta simples em 30/12/2026; Communities pode pedir navegador | conferido. Serve para saber se a cidade teve comunidade judaica e como ela se chamava; **não** prova que uma pessoa era judia |
-| [JOWBR — cemitérios judaicos](https://www.jewishgen.org/databases/Cemetery/) | Sepulturas em cemitérios judaicos | Pede conta (respondeu 401 sem login em teste de 29/12/2026) | a abrir no navegador. Útil para óbito ou cemitério de gerações mais velhas, não para nascimento de quem ainda não se sabe se era judeu |
-| [JRI-Poland (versão legada)](https://legacy.jri-poland.org/jriplweb-legacy.htm) | Índice de registros judaicos da Polônia, útil nas faixas fronteiriças da antiga Polônia do Congresso | Uso pessoal gratuito; os termos não liberam scripts | a abrir no navegador. Controle: abra a página da cidade e leia os anos indexados antes de procurar sobrenome, depois teste um sobrenome comum |
+| Fonte | Para quê | Como abrir |
+|---|---|---|
+| [LitvakSIG, All Lithuania Database](https://www.litvaksig.org/all-lithuania-database/), com o [formulário de busca](https://www.jewishgen.org/databases/jgform.php) | Índices traduzidos de nascimentos, casamentos, óbitos, passaportes e listas de impostos dos judeus da Lituânia | Grátis, e a busca simples não pede conta. O site pede busca à mão, sem programa. Muitos livros do começo do século 20 ainda não têm índice |
+| [JewishGen, bancos de dados](https://www.jewishgen.org/databases/) | Índices de registros judaicos da Lituânia e de outros países | Conta grátis, no navegador. Cada banco diz as cidades e os anos que cobre: leia antes de buscar o sobrenome |
+| [JewishGen Communities](https://www.jewishgen.org/Communities/) e [KehilaLinks](https://kehilalinks.jewishgen.org/) | História das comunidades judaicas, com os nomes antigos de cada cidade | Grátis. Diz se a cidade teve comunidade judaica, e **não** que uma pessoa era judia |
+| [JOWBR](https://www.jewishgen.org/databases/Cemetery/) | Sepulturas em cemitérios judaicos | Pede conta |
+| [JRI-Poland, versão antiga](https://legacy.jri-poland.org/jriplweb-legacy.htm) | Índice de registros judaicos da Polônia, útil perto da fronteira | Grátis, para uso pessoal. Os termos não aceitam programa. Veja antes os anos da cidade |
 
-## Arquivos e livros digitalizados
+## Arquivos e livros em foto
 
-| Fonte | Para quê | Acesso | Situação |
-|---|---|---|---|
-| [Catálogo do FamilySearch](https://www.familysearch.org/search/catalog) | Achar quais livros de uma localidade foram microfilmados ou digitalizados (com anos e buracos) e converter filme em fonte do arquivo | Conta grátis, no navegador. Pedidos automáticos sem login recebem erro 403 | conferido. Procure por **todos** os nomes históricos da cidade e pela cidade vizinha da estação ferroviária. Filmes antigos podem abrir só em centro do FamilySearch |
-| [Guia de filme FHL da LitvakSIG](https://www.litvaksig.org/all-lithuania-database/fhl-film-navigation) | Passar de um número de filme do Family History Library para fundo, inventário e maço da LVIA (e vice-versa) | Páginas abertas por consulta simples em 30/12/2026 | conferido |
-| [Página da LVIA na LitvakSIG](https://www.litvaksig.org/information-and-tools/archives-and-repositories/lithuanian-state-historical-archives/) | Explica o acervo da LVIA, o fundo dos livros métricos judeus (fundo 728) e traz contato e endereço oficiais publicados para pedir cópias | Página aberta por consulta simples em 30/12/2026. O e-mail institucional está publicado nela | conferido. Segundo esse guia, a LVIA guarda registros vitais de toda a Lituânia até 1940 e a maior parte foi digitalizada por alguma via |
-| [LVIA — arquivo histórico estatal](https://lvia.archyvai.lrv.lt/en/) | Catálogo de fundos e pedido de cópia digitalizada dos livros métricos guardados em Vilnius | Navegador. Catálogo e inventários oficiais (`lvia.archyvai.lt` e `eais.archyvai.lt`) responderam erro 403 a consulta por programa em 30/12/2026 | bloqueado para programa. Antes de dizer que um fundo não existe, localize no catálogo um fundo de cidade vizinha que você sabe que existe |
-| [ePaveldas](https://www.epaveldas.lt/) | Livros paroquiais lituanos digitalizados | Grátis, mas as telas são montadas por JavaScript e exigem navegador (timeout ou tela vazia para programa) | bloqueado para programa. Controle positivo: abra a página de uma paróquia do mesmo distrito num ano vizinho conhecido; se falhar, tente cruzar pelo FamilySearch |
-| [Routes to Roots Foundation](https://www.rtrfoundation.org/) | Mapa e inventário de quais fundos (*fond*), inventários (*opis*) e caixas (*delo*) existem por cidade nos arquivos da antiga União Soviética e Polônia | Grátis no navegador; em 30/12/2026 a entrada respondeu com redirecionamento por JavaScript | a abrir no navegador. Serve para descobrir o número exato do maço de 1906 antes de pagar pedido de pesquisa ao arquivo |
-| [Szukaj w Archiwach — arquivos estatais da Polônia](https://www.szukajwarchiwach.gov.pl/) | Inventário e digitalizações de arquivos poloneses, incluindo possíveis cópias civis (*akta stanu cywilnego*) de cidades da antiga gubérnia de Suwałki | Grátis, mas respondeu erro 403 a consulta por programa em 30/12/2026 | bloqueado para programa. Busque pelo nome polonês da cidade, com e sem acentos, e também pelo nome da cidade vizinha da estação |
+| Fonte | Para quê | Como abrir |
+|---|---|---|
+| [Catálogo do FamilySearch](https://www.familysearch.org/search/catalog) | Que livros de um lugar foram fotografados, com os anos | Conta grátis, no navegador. Procure por **todos** os nomes da cidade e também pela cidade da estação de trem. Alguns filmes só abrem num centro do FamilySearch |
+| [Guia de filmes da LitvakSIG](https://www.litvaksig.org/all-lithuania-database/fhl-film-navigation) | Passar do número do filme para o número do maço no arquivo da Lituânia, e o contrário | Grátis |
+| [Página da LitvakSIG sobre o arquivo histórico](https://www.litvaksig.org/information-and-tools/archives-and-repositories/lithuanian-state-historical-archives/) | O que o arquivo guarda, o fundo 728, dos livros dos judeus, e o contato para pedir cópia | Grátis |
+| [Arquivo Histórico do Estado](https://lvia.archyvai.lrv.lt/en/) (LVIA), em Vilnius | Catálogo e pedido de cópia dos livros de igreja e de comunidade | Só no navegador |
+| [ePaveldas](https://www.epaveldas.lt/) | Livros de igreja da Lituânia em foto | Só no navegador. Teste antes uma paróquia que você sabe que está lá |
+| [Routes to Roots](https://www.rtrfoundation.org/) | Lista, por cidade, do que existe nos arquivos da antiga União Soviética e da Polônia | Só no navegador. Ajuda a achar o número do maço antes de pagar um pedido |
+| [Szukaj w Archiwach](https://www.szukajwarchiwach.gov.pl/), arquivos do Estado da Polônia | Livros da antiga província de Suwałki que ficaram na Polônia | Só no navegador. Busque pelo nome polonês da cidade, com e sem acento |
 
-*Créditos e procedência:* endereços e regras comparados com as fichas de acesso do repositório [ethical-genealogy-agent-kit](https://github.com/starl3xx/ethical-genealogy-agent-kit) (lidas em 26/12/2026) e conferidos por chamadas próprias em 30/12/2026; nomes históricos de localidades cruzados com o Wikidata (CC0) e referências históricas públicas. Nenhum código externo foi copiado.
+*Créditos:* endereços e regras comparados com as fichas do [ethical-genealogy-agent-kit](https://github.com/starl3xx/ethical-genealogy-agent-kit). Nomes das cidades comparados com o Wikidata.

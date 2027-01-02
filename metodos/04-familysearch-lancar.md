@@ -106,7 +106,7 @@ Serve para não perder o papel que você subiu como fonte ou recordação. O Fam
 1. **Antes de enviar**, guarde o original fora do site.
 2. Na fonte, escreva também a transcrição e a referência do arquivo. Esse texto continua lá, mesmo se a imagem cair.
 3. **Umas horas depois**, abra a fonte e a galeria de recordações e veja se algum item diz "Restrito". Olhar só a lista de fontes da ficha não basta: ela parece normal.
-4. Ficou restrito? Chega um e-mail. Dá para contestar respondendo a ele, em até 30 dias. Diga o que é o papel, de que arquivo público veio e que a pessoa já morreu. Passado o prazo, o site apaga a imagem.
+4. Ficou restrito? Chega um e-mail. Para contestar, é você quem responde a ele, em até 30 dias. Diga o que é o papel, de que arquivo público veio e que o antepassado já morreu. Passado o prazo, o site apaga a imagem.
 
 Exemplo inventado: o processo de naturalização de Bento Jatobá, em PDF, entra como fonte. Na ficha está tudo certo, mas ao abrir a fonte aparece "Restrito". A transcrição continua lá, e a pessoa responde ao e-mail.
 
@@ -182,6 +182,8 @@ Uma ficha pode mostrar "0 fontes" e ter um papel por trás: quem pôs o nome às
 3. Cancele, sem salvar, e só depois decida.
 4. Vai trocar? Copie o endereço antigo para o motivo novo, para ele não se perder.
 
+O campo está vazio? O motivo pode estar no [histórico da ficha](03-familysearch-buscar.md#ficha-sem-fonte-nenhuma-leia-o-histórico-dela).
+
 Exemplo inventado: a ficha diz "Rita Curió", sem fontes, e você acha que é "Rita Sabiá". No motivo está o link do registro civil, e lá se lê Curió.
 
 *Engana:* se a imagem é restrita, você não leu o papel. Anote que ele existe e espere. Testado em 29/12/2026: duas fichas com "0 fontes" tinham no motivo a imagem de um registro civil, a favor do nome antigo.
@@ -201,12 +203,6 @@ Exemplo inventado: Bento Jatobá, nascido em 1702, tem como mãe Rita Curió, na
 
 *Engana* quem para na primeira janela: sem o motivo na segunda, nada muda. Pai com data estranha também pode ser o certo, com a data errada: solte só quando um papel mostra que é outra pessoa. Testado em 01/01/2027, no site em inglês: os alertas de data da ficha caíram de 3 para 1.
 
-## Alertas
-"Provável" vira anotação de alerta na ficha, com o que falta para provar. Pista boa sem prova vira alerta na ficha do último antepassado provado. Quem chegar depois não toma por certo.
-
-## Diário
-Uma linha por mudança salva: número, dia, ficha, mudança, **valor de antes**, fonte. É o que permite desfazer. "Últimas alterações" no site também mostra quem mudou e deixa restaurar.
-
 ### Alguém tirou os pais certos: o "Restaurar" não resolve
 Serve quando a ficha tinha os pais certos e outra conta tirou a ligação. Em "Últimas alterações", a linha do parentesco excluído aparece na ficha do filho e na do pai só como referência, sem o botão de restaurar.
 
@@ -218,6 +214,12 @@ Serve quando a ficha tinha os pais certos e outra conta tirou a ligação. Em "�
 Exemplo inventado: Bento Jatobá ficou sem pais em fevereiro, com o motivo "duplicado". O registro de nascimento dele diz o pai e os quatro avós. Ligue Bento ao casal pelo número, escreva o registro no motivo e restaure a fonte.
 
 *Engana:* o "Restaurar" ao lado de uma nota repõe a nota, também a de quem tirou os pais. Leia a linha inteira antes de tocar. Testado em 31/12/2026, no site em inglês, em dois irmãos: as duas ligações voltaram, com o motivo escrito. Dica de [rarf](https://github.com/rarf).
+
+## Alertas
+"Provável" vira anotação de alerta na ficha, com o que falta para provar. Pista boa sem prova vira alerta na ficha do último antepassado provado. Quem chegar depois não toma por certo.
+
+## Diário
+Uma linha por mudança salva: número, dia, ficha, mudança, **valor de antes**, fonte. É o que permite desfazer. "Últimas alterações" no site também mostra quem mudou e deixa restaurar.
 
 ### O que a pesquisa achou e ainda não está lá
 `python3 ferramentas/lancar.py` compara a árvore e os papéis guardados com o diário e diz, pessoa por pessoa, o que falta levar. Não entra no site: só prepara.

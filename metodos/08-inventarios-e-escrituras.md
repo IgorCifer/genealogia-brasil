@@ -66,12 +66,12 @@ Buscar um nome por vez faz esquecer o genro, a cunhada e a grafia antiga. Com a 
 
 1. Baixe a planilha da comarca. Em Minas, estão na [pasta do Tribunal](https://drive.google.com/drive/folders/152nBoY8EfYG8kaeRMg12PQ7Ghpp-AH11). Salve em `minha-familia/`.
 2. Faça a lista dos sobrenomes: os da linha direta, os de solteira, os dos cônjuges dos irmãos e as grafias de cada um (`python3 ferramentas/grafias.py SOBRENOME`).
-3. Peça ao Claude: "filtre esta planilha linha por linha, com todos estes sobrenomes". À mão, use o filtro da planilha na coluna das partes, um sobrenome por vez. O `buscar_texto.py` lê o CSV como uma página só e mostra pouco: aqui não serve.
+3. Peça ao Claude: "filtre esta planilha linha por linha, com todos estes sobrenomes". À mão, use o filtro da planilha na coluna das partes, um sobrenome por vez. A sua lista de nomes já está pronta? Salve a planilha em CSV e rode `python3 ferramentas/nomes.py texto PLANILHA.csv`: ele lê linha por linha. O `buscar_texto.py` lê o CSV como uma página só: aqui não serve.
 4. Corte pelos anos que servem e anote número, data, caixa e partes de cada um.
 5. Ponha primeiro na fila: inventário, arrolamento, partilha e tutela. Depois, divisão de terra, que cita muitos vizinhos.
 6. Repita nas comarcas em volta. Guarde a lista com a data: é dela que você risca o que já leu.
 
-**Exemplo inventado:** a família é Jatobá, Curió e Sabiá. Na planilha saem 14 processos de 1870 a 1930. Um é o arrolamento de Tomé Sabiá, em que Rita Curió aparece como nora: ninguém teria buscado por Tomé.
+**Exemplo inventado:** a família é Jatobá, Curió e Sabiá. Na planilha saem 14 processos de 1870 a 1930. Um é o arrolamento de Tomé Sabiá, em que Rita Curió aparece como nora. Quem buscasse só Jatobá e Curió passaria por ele.
 
 *Engana:* a planilha costuma trazer só parte das pessoas do processo, então zero não quer dizer que a família não está lá dentro. Sobrenome comum traz dezenas de homônimos: o lugar e a idade é que decidem. Testado em 01/01/2027, em Ubá, Muriaé e Piranga: com o índice dessas comarcas já no computador e um filtro linha por linha, saíram 744 processos de 1870 a 1930 com os sobrenomes procurados. Ainda não lemos quase nenhum.
 
@@ -136,6 +136,7 @@ Quando um herdeiro morava longe ou ninguém sabia dele, o juiz mandava chamar pe
 Exemplo inventado: Bento Jatobá morreu em 1930 na Vila do Ipê. Um edital de 1972 chama, no inventário dele, "Rita Jatobá Curió e seu marido". Rita era filha de Simão Jatobá, já morto. É apoio para dizer que Simão era filho de Bento, e os autos podem confirmar.
 
 *Engana* porque o edital quase nunca diz se o herdeiro é filho, neto ou sobrinho, e só chama quem estava ausente: a lista não é a família toda. A data do edital não é a da morte: prova só que a pessoa já tinha morrido. Herdeiro de edital recente pode estar vivo, e o nome dele não vai para página pública. Testado em 01/01/2027, no texto automático de 740 volumes do diário oficial da Bahia, com a imagem aberta nos achados: um inventário ainda corria 44 anos depois da morte, e uma sobrepartilha, 79 anos depois. Num terceiro, os seis herdeiros chamados tinham os nomes de seis filhos já conhecidos. Pedido dos autos, não testei.
+
 ### O óbito não diz a mãe? Ela pode estar entre os herdeiros
 Serve para subir uma geração quando o óbito diz "filiação ignorada", o que acontece muito quando quem avisou foi um vizinho. Quem fazia testamento podia deixar uma parte dos bens a quem quisesse, mesmo tendo filhos, e às vezes deixava para a mãe ou o pai. Essa parte era a **terça**, um terço. O [Decreto 1.839](https://www2.camara.leg.br/legin/fed/decret/1900-1909/decreto-1839-31-dezembro-1907-580742-publicacaooriginal-103597-pl.html), de 31/12/1907, art. 2º, passou para a metade.
 

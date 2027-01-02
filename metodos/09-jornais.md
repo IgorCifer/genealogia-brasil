@@ -241,8 +241,8 @@ Exemplo inventado: Simão Jatobá está na revisão de 1890 em Olinda e numa lis
 Serve para achar, com posto e profissão, os homens de posse de uma paróquia do interior no tempo do Império.
 
 1. No Internet Archive, em "Text contents", busque o nome antigo do lugar entre aspas e a palavra `eleição`.
-2. Houve briga ou morte? Leia o número da notícia e os dez seguintes. A primeira notícia costuma vir errada, e a correção pode trazer a mesa e a lista completa de eleitos.
-3. Passe a lista inteira por `python3 ferramentas/nomes.py`.
+2. Houve briga ou morte? Leia o número da notícia e os dez seguintes. A primeira notícia pode vir errada, e a correção pode trazer a mesa e a lista completa de eleitos.
+3. Copie a lista para um arquivo e rode `python3 ferramentas/nomes.py texto ARQUIVO.txt`.
 4. Procure o lugar nos discursos da Câmara nos meses seguintes: a eleição brigada costumava ser discutida lá.
 
 Exemplo inventado: o jornal dá Bento Jatobá como morto numa eleição. Seis dias depois, corrige: está vivo e foi eleito, e o irmão Pedro também está na lista.

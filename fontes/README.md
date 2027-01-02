@@ -4,6 +4,7 @@
 - [lista.md](lista.md): **tudo o que usamos**, um por um: arquivos, índices, livros, teses, almanaques e jornais. É aqui que entra o que você descobrir.
 - [brasilisgen.md](brasilisgen.md): o que há, por estado e cidade, no acervo aberto do BrasilisGen: índices, inventários, terras, livros de igreja e de cartório.
 - [europa.md](europa.md): arquivos, índices e jornais de 30 países da Europa, para quem descobriu de onde a família veio. Lista de [israelkitz](https://github.com/israelkitz).
+- [lituania.md](lituania.md): a Lituânia e a antiga província de Suwałki, com o jeito de abrir cada site.
 - [internacionais/](internacionais/README.md): endereços no resto do mundo, em 20 guias por país, comunidade e rota: América Latina, Oriente Médio, Ásia, África, Estados Unidos, comunidades judaicas e outros. Lista de [carloshbcabral](https://github.com/carloshbcabral).
 - [estados.md](estados.md): arquivo público de cada estado, com o que já foi conferido.
 - [acre.md](acre.md): guia curto, feito por [t1zzo](https://github.com/t1zzo). Fichas de seringueiros da Revolução Acreana, que dizem de que cidade do Nordeste cada um saiu.

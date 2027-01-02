@@ -12,12 +12,12 @@ Em árvore coletiva, outro parente pode ter feito a mesma pessoa com o nome erra
 
    Exemplo inventado: o óbito de Rita Curió Jatobá mostra "Anexado na árvore familiar: Rita Curió, 1921–1996". A ficha já tem os pais, os irmãos e o marido, Bento Jatobá. *Engana:* registro anexado à pessoa errada aparece do mesmo jeito, e estar anexado a uma ficha não quer dizer que as outras pessoas do registro tenham ficha. Testado em 28/12/2026, em um óbito de Santa Catarina. Dica de [almeidafb](https://github.com/almeidafb), no [PR 116](https://github.com/jotage0410/genealogia-brasil/pull/116).
 
-**Use o formulário de criar só para procurar.** Serve quando a busca por nome da árvore não mostrou ninguém. O formulário compara nome, lugar e datas, e pode mostrar a família já montada por outra pessoa, às vezes com mais gerações.
+**Use o formulário de criar só para procurar.** Só para quem já morreu, e com o sim da pessoa: um clique a mais cria uma ficha na árvore de todos. Serve quando a busca por nome da árvore não mostrou ninguém. O formulário compara nome, lugar e datas, e pode mostrar a família já montada por outra pessoa, às vezes com mais gerações.
 
 1. Na ficha, aba **Detalhes**, clique em "Acrescentar pai ou mãe" (ou "Acrescentar filho") e fique na aba "Por nome".
 2. Ponha o nome, o sexo, "falecido", o ano e o lugar como estão no papel. Não sabe o lugar? Deixe em branco.
 3. Clique em **Próximo**. Antes de criar, o site lista as fichas parecidas. Ainda não criou nada.
-4. Alguma parece a sua? Anote o código e **feche sem criar e sem ligar**. Abra essa ficha em outra página e compare cônjuge, pais, irmãos e fontes.
+4. Alguma parece a sua? Anote o código. Parecida ou não, **feche sem criar e sem ligar**, recarregue a sua ficha e confira que ninguém entrou. Abra a parecida em outra página e compare cônjuge, pais, irmãos e fontes.
 5. Repita com a irmã, com o sobrenome de casada: ele pode estar guardado como nome alternativo.
 
 Exemplo inventado: Rita Curió só tem o óbito, com o nome de casada. Ao preencher "Rita Curió" como filha, o site mostra "Rita Jatobá", com os pais e os avós já ligados por outra família. *Engana:* a lista também traz homônimos. Cônjuge e lugar iguais valem mais que nome igual. E lista vazia não prova que a ficha não existe. Testado em 01/01/2027: em dois ramos a família já estava na árvore, com uma a três gerações a mais, e a busca por nome não tinha mostrado. Em outro, com quatro pessoas, só veio um homônimo.
@@ -49,7 +49,7 @@ Exemplo inventado: a ficha dizia "Bento Jatobá, 1931". Com o óbito, virou "Ben
 2. Se for a distância entre os lugares, abra o lápis do nascimento nas duas fichas. Compare o lugar **escrito** com o lugar **padronizado**: o sistema às vezes troca um país ou uma cidade por outro lugar.
 3. Veja no histórico de alterações se quem padronizou foi o sistema, e não uma pessoa.
 4. Se for o ano, veja se ele tem fonte. Ano sem fonte não derruba um batismo lido na imagem.
-5. Era erro, e há papel que liga as duas? Explique isso no motivo da união e fique com o valor que tem prova.
+5. Era erro, e há papel que liga as duas? Mostre o aviso e o papel à pessoa. Só una com o sim dela, explique o erro no motivo e fique com o valor que tem prova.
 
 Exemplo inventado: a ficha de Bento Jatobá diz "Bélgica", e o sistema padronizou como um lugar em Minas Gerais. A outra ficha dele diz Bélgica, e está certa. O aviso mediu a distância entre os dois lugares. *Engana* porque o mesmo aviso aparece quando são mesmo duas pessoas. Sem papel que ligue as duas, obedeça e não junte. Testado em 01/01/2027, em duas uniões: numa, o lugar padronizado estava errado; na outra, o ano e o país não tinham fonte.
 
@@ -130,9 +130,9 @@ Achou na árvore coletiva uma ficha de falecido que pode ser da sua família? Qu
 1. Abra a ficha e espere carregar tudo. Lida depressa, ela parece vazia.
 2. Em **Fontes**, abra cada uma. Anote o título, o dia e quem anexou. Interessa o livro ou a lista de onde saiu, e não só o nome.
 3. Em **Recordações**, veja fotos, papéis e histórias.
-4. Em **Últimas mudanças**, veja quem criou a ficha e o que foi alterado. Um nome trocado ou uma união desfeita conta muito.
+4. Em **Últimas alterações**, veja quem criou a ficha e o que foi alterado. Um nome trocado ou uma união desfeita conta muito.
 5. Vá aos **pais, irmãos, cônjuge e filhos** ligados a ela e repita os passos 2 a 4. Anote quem aparece de novo como autor.
-6. **Veja as outras cargas da mesma pessoa.** Quem é da família costuma subir a família inteira, em poucos dias. Nas fichas vizinhas, procure o mesmo autor e **datas próximas**: irmãos, tios e sogros postos na mesma semana são quase sempre do mesmo ramo, mesmo sem ligação entre si. Anote o que cada carga trouxe de fonte e de foto.
+6. **Veja as outras cargas da mesma pessoa.** Quem é da família costuma subir a família inteira, em poucos dias. Nas fichas vizinhas, procure o mesmo autor e **datas próximas**: irmãos, tios e sogros postos na mesma semana costumam ser do mesmo ramo, mesmo sem ligação entre si. Anote o que cada carga trouxe de fonte e de foto.
 7. Registro achado na busca com o sinal de "anexado"? Abra a ficha a que ele está ligado: é por ali que se entra na árvore do outro.
 8. Achou uma fonte nova? Volte a ela e leia **as páginas vizinhas**, atrás dos seus.
 9. Ficou sem resposta? Escreva a quem fez, como está logo abaixo.
@@ -143,7 +143,7 @@ Achou na árvore coletiva uma ficha de falecido que pode ser da sua família? Qu
 
 - É olhar, e não mexer: não edite, não anexe e não junte fichas nesse passeio.
 - Leia o que a pessoa publicou sobre **falecidos**. Não pesquise quem ela é, não entre em ficha de vivo e não guarde o e-mail dela.
-- Não gaste tempo na ficha que a sua própria família fez: ela só repete o que você já sabe.
+- Não gaste tempo na ficha que a sua própria família fez: ela costuma repetir o que você já sabe.
 
 **Quando engana:** ficha sem fonte é opinião, e árvore grande copia de outra árvore grande. Três fichas iguais da mesma pessoa valem uma. O que sobe de nível é o papel que você leu, e não a ficha.
 

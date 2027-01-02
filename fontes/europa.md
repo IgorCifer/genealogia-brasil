@@ -281,6 +281,7 @@ Comece pelo [Portale Antenati](../metodos/11-imigrantes.md#itália-descobrir-o-c
 | [Cemety](https://cemety.lv/) | Sepulturas | abriu |
 
 ## Lituânia
+O que cada site faz: [fontes da Lituânia](lituania.md). Passo a passo: [nomes da cidade e onde abrir o livro](../metodos/11-imigrantes.md#lituânia-nomes-da-cidade-e-onde-abrir-o-livro).
 
 | Fonte | O que tem | 30/12/2026 |
 |---|---|---|
