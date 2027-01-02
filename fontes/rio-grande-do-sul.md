@@ -474,6 +474,27 @@ Exemplo inventado: o batismo de Rita Jatobá só diz os pais; o do irmão Simão
 
 *Engana* de três jeitos. O título do item 4 no site diz "1800 a 1864", mas há batismos de 1867 nele. Às vezes o padre só põe os avós paternos. E dois irmãos podem trazer nomes diferentes para a mesma avó: compare com outro papel. Lido na imagem em 28/12/2026: quatro páginas, de 1861 a 1871, com avós de sete famílias. Em dois batismos, de 1873 e 1879, o índice não mostra avós; não abri a imagem deles. Dica de [math251](https://github.com/math251), no [PR 163](https://github.com/jotage0410/genealogia-brasil/pull/163).
 
+### São Jerônimo e Triunfo: batismos, casamentos e óbitos da igreja, e em que imagem está cada época
+Servem para subir do século 19 ao 18 no baixo Jacuí. Há batismos que dizem os pais, os quatro avós e de onde cada avô vinha. São livros longos do FamilySearch, com conta grátis, e a tabela poupa folhear.
+
+| Filme | Lugar e livro | Imagem e época |
+|---|---|---|
+| [004637167](https://www.familysearch.org/search/film/004637167) | Triunfo, batismos | 750: 1795 |
+| [004637158](https://www.familysearch.org/search/film/004637158) | São Jerônimo, batismos | 190: 1853; 260: 1855; 676: 1864 |
+| [004637160](https://www.familysearch.org/search/film/004637160) | Barão do Triunfo, rascunho de batismos | 130 e 202: 1896 |
+| [004637153](https://www.familysearch.org/search/film/004637153) | Santo Amaro do Sul, casamentos | 617: 1851 |
+
+O livro de óbitos da igreja de São Jerônimo fica [na coleção do estado](https://www.familysearch.org/pt/search/collection/2177295), em **Ver todas as imagens**: São Jerônimo, São Jerônimo, "Óbitos 1852, Jan-1886, Nov". Tem 107 imagens, e abril de 1860 está na 51.
+
+1. Abra o filme e digite, no alto à esquerda, o número da imagem mais perto do ano.
+2. Ande com as setas e leia a margem: o nome da pessoa está ali.
+3. O batismo não diz os avós? Procure os irmãos, alguns anos antes e depois: um costuma dizer.
+4. Procure também o óbito dos mais velhos. Quem morreu em 1860 com 90 anos nasceu por volta de 1770.
+
+Exemplo inventado: o batismo de Rita Curió, de 1853, só traz os pais. O do irmão Bento, de 1855, traz os quatro avós. O óbito da avó, de 1860, diz a idade e que ela era viúva.
+
+*Engana* de quatro jeitos. A origem de um avô muda de um batismo para outro. No rascunho de 1896 há gente batizada com mais de quinze anos, e o índice errou o ano de nascimento em dez anos. Idade em óbito é aproximada. E a imagem 51 dos óbitos não tem índice: a busca por nome pode não mostrar quem está ali. Testado em 01/01/2027: lida na imagem só uma página de cada época da lista. Dica de [LucasMachadoAF](https://github.com/LucasMachadoAF).
+
 ### Santo Amaro do Sul: batismos de 1894 e 1895 que dizem os quatro avós
 Santo Amaro do Sul fica hoje em General Câmara, no vale do Jacuí. Em 1894 e 1895, quase todo batismo de filho legítimo dessa igreja traz os pais e os quatro avós. Serve para subir duas gerações de uma vez, e para achar os avós pelo batismo de um irmão.
 
