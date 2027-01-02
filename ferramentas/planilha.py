@@ -168,6 +168,10 @@ def data_ged(texto):
     t = nomes.limpo(texto)
     if not t:
         return "", True
+    decada = re.fullmatch(r"(?:na |em )?(?:decada de|anos(?: de)?) (1[4-9]\d|20\d)0", t)
+    if decada:
+        return "BET {0}0 AND {0}9".format(decada[1]), True
+    t = re.sub(r"^a partir de ", "depois de ", t)
     # "entre 1910 e 1920", "1910-1920": a dúvida continua, e a idade de quem pode estar vivo se conta pelo ano mais novo
     faixa = re.fullmatch(r"(?:entre |de )?(1[4-9]\d\d|20\d\d) ?(?:-|\u2013|/|a|ate|e|ou) ?(1[4-9]\d\d|20\d\d)", nomes.limpo(re.sub(r"(?<=\d)-(?=\d)", " - ", texto)))
     if faixa:
@@ -190,7 +194,7 @@ def data_ged(texto):
         n = int(m[1]) if m[1].isdigit() else meses.index(m[1])
         return (f"{antes}{gedcom.NUM_MES_GED[n]} {m[2]}", True) if 1 <= n <= 12 else ("", False)
     ano = nomes.ano_de(t)
-    if ano and re.search(r"\d\?|\?\s*$", t):
+    if ano and re.search(r"\d\?|\?\W*$|\b(?:mais ou menos|talvez|acho|provavel|aproximad)", t):
         antes = antes or "ABT "
     return (f"{antes}{ano}", bool(re.sub(r"[^\d]", "", t) == str(ano))) if ano else ("", False)
 
