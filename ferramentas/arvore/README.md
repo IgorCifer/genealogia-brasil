@@ -589,6 +589,8 @@ python3 ferramentas/arvore/teste_monta.py
 
 Se houver Node no computador, ele também confere quem é parente de quem na página (`js/1b-familia.js`).
 
+Ao combinar alterações ou remendos em `js/`, rode `python3 ferramentas/arvore/teste_monta.py` com tudo aplicado junto. Como os arquivos JavaScript entram no HTML montado, um nome fictício escrito num comentário de código pode coincidir com os nomes que o teste de privacidade procura. Se o teste acusar ocorrência no HTML, verifique antes a origem: se vier de um comentário de exemplo, troque o texto do comentário e mantenha o teste de privacidade intacto.
+
 O recorte de um lado só e o lugar dos primos têm testes que só precisam do Node:
 
 ```sh
