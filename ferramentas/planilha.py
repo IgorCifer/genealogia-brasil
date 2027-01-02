@@ -43,6 +43,7 @@ TITULOS = ["nome", "sexo", "nascimento", "lugar de nascimento", "casamento", "mo
 LARGURAS = [30, 7, 18, 24, 18, 18, 24, 30, 30, 30, 50]
 AJUDA = ["Como preencher", "Uma linha por pessoa. Comece por você e vá para trás: pais, avós, bisavós. O que não souber fica em branco.",
          "Pai, mãe e cônjuge: escreva o nome igual ao da linha dele. Se ele ainda não tem linha, tudo bem.",
+         "Casou mais de uma vez? Separe os cônjuges com ponto e vírgula, e as datas do casamento também, na mesma ordem: Rita Curió; Ana Ipê e 1880; 1895.",
          "Datas: 12/03/1880, março de 1880, 1880, cerca de 1880 ou entre 1880 e 1885.", "Sexo: M ou F.",
          "Morte: se a pessoa morreu e você não sabe quando, escreva sim. Sem isso, quem nasceu há menos de 110 anos conta como vivo e só o nome entra na árvore.",
          "Duas pessoas com o mesmo nome? Ponha o ano depois do nome, também nas linhas dos filhos: Bento Jatobá (1850)."]
@@ -223,7 +224,7 @@ def entender(linhas):
         avisos.append(f"não li {'a coluna' if len(sobra) == 1 else 'as colunas'} {', '.join(sobra)}. Cada coisa vai em uma coluna só, com um destes títulos: {', '.join(TITULOS)}")
 
     def nova(nome, sexo="", linha=None):
-        return {"nome": re.sub(r"\s+", " ", nome).strip(), "sexo": sexo, "linha": linha, "pai": "", "mae": "", "conjuge": [], "notas": "", **{k: "" for k in ("nasceu", "onde_nasceu", "casou", "morreu", "onde_morreu")}}
+        return {"nome": re.sub(r"\s+", " ", nome).strip(), "sexo": sexo, "linha": linha, "pai": "", "mae": "", "conjuge": [], "casamentos": [], "notas": "", **{k: "" for k in ("nasceu", "onde_nasceu", "casou", "morreu", "onde_morreu")}}
 
     for n, linha in enumerate(linhas[inicio + 1:], inicio + 2):
         x = {k: (linha[i] if i < len(linha) else "").strip() for k, i in onde.items()}
@@ -247,6 +248,12 @@ def entender(linhas):
                 continue
             if c == "morreu" and sem_morte(v):
                 continue
+            if c == "casou" and re.search(r"[;|]", v):  # uma data para cada cônjuge
+                lidas = [(d.strip(), *data_ged(d)) for d in re.split(r"[;|]", v)]
+                p["casamentos"] = [ged for _, ged, _ in lidas]
+                p[c] = next(filter(None, p["casamentos"]), "")
+                avisos += [f"linha {n}: não entendi bem a data de casamento \"{d}\"" + (f", guardei {ged[-4:]}" if ged else ", ficou em branco") for d, ged, entendeu in lidas if not entendeu]
+                continue
             p[c], entendeu = data_ged(v)
             if not entendeu:
                 avisos.append(f"linha {n}: não entendi bem a data de {rotulo} \"{v}\"" + (f", guardei {p[c][-4:]}" if p[c] else ", ficou em branco"))
@@ -254,6 +261,8 @@ def entender(linhas):
                     p[c] = "Y"  # algo está escrito ali: a pessoa morreu
         p["pai"], p["mae"] = x.get("pai", ""), x.get("mae", "")
         p["conjuge"] = [c.strip() for c in re.split(r"[;|]", x.get("conjuge", "")) if c.strip()]
+        if p["casou"] and len(p["conjuge"]) > 1 and len(p["casamentos"]) != len(p["conjuge"]):
+            avisos.append(f"linha {n}: são {len(p['conjuge'])} cônjuges, e não sei de qual é a data de casamento \"{x['casou']}\". Escreva uma data para cada um, na mesma ordem, com ponto e vírgula. Não sabe uma? Deixe o lugar dela vazio")
     soltos_de = {}  # quem só aparece como pai ou mãe: {nome: {casal: filho}}
     for p in list(pessoas.values()):
         for papel, sexo in (("pai", "M"), ("mae", "F")):
@@ -301,11 +310,13 @@ def em_gedcom(pessoas):
         if p["pai"] or p["mae"]:
             familias.setdefault((p["pai"], p["mae"]), {"filhos": [], "casou": ""})["filhos"].append(k)
     for k, p in pessoas.items():
-        for c in p["conjuge"]:
+        for i, c in enumerate(p["conjuge"]):
             par = (c, k) if p["sexo"] == "F" or pessoas[c]["sexo"] == "M" else (k, c)
             f = familias.setdefault(par, {"filhos": [], "casou": ""})
             if len(p["conjuge"]) == 1:
                 f["casou"] = f["casou"] or p["casou"]
+            elif len(p["casamentos"]) == len(p["conjuge"]):
+                f["casou"] = f["casou"] or p["casamentos"][i]
     for k, p in pessoas.items():  # casamento sem a coluna do cônjuge: vale se só há um casal com a pessoa
         dela = [f for par, f in familias.items() if k in par]
         if p["casou"] and len(dela) == 1:
