@@ -174,6 +174,33 @@ Exemplo inventado: a ficha de Rita Curió tem 7 fontes e nota "Médio". Faltam o
 - "Breve história de vida": dois ou três parágrafos e as fontes. Qualquer pessoa lê.
 - Não entram: nome de gente viva, acusação, lembrança dolorosa sem o ok da família.
 
+## Antes de trocar um dado, leia o motivo antigo
+Uma ficha pode mostrar "0 fontes" e ter um papel por trás: quem pôs o nome às vezes colou o endereço da imagem só no campo do motivo.
+
+1. Clique no lápis ao lado do dado e leia o campo do motivo ("Reason This Information Is Correct", com o site em inglês).
+2. Há um endereço ali? Abra e leia.
+3. Cancele, sem salvar, e só depois decida.
+4. Vai trocar? Copie o endereço antigo para o motivo novo, para ele não se perder.
+
+Exemplo inventado: a ficha diz "Rita Curió", sem fontes, e você acha que é "Rita Sabiá". No motivo está o link do registro civil, e lá se lê Curió.
+
+*Engana:* se a imagem é restrita, você não leu o papel. Anote que ele existe e espere. Testado em 29/12/2026: duas fichas com "0 fontes" tinham no motivo a imagem de um registro civil, a favor do nome antigo.
+
+## Soltar pais errados, sem apagar ninguém
+Serve para ficha com pais impossíveis, como mãe mais nova que o filho. Só a ligação sai: as fichas dos pais continuam na árvore. A ficha é de todos, então mostre antes à pessoa o que vai mudar e espere o sim dela.
+
+1. Leia as fontes e as notas do filho e dos pais. Anote no diário o código dos pais que vai soltar: é o que permite desfazer.
+2. Abra a ficha do filho com `/en/` no endereço, porque os nomes dos botões abaixo são os do site em inglês.
+3. Em **Parents and Siblings**, clique no lápis ao lado do nome do filho.
+4. Embaixo, clique em **Delete Relationship**.
+5. Marque a caixa que diz que você leu as fontes e as notas, e clique em **Delete**.
+6. Abre uma **segunda janela**: escreva o motivo e confirme de novo.
+7. Recarregue a página. Os pais sumiram da ficha do filho, e as fichas deles continuam.
+
+Exemplo inventado: Bento Jatobá, nascido em 1702, tem como mãe Rita Curió, nascida em 1719. A nota dela fala de um papel de 1840: é outra Rita, de um século depois.
+
+*Engana* quem para na primeira janela: sem o motivo na segunda, nada muda. Pai com data estranha também pode ser o certo, com a data errada: solte só quando um papel mostra que é outra pessoa. Testado em 01/01/2027, no site em inglês: os alertas de data da ficha caíram de 3 para 1.
+
 ## Alertas
 "Provável" vira anotação de alerta na ficha, com o que falta para provar. Pista boa sem prova vira alerta na ficha do último antepassado provado. Quem chegar depois não toma por certo.
 
